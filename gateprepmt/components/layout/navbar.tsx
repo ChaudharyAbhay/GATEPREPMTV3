@@ -1,6 +1,6 @@
 "use client";
 
-import React, { useEffect, useState, useSyncExternalStore } from "react";
+import React, { useEffect, useRef, useState, useSyncExternalStore } from "react";
 import Link from "next/link";
 import { usePathname, useRouter } from "next/navigation";
 import {
@@ -68,6 +68,8 @@ export function Navbar() {
   const { user, profile, signOut } = useAuth();
   const [mobileOpen, setMobileOpen] = useState(false);
   const [cmdOpen, setCmdOpen] = useState(false);
+  const [hiddenOnScroll, setHiddenOnScroll] = useState(false);
+  const lastScrollYRef = useRef(0);
 
   const dark = useSyncExternalStore(subscribeTheme, getDarkSnapshot, () => false);
   const palette = useSyncExternalStore(
@@ -83,6 +85,28 @@ export function Navbar() {
       palette === "classic"
     );
   }, [dark, palette]);
+
+  useEffect(() => {
+    lastScrollYRef.current = window.scrollY;
+
+    const handleScroll = () => {
+      const currentY = window.scrollY;
+      const delta = currentY - lastScrollYRef.current;
+
+      if (currentY <= 36) {
+        setHiddenOnScroll(false);
+      } else if (delta > 6 && currentY > 72) {
+        setHiddenOnScroll(true);
+      } else if (delta < -6) {
+        setHiddenOnScroll(false);
+      }
+
+      lastScrollYRef.current = currentY;
+    };
+
+    window.addEventListener("scroll", handleScroll, { passive: true });
+    return () => window.removeEventListener("scroll", handleScroll);
+  }, []);
 
   // Hide site navbar inside active CBT test window to preserve authentic exam focus
   if (pathname?.endsWith("/test")) {
@@ -107,19 +131,28 @@ export function Navbar() {
   const displayName =
     profile?.full_name?.trim() || user?.email?.split("@")[0] || "Student";
 
+  const isHidden = hiddenOnScroll && !mobileOpen && !cmdOpen;
+
   return (
     <>
-      <header className="sticky top-0 z-40 border-b border-border bg-card/90 backdrop-blur-md">
-        <div className="mx-auto flex h-14 max-w-6xl items-center justify-between gap-2 px-4 sm:px-6">
-          <div className="flex items-center gap-6 lg:gap-8">
+      <header
+        className={cn(
+          "sticky top-3 z-40 px-3 sm:px-6 transition-all duration-300 ease-out",
+          isHidden
+            ? "-translate-y-[calc(100%+1rem)] opacity-0 pointer-events-none"
+            : "translate-y-0 opacity-100"
+        )}
+      >
+        <div className="mx-auto flex h-13 max-w-6xl items-center justify-between gap-2 rounded-full border border-border/70 bg-card/75 px-3.5 shadow-sm backdrop-blur-xl supports-[backdrop-filter]:bg-card/65 dark:border-white/10 dark:shadow-md sm:px-5">
+          <div className="flex items-center gap-4 lg:gap-6">
             <Link
               href="/"
-              className="flex items-center gap-2.5 font-semibold tracking-tight text-foreground"
+              className="flex items-center gap-2 rounded-full pr-1 font-semibold tracking-tight text-foreground"
             >
-              <span className="flex h-8 w-8 items-center justify-center rounded-md bg-primary text-primary-foreground shadow-xs">
+              <span className="flex h-8 w-8 items-center justify-center rounded-full bg-primary text-primary-foreground shadow-xs">
                 <Atom className="h-4 w-4" />
               </span>
-              <span className="text-base">GATE MT</span>
+              <span className="text-sm sm:text-base">GATE MT</span>
             </Link>
 
             <nav
@@ -135,10 +168,10 @@ export function Navbar() {
                     key={item.href}
                     href={item.href}
                     className={cn(
-                      "rounded-md px-3 py-1.5 text-sm font-medium transition-colors",
+                      "rounded-full px-3.5 py-1.5 text-sm font-medium transition-colors",
                       active
-                        ? "bg-accent text-accent-foreground"
-                        : "text-muted-foreground hover:bg-muted hover:text-foreground"
+                        ? "bg-accent text-accent-foreground shadow-xs"
+                        : "text-muted-foreground hover:bg-muted/80 hover:text-foreground"
                     )}
                   >
                     {item.label}
@@ -148,18 +181,18 @@ export function Navbar() {
             </nav>
           </div>
 
-          <div className="flex items-center gap-1.5 sm:gap-2">
+          <div className="flex items-center gap-1.5">
             <Button
               type="button"
               variant="outline"
               size="sm"
               onClick={() => setCmdOpen(true)}
-              className="hidden sm:inline-flex gap-2 text-muted-foreground hover:text-foreground"
+              className="hidden sm:inline-flex rounded-full border-border/70 bg-background/50 gap-2 text-muted-foreground hover:text-foreground"
               aria-label="Quick search"
             >
               <Search className="h-3.5 w-3.5" />
               <span className="text-xs">Search</span>
-              <kbd className="rounded border border-border bg-muted px-1.5 py-0.5 font-mono text-[10px] text-muted-foreground">
+              <kbd className="rounded-full border border-border bg-muted/80 px-1.5 py-0.5 font-mono text-[10px] text-muted-foreground">
                 Ctrl K
               </kbd>
             </Button>
@@ -169,7 +202,7 @@ export function Navbar() {
               variant="ghost"
               size="icon"
               onClick={() => setCmdOpen(true)}
-              className="sm:hidden"
+              className="rounded-full sm:hidden"
               aria-label="Quick search"
             >
               <Search className="h-4 w-4" />
@@ -181,13 +214,14 @@ export function Navbar() {
                   type="button"
                   variant="ghost"
                   size="icon"
+                  className="rounded-full"
                   aria-label="Appearance and theme settings"
                   title="Appearance & Theme"
                 >
                   <Palette className="h-4 w-4" />
                 </Button>
               </DropdownMenuTrigger>
-              <DropdownMenuContent align="end" className="w-52">
+              <DropdownMenuContent align="end" className="w-52 rounded-xl">
                 <div className="px-2 py-1.5 text-[11px] font-semibold uppercase tracking-wider text-muted-foreground">
                   Color Mode
                 </div>
@@ -227,14 +261,18 @@ export function Navbar() {
             {user ? (
               <DropdownMenu>
                 <DropdownMenuTrigger asChild>
-                  <Button variant="outline" size="sm" className="gap-1.5">
+                  <Button
+                    variant="outline"
+                    size="sm"
+                    className="rounded-full border-border/70 bg-background/50 gap-1.5"
+                  >
                     <User className="h-3.5 w-3.5" />
                     <span className="hidden sm:inline max-w-28 truncate">
                       {displayName}
                     </span>
                   </Button>
                 </DropdownMenuTrigger>
-                <DropdownMenuContent align="end">
+                <DropdownMenuContent align="end" className="rounded-xl">
                   <DropdownMenuItem onClick={() => router.push("/profile")}>
                     <User className="h-4 w-4" />
                     Student Profile
@@ -251,7 +289,12 @@ export function Navbar() {
                 </DropdownMenuContent>
               </DropdownMenu>
             ) : (
-              <Button asChild variant="outline" size="sm">
+              <Button
+                asChild
+                variant="outline"
+                size="sm"
+                className="rounded-full border-border/70 bg-background/50"
+              >
                 <Link href="/login">
                   <LogIn className="h-3.5 w-3.5" />
                   <span className="hidden sm:inline">Sign In</span>
@@ -265,7 +308,7 @@ export function Navbar() {
                   type="button"
                   variant="ghost"
                   size="icon"
-                  className="md:hidden"
+                  className="rounded-full md:hidden"
                   aria-label="Open navigation menu"
                 >
                   <Menu className="h-4 w-4" />
@@ -293,7 +336,7 @@ export function Navbar() {
                         href={item.href}
                         onClick={() => setMobileOpen(false)}
                         className={cn(
-                          "rounded-md px-3 py-2 text-sm font-medium transition-colors",
+                          "rounded-full px-3.5 py-2 text-sm font-medium transition-colors",
                           active
                             ? "bg-accent text-accent-foreground"
                             : "text-muted-foreground hover:bg-muted hover:text-foreground"
@@ -309,7 +352,7 @@ export function Navbar() {
                   <Link
                     href={user ? "/profile" : "/login"}
                     onClick={() => setMobileOpen(false)}
-                    className="rounded-md px-3 py-2 text-sm font-medium text-muted-foreground hover:bg-muted hover:text-foreground"
+                    className="rounded-full px-3.5 py-2 text-sm font-medium text-muted-foreground hover:bg-muted hover:text-foreground"
                   >
                     {user ? `Profile (${displayName})` : "Sign In"}
                   </Link>
