@@ -70,16 +70,31 @@ export default function HomePage() {
               Practice previous-year GATE MT papers in an authentic Computer Based Test (CBT) environment and track your subject-wise PYQ progress across all topics.
             </p>
             <div className="flex flex-wrap items-center gap-3 pt-1">
-              <Button asChild>
+              <Button
+                asChild
+                className="bg-blue-600 text-white shadow-xs hover:bg-blue-700 dark:bg-blue-600 dark:hover:bg-blue-500"
+              >
                 <Link href="/papers">
                   <MonitorCheck className="h-4 w-4" />
                   Start a CBT Paper
                 </Link>
               </Button>
-              <Button asChild variant="outline">
+              <Button
+                asChild
+                className="bg-emerald-600 text-white shadow-xs hover:bg-emerald-700 dark:bg-emerald-600 dark:hover:bg-emerald-500"
+              >
                 <Link href="/questions">
                   <BookOpen className="h-4 w-4" />
                   Practice by Subject
+                </Link>
+              </Button>
+              <Button
+                asChild
+                className="bg-amber-600 text-white shadow-xs hover:bg-amber-700 dark:bg-amber-600 dark:hover:bg-amber-500"
+              >
+                <Link href="/mock-tests">
+                  <ClipboardList className="h-4 w-4" />
+                  Give Mock
                 </Link>
               </Button>
             </div>
