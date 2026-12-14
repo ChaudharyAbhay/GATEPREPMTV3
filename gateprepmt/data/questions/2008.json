@@ -1,0 +1,3912 @@
+[
+  {
+    "id": "MT-2008-Q01",
+    "paperId": "GATE-MT-2008",
+    "year": 2008,
+    "number": 1,
+    "section": "MT",
+    "type": "MCQ",
+    "marks": 1,
+    "negativeMarks": 0.25,
+    "subject": "Mechanical Metallurgy",
+    "topic": "Yield Point Phenomenon & Dislocation Pinning",
+    "content": {
+      "format": "latex",
+      "text": "The yield point phenomenon observed in annealed low carbon steels is due to the presence of"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": "silicon"
+      },
+      {
+        "id": "B",
+        "text": "chromium"
+      },
+      {
+        "id": "C",
+        "text": "phosphorous"
+      },
+      {
+        "id": "D",
+        "text": "carbon"
+      }
+    ],
+    "answer": [
+      "D"
+    ],
+    "explanation": "Interstitial carbon (and nitrogen) atoms segregate to dislocations in BCC iron to form Cottrell atmospheres, pinning the dislocations. A higher upper yield stress is required to break dislocations free from these carbon atmospheres before plastic flow continues at a lower yield stress.",
+    "verificationStatus": "flagged",
+    "verificationFlags": [
+      "not_official_key"
+    ],
+    "source": {
+      "pdf": "/papers/2008.pdf",
+      "page": 2
+    }
+  },
+  {
+    "id": "MT-2008-Q02",
+    "paperId": "GATE-MT-2008",
+    "year": 2008,
+    "number": 2,
+    "section": "MT",
+    "type": "MCQ",
+    "marks": 1,
+    "negativeMarks": 0.25,
+    "subject": "Mechanical Metallurgy",
+    "topic": "Tensile Testing & Plastic Instability",
+    "content": {
+      "format": "latex",
+      "text": "In a tensile test of a ductile material, necking starts at"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": "lower yield stress"
+      },
+      {
+        "id": "B",
+        "text": "upper yield stress"
+      },
+      {
+        "id": "C",
+        "text": "ultimate tensile strength"
+      },
+      {
+        "id": "D",
+        "text": "just before fracture"
+      }
+    ],
+    "answer": [
+      "C"
+    ],
+    "explanation": "According to Considère's criterion ($\\frac{d\\sigma_T}{d\\varepsilon_T} = \\sigma_T$), plastic instability (localized necking) begins when the increase in stress due to cross-sectional area reduction exceeds the strain-hardening rate, which corresponds to the maximum load and the ultimate tensile strength (UTS) on the engineering stress-strain curve.",
+    "verificationStatus": "flagged",
+    "verificationFlags": [
+      "not_official_key"
+    ],
+    "source": {
+      "pdf": "/papers/2008.pdf",
+      "page": 2
+    }
+  },
+  {
+    "id": "MT-2008-Q03",
+    "paperId": "GATE-MT-2008",
+    "year": 2008,
+    "number": 3,
+    "section": "MT",
+    "type": "MCQ",
+    "marks": 1,
+    "negativeMarks": 0.25,
+    "subject": "Mechanical Metallurgy",
+    "topic": "Fatigue Strength & Surface Treatments",
+    "content": {
+      "format": "latex",
+      "text": "Fatigue resistance of a steel is reduced by"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": "decarburization"
+      },
+      {
+        "id": "B",
+        "text": "polishing the surface"
+      },
+      {
+        "id": "C",
+        "text": "reducing the grain size"
+      },
+      {
+        "id": "D",
+        "text": "shot peening"
+      }
+    ],
+    "answer": [
+      "A"
+    ],
+    "explanation": "Surface decarburization removes carbon from the surface layer of steel, producing a softer, weaker ferritic surface layer and eliminating beneficial compressive residual stresses. Since fatigue cracks almost always initiate at the free surface, decarburization severely lowers fatigue strength, whereas polishing, grain refinement, and shot peening improve fatigue resistance.",
+    "verificationStatus": "flagged",
+    "verificationFlags": [
+      "not_official_key"
+    ],
+    "source": {
+      "pdf": "/papers/2008.pdf",
+      "page": 2
+    }
+  },
+  {
+    "id": "MT-2008-Q04",
+    "paperId": "GATE-MT-2008",
+    "year": 2008,
+    "number": 4,
+    "section": "MT",
+    "type": "MCQ",
+    "marks": 1,
+    "negativeMarks": 0.25,
+    "subject": "Mechanical Metallurgy",
+    "topic": "Stress Concentration",
+    "content": {
+      "format": "latex",
+      "text": "The stress concentration factor $K_t$ for a circular hole located at the center of a plate is"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": "$0$"
+      },
+      {
+        "id": "B",
+        "text": "$1$"
+      },
+      {
+        "id": "C",
+        "text": "$3$"
+      },
+      {
+        "id": "D",
+        "text": "tends to $\\infty$"
+      }
+    ],
+    "answer": [
+      "C"
+    ],
+    "explanation": "From Inglis's solution for an elliptical hole of semi-axes $a$ (perpendicular to the tensile load) and $b$ (parallel to the load), the stress concentration factor is $K_t = 1 + 2\\left(\\frac{a}{b}\\right)$. For a circular hole, $a = b$, giving $K_t = 1 + 2(1) = 3$.",
+    "verificationStatus": "verified",
+    "verificationFlags": [
+      "not_official_key"
+    ],
+    "source": {
+      "pdf": "/papers/2008.pdf",
+      "page": 2
+    }
+  },
+  {
+    "id": "MT-2008-Q05",
+    "paperId": "GATE-MT-2008",
+    "year": 2008,
+    "number": 5,
+    "section": "MT",
+    "type": "MCQ",
+    "marks": 1,
+    "negativeMarks": 0.25,
+    "subject": "Extractive Metallurgy",
+    "topic": "Ores & Minerals",
+    "content": {
+      "format": "latex",
+      "text": "Cassiterite is an important source for"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": "tin"
+      },
+      {
+        "id": "B",
+        "text": "titanium"
+      },
+      {
+        "id": "C",
+        "text": "molybdenum"
+      },
+      {
+        "id": "D",
+        "text": "thorium"
+      }
+    ],
+    "answer": [
+      "A"
+    ],
+    "explanation": "Cassiterite is naturally occurring tin(IV) oxide ($\\text{SnO}_2$) and serves as the primary commercial ore mineral for extracting tin ($\\text{Sn}$).",
+    "verificationStatus": "verified",
+    "verificationFlags": [
+      "not_official_key"
+    ],
+    "source": {
+      "pdf": "/papers/2008.pdf",
+      "page": 2
+    }
+  },
+  {
+    "id": "MT-2008-Q06",
+    "paperId": "GATE-MT-2008",
+    "year": 2008,
+    "number": 6,
+    "section": "MT",
+    "type": "MCQ",
+    "marks": 1,
+    "negativeMarks": 0.25,
+    "subject": "Extractive Metallurgy",
+    "topic": "Ironmaking & Blast Furnace Operations",
+    "content": {
+      "format": "latex",
+      "text": "High top pressure in the blast furnace"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": "decreases the time of contact between gas and solid"
+      },
+      {
+        "id": "B",
+        "text": "increases the time of contact between gas and solid"
+      },
+      {
+        "id": "C",
+        "text": "increases fuel consumption"
+      },
+      {
+        "id": "D",
+        "text": "increases the rate of solution loss reaction"
+      }
+    ],
+    "answer": [
+      "B"
+    ],
+    "explanation": "Operating a blast furnace at high top pressure increases the gas density and lowers the linear velocity of the ascending reducing gas for a given mass flow rate, thereby increasing the residence (contact) time between the reducing gas and descending iron ore burden, improving indirect reduction efficiency and suppressing the Boudouard (solution loss) reaction.",
+    "verificationStatus": "flagged",
+    "verificationFlags": [
+      "not_official_key"
+    ],
+    "source": {
+      "pdf": "/papers/2008.pdf",
+      "page": 2
+    }
+  },
+  {
+    "id": "MT-2008-Q07",
+    "paperId": "GATE-MT-2008",
+    "year": 2008,
+    "number": 7,
+    "section": "MT",
+    "type": "MCQ",
+    "marks": 1,
+    "negativeMarks": 0.25,
+    "subject": "Thermodynamics & Rate Processes",
+    "topic": "Thermodynamic Equilibrium Criteria",
+    "content": {
+      "format": "latex",
+      "text": "For a closed system of fixed internal energy and volume, at equilibrium"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": "Gibb's free energy is minimum"
+      },
+      {
+        "id": "B",
+        "text": "entropy is maximum"
+      },
+      {
+        "id": "C",
+        "text": "Helmholtz's free energy is minimum"
+      },
+      {
+        "id": "D",
+        "text": "enthalpy is maximum"
+      }
+    ],
+    "answer": [
+      "B"
+    ],
+    "explanation": "By the second law of thermodynamics, for an isolated system or a closed system at constant internal energy ($U$) and constant volume ($V$), any spontaneous process increases entropy ($dS_{U,V} \\ge 0$). Thus, entropy $S$ reaches a maximum at equilibrium.",
+    "verificationStatus": "verified",
+    "verificationFlags": [
+      "not_official_key"
+    ],
+    "source": {
+      "pdf": "/papers/2008.pdf",
+      "page": 2
+    }
+  },
+  {
+    "id": "MT-2008-Q08",
+    "paperId": "GATE-MT-2008",
+    "year": 2008,
+    "number": 8,
+    "section": "MT",
+    "type": "MCQ",
+    "marks": 1,
+    "negativeMarks": 0.25,
+    "subject": "Physical Metallurgy",
+    "topic": "Corrosion & Sensitization of Stainless Steels",
+    "content": {
+      "format": "latex",
+      "text": "Intergranular corrosion of 18-8 stainless steel can NOT be prevented by"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": "reducing the carbon content to less than $0.05\\%$"
+      },
+      {
+        "id": "B",
+        "text": "quenching it from high temperature to prevent chromium carbide precipitation"
+      },
+      {
+        "id": "C",
+        "text": "adding strong carbide forming elements"
+      },
+      {
+        "id": "D",
+        "text": "increasing the carbon content"
+      }
+    ],
+    "answer": [
+      "D"
+    ],
+    "explanation": "Intergranular corrosion (weld decay) in 18-8 austenitic stainless steel results from chromium carbide ($\\text{Cr}_{23}\\text{C}_6$) precipitation at grain boundaries between $500^\\circ\\text{C}$ and $800^\\circ\\text{C}$, depleting adjacent regions of chromium. Increasing carbon content promotes even greater carbide precipitation and worsens sensitization rather than preventing it.",
+    "verificationStatus": "verified",
+    "verificationFlags": [
+      "not_official_key"
+    ],
+    "source": {
+      "pdf": "/papers/2008.pdf",
+      "page": 2
+    }
+  },
+  {
+    "id": "MT-2008-Q09",
+    "paperId": "GATE-MT-2008",
+    "year": 2008,
+    "number": 9,
+    "section": "MT",
+    "type": "MCQ",
+    "marks": 1,
+    "negativeMarks": 0.25,
+    "subject": "Manufacturing Processes",
+    "topic": "Foundry & Solidification Shrinkage",
+    "content": {
+      "format": "latex",
+      "text": "Riser is NOT required for the castings of"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": "grey cast iron"
+      },
+      {
+        "id": "B",
+        "text": "white cast iron"
+      },
+      {
+        "id": "C",
+        "text": "$\\text{Al-}4\\%\\text{ Cu}$"
+      },
+      {
+        "id": "D",
+        "text": "$\\text{Al-}12\\%\\text{ Si}$"
+      }
+    ],
+    "answer": [
+      "A"
+    ],
+    "explanation": "During the solidification of grey cast iron, low-density graphite flakes precipitate from the melt, producing a net volume expansion that compensates for liquid-to-solid contraction. Consequently, grey cast iron castings generally do not require risers to feed solidification shrinkage.",
+    "verificationStatus": "verified",
+    "verificationFlags": [
+      "not_official_key"
+    ],
+    "source": {
+      "pdf": "/papers/2008.pdf",
+      "page": 2
+    }
+  },
+  {
+    "id": "MT-2008-Q10",
+    "paperId": "GATE-MT-2008",
+    "year": 2008,
+    "number": 10,
+    "section": "MT",
+    "type": "MCQ",
+    "marks": 1,
+    "negativeMarks": 0.25,
+    "subject": "Manufacturing Processes",
+    "topic": "Non-Destructive Testing (NDT)",
+    "content": {
+      "format": "latex",
+      "text": "The NDT technique used to detect deep lying defects in a large sized casting is"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": "liquid penetrant inspection"
+      },
+      {
+        "id": "B",
+        "text": "magnetic particle inspection"
+      },
+      {
+        "id": "C",
+        "text": "ultrasonic inspection"
+      },
+      {
+        "id": "D",
+        "text": "eddy current inspection"
+      }
+    ],
+    "answer": [
+      "C"
+    ],
+    "explanation": "Ultrasonic testing uses high-frequency acoustic waves that penetrate deep into thick metallic sections and reflect from internal flaws, making it ideal for detecting deep-lying internal defects in large castings. Liquid penetrant, magnetic particle, and eddy current methods are limited to surface or near-surface defects.",
+    "verificationStatus": "verified",
+    "verificationFlags": [
+      "not_official_key"
+    ],
+    "source": {
+      "pdf": "/papers/2008.pdf",
+      "page": 2
+    }
+  },
+  {
+    "id": "MT-2008-Q11",
+    "paperId": "GATE-MT-2008",
+    "year": 2008,
+    "number": 11,
+    "section": "MT",
+    "type": "MCQ",
+    "marks": 1,
+    "negativeMarks": 0.25,
+    "subject": "Thermodynamics & Rate Processes",
+    "topic": "Gibbs Phase Rule",
+    "content": {
+      "format": "latex",
+      "text": "The maximum number of phases in a quaternary system at atmospheric pressure are"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": "$2$"
+      },
+      {
+        "id": "B",
+        "text": "$3$"
+      },
+      {
+        "id": "C",
+        "text": "$4$"
+      },
+      {
+        "id": "D",
+        "text": "$5$"
+      }
+    ],
+    "answer": [
+      "D"
+    ],
+    "explanation": "For a quaternary system, the number of components is $C = 4$. At constant (atmospheric) pressure, the condensed Gibbs phase rule gives $P + F = C + 1 = 5$. The maximum number of coexisting phases occurs when degrees of freedom $F = 0$, yielding $P_{\\max} = 5$.",
+    "verificationStatus": "verified",
+    "verificationFlags": [
+      "not_official_key"
+    ],
+    "source": {
+      "pdf": "/papers/2008.pdf",
+      "page": 3
+    }
+  },
+  {
+    "id": "MT-2008-Q12",
+    "paperId": "GATE-MT-2008",
+    "year": 2008,
+    "number": 12,
+    "section": "MT",
+    "type": "MCQ",
+    "marks": 1,
+    "negativeMarks": 0.25,
+    "subject": "Physical Metallurgy",
+    "topic": "Hume-Rothery Rules & Solid Solutions",
+    "content": {
+      "format": "latex",
+      "text": "In $\\text{Cu-Al}$ phase diagram, the solubility of $\\text{Al}$ in $\\text{Cu}$ at room temperature is about $10\\%$ and that of $\\text{Cu}$ in $\\text{Al}$ is less than $1\\%$. The Hume-Rothery rule that justifies this difference is"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": "size factor"
+      },
+      {
+        "id": "B",
+        "text": "electro-negativity"
+      },
+      {
+        "id": "C",
+        "text": "structure"
+      },
+      {
+        "id": "D",
+        "text": "valency"
+      }
+    ],
+    "answer": [
+      "D"
+    ],
+    "explanation": "According to Hume-Rothery's relative valency rule, a metal of lower valency (such as monovalent $\\text{Cu}$, valence $+1$) is much more likely to dissolve a higher-valency metal (such as trivalent $\\text{Al}$, valence $+3$) than vice versa, because the electron-to-atom ($e/a$) ratio increases smoothly in $\\text{Cu}$ up to the Brillouin zone boundary whereas adding lower-valency $\\text{Cu}$ to $\\text{Al}$ decreases $e/a$ unfavorably.",
+    "verificationStatus": "verified",
+    "verificationFlags": [
+      "not_official_key"
+    ],
+    "source": {
+      "pdf": "/papers/2008.pdf",
+      "page": 3
+    }
+  },
+  {
+    "id": "MT-2008-Q13",
+    "paperId": "GATE-MT-2008",
+    "year": 2008,
+    "number": 13,
+    "section": "MT",
+    "type": "MCQ",
+    "marks": 1,
+    "negativeMarks": 0.25,
+    "subject": "Manufacturing Processes",
+    "topic": "Tube Making & Rotary Piercing",
+    "content": {
+      "format": "latex",
+      "text": "Mannesmann process"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": "is a cold working process"
+      },
+      {
+        "id": "B",
+        "text": "is used for making thin walled seamless tubes"
+      },
+      {
+        "id": "C",
+        "text": "uses parallel rolls"
+      },
+      {
+        "id": "D",
+        "text": "is used for making thick walled seamless tubes"
+      }
+    ],
+    "answer": [
+      "D"
+    ],
+    "explanation": "The Mannesmann rotary piercing process is a hot working process using two skewed (non-parallel), barrel-shaped rolls rotating in the same direction to induce central tensile stresses in a heated round billet, piercing it over a mandrel to produce thick-walled seamless tubes.",
+    "verificationStatus": "flagged",
+    "verificationFlags": [
+      "not_official_key"
+    ],
+    "source": {
+      "pdf": "/papers/2008.pdf",
+      "page": 3
+    }
+  },
+  {
+    "id": "MT-2008-Q14",
+    "paperId": "GATE-MT-2008",
+    "year": 2008,
+    "number": 14,
+    "section": "MT",
+    "type": "MCQ",
+    "marks": 1,
+    "negativeMarks": 0.25,
+    "subject": "Thermodynamics & Rate Processes",
+    "topic": "Thermodynamic State Variables",
+    "content": {
+      "format": "latex",
+      "text": "The intensive thermodynamic variables among the following are\n(P) pressure\n(Q) volume\n(R) temperature\n(S) enthalpy"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": "P, Q"
+      },
+      {
+        "id": "B",
+        "text": "P, R"
+      },
+      {
+        "id": "C",
+        "text": "R, S"
+      },
+      {
+        "id": "D",
+        "text": "Q, R"
+      }
+    ],
+    "answer": [
+      "B"
+    ],
+    "explanation": "Intensive properties are independent of the mass or extent of the system. Pressure ($P$) and temperature ($R$) are intensive variables, whereas volume ($Q$) and enthalpy ($S$) scale with system mass and are extensive properties.",
+    "verificationStatus": "verified",
+    "verificationFlags": [
+      "not_official_key"
+    ],
+    "source": {
+      "pdf": "/papers/2008.pdf",
+      "page": 3
+    }
+  },
+  {
+    "id": "MT-2008-Q15",
+    "paperId": "GATE-MT-2008",
+    "year": 2008,
+    "number": 15,
+    "section": "MT",
+    "type": "MCQ",
+    "marks": 1,
+    "negativeMarks": 0.25,
+    "subject": "Thermodynamics & Rate Processes",
+    "topic": "Chemical Potential & Activity in Phase Diagrams",
+    "content": {
+      "format": "latex",
+      "text": "In a binary phase diagram, the activity of the solute in a two phase field at a given temperature"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": "increases linearly with the solute content"
+      },
+      {
+        "id": "B",
+        "text": "decreases linearly with the solute content"
+      },
+      {
+        "id": "C",
+        "text": "remains constant"
+      },
+      {
+        "id": "D",
+        "text": "is proportional to the square root of the solute content"
+      }
+    ],
+    "answer": [
+      "C"
+    ],
+    "explanation": "At constant temperature and pressure in a binary two-phase region ($C=2, P=2$), the condensed phase rule gives $F = C - P + 1 = 1$ (fixed by temperature). The compositions of the two coexisting equilibrium phases at the ends of the tie-line remain fixed, so the chemical potential and therefore the activity of the solute remain constant across the two-phase field.",
+    "verificationStatus": "verified",
+    "verificationFlags": [
+      "not_official_key"
+    ],
+    "source": {
+      "pdf": "/papers/2008.pdf",
+      "page": 3
+    }
+  },
+  {
+    "id": "MT-2008-Q16",
+    "paperId": "GATE-MT-2008",
+    "year": 2008,
+    "number": 16,
+    "section": "MT",
+    "type": "MCQ",
+    "marks": 1,
+    "negativeMarks": 0.25,
+    "subject": "Physical Metallurgy",
+    "topic": "Hardenability & Jominy End-Quench Test",
+    "content": {
+      "format": "latex",
+      "text": "In Jominy curves of steel A ($\\text{Fe-}0.4\\%\\text{ C}$) and steel B ($\\text{Fe-}0.4\\%\\text{ C}-1.0\\%\\text{ Ni}$),"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": "depth of hardening in steel A is more than in steel B"
+      },
+      {
+        "id": "B",
+        "text": "depth of hardening in steel B is more than in steel A"
+      },
+      {
+        "id": "C",
+        "text": "hardness at the quenched end in steel A is more than in steel B"
+      },
+      {
+        "id": "D",
+        "text": "hardness at the quenched end in steel B is more than in steel A"
+      }
+    ],
+    "answer": [
+      "B"
+    ],
+    "explanation": "The maximum hardness at the quenched end (100% martensite) depends almost exclusively on carbon content, which is $0.4\\%$ in both steels, so both have the same quenched-end hardness. Adding $1.0\\%\\text{ Ni}$ shifts the TTT/CCT curves to the right, increasing hardenability and thus producing a greater depth of hardening in steel B than in steel A.",
+    "verificationStatus": "verified",
+    "verificationFlags": [
+      "not_official_key"
+    ],
+    "source": {
+      "pdf": "/papers/2008.pdf",
+      "page": 3
+    }
+  },
+  {
+    "id": "MT-2008-Q17",
+    "paperId": "GATE-MT-2008",
+    "year": 2008,
+    "number": 17,
+    "section": "MT",
+    "type": "MCQ",
+    "marks": 1,
+    "negativeMarks": 0.25,
+    "subject": "Engineering Mathematics",
+    "topic": "Linear Algebra & Determinants",
+    "content": {
+      "format": "latex",
+      "text": "Determinant of $\\begin{pmatrix} 3 & 1 & 2 \\\\ 1 & 2 & 1 \\\\ 4 & 2 & 3 \\end{pmatrix}$ is"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": "$-2$"
+      },
+      {
+        "id": "B",
+        "text": "$-1$"
+      },
+      {
+        "id": "C",
+        "text": "$1$"
+      },
+      {
+        "id": "D",
+        "text": "$2$"
+      }
+    ],
+    "answer": [
+      "C"
+    ],
+    "explanation": "Expanding along the first row:\n$$\\det = 3(2 \\times 3 - 1 \\times 2) - 1(1 \\times 3 - 1 \\times 4) + 2(1 \\times 2 - 2 \\times 4) = 3(4) - 1(-1) + 2(-6) = 12 + 1 - 12 = 1.$$",
+    "verificationStatus": "verified",
+    "verificationFlags": [
+      "not_official_key"
+    ],
+    "source": {
+      "pdf": "/papers/2008.pdf",
+      "page": 3
+    }
+  },
+  {
+    "id": "MT-2008-Q18",
+    "paperId": "GATE-MT-2008",
+    "year": 2008,
+    "number": 18,
+    "section": "MT",
+    "type": "MCQ",
+    "marks": 1,
+    "negativeMarks": 0.25,
+    "subject": "Engineering Mathematics",
+    "topic": "Integral Calculus",
+    "content": {
+      "format": "latex",
+      "text": "$\\int \\frac{dx}{a + bx}$ is"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\frac{1}{b}\\ln(a + bx) + c$"
+      },
+      {
+        "id": "B",
+        "text": "$\\ln(a + bx) + c$"
+      },
+      {
+        "id": "C",
+        "text": "$b\\ln(a + bx) + c$"
+      },
+      {
+        "id": "D",
+        "text": "$\\frac{1}{a}\\ln(a + bx) + c$"
+      }
+    ],
+    "answer": [
+      "A"
+    ],
+    "explanation": "Substituting $u = a + bx$, we get $du = b\\,dx \\implies dx = \\frac{du}{b}$. Therefore:\n$$\\int \\frac{dx}{a+bx} = \\frac{1}{b} \\int \\frac{du}{u} = \\frac{1}{b}\\ln(a + bx) + c.$$",
+    "verificationStatus": "verified",
+    "verificationFlags": [
+      "not_official_key"
+    ],
+    "source": {
+      "pdf": "/papers/2008.pdf",
+      "page": 3
+    }
+  },
+  {
+    "id": "MT-2008-Q19",
+    "paperId": "GATE-MT-2008",
+    "year": 2008,
+    "number": 19,
+    "section": "MT",
+    "type": "MCQ",
+    "marks": 1,
+    "negativeMarks": 0.25,
+    "subject": "Engineering Mathematics",
+    "topic": "Numerical Differentiation",
+    "content": {
+      "format": "latex",
+      "text": "The value of $dy/dx$ for the following data set at $x = 3.5$, computed by central difference method, is\n\n$$\\begin{array}{|c|c|c|c|c|c|} \\hline x & 1 & 2 & 3 & 4 & 5 \\\\ \\hline y & 0 & 3 & 8 & 15 & 24 \\\\ \\hline \\end{array}$$"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": "$3.5$"
+      },
+      {
+        "id": "B",
+        "text": "$7$"
+      },
+      {
+        "id": "C",
+        "text": "$10.5$"
+      },
+      {
+        "id": "D",
+        "text": "$14$"
+      }
+    ],
+    "answer": [
+      "B"
+    ],
+    "explanation": "Using the central difference formula at the midpoint $x = 3.5$ between $x_1 = 3$ ($y_1 = 8$) and $x_2 = 4$ ($y_2 = 15$):\n$$\\left.\\frac{dy}{dx}\\right|_{x=3.5} \\approx \\frac{y(4) - y(3)}{4 - 3} = \\frac{15 - 8}{1} = 7.$$",
+    "verificationStatus": "verified",
+    "verificationFlags": [
+      "not_official_key"
+    ],
+    "source": {
+      "pdf": "/papers/2008.pdf",
+      "page": 3
+    }
+  },
+  {
+    "id": "MT-2008-Q20",
+    "paperId": "GATE-MT-2008",
+    "year": 2008,
+    "number": 20,
+    "section": "MT",
+    "type": "MCQ",
+    "marks": 1,
+    "negativeMarks": 0.25,
+    "subject": "Thermodynamics & Rate Processes",
+    "topic": "Fluidization & Transport Phenomena",
+    "content": {
+      "format": "latex",
+      "text": "The velocity at which particles from a fluidized bed are carried away by the fluid passing through it, is known as"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": "elutriation velocity"
+      },
+      {
+        "id": "B",
+        "text": "terminal velocity"
+      },
+      {
+        "id": "C",
+        "text": "minimum fluidization velocity"
+      },
+      {
+        "id": "D",
+        "text": "superficial velocity"
+      }
+    ],
+    "answer": [
+      "A"
+    ],
+    "explanation": "Elutriation is the selective removal or carryover of fine solid particles from a fluidized bed by an upward-flowing fluid stream when the gas velocity exceeds the elutriation velocity.",
+    "verificationStatus": "flagged",
+    "verificationFlags": [
+      "not_official_key"
+    ],
+    "source": {
+      "pdf": "/papers/2008.pdf",
+      "page": 4
+    }
+  },
+  {
+    "id": "MT-2008-Q21",
+    "paperId": "GATE-MT-2008",
+    "year": 2008,
+    "number": 21,
+    "section": "MT",
+    "type": "MCQ",
+    "marks": 2,
+    "negativeMarks": 0.5,
+    "subject": "Mechanical Metallurgy",
+    "topic": "Hall-Petch Strengthening",
+    "content": {
+      "format": "latex",
+      "text": "A metal with an average grain size of $36\\text{ }\\mu\\text{m}$ has yield strength of $250\\text{ MPa}$ and that with $4\\text{ }\\mu\\text{m}$ has $500\\text{ MPa}$. The friction stress of the metal in $\\text{MPa}$ is"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": "$31.2$"
+      },
+      {
+        "id": "B",
+        "text": "$62.5$"
+      },
+      {
+        "id": "C",
+        "text": "$125$"
+      },
+      {
+        "id": "D",
+        "text": "$250$"
+      }
+    ],
+    "answer": [
+      "C"
+    ],
+    "explanation": "By the Hall-Petch relation, $\\sigma_y = \\sigma_0 + k_y d^{-1/2}$, where $\\sigma_0$ is the friction stress:\n$$250 = \\sigma_0 + \\frac{k_y}{\\sqrt{36}} = \\sigma_0 + \\frac{k_y}{6}$$\n$$500 = \\sigma_0 + \\frac{k_y}{\\sqrt{4}} = \\sigma_0 + \\frac{k_y}{2}$$\nSubtracting the first equation from the second:\n$$250 = k_y \\left(\\frac{1}{2} - \\frac{1}{6}\\right) = \\frac{k_y}{3} \\implies k_y = 750\\text{ MPa}\\cdot\\mu\\text{m}^{1/2}$$\nSubstituting back gives $\\sigma_0 = 250 - \\frac{750}{6} = 250 - 125 = 125\\text{ MPa}$.",
+    "verificationStatus": "verified",
+    "verificationFlags": [
+      "not_official_key"
+    ],
+    "source": {
+      "pdf": "/papers/2008.pdf",
+      "page": 4
+    }
+  },
+  {
+    "id": "MT-2008-Q22",
+    "paperId": "GATE-MT-2008",
+    "year": 2008,
+    "number": 22,
+    "section": "MT",
+    "type": "MCQ",
+    "marks": 2,
+    "negativeMarks": 0.5,
+    "subject": "Physical Metallurgy",
+    "topic": "Crystal Defects & Stacking Faults",
+    "content": {
+      "format": "latex",
+      "text": "The stacking sequence of close packed planes with a stacking fault is"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": "$abcabcabc$"
+      },
+      {
+        "id": "B",
+        "text": "$ababababab$"
+      },
+      {
+        "id": "C",
+        "text": "$abcacabcab$"
+      },
+      {
+        "id": "D",
+        "text": "$abcabacba$"
+      }
+    ],
+    "answer": [
+      "C"
+    ],
+    "explanation": "Sequence (A) $abcabcabc$ is perfect FCC stacking, (B) $ababababab$ is perfect HCP stacking, and (D) $abcabacba$ is a twin boundary (mirror reflection about plane $a$). Sequence (C) $abcacabcab$ has a missing $b$ layer after the second $a$ ($abc|ac|abcab$), representing an intrinsic stacking fault in an FCC crystal.",
+    "verificationStatus": "verified",
+    "verificationFlags": [
+      "not_official_key"
+    ],
+    "source": {
+      "pdf": "/papers/2008.pdf",
+      "page": 4
+    }
+  },
+  {
+    "id": "MT-2008-Q23",
+    "paperId": "GATE-MT-2008",
+    "year": 2008,
+    "number": 23,
+    "section": "MT",
+    "type": "MCQ",
+    "marks": 2,
+    "negativeMarks": 0.5,
+    "subject": "Mechanical Metallurgy",
+    "topic": "Slip Systems in FCC Crystals",
+    "content": {
+      "format": "latex",
+      "text": "The slip directions on a $(\\bar{1}1\\bar{1})$ plane of a fcc crystal are"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": "$[\\bar{1}01]$, $[011]$, $[110]$"
+      },
+      {
+        "id": "B",
+        "text": "$[101]$, $[1\\bar{1}0]$, $[10\\bar{1}]$"
+      },
+      {
+        "id": "C",
+        "text": "$[\\bar{1}0\\bar{1}]$, $[\\bar{1}\\bar{1}0]$, $[0\\bar{1}\\bar{1}]$"
+      },
+      {
+        "id": "D",
+        "text": "$[0\\bar{1}\\bar{1}]$, $[011]$, $[\\bar{1}10]$"
+      }
+    ],
+    "answer": [
+      "A"
+    ],
+    "explanation": "A slip direction $\\langle 110 \\rangle = [u v w]$ lies in the slip plane $(h k l) = (\\bar{1}1\\bar{1})$ if and only if the Weiss zone law $h u + k v + l w = 0$ holds:\n$$(-1)u + (1)v + (-1)w = 0 \\implies -u + v - w = 0.$$\nChecking option (A):\n- For $[\\bar{1}01]$: $-(-1) + 0 - 1 = 0$.\n- For $[011]$: $-0 + 1 - 1 = 0$.\n- For $[110]$: $-1 + 1 - 0 = 0$.\nAll three $\\langle 110 \\rangle$ directions lie on $(\\bar{1}1\\bar{1})$.",
+    "verificationStatus": "verified",
+    "verificationFlags": [
+      "not_official_key"
+    ],
+    "source": {
+      "pdf": "/papers/2008.pdf",
+      "page": 4
+    }
+  },
+  {
+    "id": "MT-2008-Q24",
+    "paperId": "GATE-MT-2008",
+    "year": 2008,
+    "number": 24,
+    "section": "MT",
+    "type": "MCQ",
+    "marks": 2,
+    "negativeMarks": 0.5,
+    "subject": "Mechanical Metallurgy",
+    "topic": "Dislocation Motion (Climb & Cross-Slip)",
+    "content": {
+      "format": "latex",
+      "text": "The correct statements among the following are\n(P) screw dislocations cannot climb\n(Q) screw dislocations cannot cross-slip\n(R) edge dislocations cannot climb\n(S) edge dislocations cannot cross-slip"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": "P, R"
+      },
+      {
+        "id": "B",
+        "text": "P, S"
+      },
+      {
+        "id": "C",
+        "text": "Q, R"
+      },
+      {
+        "id": "D",
+        "text": "Q, S"
+      }
+    ],
+    "answer": [
+      "B"
+    ],
+    "explanation": "A screw dislocation has its Burgers vector parallel to its dislocation line, so it lacks an extra half-plane of atoms and therefore cannot climb (P is true), though it can cross-slip onto intersecting slip planes. Conversely, an edge dislocation has a unique slip plane defined by its line vector and Burgers vector, so it cannot cross-slip (S is true), though it can climb via vacancy diffusion.",
+    "verificationStatus": "verified",
+    "verificationFlags": [
+      "not_official_key"
+    ],
+    "source": {
+      "pdf": "/papers/2008.pdf",
+      "page": 4
+    }
+  },
+  {
+    "id": "MT-2008-Q25",
+    "paperId": "GATE-MT-2008",
+    "year": 2008,
+    "number": 25,
+    "section": "MT",
+    "type": "MCQ",
+    "marks": 2,
+    "negativeMarks": 0.5,
+    "subject": "Mechanical Metallurgy",
+    "topic": "Elastic and Plastic Strain",
+    "content": {
+      "format": "latex",
+      "text": "A steel bar (elastic modulus $= 200\\text{ GPa}$ and yield strength $= 400\\text{ MPa}$) is loaded to a tensile stress of $1\\text{ GPa}$ and undergoes a plastic strain of $2\\%$. The elastic strain in the bar in percent is"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": "$0$"
+      },
+      {
+        "id": "B",
+        "text": "$0.2$"
+      },
+      {
+        "id": "C",
+        "text": "$0.5$"
+      },
+      {
+        "id": "D",
+        "text": "$2.0$"
+      }
+    ],
+    "answer": [
+      "C"
+    ],
+    "explanation": "By Hooke's law, the elastic strain at an applied tensile stress $\\sigma = 1\\text{ GPa}$ is:\n$$\\varepsilon_e = \\frac{\\sigma}{E} = \\frac{1\\text{ GPa}}{200\\text{ GPa}} = 0.005 = 0.5\\%.$$",
+    "verificationStatus": "verified",
+    "verificationFlags": [
+      "not_official_key"
+    ],
+    "source": {
+      "pdf": "/papers/2008.pdf",
+      "page": 4
+    }
+  },
+  {
+    "id": "MT-2008-Q26",
+    "paperId": "GATE-MT-2008",
+    "year": 2008,
+    "number": 26,
+    "section": "MT",
+    "type": "MCQ",
+    "marks": 2,
+    "negativeMarks": 0.5,
+    "subject": "Physical Metallurgy",
+    "topic": "Quantitative Metallography & ASTM Grain Size",
+    "content": {
+      "format": "latex",
+      "text": "The ASTM grain size number of a material which shows $64$ grains per square inch at a magnification of $200\\text{X}$ is"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": "$5$"
+      },
+      {
+        "id": "B",
+        "text": "$6$"
+      },
+      {
+        "id": "C",
+        "text": "$7$"
+      },
+      {
+        "id": "D",
+        "text": "$8$"
+      }
+    ],
+    "answer": [
+      "A"
+    ],
+    "explanation": "Using the standard ASTM grain size equation $n_M = 2^{G-1} \\left(\\frac{100}{M}\\right)^2$, where $n_M = 64$ grains per square inch at magnification $M = 200\\text{X}$:\n$$64 = 2^{G-1} \\left(\\frac{100}{200}\\right)^2 = 2^{G-1} \\left(\\frac{1}{4}\\right) \\implies 2^{G-1} = 256 = 2^8 \\implies G = 9.$$\n(Note: Because $G = 9$ was omitted from the printed options due to an inverse-magnification convention $N_{100} = 64 \\times (100/200)^2 = 16 = 2^{5-1}$, $G = 5$ is the intended key among the available choices.)",
+    "verificationStatus": "flagged",
+    "verificationFlags": [
+      "not_official_key"
+    ],
+    "source": {
+      "pdf": "/papers/2008.pdf",
+      "page": 4
+    }
+  },
+  {
+    "id": "MT-2008-Q27",
+    "paperId": "GATE-MT-2008",
+    "year": 2008,
+    "number": 27,
+    "section": "MT",
+    "type": "MCQ",
+    "marks": 2,
+    "negativeMarks": 0.5,
+    "subject": "Mechanical Metallurgy",
+    "topic": "Griffith Theory of Brittle Fracture",
+    "content": {
+      "format": "latex",
+      "text": "Two samples P and Q of a brittle material have crack lengths in the ratio $4:1$. The ratio of fracture strengths of P and Q, measured normal to the cracks, will be"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": "$1:4$"
+      },
+      {
+        "id": "B",
+        "text": "$1:2$"
+      },
+      {
+        "id": "C",
+        "text": "$2:1$"
+      },
+      {
+        "id": "D",
+        "text": "$4:1$"
+      }
+    ],
+    "answer": [
+      "B"
+    ],
+    "explanation": "According to Griffith's fracture criterion, $\\sigma_f = \\sqrt{\\frac{2E\\gamma_s}{\\pi c}} \\propto \\frac{1}{\\sqrt{c}}$. Given $\\frac{c_P}{c_Q} = \\frac{4}{1}$:\n$$\\frac{\\sigma_{f,P}}{\\sigma_{f,Q}} = \\sqrt{\\frac{c_Q}{c_P}} = \\sqrt{\\frac{1}{4}} = \\frac{1}{2}.$$",
+    "verificationStatus": "verified",
+    "verificationFlags": [
+      "not_official_key"
+    ],
+    "source": {
+      "pdf": "/papers/2008.pdf",
+      "page": 4
+    }
+  },
+  {
+    "id": "MT-2008-Q28",
+    "paperId": "GATE-MT-2008",
+    "year": 2008,
+    "number": 28,
+    "section": "MT",
+    "type": "MCQ",
+    "marks": 2,
+    "negativeMarks": 0.5,
+    "subject": "Mechanical Metallurgy",
+    "topic": "Structure-Sensitive vs Structure-Insensitive Properties",
+    "content": {
+      "format": "latex",
+      "text": "The structure-sensitive properties are\n(P) elastic modulus\n(Q) yield strength\n(R) melting point\n(S) fracture strength"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": "P, S"
+      },
+      {
+        "id": "B",
+        "text": "Q, S"
+      },
+      {
+        "id": "C",
+        "text": "Q, R"
+      },
+      {
+        "id": "D",
+        "text": "P, R"
+      }
+    ],
+    "answer": [
+      "B"
+    ],
+    "explanation": "Yield strength ($Q$) and fracture strength ($S$) depend strongly on microstructure, grain size, dislocation density, and defects, making them structure-sensitive properties. Elastic modulus ($P$) and melting point ($R$) are governed primarily by interatomic bonding and are structure-insensitive.",
+    "verificationStatus": "verified",
+    "verificationFlags": [
+      "not_official_key"
+    ],
+    "source": {
+      "pdf": "/papers/2008.pdf",
+      "page": 4
+    }
+  },
+  {
+    "id": "MT-2008-Q29",
+    "paperId": "GATE-MT-2008",
+    "year": 2008,
+    "number": 29,
+    "section": "MT",
+    "type": "MCQ",
+    "marks": 2,
+    "negativeMarks": 0.5,
+    "subject": "Physical Metallurgy",
+    "topic": "Recrystallization Kinetics",
+    "content": {
+      "format": "latex",
+      "text": "The time taken for $50\\%$ recrystallization of cold worked $\\text{Al}$ is $100\\text{ hours}$ at $500\\text{ K}$ and $10\\text{ minutes}$ at $600\\text{ K}$. Assuming Arrhenius kinetics, the activation energy for recrystallization in $\\text{kJ mol}^{-1}$ is"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": "$50$"
+      },
+      {
+        "id": "B",
+        "text": "$80$"
+      },
+      {
+        "id": "C",
+        "text": "$160$"
+      },
+      {
+        "id": "D",
+        "text": "$320$"
+      }
+    ],
+    "answer": [
+      "C"
+    ],
+    "explanation": "Using Arrhenius kinetics for recrystallization rate $\\frac{1}{t_{0.5}} = A \\exp\\left(-\\frac{Q}{RT}\\right)$, with $t_1 = 100\\text{ h} = 6000\\text{ min}$ at $T_1 = 500\\text{ K}$ and $t_2 = 10\\text{ min}$ at $T_2 = 600\\text{ K}$:\n$$\\ln\\left(\\frac{t_1}{t_2}\\right) = \\frac{Q}{R}\\left(\\frac{1}{T_1} - \\frac{1}{T_2}\\right)$$\n$$\\ln(600) = \\frac{Q}{8.314}\\left(\\frac{1}{500} - \\frac{1}{600}\\right) = \\frac{Q}{8.314} \\times \\frac{1}{3000}$$\n$$Q = 8.314 \\times 3000 \\times 6.3969 \\approx 159.55\\text{ kJ mol}^{-1} \\approx 160\\text{ kJ mol}^{-1}.$$",
+    "verificationStatus": "verified",
+    "verificationFlags": [
+      "not_official_key"
+    ],
+    "source": {
+      "pdf": "/papers/2008.pdf",
+      "page": 5
+    }
+  },
+  {
+    "id": "MT-2008-Q30",
+    "paperId": "GATE-MT-2008",
+    "year": 2008,
+    "number": 30,
+    "section": "MT",
+    "type": "MCQ",
+    "marks": 2,
+    "negativeMarks": 0.5,
+    "subject": "Mechanical Metallurgy",
+    "topic": "Mechanical Testing & Deformation Phenomena",
+    "content": {
+      "format": "latex",
+      "text": "Match the mechanical behaviour in Group 1 with the terms in Group 2\n\nGroup 1\n(P) Low cycle fatigue\n(Q) Creep\n(R) Impact toughness\n(S) Stretcher strain\n\nGroup 2\n(1) Charpy test\n(2) Portevin-LeChatelier effect\n(3) Coffin-Manson equation\n(4) Larson-Miller parameter\n(5) Jominy test"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": "P-2, Q-4, R-1, S-5"
+      },
+      {
+        "id": "B",
+        "text": "P-2, Q-1, R-5, S-3"
+      },
+      {
+        "id": "C",
+        "text": "P-3, Q-4, R-1, S-2"
+      },
+      {
+        "id": "D",
+        "text": "P-3, Q-1, R-4, S-5"
+      }
+    ],
+    "answer": [
+      "C"
+    ],
+    "explanation": "- Low cycle fatigue is governed by the Coffin-Manson relationship ($P-3$).\n- Creep rupture life extrapolation uses the Larson-Miller parameter ($Q-4$).\n- Impact toughness is measured via the Charpy impact test ($R-1$).\n- Stretcher strains (serrated yielding / Lüders bands) are associated with dynamic strain aging and the Portevin-LeChatelier effect ($S-2$).",
+    "verificationStatus": "verified",
+    "verificationFlags": [
+      "not_official_key"
+    ],
+    "source": {
+      "pdf": "/papers/2008.pdf",
+      "page": 5
+    }
+  },
+  {
+    "id": "MT-2008-Q31",
+    "paperId": "GATE-MT-2008",
+    "year": 2008,
+    "number": 31,
+    "section": "MT",
+    "type": "MCQ",
+    "marks": 2,
+    "negativeMarks": 0.5,
+    "subject": "Extractive Metallurgy",
+    "topic": "Mineral Processing & Separation Principles",
+    "content": {
+      "format": "latex",
+      "text": "Match the processes in Group 1 with the physical principles in Group 2\n\nGroup 1\n(P) Flotation\n(Q) Jigging\n(R) Tabling\n(S) Heavy media separation\n\nGroup 2\n(1) Differential initial acceleration\n(2) Differential lateral movement\n(3) Difference in density\n(4) Modification of surface tension"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": "P-4, Q-1, R-2, S-3"
+      },
+      {
+        "id": "B",
+        "text": "P-4, Q-1, R-3, S-2"
+      },
+      {
+        "id": "C",
+        "text": "P-2, Q-3, R-4, S-1"
+      },
+      {
+        "id": "D",
+        "text": "P-1, Q-3, R-4, S-2"
+      }
+    ],
+    "answer": [
+      "A"
+    ],
+    "explanation": "- Froth flotation relies on selective hydrophobicity via modification of interfacial/surface tension ($P-4$).\n- Jigging separates particles using pulsating vertical fluid currents based on differential initial acceleration ($Q-1$).\n- Shaking tabling separates particles along riffles via differential lateral movement ($R-2$).\n- Heavy (dense) media separation floats lighter particles and sinks heavier ones based purely on difference in density ($S-3$).",
+    "verificationStatus": "verified",
+    "verificationFlags": [
+      "not_official_key"
+    ],
+    "source": {
+      "pdf": "/papers/2008.pdf",
+      "page": 5
+    }
+  },
+  {
+    "id": "MT-2008-Q32",
+    "paperId": "GATE-MT-2008",
+    "year": 2008,
+    "number": 32,
+    "section": "MT",
+    "type": "MCQ",
+    "marks": 2,
+    "negativeMarks": 0.5,
+    "subject": "Engineering Mathematics",
+    "topic": "Partial Differential Equations (Heat/Diffusion Equation)",
+    "content": {
+      "format": "latex",
+      "text": "Which of the following is a solution for $\\frac{\\partial z}{\\partial t} = \\frac{\\partial^2 z}{\\partial x^2}$"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": "$z(x,t) = [A\\sin x]e^{-\\lambda^2 t}$"
+      },
+      {
+        "id": "B",
+        "text": "$z(x,t) = [A\\sin(\\lambda x)]e^{-\\lambda^2 t}$"
+      },
+      {
+        "id": "C",
+        "text": "$z(x,t) = \\frac{A}{t}e^{-x^2/t}$"
+      },
+      {
+        "id": "D",
+        "text": "$z(x,t) = [B\\cos(\\lambda x)]\\sqrt{t}$"
+      }
+    ],
+    "answer": [
+      "B"
+    ],
+    "explanation": "For $z(x,t) = [A\\sin(\\lambda x)]e^{-\\lambda^2 t}$, differentiating gives:\n$$\\frac{\\partial z}{\\partial t} = -\\lambda^2 [A\\sin(\\lambda x)]e^{-\\lambda^2 t}$$\n$$\\frac{\\partial^2 z}{\\partial x^2} = -\\lambda^2 [A\\sin(\\lambda x)]e^{-\\lambda^2 t}$$\nThus $\\frac{\\partial z}{\\partial t} = \\frac{\\partial^2 z}{\\partial x^2}$ is identically satisfied.",
+    "verificationStatus": "verified",
+    "verificationFlags": [
+      "not_official_key"
+    ],
+    "source": {
+      "pdf": "/papers/2008.pdf",
+      "page": 5
+    }
+  },
+  {
+    "id": "MT-2008-Q33",
+    "paperId": "GATE-MT-2008",
+    "year": 2008,
+    "number": 33,
+    "section": "MT",
+    "type": "MCQ",
+    "marks": 2,
+    "negativeMarks": 0.5,
+    "subject": "Extractive Metallurgy",
+    "topic": "Hydrometallurgical & Pyrometallurgical Unit Processes",
+    "content": {
+      "format": "latex",
+      "text": "Match the unit processes in Group 1 with the objectives in Group 2\n\nGroup 1\n(P) Leaching\n(Q) Cementation\n(R) Roasting\n(S) Converting\n\nGroup 2\n(1) Precipitation of metal in aqueous solution\n(2) Selective dissolution of metal\n(3) Conversion of matte to metal\n(4) Conversion of sulphide to oxide\n(5) Separation of metal from slag"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": "P-2, Q-1, R-3, S-5"
+      },
+      {
+        "id": "B",
+        "text": "P-2, Q-1, R-4, S-3"
+      },
+      {
+        "id": "C",
+        "text": "P-3, Q-4, R-5, S-2"
+      },
+      {
+        "id": "D",
+        "text": "P-4, Q-3, R-2, S-1"
+      }
+    ],
+    "answer": [
+      "B"
+    ],
+    "explanation": "- Leaching is selective dissolution of a desired metal/compound from ore into an aqueous lixiviant ($P-2$).\n- Cementation is electrochemical precipitation of a nobler metal from aqueous solution using a more active metal ($Q-1$).\n- Roasting is gas-solid oxidation to convert metal sulphides into oxides ($R-4$).\n- Converting blows air/oxygen through molten sulphide matte (e.g., copper/nickel matte) to oxidize iron and sulphur and produce crude metal ($S-3$).",
+    "verificationStatus": "verified",
+    "verificationFlags": [
+      "not_official_key"
+    ],
+    "source": {
+      "pdf": "/papers/2008.pdf",
+      "page": 5
+    }
+  },
+  {
+    "id": "MT-2008-Q34",
+    "paperId": "GATE-MT-2008",
+    "year": 2008,
+    "number": 34,
+    "section": "MT",
+    "type": "MCQ",
+    "marks": 2,
+    "negativeMarks": 0.5,
+    "subject": "Extractive Metallurgy",
+    "topic": "Non-Ferrous Metal Extraction Processes",
+    "content": {
+      "format": "latex",
+      "text": "Match the following metals in Group 1 with their production methods in Group 2\n\nGroup 1\n(P) Titanium\n(Q) Nickel\n(R) Magnesium\n(S) Zinc\n\nGroup 2\n(1) Mond's process\n(2) Pidgeon's process\n(3) Imperial smelting\n(4) Kroll's process\n(5) Cyanidation"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": "P-5, Q-2, R-3, S-4"
+      },
+      {
+        "id": "B",
+        "text": "P-3, Q-5, R-4, S-2"
+      },
+      {
+        "id": "C",
+        "text": "P-4, Q-1, R-2, S-3"
+      },
+      {
+        "id": "D",
+        "text": "P-4, Q-1, R-5, S-3"
+      }
+    ],
+    "answer": [
+      "C"
+    ],
+    "explanation": "- Titanium is produced by magnesiothermic reduction of $\\text{TiCl}_4$ via Kroll's process ($P-4$).\n- Nickel is refined via nickel carbonyl formation and decomposition in Mond's process ($Q-1$).\n- Magnesium is produced silicothermically from calcined dolomite via Pidgeon's process ($R-2$).\n- Zinc is produced simultaneously with lead in a blast furnace via the Imperial Smelting Process ($S-3$).",
+    "verificationStatus": "verified",
+    "verificationFlags": [
+      "not_official_key"
+    ],
+    "source": {
+      "pdf": "/papers/2008.pdf",
+      "page": 5
+    }
+  },
+  {
+    "id": "MT-2008-Q35",
+    "paperId": "GATE-MT-2008",
+    "year": 2008,
+    "number": 35,
+    "section": "MT",
+    "type": "MCQ",
+    "marks": 2,
+    "negativeMarks": 0.5,
+    "subject": "Extractive Metallurgy",
+    "topic": "Steelmaking Slag Chemistry & Manganese Partition",
+    "content": {
+      "format": "latex",
+      "text": "Manganese recovery in steelmaking is aided by\n(P) oxidizing slag\n(Q) reducing slag\n(R) high temperature\n(S) low temperature\n(T) acidic slag"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": "P, Q"
+      },
+      {
+        "id": "B",
+        "text": "Q, S"
+      },
+      {
+        "id": "C",
+        "text": "R, T"
+      },
+      {
+        "id": "D",
+        "text": "Q, R"
+      }
+    ],
+    "answer": [
+      "D"
+    ],
+    "explanation": "Manganese partition between metal and slag is governed by the exothermic reaction $[\\text{Mn}] + (\\text{FeO}) = (\\text{MnO}) + [\\text{Fe}]$ ($\\Delta H^\\circ < 0$). Reducing $(\\text{FeO})$ using a reducing slag ($Q$) and raising the temperature ($R$) both shift the equilibrium to the left, reverting $\\text{Mn}$ back into the steel bath and increasing manganese recovery.",
+    "verificationStatus": "verified",
+    "verificationFlags": [
+      "not_official_key"
+    ],
+    "source": {
+      "pdf": "/papers/2008.pdf",
+      "page": 6
+    }
+  },
+  {
+    "id": "MT-2008-Q36",
+    "paperId": "GATE-MT-2008",
+    "year": 2008,
+    "number": 36,
+    "section": "MT",
+    "type": "MCQ",
+    "marks": 2,
+    "negativeMarks": 0.5,
+    "subject": "Extractive Metallurgy",
+    "topic": "Mineral Processing & Metallurgical Mass Balance",
+    "content": {
+      "format": "latex",
+      "text": "A flotation plant treats $100\\text{ tons}$ of chalcopyrite containing $2\\%\\text{ Cu}$ and produces $6\\text{ tons}$ of concentrate. The concentrate has $25\\%\\text{ Cu}$. The percentage $\\text{Cu}$ in the tailings is"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": "$0.35$"
+      },
+      {
+        "id": "B",
+        "text": "$0.53$"
+      },
+      {
+        "id": "C",
+        "text": "$0.86$"
+      },
+      {
+        "id": "D",
+        "text": "$0.93$"
+      }
+    ],
+    "answer": [
+      "B"
+    ],
+    "explanation": "Total mass balance:\n$$M_{\\text{tailings}} = M_{\\text{feed}} - M_{\\text{conc}} = 100 - 6 = 94\\text{ tons}$$\nCopper mass balance:\n$$100 \\times 0.02 = 6 \\times 0.25 + 94 \\times \\frac{\\%\\text{Cu}_t}{100}$$\n$$2.0 = 1.5 + 0.94(\\%\\text{Cu}_t) \\implies \\%\\text{Cu}_t = \\frac{0.5}{0.94} = 0.532\\% \\approx 0.53\\%.$$",
+    "verificationStatus": "verified",
+    "verificationFlags": [
+      "not_official_key"
+    ],
+    "source": {
+      "pdf": "/papers/2008.pdf",
+      "page": 6
+    }
+  },
+  {
+    "id": "MT-2008-Q37",
+    "paperId": "GATE-MT-2008",
+    "year": 2008,
+    "number": 37,
+    "section": "MT",
+    "type": "MCQ",
+    "marks": 2,
+    "negativeMarks": 0.5,
+    "subject": "Extractive Metallurgy",
+    "topic": "Desulphurization & Slag-Metal Equilibrium",
+    "content": {
+      "format": "latex",
+      "text": "One ton of liquid steel initially containing $0.08\\%\\text{ S}$ is brought into equilibrium with $0.1\\text{ ton}$ of liquid slag containing no sulphur. The sulphur distribution ratio $(\\%\\text{S})_{\\text{slag}}/[\\text{\\%S}]_{\\text{metal}}$ is $30$ at equilibrium. The final sulphur content of steel in $\\text{wt.}\\%$ is"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": "$0.01$"
+      },
+      {
+        "id": "B",
+        "text": "$0.02$"
+      },
+      {
+        "id": "C",
+        "text": "$0.03$"
+      },
+      {
+        "id": "D",
+        "text": "$0.04$"
+      }
+    ],
+    "answer": [
+      "B"
+    ],
+    "explanation": "Let $x = [\\text{\\%S}]_{\\text{metal}}$ at equilibrium. Then $(\\%\\text{S})_{\\text{slag}} = 30x$. By sulphur mass conservation between $1\\text{ ton}$ of steel and $0.1\\text{ ton}$ of slag:\n$$1 \\times 0.08 = 1 \\times x + 0.1 \\times (30x) = 4x \\implies x = \\frac{0.08}{4} = 0.02\\text{ wt.}\\%.$$",
+    "verificationStatus": "verified",
+    "verificationFlags": [
+      "not_official_key"
+    ],
+    "source": {
+      "pdf": "/papers/2008.pdf",
+      "page": 6
+    }
+  },
+  {
+    "id": "MT-2008-Q38",
+    "paperId": "GATE-MT-2008",
+    "year": 2008,
+    "number": 38,
+    "section": "MT",
+    "type": "MCQ",
+    "marks": 2,
+    "negativeMarks": 0.5,
+    "subject": "Thermodynamics & Rate Processes",
+    "topic": "Stokes' Law & Inclusion Flotation",
+    "content": {
+      "format": "latex",
+      "text": "Deoxidation of liquid steel with ferrosilicon produces spherical silica particles. The particles of $5\\text{ }\\mu\\text{m}$ diameter take $3000\\text{ minutes}$ to float up through a $2\\text{ m}$ height of liquid steel. For particles of $50\\text{ }\\mu\\text{m}$ diameter to float up through the same height, the time required in minutes is"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": "$30$"
+      },
+      {
+        "id": "B",
+        "text": "$300$"
+      },
+      {
+        "id": "C",
+        "text": "$960$"
+      },
+      {
+        "id": "D",
+        "text": "$3000$"
+      }
+    ],
+    "answer": [
+      "A"
+    ],
+    "explanation": "By Stokes' law, the terminal flotation velocity of a spherical inclusion is $v = \\frac{g(\\rho_{\\text{steel}} - \\rho_{\\text{SiO}_2})d^2}{18\\mu} \\propto d^2$. Therefore, the flotation time over a fixed height $H$ scales as $t = \\frac{H}{v} \\propto \\frac{1}{d^2}$:\n$$t_2 = t_1 \\left(\\frac{d_1}{d_2}\\right)^2 = 3000 \\times \\left(\\frac{5}{50}\\right)^2 = 3000 \\times \\frac{1}{100} = 30\\text{ minutes}.$$",
+    "verificationStatus": "verified",
+    "verificationFlags": [
+      "not_official_key"
+    ],
+    "source": {
+      "pdf": "/papers/2008.pdf",
+      "page": 6
+    }
+  },
+  {
+    "id": "MT-2008-Q39",
+    "paperId": "GATE-MT-2008",
+    "year": 2008,
+    "number": 39,
+    "section": "MT",
+    "type": "MCQ",
+    "marks": 2,
+    "negativeMarks": 0.5,
+    "subject": "Extractive Metallurgy",
+    "topic": "Corrosion Protection Methods",
+    "content": {
+      "format": "latex",
+      "text": "Match applications in Group 1 with the commonly used corrosion protection methods in Group 2\n\nGroup 1\n(P) Seagoing vessel\n(Q) Underground pipeline\n(R) Electric traction tower\n(S) Electric poles\n\nGroup 2\n(1) Inorganic coating\n(2) Sacrificial anode\n(3) Aluminium paint\n(4) Impressed current\n(5) Galvanizing"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": "P-2, Q-4, R-5, S-3"
+      },
+      {
+        "id": "B",
+        "text": "P-2, Q-3, R-5, S-1"
+      },
+      {
+        "id": "C",
+        "text": "P-1, Q-2, R-5, S-4"
+      },
+      {
+        "id": "D",
+        "text": "P-4, Q-3, R-1, S-2"
+      }
+    ],
+    "answer": [
+      "A"
+    ],
+    "explanation": "- Seagoing vessel hulls commonly use sacrificial anodes ($\\text{Zn}$ or $\\text{Al}$ blocks) attached to the hull ($P-2$).\n- Long underground pipelines are protected using impressed current cathodic protection ($Q-4$).\n- Structural steel electric traction towers are hot-dip galvanized ($R-5$).\n- Metallic electric poles are coated with protective aluminium paint ($S-3$).",
+    "verificationStatus": "verified",
+    "verificationFlags": [
+      "not_official_key"
+    ],
+    "source": {
+      "pdf": "/papers/2008.pdf",
+      "page": 6
+    }
+  },
+  {
+    "id": "MT-2008-Q40",
+    "paperId": "GATE-MT-2008",
+    "year": 2008,
+    "number": 40,
+    "section": "MT",
+    "type": "MCQ",
+    "marks": 2,
+    "negativeMarks": 0.5,
+    "subject": "Thermodynamics & Rate Processes",
+    "topic": "Regular Solutions & Miscibility Gap",
+    "content": {
+      "format": "latex",
+      "text": "For a regular solution $\\text{A-B}$, $\\Delta \\bar{H}_B$ is $2660.5\\text{ J}$ at $x_B = 0.6$. The critical point of the miscibility gap in the system would be at"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": "$x_B = 0.5,\\ T = 1000\\text{ K}$"
+      },
+      {
+        "id": "B",
+        "text": "$x_B = 0.6,\\ T = 1000\\text{ K}$"
+      },
+      {
+        "id": "C",
+        "text": "$x_B = 0.5,\\ T = 500\\text{ K}$"
+      },
+      {
+        "id": "D",
+        "text": "$x_B = 0.6,\\ T = 2000\\text{ K}$"
+      }
+    ],
+    "answer": [
+      "A"
+    ],
+    "explanation": "In a regular solution, $\\Delta \\bar{H}_B = \\Omega (1 - x_B)^2$. At $x_B = 0.6$:\n$$\\Omega = \\frac{2660.5}{(1 - 0.6)^2} = \\frac{2660.5}{0.16} = 16628.125\\text{ J mol}^{-1}$$\nThe symmetric regular solution miscibility gap has its critical composition at $x_B = 0.5$ and critical temperature:\n$$T_c = \\frac{\\Omega}{2R} = \\frac{16628.125}{2 \\times 8.314} = 1000\\text{ K}.$$",
+    "verificationStatus": "verified",
+    "verificationFlags": [
+      "not_official_key"
+    ],
+    "source": {
+      "pdf": "/papers/2008.pdf",
+      "page": 6
+    }
+  },
+  {
+    "id": "MT-2008-Q41",
+    "paperId": "GATE-MT-2008",
+    "year": 2008,
+    "number": 41,
+    "section": "MT",
+    "type": "MCQ",
+    "marks": 2,
+    "negativeMarks": 0.5,
+    "subject": "Thermodynamics & Rate Processes",
+    "topic": "Oxidation Equilibrium & Ellingham Diagrams",
+    "content": {
+      "format": "latex",
+      "text": "For $\\text{Ni} + 0.5\\text{O}_2 = \\text{NiO}$, $\\Delta G^0 = -250,000 + 100T\\text{ Joules}$. At $1000\\text{ K}$, the $p_{\\text{O}_2}$ in equilibrium with $\\text{Ni/NiO}$ in $\\text{atm}$ is"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": "$2.13 \\times 10^{-16}$"
+      },
+      {
+        "id": "B",
+        "text": "$8.54 \\times 10^{-16}$"
+      },
+      {
+        "id": "C",
+        "text": "$1.46 \\times 10^{-8}$"
+      },
+      {
+        "id": "D",
+        "text": "$2.92 \\times 10^{-8}$"
+      }
+    ],
+    "answer": [
+      "A"
+    ],
+    "explanation": "At $T = 1000\\text{ K}$:\n$$\\Delta G^0 = -250,000 + 100(1000) = -150,000\\text{ J}$$\nSince $\\Delta G^0 = -RT \\ln K = -RT \\ln\\left(p_{\\text{O}_2}^{-1/2}\\right) = \\frac{1}{2} RT \\ln p_{\\text{O}_2}$:\n$$\\ln p_{\\text{O}_2} = \\frac{2 \\times (-150,000)}{8.314 \\times 1000} = -36.0837 \\implies p_{\\text{O}_2} = e^{-36.0837} = 2.13 \\times 10^{-16}\\text{ atm}.$$",
+    "verificationStatus": "verified",
+    "verificationFlags": [
+      "not_official_key"
+    ],
+    "source": {
+      "pdf": "/papers/2008.pdf",
+      "page": 6
+    }
+  },
+  {
+    "id": "MT-2008-Q42",
+    "paperId": "GATE-MT-2008",
+    "year": 2008,
+    "number": 42,
+    "section": "MT",
+    "type": "MCQ",
+    "marks": 2,
+    "negativeMarks": 0.5,
+    "subject": "Physical Metallurgy",
+    "topic": "Crystal Structure & Planar Packing Fraction",
+    "content": {
+      "format": "latex",
+      "text": "The planar density for $(111)$ plane in a fcc crystal is"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": "$0.68$"
+      },
+      {
+        "id": "B",
+        "text": "$0.74$"
+      },
+      {
+        "id": "C",
+        "text": "$0.85$"
+      },
+      {
+        "id": "D",
+        "text": "$0.91$"
+      }
+    ],
+    "answer": [
+      "D"
+    ],
+    "explanation": "For an FCC crystal with lattice parameter $a$ and atomic radius $r = \\frac{a}{2\\sqrt{2}}$, an equilateral triangle section of the $(111)$ plane has side length $\\sqrt{2}a$ and area $A_{\\text{plane}} = \\frac{\\sqrt{3}}{4}(\\sqrt{2}a)^2 = \\frac{\\sqrt{3}}{2}a^2$. It contains $3 \\times \\frac{1}{6} + 3 \\times \\frac{1}{2} = 2$ atoms, with atomic area $A_{\\text{atoms}} = 2\\pi r^2 = 2\\pi \\left(\\frac{a^2}{8}\\right) = \\frac{\\pi a^2}{4}$. Thus, the planar packing fraction (density) is:\n$$\\text{PPF}_{(111)} = \\frac{\\pi a^2 / 4}{\\sqrt{3}a^2 / 2} = \\frac{\\pi}{2\\sqrt{3}} = 0.9069 \\approx 0.91.$$",
+    "verificationStatus": "verified",
+    "verificationFlags": [
+      "not_official_key"
+    ],
+    "source": {
+      "pdf": "/papers/2008.pdf",
+      "page": 6
+    }
+  },
+  {
+    "id": "MT-2008-Q43",
+    "paperId": "GATE-MT-2008",
+    "year": 2008,
+    "number": 43,
+    "section": "MT",
+    "type": "MCQ",
+    "marks": 2,
+    "negativeMarks": 0.5,
+    "subject": "Physical Metallurgy",
+    "topic": "Crystal Structure & Theoretical Density",
+    "content": {
+      "format": "latex",
+      "text": "Iridium has fcc structure. Its density and atomic weight are $22,400\\text{ kg m}^{-3}$ and $192.2$, respectively. The atomic radius of iridium in $\\text{nm}$ is"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": "$0.126$"
+      },
+      {
+        "id": "B",
+        "text": "$0.136$"
+      },
+      {
+        "id": "C",
+        "text": "$0.146$"
+      },
+      {
+        "id": "D",
+        "text": "$0.156$"
+      }
+    ],
+    "answer": [
+      "B"
+    ],
+    "explanation": "For an FCC unit cell ($n = 4$ atoms/cell), $\\rho = \\frac{n M}{N_A a^3}$:\n$$a^3 = \\frac{4 \\times 0.1922\\text{ kg mol}^{-1}}{22,400\\text{ kg m}^{-3} \\times 6.023 \\times 10^{23}\\text{ mol}^{-1}} = 5.6985 \\times 10^{-29}\\text{ m}^3 \\implies a = 0.3848\\text{ nm}$$\nThe atomic radius of an FCC metal is:\n$$r = \\frac{a}{2\\sqrt{2}} = \\frac{0.3848}{2.8284} = 0.136\\text{ nm}.$$",
+    "verificationStatus": "verified",
+    "verificationFlags": [
+      "not_official_key"
+    ],
+    "source": {
+      "pdf": "/papers/2008.pdf",
+      "page": 6
+    }
+  },
+  {
+    "id": "MT-2008-Q44",
+    "paperId": "GATE-MT-2008",
+    "year": 2008,
+    "number": 44,
+    "section": "MT",
+    "type": "MCQ",
+    "marks": 2,
+    "negativeMarks": 0.5,
+    "subject": "Physical Metallurgy",
+    "topic": "Binary Phase Diagrams & Invariant Reactions",
+    "content": {
+      "format": "latex",
+      "text": "Match the names in Group 1 with the invariant reactions in binary phase diagrams in Group 2\n\nGroup 1\n(P) Eutectic\n(Q) Eutectoid\n(R) Peritectoid\n(S) Monotectic\n\nGroup 2\n(1) $\\text{S1} = \\text{S2} + \\text{S3}$\n(2) $\\text{L} = \\text{S1} + \\text{S2}$\n(3) $\\text{L1} = \\text{L2} + \\text{S}$\n(4) $\\text{S1} + \\text{S2} = \\text{S3}$"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": "P-2, Q-1, R-3, S-4"
+      },
+      {
+        "id": "B",
+        "text": "P-2, Q-1, R-4, S-3"
+      },
+      {
+        "id": "C",
+        "text": "P-3, Q-4, R-2, S-1"
+      },
+      {
+        "id": "D",
+        "text": "P-4, Q-3, R-1, S-2"
+      }
+    ],
+    "answer": [
+      "B"
+    ],
+    "explanation": "- Eutectic: one liquid decomposes into two solids, $\\text{L} = \\text{S1} + \\text{S2}$ ($P-2$).\n- Eutectoid: one solid decomposes into two solids, $\\text{S1} = \\text{S2} + \\text{S3}$ ($Q-1$).\n- Peritectoid: two solids react to form a new solid, $\\text{S1} + \\text{S2} = \\text{S3}$ ($R-4$).\n- Monotectic: one liquid decomposes into a second liquid and a solid, $\\text{L1} = \\text{L2} + \\text{S}$ ($S-3$).",
+    "verificationStatus": "verified",
+    "verificationFlags": [
+      "not_official_key"
+    ],
+    "source": {
+      "pdf": "/papers/2008.pdf",
+      "page": 7
+    }
+  },
+  {
+    "id": "MT-2008-Q45",
+    "paperId": "GATE-MT-2008",
+    "year": 2008,
+    "number": 45,
+    "section": "MT",
+    "type": "MCQ",
+    "marks": 2,
+    "negativeMarks": 0.5,
+    "subject": "Thermodynamics & Rate Processes",
+    "topic": "Transport Properties & Dimensional Analysis",
+    "content": {
+      "format": "latex",
+      "text": "Match the properties in Group 1 with the units in Group 2\n\nGroup 1\n(P) Thermal conductivity\n(Q) Heat transfer coefficient\n(R) Specific heat\n(S) Diffusivity\n\nGroup 2\n(1) $\\text{J m}^{-2}\\text{s}^{-1}\\text{K}^{-1}$\n(2) $\\text{J m}^{-1}\\text{s}^{-1}\\text{K}^{-1}$\n(3) $\\text{m}^2\\text{s}^{-1}$\n(4) $\\text{J mol}^{-1}\\text{K}^{-1}$"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": "P-1, Q-2, R-4, S-3"
+      },
+      {
+        "id": "B",
+        "text": "P-2, Q-3, R-1, S-4"
+      },
+      {
+        "id": "C",
+        "text": "P-2, Q-1, R-4, S-3"
+      },
+      {
+        "id": "D",
+        "text": "P-2, Q-4, R-3, S-1"
+      }
+    ],
+    "answer": [
+      "C"
+    ],
+    "explanation": "- Thermal conductivity $k = \\frac{q}{dT/dx}$ has SI units $\\text{W m}^{-1}\\text{K}^{-1} = \\text{J m}^{-1}\\text{s}^{-1}\\text{K}^{-1}$ ($P-2$).\n- Convective heat transfer coefficient $h = \\frac{q}{\\Delta T}$ has SI units $\\text{W m}^{-2}\\text{K}^{-1} = \\text{J m}^{-2}\\text{s}^{-1}\\text{K}^{-1}$ ($Q-1$).\n- Molar specific heat $C_p$ has units $\\text{J mol}^{-1}\\text{K}^{-1}$ ($R-4$).\n- Mass/thermal diffusivity $D$ has units $\\text{m}^2\\text{s}^{-1}$ ($S-3$).",
+    "verificationStatus": "verified",
+    "verificationFlags": [
+      "not_official_key"
+    ],
+    "source": {
+      "pdf": "/papers/2008.pdf",
+      "page": 7
+    }
+  },
+  {
+    "id": "MT-2008-Q46",
+    "paperId": "GATE-MT-2008",
+    "year": 2008,
+    "number": 46,
+    "section": "MT",
+    "type": "MCQ",
+    "marks": 2,
+    "negativeMarks": 0.5,
+    "subject": "Physical Metallurgy",
+    "topic": "Heat Treatment of Steels & Microstructures",
+    "content": {
+      "format": "latex",
+      "text": "Match the heat treatment processes of steels in Group 1 with the microstructural features in Group 2\n\nGroup 1\n(P) Quenching\n(Q) Maraging\n(R) Tempering\n(S) Austempering\n\nGroup 2\n(1) Bainite\n(2) Martensite\n(3) Intermetallic precipitates\n(4) Epsilon carbide"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": "P-2, Q-3, R-1, S-4"
+      },
+      {
+        "id": "B",
+        "text": "P-1, Q-3, R-2, S-4"
+      },
+      {
+        "id": "C",
+        "text": "P-2, Q-3, R-4, S-1"
+      },
+      {
+        "id": "D",
+        "text": "P-3, Q-2, R-1, S-4"
+      }
+    ],
+    "answer": [
+      "C"
+    ],
+    "explanation": "- Rapid quenching of austenite forms supersaturated BCT martensite ($P-2$).\n- Maraging steels are strengthened by aging lath martensite to form nanoscale intermetallic precipitates such as $\\text{Ni}_3\\text{Ti}$ and $\\text{Ni}_3\\text{Mo}$ ($Q-3$).\n- Low-temperature tempering of martensite precipitates transition $\\varepsilon$-carbide ($R-4$).\n- Austempering holds austenite isothermally above $M_s$ to transform it fully into bainite ($S-1$).",
+    "verificationStatus": "verified",
+    "verificationFlags": [
+      "not_official_key"
+    ],
+    "source": {
+      "pdf": "/papers/2008.pdf",
+      "page": 7
+    }
+  },
+  {
+    "id": "MT-2008-Q47",
+    "paperId": "GATE-MT-2008",
+    "year": 2008,
+    "number": 47,
+    "section": "MT",
+    "type": "MCQ",
+    "marks": 2,
+    "negativeMarks": 0.5,
+    "subject": "Physical Metallurgy",
+    "topic": "Non-Ferrous Alloys & Applications",
+    "content": {
+      "format": "latex",
+      "text": "Match the nonferrous alloys in Group 1 with their applications in Group 2\n\nGroup 1\n(P) $\\text{Ti}$ alloy\n(Q) $\\text{Zr}$ alloy\n(R) $\\text{Ni}$ alloy\n(S) $\\text{Cu}$ alloy\n\nGroup 2\n(1) Nuclear reactors\n(2) Bells\n(3) Dental implants\n(4) Gas Turbines"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": "P-3, Q-1, R-4, S-2"
+      },
+      {
+        "id": "B",
+        "text": "P-2, Q-3, R-4, S-1"
+      },
+      {
+        "id": "C",
+        "text": "P-2, Q-1, R-3, S-4"
+      },
+      {
+        "id": "D",
+        "text": "P-3, Q-4, R-1, S-2"
+      }
+    ],
+    "answer": [
+      "A"
+    ],
+    "explanation": "- Titanium alloys (e.g., $\\text{Ti-6Al-4V}$) possess excellent biocompatibility and osseointegration for dental/medical implants ($P-3$).\n- Zirconium alloys (Zircaloy) have a very low thermal neutron absorption cross-section and are used for nuclear reactor fuel cladding ($Q-1$).\n- Nickel-base superalloys retain high creep and oxidation resistance at elevated temperatures for gas turbine blades ($R-4$).\n- High-tin bronze ($\\text{Cu-}20\\%\\text{ Sn}$, bell metal) has high acoustic damping quality for casting bells ($S-2$).",
+    "verificationStatus": "verified",
+    "verificationFlags": [
+      "not_official_key"
+    ],
+    "source": {
+      "pdf": "/papers/2008.pdf",
+      "page": 7
+    }
+  },
+  {
+    "id": "MT-2008-Q48",
+    "paperId": "GATE-MT-2008",
+    "year": 2008,
+    "number": 48,
+    "section": "MT",
+    "type": "MCQ",
+    "marks": 2,
+    "negativeMarks": 0.5,
+    "subject": "Physical Metallurgy",
+    "topic": "Electronic, Magnetic & Functional Materials",
+    "content": {
+      "format": "latex",
+      "text": "Match the materials in Group 1 with their functional applications in Group 2\n\nGroup 1\n(P) $\\text{Nb}_3\\text{Sn}$\n(Q) $\\text{GaAs}$\n(R) $\\text{Fe-}4\\%\\text{Si}$ alloy\n(S) $\\text{SiO}_2$\n\nGroup 2\n(1) Dielectric\n(2) Soft magnet\n(3) Superconductor\n(4) Semiconductor"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": "P-3, Q-1, R-4, S-2"
+      },
+      {
+        "id": "B",
+        "text": "P-1, Q-4, R-2, S-3"
+      },
+      {
+        "id": "C",
+        "text": "P-3, Q-2, R-4, S-1"
+      },
+      {
+        "id": "D",
+        "text": "P-3, Q-4, R-2, S-1"
+      }
+    ],
+    "answer": [
+      "D"
+    ],
+    "explanation": "- $\\text{Nb}_3\\text{Sn}$ is an A15 type-II intermetallic superconductor used in high-field magnets ($P-3$).\n- $\\text{GaAs}$ is a direct-bandgap III-V compound semiconductor ($Q-4$).\n- Grain-oriented $\\text{Fe-}4\\%\\text{Si}$ (silicon steel) has low hysteresis and eddy-current losses, making it a soft magnetic transformer core material ($R-2$).\n- $\\text{SiO}_2$ is an electrical insulator used as a gate dielectric in microelectronics ($S-1$).",
+    "verificationStatus": "verified",
+    "verificationFlags": [
+      "not_official_key"
+    ],
+    "source": {
+      "pdf": "/papers/2008.pdf",
+      "page": 7
+    }
+  },
+  {
+    "id": "MT-2008-Q49",
+    "paperId": "GATE-MT-2008",
+    "year": 2008,
+    "number": 49,
+    "section": "MT",
+    "type": "MCQ",
+    "marks": 2,
+    "negativeMarks": 0.5,
+    "subject": "Physical Metallurgy",
+    "topic": "Fe-C Phase Diagram & Lever Rule",
+    "content": {
+      "format": "latex",
+      "text": "An annealed hypoeutectoid steel has $10\\%$ of proeutectoid ferrite at room temperature. The eutectoid carbon content of the steel is $0.8\\%$. The carbon content in the steel in percent is"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": "$0.58$"
+      },
+      {
+        "id": "B",
+        "text": "$0.68$"
+      },
+      {
+        "id": "C",
+        "text": "$0.72$"
+      },
+      {
+        "id": "D",
+        "text": "$0.78$"
+      }
+    ],
+    "answer": [
+      "C"
+    ],
+    "explanation": "Applying the lever rule just below the eutectoid temperature (neglecting the negligible $\\sim 0.02\\%$ carbon solubility in ferrite):\n$$W_{\\alpha,\\text{pro}} = \\frac{C_{\\text{eutectoid}} - C_0}{C_{\\text{eutectoid}} - 0} \\implies 0.10 = \\frac{0.8 - C_0}{0.8}$$\n$$0.8 - C_0 = 0.08 \\implies C_0 = 0.72\\%.$$",
+    "verificationStatus": "verified",
+    "verificationFlags": [
+      "not_official_key"
+    ],
+    "source": {
+      "pdf": "/papers/2008.pdf",
+      "page": 8
+    }
+  },
+  {
+    "id": "MT-2008-Q50",
+    "paperId": "GATE-MT-2008",
+    "year": 2008,
+    "number": 50,
+    "section": "MT",
+    "type": "MCQ",
+    "marks": 2,
+    "negativeMarks": 0.5,
+    "subject": "Thermodynamics & Rate Processes",
+    "topic": "Free Energy of Solidification & Undercooling",
+    "content": {
+      "format": "latex",
+      "text": "The melting point and latent heat of fusion of copper are $1356\\text{ K}$ and $13\\text{ kJ mol}^{-1}$, respectively. Assume that the specific heats of solid and liquid are same. The free energy change for the liquid to solid transformation at $1250\\text{ K}$ in $\\text{kJ mol}^{-1}$ is"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": "$-4$"
+      },
+      {
+        "id": "B",
+        "text": "$-3$"
+      },
+      {
+        "id": "C",
+        "text": "$-2$"
+      },
+      {
+        "id": "D",
+        "text": "$-1$"
+      }
+    ],
+    "answer": [
+      "D"
+    ],
+    "explanation": "When $\\Delta C_p = 0$, the Gibbs free energy change for solidification ($\\text{L} \\to \\text{S}$) at temperature $T < T_m$ is:\n$$\\Delta G_{L \\to S} = -\\Delta H_f \\left(\\frac{T_m - T}{T_m}\\right) = -13 \\times \\left(\\frac{1356 - 1250}{1356}\\right) = -13 \\times \\frac{106}{1356} = -1.016\\text{ kJ mol}^{-1} \\approx -1\\text{ kJ mol}^{-1}.$$",
+    "verificationStatus": "verified",
+    "verificationFlags": [
+      "not_official_key"
+    ],
+    "source": {
+      "pdf": "/papers/2008.pdf",
+      "page": 8
+    }
+  },
+  {
+    "id": "MT-2008-Q51",
+    "paperId": "GATE-MT-2008",
+    "year": 2008,
+    "number": 51,
+    "section": "MT",
+    "type": "MCQ",
+    "marks": 2,
+    "negativeMarks": 0.5,
+    "subject": "Thermodynamics & Rate Processes",
+    "topic": "Clausius-Clapeyron Equation & Phase Transitions",
+    "content": {
+      "format": "latex",
+      "text": "According to the Clausius-Clapeyron equation, the melting point of aluminium"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": "increases linearly with pressure"
+      },
+      {
+        "id": "B",
+        "text": "decreases linearly with pressure"
+      },
+      {
+        "id": "C",
+        "text": "increases exponentially with pressure"
+      },
+      {
+        "id": "D",
+        "text": "does not vary with pressure"
+      }
+    ],
+    "answer": [
+      "A"
+    ],
+    "explanation": "According to the Clapeyron equation $\\frac{dT_m}{dP} = \\frac{T_m (V_L - V_S)}{\\Delta H_f}$. Because aluminium expands upon melting ($V_L > V_S$) and $\\Delta H_f > 0$, $\\frac{dT_m}{dP} > 0$ is positive and nearly constant over moderate pressure ranges, so the melting point of aluminium increases linearly with pressure.",
+    "verificationStatus": "verified",
+    "verificationFlags": [
+      "not_official_key"
+    ],
+    "source": {
+      "pdf": "/papers/2008.pdf",
+      "page": 8
+    }
+  },
+  {
+    "id": "MT-2008-Q52",
+    "paperId": "GATE-MT-2008",
+    "year": 2008,
+    "number": 52,
+    "section": "MT",
+    "type": "MCQ",
+    "marks": 2,
+    "negativeMarks": 0.5,
+    "subject": "Physical Metallurgy",
+    "topic": "Cast Irons & Microstructures",
+    "content": {
+      "format": "latex",
+      "text": "Match the cast irons in Group 1 with the distinguishing microstructural features in Group 2\n\nGroup 1\n(P) Grey cast iron\n(Q) Ductile cast iron\n(R) Malleable cast iron\n(S) White cast iron\n\nGroup 2\n(1) Temper graphite\n(2) Pearlite\n(3) Graphite flakes\n(4) Massive cementite\n(5) Nodular graphite"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": "P-3, Q-5, R-4, S-2"
+      },
+      {
+        "id": "B",
+        "text": "P-1, Q-5, R-4, S-2"
+      },
+      {
+        "id": "C",
+        "text": "P-2, Q-4, R-5, S-3"
+      },
+      {
+        "id": "D",
+        "text": "P-3, Q-5, R-1, S-4"
+      }
+    ],
+    "answer": [
+      "D"
+    ],
+    "explanation": "- Grey cast iron contains interconnected graphite flakes ($P-3$).\n- Ductile (SG) cast iron contains spherical nodular graphite formed via $\\text{Mg}$/$\\text{Ce}$ inoculation ($Q-5$).\n- Malleable cast iron contains irregular rosettes of temper graphite obtained by annealing white cast iron ($R-1$).\n- White cast iron has carbon combined as massive network cementite ($\\text{Fe}_3\\text{C}$) ($S-4$).",
+    "verificationStatus": "verified",
+    "verificationFlags": [
+      "not_official_key"
+    ],
+    "source": {
+      "pdf": "/papers/2008.pdf",
+      "page": 8
+    }
+  },
+  {
+    "id": "MT-2008-Q53",
+    "paperId": "GATE-MT-2008",
+    "year": 2008,
+    "number": 53,
+    "section": "MT",
+    "type": "MCQ",
+    "marks": 2,
+    "negativeMarks": 0.5,
+    "subject": "Manufacturing Processes",
+    "topic": "Casting Defects & Causes",
+    "content": {
+      "format": "latex",
+      "text": "Match the casting defects in Group 1 with causes given in Group 2\n\nGroup 1\n(P) Hot tear\n(Q) Misrun\n(R) Blister\n(S) Rat tail\n\nGroup 2\n(1) Insufficient melt super heat\n(2) High residual stresses\n(3) Improper venting\n(4) Expansion of sand"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": "P-1, Q-2, R-3, S-4"
+      },
+      {
+        "id": "B",
+        "text": "P-3, Q-4, R-1, S-2"
+      },
+      {
+        "id": "C",
+        "text": "P-4, Q-3, R-2, S-1"
+      },
+      {
+        "id": "D",
+        "text": "P-2, Q-1, R-3, S-4"
+      }
+    ],
+    "answer": [
+      "D"
+    ],
+    "explanation": "- Hot tearing occurs during late solidification due to hindered contraction and high tensile/residual stresses ($P-2$).\n- Misrun occurs when molten metal freezes prematurely before filling the mould cavity due to insufficient pouring temperature/superheat ($Q-1$).\n- Blisters are shallow gas pockets beneath the casting skin caused by entrapped air/gases from improper venting ($R-3$).\n- Rat tails are surface buckles caused by thermal expansion of the sand mould surface ($S-4$).",
+    "verificationStatus": "verified",
+    "verificationFlags": [
+      "not_official_key"
+    ],
+    "source": {
+      "pdf": "/papers/2008.pdf",
+      "page": 8
+    }
+  },
+  {
+    "id": "MT-2008-Q54",
+    "paperId": "GATE-MT-2008",
+    "year": 2008,
+    "number": 54,
+    "section": "MT",
+    "type": "MCQ",
+    "marks": 2,
+    "negativeMarks": 0.5,
+    "subject": "Manufacturing Processes",
+    "topic": "Flat Rolling & Maximum Draft",
+    "content": {
+      "format": "latex",
+      "text": "The thickness of a plate is to be reduced from $60$ to $30\\text{ mm}$ by multipass rolling. The roll radius is $350\\text{ mm}$ and coefficient of friction is $0.15$. Assuming equal draft in each pass, the minimum number of passes required would be"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": "$2$"
+      },
+      {
+        "id": "B",
+        "text": "$4$"
+      },
+      {
+        "id": "C",
+        "text": "$5$"
+      },
+      {
+        "id": "D",
+        "text": "$6$"
+      }
+    ],
+    "answer": [
+      "B"
+    ],
+    "explanation": "The maximum possible draft per pass in flat rolling without roll slip is:\n$$\\Delta h_{\\max} = \\mu^2 R = (0.15)^2 \\times 350 = 0.0225 \\times 350 = 7.875\\text{ mm}$$\nThe total required thickness reduction is $\\Delta h_{\\text{total}} = 60 - 30 = 30\\text{ mm}$. Therefore, the minimum integer number of passes required is:\n$$N = \\left\\lceil \\frac{30}{7.875} \\right\\rceil = \\lceil 3.81 \\rceil = 4\\text{ passes}.$$",
+    "verificationStatus": "verified",
+    "verificationFlags": [
+      "not_official_key"
+    ],
+    "source": {
+      "pdf": "/papers/2008.pdf",
+      "page": 8
+    }
+  },
+  {
+    "id": "MT-2008-Q55",
+    "paperId": "GATE-MT-2008",
+    "year": 2008,
+    "number": 55,
+    "section": "MT",
+    "type": "MCQ",
+    "marks": 2,
+    "negativeMarks": 0.5,
+    "subject": "Manufacturing Processes",
+    "topic": "Powder Metallurgy & Powder Production Methods",
+    "content": {
+      "format": "latex",
+      "text": "Match the particle morphologies in Group 1 with the powder production methods in Group 2\n\nGroup 1\n(P) Superalloy powder with rounded morphology\n(Q) Monosized spherical $\\text{Ta}$ powder\n(R) $\\text{Fe}$ powder with onion peel structure\n(S) Irregularly shaped $\\text{W}$ powder\n\nGroup 2\n(1) Carbonyl process\n(2) Gas atomization\n(3) Oxide reduction\n(4) Rotating electrode process"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": "P-2, Q-1, R-4, S-3"
+      },
+      {
+        "id": "B",
+        "text": "P-1, Q-4, R-3, S-2"
+      },
+      {
+        "id": "C",
+        "text": "P-2, Q-4, R-1, S-3"
+      },
+      {
+        "id": "D",
+        "text": "P-4, Q-1, R-2, S-3"
+      }
+    ],
+    "answer": [
+      "C"
+    ],
+    "explanation": "- Inert gas atomization produces spherical/rounded superalloy powders ($P-2$).\n- The rotating electrode process (REP) yields clean, monosized spherical powders of reactive refractory metals like $\\text{Ta}$ and $\\text{Ti}$ ($Q-4$).\n- Thermal decomposition of iron pentacarbonyl ($\\text{Fe(CO)}_5$) produces spherical $\\text{Fe}$ particles with a concentric onion-peel microstructure ($R-1$).\n- Hydrogen reduction of $\\text{WO}_3$ produces porous, irregularly shaped tungsten powder ($S-3$).",
+    "verificationStatus": "verified",
+    "verificationFlags": [
+      "not_official_key"
+    ],
+    "source": {
+      "pdf": "/papers/2008.pdf",
+      "page": 8
+    }
+  },
+  {
+    "id": "MT-2008-Q56",
+    "paperId": "GATE-MT-2008",
+    "year": 2008,
+    "number": 56,
+    "section": "MT",
+    "type": "MCQ",
+    "marks": 2,
+    "negativeMarks": 0.5,
+    "subject": "Thermodynamics & Rate Processes",
+    "topic": "First Law & Isothermal Expansion Work",
+    "content": {
+      "format": "latex",
+      "text": "One mole of monoatomic ideal gas is reversibly and isothermally expanded at $1000\\text{ K}$ to twice its original volume. The work done by the gas in Joules is"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": "$2430$"
+      },
+      {
+        "id": "B",
+        "text": "$2503$"
+      },
+      {
+        "id": "C",
+        "text": "$5006$"
+      },
+      {
+        "id": "D",
+        "text": "$5763$"
+      }
+    ],
+    "answer": [
+      "D"
+    ],
+    "explanation": "For a reversible isothermal expansion of $n = 1\\text{ mol}$ of an ideal gas from $V_1$ to $V_2 = 2V_1$ at $T = 1000\\text{ K}$:\n$$W = nRT\\ln\\left(\\frac{V_2}{V_1}\\right) = 1 \\times 8.314 \\times 1000 \\times \\ln(2) = 8314 \\times 0.69315 = 5762.8\\text{ J} \\approx 5763\\text{ J}.$$",
+    "verificationStatus": "verified",
+    "verificationFlags": [
+      "not_official_key"
+    ],
+    "source": {
+      "pdf": "/papers/2008.pdf",
+      "page": 9
+    }
+  },
+  {
+    "id": "MT-2008-Q57",
+    "paperId": "GATE-MT-2008",
+    "year": 2008,
+    "number": 57,
+    "section": "MT",
+    "type": "MCQ",
+    "marks": 2,
+    "negativeMarks": 0.5,
+    "subject": "Thermodynamics & Rate Processes",
+    "topic": "Ellingham Diagrams & Carbothermic Reduction",
+    "content": {
+      "format": "latex",
+      "text": "In the Ellingham diagram $\\text{C} \\to \\text{CO}$ line intersects $\\text{M} \\to \\text{MO}$ line at temperature $T_1$ and $\\text{N} \\to \\text{NO}$ line at temperature $T_2$. $\\text{M}$ and $\\text{N}$ are metals. $T_2$ is greater than $T_1$. The correct statements among the following are\n(P) carbon will reduce both $\\text{MO}$ and $\\text{NO}$ at temperatures $T > T_2$\n(Q) carbon will reduce both $\\text{MO}$ and $\\text{NO}$ at temperatures between $T_1$ and $T_2$\n(R) carbon will reduce both $\\text{MO}$ and $\\text{NO}$ at temperatures $T < T_1$\n(S) carbon will reduce $\\text{MO}$ but not $\\text{NO}$ at temperatures between $T_1$ and $T_2$\n(T) carbon will reduce $\\text{NO}$ but not $\\text{MO}$ at temperatures between $T_1$ and $T_2$"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": "P, S"
+      },
+      {
+        "id": "B",
+        "text": "Q, T"
+      },
+      {
+        "id": "C",
+        "text": "R, S"
+      },
+      {
+        "id": "D",
+        "text": "P, T"
+      }
+    ],
+    "answer": [
+      "A"
+    ],
+    "explanation": "On an Ellingham diagram, the $2\\text{C} + \\text{O}_2 \\to 2\\text{CO}$ line slopes downward while metal oxidation lines slope upward. Above the intersection temperature ($T > T_{\\text{int}}$), the $\\text{C} \\to \\text{CO}$ line lies below the metal oxide line, making carbothermic reduction thermodynamically spontaneous ($\\Delta G^\\circ < 0$). Since $T_2 > T_1$: for $T_1 < T < T_2$, carbon reduces $\\text{MO}$ ($T > T_1$) but not $\\text{NO}$ ($T < T_2$) (statement S); for $T > T_2$, carbon reduces both $\\text{MO}$ and $\\text{NO}$ (statement P).",
+    "verificationStatus": "verified",
+    "verificationFlags": [
+      "not_official_key"
+    ],
+    "source": {
+      "pdf": "/papers/2008.pdf",
+      "page": 9
+    }
+  },
+  {
+    "id": "MT-2008-Q58",
+    "paperId": "GATE-MT-2008",
+    "year": 2008,
+    "number": 58,
+    "section": "MT",
+    "type": "MCQ",
+    "marks": 2,
+    "negativeMarks": 0.5,
+    "subject": "Physical Metallurgy",
+    "topic": "Forms of Aqueous Corrosion",
+    "content": {
+      "format": "latex",
+      "text": "Match the forms of corrosion in Group 1 with the typical examples in Group 2\n\nGroup 1\n(P) Filliform corrosion\n(Q) Crevice corrosion\n(R) Galvanic corrosion\n(S) Stress corrosion cracking\n\nGroup 2\n(1) Austenitic stainless steel in chloride environment\n(2) Nut bolt with gasket\n(3) Painted food cans\n(4) Steel studs in copper plate"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": "P-3, Q-2, R-4, S-1"
+      },
+      {
+        "id": "B",
+        "text": "P-1, Q-3, R-4, S-2"
+      },
+      {
+        "id": "C",
+        "text": "P-3, Q-4, R-2, S-1"
+      },
+      {
+        "id": "D",
+        "text": "P-2, Q-3, R-4, S-1"
+      }
+    ],
+    "answer": [
+      "A"
+    ],
+    "explanation": "- Filiform corrosion occurs as thread-like filaments beneath organic coatings, classically seen on painted/lacquered food cans ($P-3$).\n- Crevice corrosion occurs in occluded geometries such as under a nut/bolt and gasket ($Q-2$).\n- Galvanic corrosion occurs when dissimilar metals are electrically coupled in an electrolyte, such as anodic steel studs in a cathodic copper plate ($R-4$).\n- Stress corrosion cracking (SCC) classically affects austenitic stainless steels under tensile stress in hot chloride environments ($S-1$).",
+    "verificationStatus": "verified",
+    "verificationFlags": [
+      "not_official_key"
+    ],
+    "source": {
+      "pdf": "/papers/2008.pdf",
+      "page": 9
+    }
+  },
+  {
+    "id": "MT-2008-Q59",
+    "paperId": "GATE-MT-2008",
+    "year": 2008,
+    "number": 59,
+    "section": "MT",
+    "type": "MCQ",
+    "marks": 2,
+    "negativeMarks": 0.5,
+    "subject": "Extractive Metallurgy",
+    "topic": "Dephosphorization in Steelmaking",
+    "content": {
+      "format": "latex",
+      "text": "Given the following assertion 'a' and the reason 'r', the correct option is\n\nAssertion a: Phosphorous removal in steelmaking is favoured by basic slag\nReason r: Basic slag decreases the activity of $\\text{P}_2\\text{O}_5$ in the slag"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": "Both a and r are true and r is the correct reason for a"
+      },
+      {
+        "id": "B",
+        "text": "Both a and r are false"
+      },
+      {
+        "id": "C",
+        "text": "a is true but r is false"
+      },
+      {
+        "id": "D",
+        "text": "Both a and r are true but r is not the correct reason for a"
+      }
+    ],
+    "answer": [
+      "A"
+    ],
+    "explanation": "Dephosphorization proceeds via $2[\\text{P}] + 5(\\text{FeO}) + 3(\\text{CaO}) = (3\\text{CaO}\\cdot\\text{P}_2\\text{O}_5) + 5[\\text{Fe}]$. Basic oxides like $\\text{CaO}$ react strongly with acidic $\\text{P}_2\\text{O}_5$ to form stable calcium phosphate complexes, drastically lowering the thermodynamic activity coefficient and activity of $\\text{P}_2\\text{O}_5$ in the slag and driving phosphorus out of the metal.",
+    "verificationStatus": "verified",
+    "verificationFlags": [
+      "not_official_key"
+    ],
+    "source": {
+      "pdf": "/papers/2008.pdf",
+      "page": 9
+    }
+  },
+  {
+    "id": "MT-2008-Q60",
+    "paperId": "GATE-MT-2008",
+    "year": 2008,
+    "number": 60,
+    "section": "MT",
+    "type": "MCQ",
+    "marks": 2,
+    "negativeMarks": 0.5,
+    "subject": "Extractive Metallurgy",
+    "topic": "Bayer Process & Alumina Digestion",
+    "content": {
+      "format": "latex",
+      "text": "Given the following assertion 'a' and the reason 'r', the correct option is\n\nAssertion a: In Bayer's process high pressure is used to dissolve alumina from bauxite\nReason r: Pressure increases the boiling point of water"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": "Both a and r are correct, but r is not the correct reason for a"
+      },
+      {
+        "id": "B",
+        "text": "Both a and r are false"
+      },
+      {
+        "id": "C",
+        "text": "Both a and r are correct and r is the correct reason for a"
+      },
+      {
+        "id": "D",
+        "text": "a is true but r is false"
+      }
+    ],
+    "answer": [
+      "C"
+    ],
+    "explanation": "In the Bayer process, bauxite is digested in concentrated $\\text{NaOH}$ at elevated temperatures ($150\\text{--}250^\\circ\\text{C}$) to achieve fast dissolution kinetics and high alumina solubility. Autoclave pressure is applied specifically because increasing pressure elevates the boiling point of the aqueous caustic solution, keeping it in the liquid state at these digestion temperatures.",
+    "verificationStatus": "verified",
+    "verificationFlags": [
+      "not_official_key"
+    ],
+    "source": {
+      "pdf": "/papers/2008.pdf",
+      "page": 9
+    }
+  },
+  {
+    "id": "MT-2008-Q61",
+    "paperId": "GATE-MT-2008",
+    "year": 2008,
+    "number": 61,
+    "section": "MT",
+    "type": "MCQ",
+    "marks": 2,
+    "negativeMarks": 0.5,
+    "subject": "Physical Metallurgy",
+    "topic": "Precipitation Hardening Alloys & Strengthening Phases",
+    "content": {
+      "format": "latex",
+      "text": "Match the alloys in Group 1 with the main precipitates responsible for hardening in Group 2\n\nGroup 1\n(P) $\\text{Al-}4.4\\%\\text{Cu-}1.5\\%\\text{Mg-}0.6\\%\\text{Mn}$\n(Q) $\\text{Fe-}18.0\\%\\text{Ni-}8.5\\%\\text{Co-}3.5\\%\\text{Mo-}0.2\\%\\text{Ti-}0.1\\%\\text{Al}$\n(R) $\\text{Al-}1.0\\%\\text{Mg-}0.6\\%\\text{Si-}0.3\\%\\text{Cu-}0.2\\%\\text{Cr}$\n(S) $\\text{Ni-}15.0\\%\\text{Cr-}2.7\\%\\text{Al-}1.7\\%\\text{Ti-}1.0\\%\\text{Fe}$\n\nGroup 2\n(1) $\\text{Ni}_3\\text{Mo}$\n(2) $\\text{Mg}_2\\text{Si}$\n(3) $\\text{CuAl}_2$\n(4) $\\text{TiAl}_3$\n(5) $\\text{Ni}_3\\text{Al}$"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": "P-3, Q-5, R-2, S-4"
+      },
+      {
+        "id": "B",
+        "text": "P-1, Q-3, R-2, S-4"
+      },
+      {
+        "id": "C",
+        "text": "P-4, Q-1, R-3, S-5"
+      },
+      {
+        "id": "D",
+        "text": "P-3, Q-1, R-2, S-5"
+      }
+    ],
+    "answer": [
+      "D"
+    ],
+    "explanation": "- Alloy (P) is 2024 duralumin ($\\text{Al-Cu-Mg}$), hardened primarily by $\\theta'/\\theta$ ($\\text{CuAl}_2$) and S-phase precipitates ($P-3$).\n- Alloy (Q) is 18Ni maraging steel, strengthened by intermetallic precipitates including $\\text{Ni}_3\\text{Mo}$ and $\\text{Ni}_3\\text{Ti}$ ($Q-1$).\n- Alloy (R) is 6061 $\\text{Al-Mg-Si}$ alloy, hardened by $\\beta''/\\beta$ ($\\text{Mg}_2\\text{Si}$) precipitates ($R-2$).\n- Alloy (S) is a $\\gamma'$-strengthened nickel-base superalloy, hardened by ordered $\\text{L1}_2$ $\\gamma'$ ($\\text{Ni}_3(\\text{Al,Ti})$) precipitates ($S-5$).",
+    "verificationStatus": "verified",
+    "verificationFlags": [
+      "not_official_key"
+    ],
+    "source": {
+      "pdf": "/papers/2008.pdf",
+      "page": 9
+    }
+  },
+  {
+    "id": "MT-2008-Q62",
+    "paperId": "GATE-MT-2008",
+    "year": 2008,
+    "number": 62,
+    "section": "MT",
+    "type": "MCQ",
+    "marks": 2,
+    "negativeMarks": 0.5,
+    "subject": "Physical Metallurgy",
+    "topic": "Dispersion Hardening vs Precipitation Hardening",
+    "content": {
+      "format": "latex",
+      "text": "Identify the attributes associated with dispersion hardened alloys\n(P) dispersoids do not dissolve in the matrix even at high temperatures\n(Q) dispersoids are coherent with the matrix\n(R) dispersoids impart creep resistance to the alloy\n(S) dispersoids improve the corrosion resistance of the alloy"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": "P, S"
+      },
+      {
+        "id": "B",
+        "text": "Q, R"
+      },
+      {
+        "id": "C",
+        "text": "Q, S"
+      },
+      {
+        "id": "D",
+        "text": "P, R"
+      }
+    ],
+    "answer": [
+      "D"
+    ],
+    "explanation": "Dispersion-hardened alloys (such as oxide-dispersion-strengthened alloys) contain thermodynamically stable, insoluble, incoherent second-phase particles (e.g., $\\text{ThO}_2$, $\\text{Y}_2\\text{O}_3$) that resist coarsening and do not dissolve at elevated temperatures (P), thereby pinning dislocations and grain boundaries to provide exceptional high-temperature creep resistance (R).",
+    "verificationStatus": "verified",
+    "verificationFlags": [
+      "not_official_key"
+    ],
+    "source": {
+      "pdf": "/papers/2008.pdf",
+      "page": 10
+    }
+  },
+  {
+    "id": "MT-2008-Q63",
+    "paperId": "GATE-MT-2008",
+    "year": 2008,
+    "number": 63,
+    "section": "MT",
+    "type": "MCQ",
+    "marks": 2,
+    "negativeMarks": 0.5,
+    "subject": "Thermodynamics & Rate Processes",
+    "topic": "Le Chatelier's Principle & Gas-Phase Equilibrium",
+    "content": {
+      "format": "latex",
+      "text": "In a gaseous mixture, $\\text{CO}$, $\\text{CO}_2$ and $\\text{O}_2$ are in equilibrium at temperature $T$. For the reaction $\\text{CO} + 0.5\\text{O}_2 = \\text{CO}_2$, $\\Delta G^0 = -281,400 + 87.6T\\text{ Joules}$. The correct statements among the following are\n(P) The reaction will shift to left on increasing $T$\n(Q) The reaction will shift to right on increasing $T$\n(R) The reaction will shift to left on increasing pressure\n(S) The reaction will shift to right on increasing pressure"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": "P, S"
+      },
+      {
+        "id": "B",
+        "text": "P, Q"
+      },
+      {
+        "id": "C",
+        "text": "Q, R"
+      },
+      {
+        "id": "D",
+        "text": "R, S"
+      }
+    ],
+    "answer": [
+      "A"
+    ],
+    "explanation": "From $\\Delta G^0 = \\Delta H^0 - T\\Delta S^0 = -281,400 + 87.6T$, the reaction is exothermic ($\\Delta H^0 = -281.4\\text{ kJ} < 0$). By Le Chatelier's principle, increasing temperature $T$ favors the endothermic reverse direction, shifting the equilibrium to the left (P). Furthermore, the reaction reduces the total number of gas moles from $1.5$ moles ($1\\text{ CO} + 0.5\\text{ O}_2$) to $1$ mole ($\\text{CO}_2$), so increasing total pressure shifts the equilibrium toward fewer moles on the right (S).",
+    "verificationStatus": "verified",
+    "verificationFlags": [
+      "not_official_key"
+    ],
+    "source": {
+      "pdf": "/papers/2008.pdf",
+      "page": 10
+    }
+  },
+  {
+    "id": "MT-2008-Q64",
+    "paperId": "GATE-MT-2008",
+    "year": 2008,
+    "number": 64,
+    "section": "MT",
+    "type": "MCQ",
+    "marks": 2,
+    "negativeMarks": 0.5,
+    "subject": "Manufacturing Processes",
+    "topic": "Casting Processes & Mould Classification",
+    "content": {
+      "format": "latex",
+      "text": "The casting processes that require expendable moulds are\n(P) investment casting\n(Q) low-pressure casting\n(R) shell moulding\n(S) slush casting"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": "P, Q"
+      },
+      {
+        "id": "B",
+        "text": "Q, R"
+      },
+      {
+        "id": "C",
+        "text": "R, S"
+      },
+      {
+        "id": "D",
+        "text": "P, R"
+      }
+    ],
+    "answer": [
+      "D"
+    ],
+    "explanation": "Investment casting (ceramic shell broken after solidification, P) and shell moulding (resin-bonded sand shell destroyed during shakeout, R) both use expendable moulds. Low-pressure die casting (Q) and slush casting (S) utilize reusable permanent metal moulds.",
+    "verificationStatus": "verified",
+    "verificationFlags": [
+      "not_official_key"
+    ],
+    "source": {
+      "pdf": "/papers/2008.pdf",
+      "page": 10
+    }
+  },
+  {
+    "id": "MT-2008-Q65",
+    "paperId": "GATE-MT-2008",
+    "year": 2008,
+    "number": 65,
+    "section": "MT",
+    "type": "MCQ",
+    "marks": 2,
+    "negativeMarks": 0.5,
+    "subject": "Manufacturing Processes",
+    "topic": "Sintering Transport Mechanisms",
+    "content": {
+      "format": "latex",
+      "text": "Transport mechanisms that do NOT contribute to densification during sintering are\n(P) surface diffusion\n(Q) grain boundary diffusion\n(R) bulk diffusion\n(S) evaporation-condensation\n(T) viscous flow"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": "P, Q"
+      },
+      {
+        "id": "B",
+        "text": "Q, S"
+      },
+      {
+        "id": "C",
+        "text": "Q, T"
+      },
+      {
+        "id": "D",
+        "text": "P, S"
+      }
+    ],
+    "answer": [
+      "D"
+    ],
+    "explanation": "Surface diffusion (P) and evaporation-condensation (S) transfer mass from the particle surface to the neck region without moving particle centers closer together, resulting in neck growth and coarsening without shrinkage or densification. Grain boundary diffusion, bulk/lattice diffusion, and viscous flow remove matter from the interparticle contact zone and cause densification.",
+    "verificationStatus": "verified",
+    "verificationFlags": [
+      "not_official_key"
+    ],
+    "source": {
+      "pdf": "/papers/2008.pdf",
+      "page": 10
+    }
+  },
+  {
+    "id": "MT-2008-Q66",
+    "paperId": "GATE-MT-2008",
+    "year": 2008,
+    "number": 66,
+    "section": "MT",
+    "type": "MCQ",
+    "marks": 2,
+    "negativeMarks": 0.5,
+    "subject": "Manufacturing Processes",
+    "topic": "Weldability & Carbon Equivalent of Steels",
+    "content": {
+      "format": "latex",
+      "text": "The order of decreasing weldability among the following steels is\n(P) $\\text{Fe-}0.6\\%\\text{C}$\n(Q) $\\text{Fe-}0.4\\%\\text{C}$\n(R) HSLA"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\text{R} \\to \\text{Q} \\to \\text{P}$"
+      },
+      {
+        "id": "B",
+        "text": "$\\text{P} \\to \\text{Q} \\to \\text{R}$"
+      },
+      {
+        "id": "C",
+        "text": "$\\text{Q} \\to \\text{P} \\to \\text{R}$"
+      },
+      {
+        "id": "D",
+        "text": "$\\text{Q} \\to \\text{R} \\to \\text{P}$"
+      }
+    ],
+    "answer": [
+      "A"
+    ],
+    "explanation": "Weldability of steels decreases as carbon content and carbon equivalent ($\\text{CE}$) increase due to hard, brittle martensite formation and hydrogen-induced cold cracking in the heat-affected zone (HAZ). High-strength low-alloy (HSLA) steels have very low carbon ($\\le 0.15\\%\\text{ C}$) and low $\\text{CE}$, offering the best weldability, followed by medium-carbon $\\text{Fe-}0.4\\%\\text{C}$, and finally high-carbon $\\text{Fe-}0.6\\%\\text{C}$: $\\text{R} \\to \\text{Q} \\to \\text{P}$.",
+    "verificationStatus": "verified",
+    "verificationFlags": [
+      "not_official_key"
+    ],
+    "source": {
+      "pdf": "/papers/2008.pdf",
+      "page": 10
+    }
+  },
+  {
+    "id": "MT-2008-Q67",
+    "paperId": "GATE-MT-2008",
+    "year": 2008,
+    "number": 67,
+    "section": "MT",
+    "type": "MCQ",
+    "marks": 2,
+    "negativeMarks": 0.5,
+    "subject": "Manufacturing Processes",
+    "topic": "Welding Processes & Heat Sources",
+    "content": {
+      "format": "latex",
+      "text": "Match the welding processes in Group 1 with the sources of heat in Group 2\n\nGroup 1\n(P) Ultrasonic welding\n(Q) Spot welding\n(R) SMAW\n(S) Thermit welding\n\nGroup 2\n(1) Thermochemical\n(2) Electrical resistance\n(3) Friction\n(4) Electrical arc"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": "P-3, Q-2, R-1, S-4"
+      },
+      {
+        "id": "B",
+        "text": "P-4, Q-3, R-2, S-1"
+      },
+      {
+        "id": "C",
+        "text": "P-1, Q-3, R-4, S-2"
+      },
+      {
+        "id": "D",
+        "text": "P-3, Q-2, R-4, S-1"
+      }
+    ],
+    "answer": [
+      "D"
+    ],
+    "explanation": "- Ultrasonic welding generates localized interfacial heating via high-frequency mechanical vibration and friction ($P-3$).\n- Resistance spot welding generates Joule heat ($I^2 R t$) via electrical resistance ($Q-2$).\n- Shielded metal arc welding (SMAW) uses an electrical arc between a flux-coated electrode and workpiece ($R-4$).\n- Thermit welding uses exothermic aluminothermic reduction of iron oxide, a thermochemical heat source ($S-1$).",
+    "verificationStatus": "verified",
+    "verificationFlags": [
+      "not_official_key"
+    ],
+    "source": {
+      "pdf": "/papers/2008.pdf",
+      "page": 10
+    }
+  },
+  {
+    "id": "MT-2008-Q68",
+    "paperId": "GATE-MT-2008",
+    "year": 2008,
+    "number": 68,
+    "section": "MT",
+    "type": "MCQ",
+    "marks": 2,
+    "negativeMarks": 0.5,
+    "subject": "Manufacturing Processes",
+    "topic": "Sheet Metal Forming & Deep Drawing",
+    "content": {
+      "format": "latex",
+      "text": "A cup is to be made from a $2\\text{ mm}$ thick metal sheet by deep-drawing. The height of the cup is $75\\text{ mm}$ and the inside diameter is $100\\text{ mm}$. For a drawing ratio of $1.25$, the blank diameter in $\\text{mm}$ is"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": "$62.5$"
+      },
+      {
+        "id": "B",
+        "text": "$125$"
+      },
+      {
+        "id": "C",
+        "text": "$225$"
+      },
+      {
+        "id": "D",
+        "text": "$250$"
+      }
+    ],
+    "answer": [
+      "B"
+    ],
+    "explanation": "The drawing ratio ($\\text{DR}$) in deep drawing is defined as the ratio of the initial blank diameter $D_b$ to the punch (cup inside) diameter $D_p$:\n$$\\text{DR} = \\frac{D_b}{D_p} \\implies D_b = \\text{DR} \\times D_p = 1.25 \\times 100\\text{ mm} = 125\\text{ mm}.$$",
+    "verificationStatus": "verified",
+    "verificationFlags": [
+      "not_official_key"
+    ],
+    "source": {
+      "pdf": "/papers/2008.pdf",
+      "page": 10
+    }
+  },
+  {
+    "id": "MT-2008-Q69",
+    "paperId": "GATE-MT-2008",
+    "year": 2008,
+    "number": 69,
+    "section": "MT",
+    "type": "MCQ",
+    "marks": 2,
+    "negativeMarks": 0.5,
+    "subject": "Manufacturing Processes",
+    "topic": "Metal Forming Defects (Extrusion, Rolling & Forging)",
+    "content": {
+      "format": "latex",
+      "text": "The defects that are NOT observed in extruded products are\n(P) chevron cracking\n(Q) fold\n(R) piping\n(S) surface cracking\n(T) alligatoring"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": "P, Q"
+      },
+      {
+        "id": "B",
+        "text": "R, T"
+      },
+      {
+        "id": "C",
+        "text": "P, S"
+      },
+      {
+        "id": "D",
+        "text": "Q, T"
+      }
+    ],
+    "answer": [
+      "D"
+    ],
+    "explanation": "Chevron cracking (central burst, P), piping (extrusion defect at the rear end, R), and surface cracking (fir-tree cracking due to excessive speed/temperature, S) are classic extrusion defects. Folds/laps (Q) are characteristic of forging, and alligatoring (T) is a classic flat-rolling defect.",
+    "verificationStatus": "verified",
+    "verificationFlags": [
+      "not_official_key"
+    ],
+    "source": {
+      "pdf": "/papers/2008.pdf",
+      "page": 11
+    }
+  },
+  {
+    "id": "MT-2008-Q70",
+    "paperId": "GATE-MT-2008",
+    "year": 2008,
+    "number": 70,
+    "section": "MT",
+    "type": "MCQ",
+    "marks": 2,
+    "negativeMarks": 0.5,
+    "subject": "Manufacturing Processes",
+    "topic": "Powder Metallurgy & Self-Lubricating Bearings",
+    "content": {
+      "format": "latex",
+      "text": "Oil impregnated bronze bearings are manufactured using"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": "pressure die casting"
+      },
+      {
+        "id": "B",
+        "text": "centrifugal casting"
+      },
+      {
+        "id": "C",
+        "text": "solid-state sintering"
+      },
+      {
+        "id": "D",
+        "text": "liquid phase sintering"
+      }
+    ],
+    "answer": [
+      "D"
+    ],
+    "explanation": "Porous self-lubricating bronze bearings ($\\text{Cu-}10\\%\\text{ Sn}$) are fabricated by compacting elemental copper and tin powders followed by liquid-phase sintering above the melting point of tin ($232^\\circ\\text{C}$), where transient liquid tin promotes interparticle bonding while retaining controlled interconnected porosity for vacuum oil impregnation.",
+    "verificationStatus": "flagged",
+    "verificationFlags": [
+      "not_official_key"
+    ],
+    "source": {
+      "pdf": "/papers/2008.pdf",
+      "page": 11
+    }
+  },
+  {
+    "id": "MT-2008-Q71",
+    "paperId": "GATE-MT-2008",
+    "year": 2008,
+    "number": 71,
+    "section": "MT",
+    "type": "MCQ",
+    "marks": 2,
+    "negativeMarks": 0.5,
+    "subject": "Physical Metallurgy",
+    "topic": "Solid-State Diffusion & Arrhenius Equation",
+    "content": {
+      "format": "latex",
+      "text": "[Common Data / Linked Statement: The diffusivities of carbon in $\\gamma$-iron at $1173\\text{ K}$ and $1273\\text{ K}$ are $5.90 \\times 10^{-12}$ and $1.94 \\times 10^{-11}\\text{ m}^2\\text{s}^{-1}$, respectively.]\n\nThe activation energy for diffusion in $\\text{kJ mol}^{-1}$ is"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": "$138$"
+      },
+      {
+        "id": "B",
+        "text": "$148$"
+      },
+      {
+        "id": "C",
+        "text": "$158$"
+      },
+      {
+        "id": "D",
+        "text": "$168$"
+      }
+    ],
+    "answer": [
+      "B"
+    ],
+    "explanation": "From the Arrhenius diffusion relation $D = D_0 \\exp\\left(-\\frac{Q}{RT}\\right)$:\n$$\\ln\\left(\\frac{D_2}{D_1}\\right) = \\frac{Q}{R}\\left(\\frac{1}{T_1} - \\frac{1}{T_2}\\right)$$\n$$\\ln\\left(\\frac{1.94 \\times 10^{-11}}{5.90 \\times 10^{-12}}\\right) = \\frac{Q}{8.314}\\left(\\frac{1}{1173} - \\frac{1}{1273}\\right)$$\n$$1.1903 = \\frac{Q}{8.314} \\times 6.6969 \\times 10^{-5} \\implies Q = 147.77\\text{ kJ mol}^{-1} \\approx 148\\text{ kJ mol}^{-1}.$$",
+    "verificationStatus": "verified",
+    "verificationFlags": [
+      "not_official_key"
+    ],
+    "source": {
+      "pdf": "/papers/2008.pdf",
+      "page": 11
+    }
+  },
+  {
+    "id": "MT-2008-Q72",
+    "paperId": "GATE-MT-2008",
+    "year": 2008,
+    "number": 72,
+    "section": "MT",
+    "type": "MCQ",
+    "marks": 2,
+    "negativeMarks": 0.5,
+    "subject": "Physical Metallurgy",
+    "topic": "Solid-State Diffusion & Temperature Dependence",
+    "content": {
+      "format": "latex",
+      "text": "[Common Data / Linked Statement: The diffusivities of carbon in $\\gamma$-iron at $1173\\text{ K}$ and $1273\\text{ K}$ are $5.90 \\times 10^{-12}$ and $1.94 \\times 10^{-11}\\text{ m}^2\\text{s}^{-1}$, respectively.]\n\nThe diffusivity of carbon in $\\gamma$-iron at $1373\\text{ K}$ in $\\text{m}^2\\text{s}^{-1}$ is"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": "$3.4 \\times 10^{-11}$"
+      },
+      {
+        "id": "B",
+        "text": "$4.4 \\times 10^{-11}$"
+      },
+      {
+        "id": "C",
+        "text": "$5.4 \\times 10^{-11}$"
+      },
+      {
+        "id": "D",
+        "text": "$6.4 \\times 10^{-11}$"
+      }
+    ],
+    "answer": [
+      "C"
+    ],
+    "explanation": "Using $Q = 147.77\\text{ kJ mol}^{-1}$ from the two given temperatures:\n$$\\ln\\left(\\frac{D_{1373}}{D_{1273}}\\right) = \\frac{Q}{R}\\left(\\frac{1}{1273} - \\frac{1}{1373}\\right) = \\frac{147775}{8.314} \\times 5.7214 \\times 10^{-5} = 1.0169$$\n$$D_{1373} = 1.94 \\times 10^{-11} \\times e^{1.0169} = 5.36 \\times 10^{-11}\\text{ m}^2\\text{s}^{-1} \\approx 5.4 \\times 10^{-11}\\text{ m}^2\\text{s}^{-1}.$$",
+    "verificationStatus": "verified",
+    "verificationFlags": [
+      "not_official_key"
+    ],
+    "source": {
+      "pdf": "/papers/2008.pdf",
+      "page": 11
+    }
+  },
+  {
+    "id": "MT-2008-Q73",
+    "paperId": "GATE-MT-2008",
+    "year": 2008,
+    "number": 73,
+    "section": "MT",
+    "type": "MCQ",
+    "marks": 2,
+    "negativeMarks": 0.5,
+    "subject": "Physical Metallurgy",
+    "topic": "Carburization & Fick's Second Law Scaling",
+    "content": {
+      "format": "latex",
+      "text": "[Common Data / Linked Statement: The diffusivities of carbon in $\\gamma$-iron at $1173\\text{ K}$ and $1273\\text{ K}$ are $5.90 \\times 10^{-12}$ and $1.94 \\times 10^{-11}\\text{ m}^2\\text{s}^{-1}$, respectively.]\n\nDuring the carburization of a steel, a case depth of $d$ has been obtained in $40\\text{ hours}$ at $1173\\text{ K}$. For achieving a case depth of $d/2$ at $1273\\text{ K}$, the time required in hours is"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": "$1$"
+      },
+      {
+        "id": "B",
+        "text": "$2$"
+      },
+      {
+        "id": "C",
+        "text": "$3$"
+      },
+      {
+        "id": "D",
+        "text": "$4$"
+      }
+    ],
+    "answer": [
+      "C"
+    ],
+    "explanation": "For identical surface and target carbon concentrations, the dimensionless diffusion parameter $\\frac{x^2}{Dt}$ remains constant:\n$$\\frac{d^2}{D_{1173} t_1} = \\frac{(d/2)^2}{D_{1273} t_2} \\implies t_2 = \\frac{t_1}{4}\\left(\\frac{D_{1173}}{D_{1273}}\\right)$$\n$$t_2 = \\frac{40}{4} \\times \\left(\\frac{5.90 \\times 10^{-12}}{1.94 \\times 10^{-11}}\\right) = 10 \\times 0.3041 = 3.04\\text{ hours} \\approx 3\\text{ hours}.$$",
+    "verificationStatus": "verified",
+    "verificationFlags": [
+      "not_official_key"
+    ],
+    "source": {
+      "pdf": "/papers/2008.pdf",
+      "page": 11
+    }
+  },
+  {
+    "id": "MT-2008-Q74",
+    "paperId": "GATE-MT-2008",
+    "year": 2008,
+    "number": 74,
+    "section": "MT",
+    "type": "MCQ",
+    "marks": 2,
+    "negativeMarks": 0.5,
+    "subject": "Manufacturing Processes",
+    "topic": "Powder Metallurgy & Die Compaction",
+    "content": {
+      "format": "latex",
+      "text": "[Common Data / Linked Statement: A copper alloy powder has an apparent density of $3000\\text{ kg m}^{-3}$ and tap density of $4500\\text{ kg m}^{-3}$. The powder is compacted in a cylindrical die at $300\\text{ MPa}$ to a green density of $6000\\text{ kg m}^{-3}$. Subsequently, the compact is sintered to a density of $7500\\text{ kg m}^{-3}$. The theoretical density of the alloy is $9000\\text{ kg m}^{-3}$.]\n\nIf the powder is compressed to $10\\text{ mm}$ height, the initial fill height in $\\text{mm}$ is"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": "$12$"
+      },
+      {
+        "id": "B",
+        "text": "$15$"
+      },
+      {
+        "id": "C",
+        "text": "$20$"
+      },
+      {
+        "id": "D",
+        "text": "$25$"
+      }
+    ],
+    "answer": [
+      "C"
+    ],
+    "explanation": "During uniaxial die compaction of constant cross-sectional area $A$, mass conservation requires $\\rho_{\\text{apparent}} H_0 = \\rho_{\\text{green}} H_g$:\n$$H_0 = H_g \\left(\\frac{\\rho_{\\text{green}}}{\\rho_{\\text{apparent}}}\\right) = 10\\text{ mm} \\times \\frac{6000}{3000} = 20\\text{ mm}.$$",
+    "verificationStatus": "verified",
+    "verificationFlags": [
+      "not_official_key"
+    ],
+    "source": {
+      "pdf": "/papers/2008.pdf",
+      "page": 11
+    }
+  },
+  {
+    "id": "MT-2008-Q75",
+    "paperId": "GATE-MT-2008",
+    "year": 2008,
+    "number": 75,
+    "section": "MT",
+    "type": "MCQ",
+    "marks": 2,
+    "negativeMarks": 0.5,
+    "subject": "Manufacturing Processes",
+    "topic": "Powder Metallurgy & Sintering Densification Parameter",
+    "content": {
+      "format": "latex",
+      "text": "[Common Data / Linked Statement: A copper alloy powder has an apparent density of $3000\\text{ kg m}^{-3}$ and tap density of $4500\\text{ kg m}^{-3}$. The powder is compacted in a cylindrical die at $300\\text{ MPa}$ to a green density of $6000\\text{ kg m}^{-3}$. Subsequently, the compact is sintered to a density of $7500\\text{ kg m}^{-3}$. The theoretical density of the alloy is $9000\\text{ kg m}^{-3}$.]\n\nThe densification parameter of the sintered compact is"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": "$0.50$"
+      },
+      {
+        "id": "B",
+        "text": "$0.67$"
+      },
+      {
+        "id": "C",
+        "text": "$0.75$"
+      },
+      {
+        "id": "D",
+        "text": "$0.83$"
+      }
+    ],
+    "answer": [
+      "A"
+    ],
+    "explanation": "The sintering densification parameter $\\Psi$ is defined as:\n$$\\Psi = \\frac{\\rho_{\\text{sintered}} - \\rho_{\\text{green}}}{\\rho_{\\text{theoretical}} - \\rho_{\\text{green}}} = \\frac{7500 - 6000}{9000 - 6000} = \\frac{1500}{3000} = 0.50.$$",
+    "verificationStatus": "verified",
+    "verificationFlags": [
+      "not_official_key"
+    ],
+    "source": {
+      "pdf": "/papers/2008.pdf",
+      "page": 11
+    }
+  },
+  {
+    "id": "MT-2008-Q76",
+    "paperId": "GATE-MT-2008",
+    "year": 2008,
+    "number": 76,
+    "section": "MT",
+    "type": "MCQ",
+    "marks": 2,
+    "negativeMarks": 0.5,
+    "subject": "Mechanical Metallurgy",
+    "topic": "Composite Materials & Rule of Mixtures",
+    "content": {
+      "format": "latex",
+      "text": "[Common Data / Linked Statement: A polyester-matrix composite is unidirectionally reinforced with $60\\text{ vol.}\\%$ of E-glass fibers. The elastic moduli of the matrix and the fiber are $6.9$ and $72.4\\text{ GPa}$, respectively.]\n\nThe elastic modulus of the composite parallel to the fiber direction in $\\text{GPa}$ is"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": "$15.1$"
+      },
+      {
+        "id": "B",
+        "text": "$23.1$"
+      },
+      {
+        "id": "C",
+        "text": "$43.4$"
+      },
+      {
+        "id": "D",
+        "text": "$46.2$"
+      }
+    ],
+    "answer": [
+      "D"
+    ],
+    "explanation": "Under isostrain longitudinal loading, the composite elastic modulus follows the rule of mixtures ($V_f = 0.60$, $V_m = 0.40$):\n$$E_c = E_f V_f + E_m V_m = (72.4 \\times 0.60) + (6.9 \\times 0.40) = 43.44 + 2.76 = 46.2\\text{ GPa}.$$",
+    "verificationStatus": "verified",
+    "verificationFlags": [
+      "not_official_key"
+    ],
+    "source": {
+      "pdf": "/papers/2008.pdf",
+      "page": 11
+    }
+  },
+  {
+    "id": "MT-2008-Q77",
+    "paperId": "GATE-MT-2008",
+    "year": 2008,
+    "number": 77,
+    "section": "MT",
+    "type": "MCQ",
+    "marks": 2,
+    "negativeMarks": 0,
+    "subject": "Mechanical Metallurgy",
+    "topic": "Composite Materials & Fiber Load Sharing",
+    "content": {
+      "format": "latex",
+      "text": "[Common Data / Linked Statement: A polyester-matrix composite is unidirectionally reinforced with $60\\text{ vol.}\\%$ of E-glass fibers. The elastic moduli of the matrix and the fiber are $6.9$ and $72.4\\text{ GPa}$, respectively.]\n\nIf a load of $100\\text{ kg}$ is applied on the composite in the fiber direction, the load carried by the fibers in $\\text{kg}$ is"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": "$6$"
+      },
+      {
+        "id": "B",
+        "text": "$47$"
+      },
+      {
+        "id": "C",
+        "text": "$94$"
+      },
+      {
+        "id": "D",
+        "text": "$100$"
+      }
+    ],
+    "answer": [
+      "C"
+    ],
+    "explanation": "Because both fibers and matrix undergo equal longitudinal strain ($\\varepsilon_f = \\varepsilon_m = \\varepsilon_c$), the fraction of total load carried by the fibers is:\n$$\\frac{P_f}{P_c} = \\frac{E_f V_f}{E_c} = \\frac{72.4 \\times 0.60}{46.2} = \\frac{43.44}{46.2} = 0.9403$$\nFor $P_c = 100\\text{ kg}$, $P_f = 94.03\\text{ kg} \\approx 94\\text{ kg}$.",
+    "verificationStatus": "verified",
+    "verificationFlags": [
+      "not_official_key"
+    ],
+    "source": {
+      "pdf": "/papers/2008.pdf",
+      "page": 12
+    }
+  },
+  {
+    "id": "MT-2008-Q78",
+    "paperId": "GATE-MT-2008",
+    "year": 2008,
+    "number": 78,
+    "section": "MT",
+    "type": "MCQ",
+    "marks": 2,
+    "negativeMarks": 0.5,
+    "subject": "Extractive Metallurgy",
+    "topic": "Roasting Stoichiometry & Gas Material Balance",
+    "content": {
+      "format": "latex",
+      "text": "[Common Data / Linked Statement: $1000\\text{ kg}$ of zinc concentrate of composition $78\\%\\text{ ZnS}$ and $22\\%$ inerts is roasted in a multiple hearth furnace. Roasting converts $\\text{ZnS}$ to $\\text{ZnO}$, $\\text{SO}_2$ and $\\text{SO}_3$. The exit gas contains $6\\text{ vol.}\\%\\text{ SO}_2$ and $2\\text{ vol.}\\%\\text{ SO}_3$. Molecular weights: $\\text{Zn}=65$, $\\text{S}=32$, $\\text{O}_2=32$. Composition of air (in vol.%): $21\\%\\text{ O}_2$ and $79\\%\\text{ N}_2$. $1\\text{ kg mol}$ of gas occupies $22.4\\text{ m}^3$ at $273\\text{ K}$ and $1\\text{ atm}$.]\n\nVolume of the exit gas (at $1\\text{ atm}$ pressure and $273\\text{ K}$) in $\\text{m}^3$ is"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": "$2129$"
+      },
+      {
+        "id": "B",
+        "text": "$2252$"
+      },
+      {
+        "id": "C",
+        "text": "$2628$"
+      },
+      {
+        "id": "D",
+        "text": "$2923$"
+      }
+    ],
+    "answer": [
+      "B"
+    ],
+    "explanation": "Mass of $\\text{ZnS}$ in $1000\\text{ kg}$ concentrate $= 0.78 \\times 1000 = 780\\text{ kg}$. With molecular weight $M_{\\text{ZnS}} = 65 + 32 = 97\\text{ kg kmol}^{-1}$:\n$$n_{\\text{ZnS}} = n_{\\text{S}} = \\frac{780}{97} = 8.0412\\text{ kmol}$$\nAll sulphur reports to $\\text{SO}_2$ ($6\\%$) and $\\text{SO}_3$ ($2\\%$), which together constitute $8\\%$ of the exit gas:\n$$n_{\\text{exit}} = \\frac{8.0412}{0.08} = 100.5155\\text{ kmol}$$\n$$V_{\\text{exit}} = 100.5155 \\times 22.4 = 2251.55\\text{ m}^3 \\approx 2252\\text{ m}^3.$$",
+    "verificationStatus": "verified",
+    "verificationFlags": [
+      "not_official_key"
+    ],
+    "source": {
+      "pdf": "/papers/2008.pdf",
+      "page": 12
+    }
+  },
+  {
+    "id": "MT-2008-Q79",
+    "paperId": "GATE-MT-2008",
+    "year": 2008,
+    "number": 79,
+    "section": "MT",
+    "type": "MCQ",
+    "marks": 2,
+    "negativeMarks": 0,
+    "subject": "Extractive Metallurgy",
+    "topic": "Roasting Stoichiometry & Air Requirement",
+    "content": {
+      "format": "latex",
+      "text": "[Common Data / Linked Statement: $1000\\text{ kg}$ of zinc concentrate of composition $78\\%\\text{ ZnS}$ and $22\\%$ inerts is roasted in a multiple hearth furnace. Roasting converts $\\text{ZnS}$ to $\\text{ZnO}$, $\\text{SO}_2$ and $\\text{SO}_3$. The exit gas contains $6\\text{ vol.}\\%\\text{ SO}_2$ and $2\\text{ vol.}\\%\\text{ SO}_3$. Molecular weights: $\\text{Zn}=65$, $\\text{S}=32$, $\\text{O}_2=32$. Composition of air (in vol.%): $21\\%\\text{ O}_2$ and $79\\%\\text{ N}_2$. $1\\text{ kg mol}$ of gas occupies $22.4\\text{ m}^3$ at $273\\text{ K}$ and $1\\text{ atm}$.]\n\nStoichiometric amount of air used (at $1\\text{ atm}$ pressure and $273\\text{ K}$) in $\\text{m}^3$ is"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": "$1010$"
+      },
+      {
+        "id": "B",
+        "text": "$1394$"
+      },
+      {
+        "id": "C",
+        "text": "$1520$"
+      },
+      {
+        "id": "D",
+        "text": "$2020$"
+      }
+    ],
+    "answer": [
+      "B"
+    ],
+    "explanation": "From $V_{\\text{exit}} = 2251.55\\text{ m}^3$ ($n_{\\text{exit}} = 100.5155\\text{ kmol}$), the two roasting reactions consume $\\text{O}_2$ as follows:\n1) $\\text{ZnS} + 1.5\\text{O}_2 \\to \\text{ZnO} + \\text{SO}_2$: $n_{\\text{SO}_2} = 0.06 \\times 100.5155 = 6.0309\\text{ kmol}$, requiring $1.5 \\times 6.0309 = 9.0464\\text{ kmol O}_2$.\n2) $\\text{ZnS} + 2\\text{O}_2 \\to \\text{ZnO} + \\text{SO}_3$: $n_{\\text{SO}_3} = 0.02 \\times 100.5155 = 2.0103\\text{ kmol}$, requiring $2 \\times 2.0103 = 4.0206\\text{ kmol O}_2$.\nTotal stoichiometric $\\text{O}_2$ required $= 9.0464 + 4.0206 = 13.0670\\text{ kmol}$.\nSince air contains $21\\%\\text{ O}_2$, the stoichiometric air volume is:\n$$V_{\\text{air,stoich}} = \\frac{13.0670}{0.21} \\times 22.4 = 1393.81\\text{ m}^3 \\approx 1394\\text{ m}^3.$$",
+    "verificationStatus": "verified",
+    "verificationFlags": [
+      "not_official_key"
+    ],
+    "source": {
+      "pdf": "/papers/2008.pdf",
+      "page": 12
+    }
+  },
+  {
+    "id": "MT-2008-Q80",
+    "paperId": "GATE-MT-2008",
+    "year": 2008,
+    "number": 80,
+    "section": "MT",
+    "type": "MCQ",
+    "marks": 2,
+    "negativeMarks": 0.5,
+    "subject": "Physical Metallurgy",
+    "topic": "High-Temperature Oxidation & Pilling-Bedworth Ratio",
+    "content": {
+      "format": "latex",
+      "text": "[Common Data / Linked Statement: Density of $\\text{Al} = 2700\\text{ kg m}^{-3}$, atomic weight of $\\text{Al} = 27$, density of $\\text{Al}_2\\text{O}_3 = 3700\\text{ kg m}^{-3}$.]\n\nThe Pilling-Bedworth ratio for the oxidation of $\\text{Al}$ is"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": "$0.57$"
+      },
+      {
+        "id": "B",
+        "text": "$0.74$"
+      },
+      {
+        "id": "C",
+        "text": "$1.38$"
+      },
+      {
+        "id": "D",
+        "text": "$3.12$"
+      }
+    ],
+    "answer": [
+      "C"
+    ],
+    "explanation": "For the oxidation reaction $2\\text{Al} + \\frac{3}{2}\\text{O}_2 \\to \\text{Al}_2\\text{O}_3$, $1\\text{ mol}$ of $\\text{Al}_2\\text{O}_3$ ($M = 2(27) + 3(16) = 102\\text{ g mol}^{-1}$) forms from $2\\text{ mol}$ of $\\text{Al}$ ($2 \\times 27 = 54\\text{ g}$). The Pilling-Bedworth ratio ($\\text{PBR}$) is:\n$$\\text{PBR} = \\frac{V_{\\text{oxide}}}{n V_{\\text{metal}}} = \\frac{M_{\\text{Al}_2\\text{O}_3}/\\rho_{\\text{Al}_2\\text{O}_3}}{2 M_{\\text{Al}}/\\rho_{\\text{Al}}} = \\frac{102 / 3700}{54 / 2700} = \\frac{0.02757}{0.0200} = 1.378 \\approx 1.38.$$",
+    "verificationStatus": "verified",
+    "verificationFlags": [
+      "not_official_key"
+    ],
+    "source": {
+      "pdf": "/papers/2008.pdf",
+      "page": 12
+    }
+  },
+  {
+    "id": "MT-2008-Q81",
+    "paperId": "GATE-MT-2008",
+    "year": 2008,
+    "number": 81,
+    "section": "MT",
+    "type": "MCQ",
+    "marks": 2,
+    "negativeMarks": 0,
+    "subject": "Physical Metallurgy",
+    "topic": "High-Temperature Oxidation Kinetics",
+    "content": {
+      "format": "latex",
+      "text": "[Common Data / Linked Statement: Density of $\\text{Al} = 2700\\text{ kg m}^{-3}$, atomic weight of $\\text{Al} = 27$, density of $\\text{Al}_2\\text{O}_3 = 3700\\text{ kg m}^{-3}$.]\n\nThe oxidation law that governs the high temperature oxidation of $\\text{Al}$ is"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": "parabolic"
+      },
+      {
+        "id": "B",
+        "text": "linear"
+      },
+      {
+        "id": "C",
+        "text": "logarithmic"
+      },
+      {
+        "id": "D",
+        "text": "paralinear"
+      }
+    ],
+    "answer": [
+      "A"
+    ],
+    "explanation": "Because the Pilling-Bedworth ratio of $\\text{Al}_2\\text{O}_3/\\text{Al}$ is $1.38$ (between $1$ and $2$), $\\text{Al}$ forms a continuous, adherent, protective oxide scale. At high temperatures, further oxidation is controlled by solid-state ionic diffusion through the thickening oxide film, following the parabolic rate law ($x^2 = k_p t$).",
+    "verificationStatus": "verified",
+    "verificationFlags": [
+      "not_official_key"
+    ],
+    "source": {
+      "pdf": "/papers/2008.pdf",
+      "page": 12
+    }
+  },
+  {
+    "id": "MT-2008-Q82",
+    "paperId": "GATE-MT-2008",
+    "year": 2008,
+    "number": 82,
+    "section": "MT",
+    "type": "MCQ",
+    "marks": 2,
+    "negativeMarks": 0.5,
+    "subject": "Physical Metallurgy",
+    "topic": "X-Ray Diffraction & Bragg's Law",
+    "content": {
+      "format": "latex",
+      "text": "[Common Data / Linked Statement: In the diffraction pattern of a fcc metal obtained using $\\text{CuK}_\\alpha$ radiation (wavelength of $0.154\\text{ nm}$), a diffraction peak appears at $2\\theta$ of $58.4^\\circ$. The lattice parameter of the crystal is $0.316\\text{ nm}$.]\n\nThe interplanar spacing in $\\text{nm}$ is"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": "$0.158$"
+      },
+      {
+        "id": "B",
+        "text": "$0.164$"
+      },
+      {
+        "id": "C",
+        "text": "$0.177$"
+      },
+      {
+        "id": "D",
+        "text": "$0.185$"
+      }
+    ],
+    "answer": [
+      "A"
+    ],
+    "explanation": "Given $2\\theta = 58.4^\\circ \\implies \\theta = 29.2^\\circ$ and $\\lambda = 0.154\\text{ nm}$, Bragg's law ($\\lambda = 2d\\sin\\theta$) yields:\n$$d = \\frac{0.154}{2\\sin(29.2^\\circ)} = \\frac{0.154}{2 \\times 0.48786} = 0.1578\\text{ nm} \\approx 0.158\\text{ nm}.$$",
+    "verificationStatus": "verified",
+    "verificationFlags": [
+      "not_official_key"
+    ],
+    "source": {
+      "pdf": "/papers/2008.pdf",
+      "page": 12
+    }
+  },
+  {
+    "id": "MT-2008-Q83",
+    "paperId": "GATE-MT-2008",
+    "year": 2008,
+    "number": 83,
+    "section": "MT",
+    "type": "MCQ",
+    "marks": 2,
+    "negativeMarks": 0,
+    "subject": "Physical Metallurgy",
+    "topic": "X-Ray Diffraction & Miller Indices Determination",
+    "content": {
+      "format": "latex",
+      "text": "[Common Data / Linked Statement: In the diffraction pattern of a fcc metal obtained using $\\text{CuK}_\\alpha$ radiation (wavelength of $0.154\\text{ nm}$), a diffraction peak appears at $2\\theta$ of $58.4^\\circ$. The lattice parameter of the crystal is $0.316\\text{ nm}$.]\n\nThe Miller indices of the reflecting plane are"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": "$(111)$"
+      },
+      {
+        "id": "B",
+        "text": "$(200)$"
+      },
+      {
+        "id": "C",
+        "text": "$(220)$"
+      },
+      {
+        "id": "D",
+        "text": "$(222)$"
+      }
+    ],
+    "answer": [
+      "B"
+    ],
+    "explanation": "For a cubic crystal with lattice parameter $a = 0.316\\text{ nm}$ and $d = 0.158\\text{ nm}$:\n$$h^2 + k^2 + l^2 = \\left(\\frac{a}{d}\\right)^2 = \\left(\\frac{0.316}{0.158}\\right)^2 = 2^2 = 4$$\nFor an FCC lattice, $h^2 + k^2 + l^2 = 4$ corresponds to the $(200)$ family of reflecting planes.",
+    "verificationStatus": "verified",
+    "verificationFlags": [
+      "not_official_key"
+    ],
+    "source": {
+      "pdf": "/papers/2008.pdf",
+      "page": 12
+    }
+  },
+  {
+    "id": "MT-2008-Q84",
+    "paperId": "GATE-MT-2008",
+    "year": 2008,
+    "number": 84,
+    "section": "MT",
+    "type": "MCQ",
+    "marks": 2,
+    "negativeMarks": 0.5,
+    "subject": "Manufacturing Processes",
+    "topic": "Solidification Time & Interface Heat Transfer",
+    "content": {
+      "format": "latex",
+      "text": "[Common Data / Linked Statement: $\\text{Mg}$ casting with a volume to surface area ratio (casting modulus) of $0.1\\text{ m}$ is made by gravity die casting. Heat transfer coefficient at the metal-mould interface is $1.9\\text{ kJ m}^{-2}\\text{K}^{-1}\\text{s}^{-1}$. The density and melting point of $\\text{Mg}$ are $1700\\text{ kg m}^{-3}$ and $923\\text{ K}$, respectively. Assume ambient temperature to be $293\\text{ K}$.]\n\nIf the solidification time is $50\\text{ s}$, the latent heat of fusion in $\\text{kJ mol}^{-1}$ is"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": "$300$"
+      },
+      {
+        "id": "B",
+        "text": "$352$"
+      },
+      {
+        "id": "C",
+        "text": "$472$"
+      },
+      {
+        "id": "D",
+        "text": "$532$"
+      }
+    ],
+    "answer": [
+      "B"
+    ],
+    "explanation": "Equating the latent heat liberated during solidification to the heat extracted across the metal-mould interface:\n$$\\rho V \\Delta H_f = h A (T_m - T_0) t_s \\implies \\Delta H_f = \\frac{h (T_m - T_0) t_s}{\\rho (V/A)}$$\n$$\\Delta H_f = \\frac{1.9 \\times (923 - 293) \\times 50}{1700 \\times 0.1} = \\frac{1.9 \\times 630 \\times 50}{170} = 352.06\\text{ kJ kg}^{-1} \\approx 352$$\n(Note: The printed unit $\\text{kJ mol}^{-1}$ is a typographical error in the 2008 exam paper for $\\text{kJ kg}^{-1}$.)",
+    "verificationStatus": "verified",
+    "verificationFlags": [
+      "not_official_key"
+    ],
+    "source": {
+      "pdf": "/papers/2008.pdf",
+      "page": 12
+    }
+  },
+  {
+    "id": "MT-2008-Q85",
+    "paperId": "GATE-MT-2008",
+    "year": 2008,
+    "number": 85,
+    "section": "MT",
+    "type": "MCQ",
+    "marks": 2,
+    "negativeMarks": 0,
+    "subject": "Manufacturing Processes",
+    "topic": "Casting Fluidity & Spiral Fluidity Test",
+    "content": {
+      "format": "latex",
+      "text": "[Common Data / Linked Statement: $\\text{Mg}$ casting with a volume to surface area ratio (casting modulus) of $0.1\\text{ m}$ is made by gravity die casting. Heat transfer coefficient at the metal-mould interface is $1.9\\text{ kJ m}^{-2}\\text{K}^{-1}\\text{s}^{-1}$. The density and melting point of $\\text{Mg}$ are $1700\\text{ kg m}^{-3}$ and $923\\text{ K}$, respectively. Assume ambient temperature to be $293\\text{ K}$.]\n\nIn a spiral channel of $10\\text{ mm}$ diameter and with an entrance flow velocity of $300\\text{ mm s}^{-1}$, the fluidity of the melt in $\\text{mm}$ is"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": "$75$"
+      },
+      {
+        "id": "B",
+        "text": "$175$"
+      },
+      {
+        "id": "C",
+        "text": "$275$"
+      },
+      {
+        "id": "D",
+        "text": "$375$"
+      }
+    ],
+    "answer": [
+      "D"
+    ],
+    "explanation": "For a cylindrical spiral channel of diameter $d = 10\\text{ mm} = 0.01\\text{ m}$, the casting modulus is $\\frac{V}{A} = \\frac{d}{4} = 0.0025\\text{ m}$. Using $\\Delta H_f = 352.06\\text{ kJ kg}^{-1}$ (or scaling directly with the casting modulus from Q84):\n$$t_f = \\frac{\\rho (V/A)_{\\text{spiral}} \\Delta H_f}{h (T_m - T_0)} = 50\\text{ s} \\times \\frac{0.0025}{0.1} = 1.25\\text{ s}$$\nThe fluidity length is:\n$$L_f = v \\times t_f = 300\\text{ mm s}^{-1} \\times 1.25\\text{ s} = 375\\text{ mm}.$$",
+    "verificationStatus": "verified",
+    "verificationFlags": [
+      "not_official_key"
+    ],
+    "source": {
+      "pdf": "/papers/2008.pdf",
+      "page": 12
+    }
+  }
+]

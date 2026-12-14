@@ -1,0 +1,23 @@
+{
+  "id": "GATE-MT-2008",
+  "year": 2008,
+  "title": "GATE Metallurgical Engineering (MT) 2008",
+  "subject": "Metallurgical Engineering",
+  "durationMinutes": 180,
+  "totalQuestions": 85,
+  "totalMarks": 150,
+  "pdfUrl": "/papers/2008.pdf",
+  "availabilityStatus": "available",
+  "markingScheme": {
+    "mcq1MarkNegative": 0.25,
+    "mcq2MarkNegative": 0.5,
+    "msqNegative": 0,
+    "msqPartialCredit": false,
+    "natNegative": 0
+  },
+  "instructions": [
+    "GATE MT 2008 contains 85 single-choice MCQs totaling 150 marks (Duration: 180 minutes).",
+    "Questions 1-20 carry 1 mark (-0.25 negative for wrong answers).",
+    "Questions 21-85 carry 2 marks (-0.50 negative for wrong answers, except linked-answer follow-ups Q77, Q79, Q81, Q83, Q85 which carry 0 negative marking)."
+  ]
+}

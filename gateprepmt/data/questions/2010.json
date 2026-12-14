@@ -1,0 +1,3032 @@
+[
+  {
+    "id": "MT-2010-Q01",
+    "paperId": "GATE-MT-2010",
+    "year": 2010,
+    "number": 1,
+    "section": "MT",
+    "type": "MCQ",
+    "marks": 1,
+    "negativeMarks": 0.3333,
+    "subject": "Engineering Mathematics",
+    "topic": "Linear Algebra & Singular Matrices",
+    "content": {
+      "format": "latex",
+      "text": "Which of the following is NOT a property of a $n \\times n$ singular matrix?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\text{Rank} = n$"
+      },
+      {
+        "id": "B",
+        "text": "Linearly dependent row vectors"
+      },
+      {
+        "id": "C",
+        "text": "Zero diagonal in Gauss elimination"
+      },
+      {
+        "id": "D",
+        "text": "Linearly dependent column vectors"
+      }
+    ],
+    "answer": [
+      "A"
+    ],
+    "explanation": "An $n \\times n$ singular matrix has determinant zero, linearly dependent rows and columns, at least one zero pivot during Gaussian elimination, and therefore $\\text{Rank} < n$ (never $\\text{Rank} = n$).",
+    "verificationStatus": "verified",
+    "verificationFlags": [
+      "not_official_key"
+    ],
+    "source": {
+      "pdf": "/papers/2010.pdf",
+      "page": 2
+    }
+  },
+  {
+    "id": "MT-2010-Q02",
+    "paperId": "GATE-MT-2010",
+    "year": 2010,
+    "number": 2,
+    "section": "MT",
+    "type": "MCQ",
+    "marks": 1,
+    "negativeMarks": 0.3333,
+    "subject": "Engineering Mathematics",
+    "topic": "Numerical Linear Algebra",
+    "content": {
+      "format": "latex",
+      "text": "Which of the following is an iterative technique to solve a linear system of equations?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": "Gaussian elimination"
+      },
+      {
+        "id": "B",
+        "text": "LU decomposition"
+      },
+      {
+        "id": "C",
+        "text": "Newton-Raphson"
+      },
+      {
+        "id": "D",
+        "text": "Jacobi method"
+      }
+    ],
+    "answer": [
+      "D"
+    ],
+    "explanation": "Gaussian elimination and LU decomposition are direct matrix factorization solvers, Newton-Raphson solves nonlinear equations, and the Jacobi method is a stationary iterative solver for linear systems $Ax = b$.",
+    "verificationStatus": "verified",
+    "verificationFlags": [
+      "not_official_key"
+    ],
+    "source": {
+      "pdf": "/papers/2010.pdf",
+      "page": 2
+    }
+  },
+  {
+    "id": "MT-2010-Q03",
+    "paperId": "GATE-MT-2010",
+    "year": 2010,
+    "number": 3,
+    "section": "MT",
+    "type": "MCQ",
+    "marks": 1,
+    "negativeMarks": 0.3333,
+    "subject": "Engineering Mathematics",
+    "topic": "Probability & Descriptive Statistics",
+    "content": {
+      "format": "latex",
+      "text": "Given the data set $\\{27.90, 34.70, 64.40, 18.92, 47.60, 39.68\\}$ Median value for the data set is"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": "$36.9$"
+      },
+      {
+        "id": "B",
+        "text": "$37.19$"
+      },
+      {
+        "id": "C",
+        "text": "$38.86$"
+      },
+      {
+        "id": "D",
+        "text": "$54.4$"
+      }
+    ],
+    "answer": [
+      "B"
+    ],
+    "explanation": "Arranging the $6$ observations in ascending order gives $\\{18.92, 27.90, 34.70, 39.68, 47.60, 64.40\\}$. The median is the average of the $3\\text{rd}$ and $4\\text{th}$ values:\n$$\\text{Median} = \\frac{34.70 + 39.68}{2} = \\frac{74.38}{2} = 37.19.$$",
+    "verificationStatus": "verified",
+    "verificationFlags": [
+      "not_official_key"
+    ],
+    "source": {
+      "pdf": "/papers/2010.pdf",
+      "page": 2
+    }
+  },
+  {
+    "id": "MT-2010-Q04",
+    "paperId": "GATE-MT-2010",
+    "year": 2010,
+    "number": 4,
+    "section": "MT",
+    "type": "MCQ",
+    "marks": 1,
+    "negativeMarks": 0.3333,
+    "subject": "Engineering Mathematics",
+    "topic": "Partial Differential Equations Classification",
+    "content": {
+      "format": "latex",
+      "text": "Which of the following is typical form of a wave equation?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": "$x^2 \\frac{d^2 u}{dx^2} + x\\frac{du}{dx} + u = 0$"
+      },
+      {
+        "id": "B",
+        "text": "$\\nabla^2 u = a \\frac{\\partial^2 u}{\\partial t^2};\\ a > 0$"
+      },
+      {
+        "id": "C",
+        "text": "$\\nabla^2 u = 0$"
+      },
+      {
+        "id": "D",
+        "text": "$\\nabla^2 u = a \\frac{\\partial u}{\\partial t};\\ a > 0$"
+      }
+    ],
+    "answer": [
+      "B"
+    ],
+    "explanation": "The hyperbolic wave equation has second-order derivatives in both space and time: $\\nabla^2 u = \\frac{1}{c^2}\\frac{\\partial^2 u}{\\partial t^2} = a\\frac{\\partial^2 u}{\\partial t^2}$ ($a > 0$), whereas (C) is Laplace's equation and (D) is the parabolic diffusion/heat equation.",
+    "verificationStatus": "verified",
+    "verificationFlags": [
+      "not_official_key"
+    ],
+    "source": {
+      "pdf": "/papers/2010.pdf",
+      "page": 2
+    }
+  },
+  {
+    "id": "MT-2010-Q05",
+    "paperId": "GATE-MT-2010",
+    "year": 2010,
+    "number": 5,
+    "section": "MT",
+    "type": "MCQ",
+    "marks": 1,
+    "negativeMarks": 0.3333,
+    "subject": "Engineering Mathematics",
+    "topic": "Vector Algebra & Direction Cosines",
+    "content": {
+      "format": "latex",
+      "text": "A vector makes angles $\\alpha$, $\\beta$ and $\\gamma$ with the three axes $x$, $y$ and $z$, respectively. The value of $\\cos^2\\alpha + \\cos^2\\beta + \\cos^2\\gamma$ is"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": "$-1$"
+      },
+      {
+        "id": "B",
+        "text": "$0$"
+      },
+      {
+        "id": "C",
+        "text": "$1$"
+      },
+      {
+        "id": "D",
+        "text": "not determinable"
+      }
+    ],
+    "answer": [
+      "C"
+    ],
+    "explanation": "For any non-zero vector $\\vec{v} = (v_x, v_y, v_z)$ of magnitude $\\|\\vec{v}\\|$, the direction cosines satisfy $\\cos^2\\alpha + \\cos^2\\beta + \\cos^2\\gamma = \\frac{v_x^2 + v_y^2 + v_z^2}{\\|\\vec{v}\\|^2} = 1$.",
+    "verificationStatus": "verified",
+    "verificationFlags": [
+      "not_official_key"
+    ],
+    "source": {
+      "pdf": "/papers/2010.pdf",
+      "page": 2
+    }
+  },
+  {
+    "id": "MT-2010-Q06",
+    "paperId": "GATE-MT-2010",
+    "year": 2010,
+    "number": 6,
+    "section": "MT",
+    "type": "MCQ",
+    "marks": 1,
+    "negativeMarks": 0.3333,
+    "subject": "Manufacturing Processes",
+    "topic": "Solid-State vs Fusion Welding Processes",
+    "content": {
+      "format": "latex",
+      "text": "Which of the following is NOT a solid state welding process?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": "Friction stir welding"
+      },
+      {
+        "id": "B",
+        "text": "Ultrasonic welding"
+      },
+      {
+        "id": "C",
+        "text": "Explosive welding"
+      },
+      {
+        "id": "D",
+        "text": "Flux cored arc welding"
+      }
+    ],
+    "answer": [
+      "D"
+    ],
+    "explanation": "Friction stir welding, ultrasonic welding, and explosive welding join workpieces below their melting temperatures without bulk fusion, whereas flux-cored arc welding (FCAW) is an electric-arc fusion welding process.",
+    "verificationStatus": "verified",
+    "verificationFlags": [
+      "not_official_key"
+    ],
+    "source": {
+      "pdf": "/papers/2010.pdf",
+      "page": 2
+    }
+  },
+  {
+    "id": "MT-2010-Q07",
+    "paperId": "GATE-MT-2010",
+    "year": 2010,
+    "number": 7,
+    "section": "MT",
+    "type": "MCQ",
+    "marks": 1,
+    "negativeMarks": 0.3333,
+    "subject": "Thermodynamics & Rate Processes",
+    "topic": "Gibbs Phase Rule",
+    "content": {
+      "format": "latex",
+      "text": "In a homogeneous system (with $c$ as the number of components) in equilibrium the total number of independent intensive thermodynamic variables is"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": "$c - 1$"
+      },
+      {
+        "id": "B",
+        "text": "$c$"
+      },
+      {
+        "id": "C",
+        "text": "$c + 1$"
+      },
+      {
+        "id": "D",
+        "text": "$c + 2$"
+      }
+    ],
+    "answer": [
+      "C"
+    ],
+    "explanation": "A homogeneous system consists of a single phase ($p = 1$). By the full Gibbs phase rule, the degrees of freedom (independent intensive variables) are $F = c - p + 2 = c - 1 + 2 = c + 1$.",
+    "verificationStatus": "verified",
+    "verificationFlags": [
+      "not_official_key"
+    ],
+    "source": {
+      "pdf": "/papers/2010.pdf",
+      "page": 2
+    }
+  },
+  {
+    "id": "MT-2010-Q08",
+    "paperId": "GATE-MT-2010",
+    "year": 2010,
+    "number": 8,
+    "section": "MT",
+    "type": "MCQ",
+    "marks": 1,
+    "negativeMarks": 0.3333,
+    "subject": "Extractive Metallurgy",
+    "topic": "Electrometallurgy & Aqueous Electroplating",
+    "content": {
+      "format": "latex",
+      "text": "Which of these metals CANNOT be electroplated from aqueous electrolyte?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\text{Al}$"
+      },
+      {
+        "id": "B",
+        "text": "$\\text{Cu}$"
+      },
+      {
+        "id": "C",
+        "text": "$\\text{Ni}$"
+      },
+      {
+        "id": "D",
+        "text": "$\\text{Zn}$"
+      }
+    ],
+    "answer": [
+      "A"
+    ],
+    "explanation": "Aluminium has a very negative standard reduction potential ($E^\\circ_{\\text{Al}^{3+}/\\text{Al}} = -1.66\\text{ V}$ vs. SHE), so hydrogen evolution ($2\\text{H}^+ + 2e^- \\to \\text{H}_2$) occurs preferentially at the cathode in aqueous solutions, preventing electrodeposition of metallic $\\text{Al}$.",
+    "verificationStatus": "verified",
+    "verificationFlags": [
+      "not_official_key"
+    ],
+    "source": {
+      "pdf": "/papers/2010.pdf",
+      "page": 2
+    }
+  },
+  {
+    "id": "MT-2010-Q09",
+    "paperId": "GATE-MT-2010",
+    "year": 2010,
+    "number": 9,
+    "section": "MT",
+    "type": "MCQ",
+    "marks": 1,
+    "negativeMarks": 0.3333,
+    "subject": "Thermodynamics & Rate Processes",
+    "topic": "Steady-State Radial Heat Conduction",
+    "content": {
+      "format": "latex",
+      "text": "At steady state and when the inner and outer walls of a long hollow cylinder are kept at two different temperatures, the unidirectional temperature variation along the thickness of the wall is"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": "linear"
+      },
+      {
+        "id": "B",
+        "text": "parabolic"
+      },
+      {
+        "id": "C",
+        "text": "logarithmic"
+      },
+      {
+        "id": "D",
+        "text": "constant"
+      }
+    ],
+    "answer": [
+      "C"
+    ],
+    "explanation": "Integrating Fourier's law in cylindrical coordinates $\\frac{1}{r}\\frac{d}{dr}\\left(r\\frac{dT}{dr}\\right) = 0$ yields $T(r) = C_1 \\ln r + C_2$, showing a logarithmic radial temperature profile.",
+    "verificationStatus": "verified",
+    "verificationFlags": [
+      "not_official_key"
+    ],
+    "source": {
+      "pdf": "/papers/2010.pdf",
+      "page": 2
+    }
+  },
+  {
+    "id": "MT-2010-Q10",
+    "paperId": "GATE-MT-2010",
+    "year": 2010,
+    "number": 10,
+    "section": "MT",
+    "type": "MCQ",
+    "marks": 1,
+    "negativeMarks": 0.3333,
+    "subject": "Extractive Metallurgy",
+    "topic": "Basic Oxygen Furnace (BOF) Steelmaking Refining",
+    "content": {
+      "format": "latex",
+      "text": "In a basic oxygen furnace, under appropriate conditions, which of the following statements is NOT correct?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": "Carbon can be removed in preference to $\\text{P}$ and $\\text{S}$"
+      },
+      {
+        "id": "B",
+        "text": "Phosphorus can be removed in preference to $\\text{C}$ and $\\text{S}$"
+      },
+      {
+        "id": "C",
+        "text": "Sulphur can be removed in preference to $\\text{C}$ and $\\text{P}$"
+      },
+      {
+        "id": "D",
+        "text": "Carbon and phosphorus can be removed in preference to $\\text{S}$"
+      }
+    ],
+    "answer": [
+      "C"
+    ],
+    "explanation": "The BOF operates under highly oxidizing conditions ($\\text{O}_2$ blowing) that promote oxidation of $\\text{C}$ (to $\\text{CO}$) and $\\text{P}$ (to $(\\text{P}_2\\text{O}_5)$). Because desulphurization requires reducing conditions (low oxygen potential), sulphur cannot be preferentially oxidized or removed ahead of $\\text{C}$ and $\\text{P}$ in a BOF.",
+    "verificationStatus": "verified",
+    "verificationFlags": [
+      "not_official_key"
+    ],
+    "source": {
+      "pdf": "/papers/2010.pdf",
+      "page": 3
+    }
+  },
+  {
+    "id": "MT-2010-Q11",
+    "paperId": "GATE-MT-2010",
+    "year": 2010,
+    "number": 11,
+    "section": "MT",
+    "type": "MCQ",
+    "marks": 1,
+    "negativeMarks": 0.3333,
+    "subject": "Physical Metallurgy",
+    "topic": "Crystallography & Weiss Zone Law",
+    "content": {
+      "format": "latex",
+      "text": "The miller indices of the direction common to the planes $(111)$ and $(110)$ in a cubic system is"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": "$[111]$"
+      },
+      {
+        "id": "B",
+        "text": "$[110]$"
+      },
+      {
+        "id": "C",
+        "text": "$[\\bar{1}10]$"
+      },
+      {
+        "id": "D",
+        "text": "$[\\bar{1}11]$"
+      }
+    ],
+    "answer": [
+      "C"
+    ],
+    "explanation": "The zone axis $[u v w]$ common to $(111)$ and $(110)$ is given by their cross product:\n$$[u, v, w] = (1, 1, 1) \\times (1, 1, 0) = (1\\cdot 0 - 1\\cdot 1,\\; 1\\cdot 1 - 1\\cdot 0,\\; 1\\cdot 1 - 1\\cdot 1) = [-1, 1, 0] = [\\bar{1}10].$$",
+    "verificationStatus": "verified",
+    "verificationFlags": [
+      "not_official_key"
+    ],
+    "source": {
+      "pdf": "/papers/2010.pdf",
+      "page": 3
+    }
+  },
+  {
+    "id": "MT-2010-Q12",
+    "paperId": "GATE-MT-2010",
+    "year": 2010,
+    "number": 12,
+    "section": "MT",
+    "type": "MCQ",
+    "marks": 1,
+    "negativeMarks": 0.3333,
+    "subject": "Manufacturing Processes",
+    "topic": "Continuous Casting & Mould Oscillation",
+    "content": {
+      "format": "latex",
+      "text": "In continuous casting of steel, the mould is subjected to vertical oscillations in order to"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": "allow easy flotation of inclusions"
+      },
+      {
+        "id": "B",
+        "text": "ensure good casting homogeneity"
+      },
+      {
+        "id": "C",
+        "text": "increase the heat transfer rate from the steel to the mould"
+      },
+      {
+        "id": "D",
+        "text": "prevent the skin sticking to the mould"
+      }
+    ],
+    "answer": [
+      "D"
+    ],
+    "explanation": "Reciprocating vertical oscillation (with negative strip) distributes liquid mould flux into the strand-mould gap and prevents the thin newly solidified steel shell from sticking to the water-cooled copper mould wall and tearing (breakouts).",
+    "verificationStatus": "verified",
+    "verificationFlags": [
+      "not_official_key"
+    ],
+    "source": {
+      "pdf": "/papers/2010.pdf",
+      "page": 3
+    }
+  },
+  {
+    "id": "MT-2010-Q13",
+    "paperId": "GATE-MT-2010",
+    "year": 2010,
+    "number": 13,
+    "section": "MT",
+    "type": "MCQ",
+    "marks": 1,
+    "negativeMarks": 0.3333,
+    "subject": "Mechanical Metallurgy",
+    "topic": "Mechanical Behavior of Ceramics",
+    "content": {
+      "format": "latex",
+      "text": "The engineering stress-strain curve for a ceramic material is"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": "parabolic"
+      },
+      {
+        "id": "B",
+        "text": "exponential"
+      },
+      {
+        "id": "C",
+        "text": "logarithmic"
+      },
+      {
+        "id": "D",
+        "text": "linear"
+      }
+    ],
+    "answer": [
+      "D"
+    ],
+    "explanation": "At ambient temperature, crystalline and glassy ceramics exhibit negligible macroscopic plastic deformation prior to brittle fracture, obeying Hooke's law ($\\sigma = E\\varepsilon$) linearly up to fracture.",
+    "verificationStatus": "verified",
+    "verificationFlags": [
+      "not_official_key"
+    ],
+    "source": {
+      "pdf": "/papers/2010.pdf",
+      "page": 3
+    }
+  },
+  {
+    "id": "MT-2010-Q14",
+    "paperId": "GATE-MT-2010",
+    "year": 2010,
+    "number": 14,
+    "section": "MT",
+    "type": "MCQ",
+    "marks": 1,
+    "negativeMarks": 0.3333,
+    "subject": "Extractive Metallurgy",
+    "topic": "Kroll's Process & Reactive Metal Extraction",
+    "content": {
+      "format": "latex",
+      "text": "Which of the following statements regarding Kroll's process is NOT correct?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": "Pure metal chlorides serve as main raw material"
+      },
+      {
+        "id": "B",
+        "text": "Reduction is done only by sodium"
+      },
+      {
+        "id": "C",
+        "text": "Reduction chamber should be free of oxygen"
+      },
+      {
+        "id": "D",
+        "text": "It is used for extraction of titanium and zirconium"
+      }
+    ],
+    "answer": [
+      "B"
+    ],
+    "explanation": "Kroll's process reduces purified $\\text{TiCl}_4$ or $\\text{ZrCl}_4$ using molten magnesium ($\\text{Mg}$) under an inert argon atmosphere—not exclusively sodium (sodium reduction is the Hunter process).",
+    "verificationStatus": "verified",
+    "verificationFlags": [
+      "not_official_key"
+    ],
+    "source": {
+      "pdf": "/papers/2010.pdf",
+      "page": 3
+    }
+  },
+  {
+    "id": "MT-2010-Q15",
+    "paperId": "GATE-MT-2010",
+    "year": 2010,
+    "number": 15,
+    "section": "MT",
+    "type": "MCQ",
+    "marks": 1,
+    "negativeMarks": 0.3333,
+    "subject": "Physical Metallurgy",
+    "topic": "Electron Microscopy & EDS Microanalysis",
+    "content": {
+      "format": "latex",
+      "text": "The energy dispersive spectrometer (EDS) in an electron microscope does chemical analysis by analysing the energy of"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": "secondary electrons"
+      },
+      {
+        "id": "B",
+        "text": "characteristic X-rays"
+      },
+      {
+        "id": "C",
+        "text": "auger electrons"
+      },
+      {
+        "id": "D",
+        "text": "back-scattered electrons"
+      }
+    ],
+    "answer": [
+      "B"
+    ],
+    "explanation": "EDS detects and measures the energies of element-specific characteristic X-rays emitted when outer-shell electrons fill inner-shell vacancies created by the primary electron beam.",
+    "verificationStatus": "verified",
+    "verificationFlags": [
+      "not_official_key"
+    ],
+    "source": {
+      "pdf": "/papers/2010.pdf",
+      "page": 3
+    }
+  },
+  {
+    "id": "MT-2010-Q16",
+    "paperId": "GATE-MT-2010",
+    "year": 2010,
+    "number": 16,
+    "section": "MT",
+    "type": "MCQ",
+    "marks": 1,
+    "negativeMarks": 0.3333,
+    "subject": "Physical Metallurgy",
+    "topic": "Solidification & Heterogeneous Nucleation",
+    "content": {
+      "format": "latex",
+      "text": "In heterogeneous nucleation, the radius of the critical nucleus does NOT depend on"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": "contact angle"
+      },
+      {
+        "id": "B",
+        "text": "undercooling"
+      },
+      {
+        "id": "C",
+        "text": "the surface energy of the interface between the product and parent phases"
+      },
+      {
+        "id": "D",
+        "text": "enthalpy change per unit volume of the product phase"
+      }
+    ],
+    "answer": [
+      "A"
+    ],
+    "explanation": "For a spherical-cap embryo in heterogeneous nucleation, the critical radius of curvature is $r^* = \\frac{2\\gamma_{SL}}{|\\Delta G_v|} = \\frac{2\\gamma_{SL} T_m}{\\Delta H_v \\Delta T}$, which is identical to that in homogeneous nucleation and independent of the wetting/contact angle $\\theta$ (though the critical nucleus volume and nucleation energy barrier $\\Delta G^*$ decrease strongly with $\\theta$).",
+    "verificationStatus": "verified",
+    "verificationFlags": [
+      "not_official_key"
+    ],
+    "source": {
+      "pdf": "/papers/2010.pdf",
+      "page": 3
+    }
+  },
+  {
+    "id": "MT-2010-Q17",
+    "paperId": "GATE-MT-2010",
+    "year": 2010,
+    "number": 17,
+    "section": "MT",
+    "type": "MCQ",
+    "marks": 1,
+    "negativeMarks": 0.3333,
+    "subject": "Physical Metallurgy",
+    "topic": "X-Ray Diffraction Selection Rules (BCC)",
+    "content": {
+      "format": "latex",
+      "text": "The third peak in the X-ray diffraction pattern of a polycrystalline BCC metal is"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": "$(111)$"
+      },
+      {
+        "id": "B",
+        "text": "$(110)$"
+      },
+      {
+        "id": "C",
+        "text": "$(211)$"
+      },
+      {
+        "id": "D",
+        "text": "$(220)$"
+      }
+    ],
+    "answer": [
+      "C"
+    ],
+    "explanation": "In a BCC crystal, allowed reflections satisfy $h + k + l = \\text{even}$. Ordering by increasing $N = h^2 + k^2 + l^2$: 1st peak is $(110)$ ($N=2$), 2nd peak is $(200)$ ($N=4$), and 3rd peak is $(211)$ ($N=6$).",
+    "verificationStatus": "verified",
+    "verificationFlags": [
+      "not_official_key"
+    ],
+    "source": {
+      "pdf": "/papers/2010.pdf",
+      "page": 3
+    }
+  },
+  {
+    "id": "MT-2010-Q18",
+    "paperId": "GATE-MT-2010",
+    "year": 2010,
+    "number": 18,
+    "section": "MT",
+    "type": "MCQ",
+    "marks": 1,
+    "negativeMarks": 0.3333,
+    "subject": "Mechanical Metallurgy",
+    "topic": "Crystal Plasticity & Slip Systems in HCP",
+    "content": {
+      "format": "latex",
+      "text": "Number of slip systems in an ideal close packed hexagonal structure is"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": "$3$"
+      },
+      {
+        "id": "B",
+        "text": "$12$"
+      },
+      {
+        "id": "C",
+        "text": "$24$"
+      },
+      {
+        "id": "D",
+        "text": "$48$"
+      }
+    ],
+    "answer": [
+      "A"
+    ],
+    "explanation": "In an ideal HCP crystal ($c/a = 1.633$), easy slip occurs solely on the single basal plane $(0001)$ along the three close-packed $\\langle 11\\bar{2}0 \\rangle$ directions, giving $1 \\times 3 = 3$ primary slip systems.",
+    "verificationStatus": "verified",
+    "verificationFlags": [
+      "not_official_key"
+    ],
+    "source": {
+      "pdf": "/papers/2010.pdf",
+      "page": 3
+    }
+  },
+  {
+    "id": "MT-2010-Q19",
+    "paperId": "GATE-MT-2010",
+    "year": 2010,
+    "number": 19,
+    "section": "MT",
+    "type": "MCQ",
+    "marks": 1,
+    "negativeMarks": 0.3333,
+    "subject": "Mechanical Metallurgy",
+    "topic": "Shear Strain & Simple Shear Deformation",
+    "content": {
+      "format": "latex",
+      "text": "A square of $9\\text{ mm}^2$ area is subjected to simple shear displacement $\\sqrt{3}\\text{ mm}$ along $x$-direction, as shown below [Figure on PDF page 3]. The shear strain imparted will be",
+      "images": [
+        {
+          "src": "/questions/2010/images/q19_p3.png",
+          "alt": "GATE MT 2010 Question 19 Simple Shear Square",
+          "width": 299,
+          "height": 206
+        }
+      ]
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": "$1/3$"
+      },
+      {
+        "id": "B",
+        "text": "$1/\\sqrt{3}$"
+      },
+      {
+        "id": "C",
+        "text": "$\\sqrt{3}$"
+      },
+      {
+        "id": "D",
+        "text": "$3$"
+      }
+    ],
+    "answer": [
+      "B"
+    ],
+    "explanation": "A square of area $9\\text{ mm}^2$ has side length $L = \\sqrt{9} = 3\\text{ mm}$. For a simple shear displacement $\\Delta x = \\sqrt{3}\\text{ mm}$ parallel to the top edge, the engineering shear strain is:\n$$\\gamma = \\frac{\\Delta x}{L} = \\frac{\\sqrt{3}}{3} = \\frac{1}{\\sqrt{3}}.$$",
+    "verificationStatus": "verified",
+    "verificationFlags": [
+      "not_official_key"
+    ],
+    "source": {
+      "pdf": "/papers/2010.pdf",
+      "page": 3
+    }
+  },
+  {
+    "id": "MT-2010-Q20",
+    "paperId": "GATE-MT-2010",
+    "year": 2010,
+    "number": 20,
+    "section": "MT",
+    "type": "MCQ",
+    "marks": 1,
+    "negativeMarks": 0.3333,
+    "subject": "Manufacturing Processes",
+    "topic": "Solidification Kinetics & Chvorinov's / Square-Root Law",
+    "content": {
+      "format": "latex",
+      "text": "During metal casting of a slab, the thickness of solid formed after time $t$ is proportional to"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": "$t^{1/3}$"
+      },
+      {
+        "id": "B",
+        "text": "$t^{1/2}$"
+      },
+      {
+        "id": "C",
+        "text": "$t$"
+      },
+      {
+        "id": "D",
+        "text": "$t^2$"
+      }
+    ],
+    "answer": [
+      "B"
+    ],
+    "explanation": "For unidirectional solidification controlled by heat conduction into a semi-infinite sand mould, the solidified skin thickness $s$ grows parabolically with time: $s = k\\sqrt{t} \\propto t^{1/2}$.",
+    "verificationStatus": "verified",
+    "verificationFlags": [
+      "not_official_key"
+    ],
+    "source": {
+      "pdf": "/papers/2010.pdf",
+      "page": 4
+    }
+  },
+  {
+    "id": "MT-2010-Q21",
+    "paperId": "GATE-MT-2010",
+    "year": 2010,
+    "number": 21,
+    "section": "MT",
+    "type": "MCQ",
+    "marks": 1,
+    "negativeMarks": 0.3333,
+    "subject": "Extractive Metallurgy",
+    "topic": "Melt Degassing & Hydrogen Removal in Aluminium",
+    "content": {
+      "format": "latex",
+      "text": "Which of the following is a suitable method to remove hydrogen from molten aluminium?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": "Expose flowing melt to vacuum"
+      },
+      {
+        "id": "B",
+        "text": "Bubble humidified argon gas through the melt"
+      },
+      {
+        "id": "C",
+        "text": "Increase melt temperature"
+      },
+      {
+        "id": "D",
+        "text": "Cover melt surface with a flux"
+      }
+    ],
+    "answer": [
+      "A"
+    ],
+    "explanation": "By Sieverts' law ($[\\text{H}] = K\\sqrt{p_{\\text{H}_2}}$), lowering the partial pressure of hydrogen above molten aluminium via vacuum degassing (or purging with dry inert argon/chlorine) drives dissolved hydrogen out of the melt. Humidified argon and higher melt temperatures increase hydrogen pickup.",
+    "verificationStatus": "verified",
+    "verificationFlags": [
+      "not_official_key"
+    ],
+    "source": {
+      "pdf": "/papers/2010.pdf",
+      "page": 4
+    }
+  },
+  {
+    "id": "MT-2010-Q22",
+    "paperId": "GATE-MT-2010",
+    "year": 2010,
+    "number": 22,
+    "section": "MT",
+    "type": "MCQ",
+    "marks": 1,
+    "negativeMarks": 0.3333,
+    "subject": "Physical Metallurgy",
+    "topic": "Grain Growth Kinetics",
+    "content": {
+      "format": "latex",
+      "text": "Driving force for grain growth after completion of recrystallization is"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": "stored energy of cold work"
+      },
+      {
+        "id": "B",
+        "text": "vacancy concentration"
+      },
+      {
+        "id": "C",
+        "text": "dislocation density in the crystal"
+      },
+      {
+        "id": "D",
+        "text": "grain boundary curvature"
+      }
+    ],
+    "answer": [
+      "D"
+    ],
+    "explanation": "Once primary recrystallization eliminates the stored dislocation strain energy of cold work, further grain growth is driven by the reduction of total grain boundary free energy, manifested locally by capillary pressure proportional to grain boundary curvature ($\\Delta P = \\gamma_{gb}\\left(\\frac{1}{R_1} + \\frac{1}{R_2}\\right)$).",
+    "verificationStatus": "verified",
+    "verificationFlags": [
+      "not_official_key"
+    ],
+    "source": {
+      "pdf": "/papers/2010.pdf",
+      "page": 4
+    }
+  },
+  {
+    "id": "MT-2010-Q23",
+    "paperId": "GATE-MT-2010",
+    "year": 2010,
+    "number": 23,
+    "section": "MT",
+    "type": "MCQ",
+    "marks": 1,
+    "negativeMarks": 0.3333,
+    "subject": "Thermodynamics & Rate Processes",
+    "topic": "Maxwell Thermodynamic Relations",
+    "content": {
+      "format": "latex",
+      "text": "Which of the following partial derivative is equal to $\\left(\\frac{\\partial S}{\\partial P}\\right)_T$"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": "$-\\left(\\frac{\\partial V}{\\partial T}\\right)_P$"
+      },
+      {
+        "id": "B",
+        "text": "$\\left(\\frac{\\partial S}{\\partial V}\\right)_T$"
+      },
+      {
+        "id": "C",
+        "text": "$\\left(\\frac{\\partial V}{\\partial T}\\right)_S$"
+      },
+      {
+        "id": "D",
+        "text": "$-\\left(\\frac{\\partial S}{\\partial V}\\right)_T$"
+      }
+    ],
+    "answer": [
+      "A"
+    ],
+    "explanation": "From the exact differential of Gibbs free energy $dG = -S\\,dT + V\\,dP$, equating mixed second partial derivatives gives the Maxwell relation:\n$$\\left(\\frac{\\partial S}{\\partial P}\\right)_T = -\\left(\\frac{\\partial V}{\\partial T}\\right)_P.$$",
+    "verificationStatus": "verified",
+    "verificationFlags": [
+      "not_official_key"
+    ],
+    "source": {
+      "pdf": "/papers/2010.pdf",
+      "page": 4
+    }
+  },
+  {
+    "id": "MT-2010-Q24",
+    "paperId": "GATE-MT-2010",
+    "year": 2010,
+    "number": 24,
+    "section": "MT",
+    "type": "MCQ",
+    "marks": 1,
+    "negativeMarks": 0.3333,
+    "subject": "Manufacturing Processes",
+    "topic": "Powder Metallurgy Applications",
+    "content": {
+      "format": "latex",
+      "text": "Which of the following are NOT commercially manufactured by powder metallurgy"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": "aircraft brake pads"
+      },
+      {
+        "id": "B",
+        "text": "self lubricating bearings"
+      },
+      {
+        "id": "C",
+        "text": "tungsten carbide based cutting tools"
+      },
+      {
+        "id": "D",
+        "text": "turbine blades"
+      }
+    ],
+    "answer": [
+      "D"
+    ],
+    "explanation": "Aircraft friction brake pads, porous self-lubricating bronze bearings, and cemented WC-Co cutting tools are classic commercial powder metallurgy products, whereas high-pressure gas turbine blades are conventionally produced by directional solidification or single-crystal investment casting to eliminate grain-boundary creep.",
+    "verificationStatus": "verified",
+    "verificationFlags": [
+      "not_official_key"
+    ],
+    "source": {
+      "pdf": "/papers/2010.pdf",
+      "page": 4
+    }
+  },
+  {
+    "id": "MT-2010-Q25",
+    "paperId": "GATE-MT-2010",
+    "year": 2010,
+    "number": 25,
+    "section": "MT",
+    "type": "MCQ",
+    "marks": 1,
+    "negativeMarks": 0.3333,
+    "subject": "Thermodynamics & Rate Processes",
+    "topic": "Fluid Flow in Pipes & Darcy-Weisbach Equation",
+    "content": {
+      "format": "latex",
+      "text": "Two fluids of densities $\\rho_1$ and $\\rho_2$ are flowing at velocities $v_1$ and $v_2$, respectively, through smooth pipes of identical diameter and pressure per unit length. When the friction factor is same, the ratio $\\rho_1/\\rho_2$ is equal to"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": "$v_1/v_2$"
+      },
+      {
+        "id": "B",
+        "text": "$(v_1/v_2)^2$"
+      },
+      {
+        "id": "C",
+        "text": "$(v_2/v_1)^2$"
+      },
+      {
+        "id": "D",
+        "text": "$(v_2/v_1)^{1/2}$"
+      }
+    ],
+    "answer": [
+      "C"
+    ],
+    "explanation": "By the Darcy-Weisbach equation, the pressure drop per unit length is $\\frac{\\Delta P}{L} = \\frac{f \\rho v^2}{2D}$. For equal $\\frac{\\Delta P}{L}$, $f$, and $D$:\n$$\\rho_1 v_1^2 = \\rho_2 v_2^2 \\implies \\frac{\\rho_1}{\\rho_2} = \\left(\\frac{v_2}{v_1}\\right)^2.$$",
+    "verificationStatus": "verified",
+    "verificationFlags": [
+      "not_official_key"
+    ],
+    "source": {
+      "pdf": "/papers/2010.pdf",
+      "page": 4
+    }
+  },
+  {
+    "id": "MT-2010-Q26",
+    "paperId": "GATE-MT-2010",
+    "year": 2010,
+    "number": 26,
+    "section": "MT",
+    "type": "MCQ",
+    "marks": 2,
+    "negativeMarks": 0.6667,
+    "subject": "Engineering Mathematics",
+    "topic": "Differential Calculus & Constrained Optimization",
+    "content": {
+      "format": "latex",
+      "text": "Determine the radius (in $\\text{m}$) of a cylinder of volume $200\\text{ m}^3$ that has the least surface area"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": "$2.302$"
+      },
+      {
+        "id": "B",
+        "text": "$3.142$"
+      },
+      {
+        "id": "C",
+        "text": "$3.169$"
+      },
+      {
+        "id": "D",
+        "text": "$7.233$"
+      }
+    ],
+    "answer": [
+      "C"
+    ],
+    "explanation": "For a closed cylinder of radius $r$, height $h$, and volume $V = \\pi r^2 h = 200$, the total surface area is:\n$$S(r) = 2\\pi r^2 + 2\\pi r h = 2\\pi r^2 + \\frac{2V}{r}$$\nSetting $\\frac{dS}{dr} = 4\\pi r - \\frac{2V}{r^2} = 0$ gives:\n$$r = \\left(\\frac{V}{2\\pi}\\right)^{1/3} = \\left(\\frac{200}{2\\pi}\\right)^{1/3} = (31.831)^{1/3} = 3.169\\text{ m}.$$",
+    "verificationStatus": "verified",
+    "verificationFlags": [
+      "not_official_key"
+    ],
+    "source": {
+      "pdf": "/papers/2010.pdf",
+      "page": 4
+    }
+  },
+  {
+    "id": "MT-2010-Q27",
+    "paperId": "GATE-MT-2010",
+    "year": 2010,
+    "number": 27,
+    "section": "MT",
+    "type": "MCQ",
+    "marks": 2,
+    "negativeMarks": 0.6667,
+    "subject": "Engineering Mathematics",
+    "topic": "Numerical Methods & Newton-Raphson Iteration",
+    "content": {
+      "format": "latex",
+      "text": "Given the polynomial $x^3 - 3x^2 + 4x - 2.5 = 0$\nStarting from a guess value $x = 0$ what will be the value of $x$ after iterating twice using the Newton-Raphson method."
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": "$0.625$"
+      },
+      {
+        "id": "B",
+        "text": "$1.278$"
+      },
+      {
+        "id": "C",
+        "text": "$1.441$"
+      },
+      {
+        "id": "D",
+        "text": "$1.562$"
+      }
+    ],
+    "answer": [
+      "B"
+    ],
+    "explanation": "Let $f(x) = x^3 - 3x^2 + 4x - 2.5$ and $f'(x) = 3x^2 - 6x + 4$. Starting at $x_0 = 0$:\n- Iteration 1:\n$$x_1 = x_0 - \\frac{f(0)}{f'(0)} = 0 - \\frac{-2.5}{4} = 0.625$$\n- Iteration 2:\n$$f(0.625) = (0.625)^3 - 3(0.625)^2 + 4(0.625) - 2.5 = 0.24414 - 1.17188 + 2.5 - 2.5 = -0.92773$$\n$$f'(0.625) = 3(0.625)^2 - 6(0.625) + 4 = 1.17188 - 3.75 + 4 = 1.42188$$\n$$x_2 = 0.625 - \\frac{-0.92773}{1.42188} = 0.625 + 0.65247 = 1.2775 \\approx 1.278.$$",
+    "verificationStatus": "verified",
+    "verificationFlags": [
+      "not_official_key"
+    ],
+    "source": {
+      "pdf": "/papers/2010.pdf",
+      "page": 4
+    }
+  },
+  {
+    "id": "MT-2010-Q28",
+    "paperId": "GATE-MT-2010",
+    "year": 2010,
+    "number": 28,
+    "section": "MT",
+    "type": "MCQ",
+    "marks": 2,
+    "negativeMarks": 0.6667,
+    "subject": "Engineering Mathematics",
+    "topic": "Probability & Binomial Distribution",
+    "content": {
+      "format": "latex",
+      "text": "The probability of obtaining \"head\" $n$ times, on tossing an unbiased coin $N$ times, is given by"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": "${}^N C_n \\left(\\frac{1}{2}\\right)^N$"
+      },
+      {
+        "id": "B",
+        "text": "$\\frac{n}{N}$"
+      },
+      {
+        "id": "C",
+        "text": "$\\left(\\frac{1}{2}\\right)^N$"
+      },
+      {
+        "id": "D",
+        "text": "${}^N P_n \\left(\\frac{1}{2}\\right)^N$"
+      }
+    ],
+    "answer": [
+      "A"
+    ],
+    "explanation": "For $N$ independent Bernoulli trials with $p = q = \\frac{1}{2}$, the binomial probability of obtaining exactly $n$ heads is:\n$$P(X = n) = {}^N C_n \\left(\\frac{1}{2}\\right)^n \\left(\\frac{1}{2}\\right)^{N-n} = {}^N C_n \\left(\\frac{1}{2}\\right)^N.$$",
+    "verificationStatus": "verified",
+    "verificationFlags": [
+      "not_official_key"
+    ],
+    "source": {
+      "pdf": "/papers/2010.pdf",
+      "page": 4
+    }
+  },
+  {
+    "id": "MT-2010-Q29",
+    "paperId": "GATE-MT-2010",
+    "year": 2010,
+    "number": 29,
+    "section": "MT",
+    "type": "MCQ",
+    "marks": 2,
+    "negativeMarks": 0.6667,
+    "subject": "Engineering Mathematics",
+    "topic": "Limits & Indeterminate Forms",
+    "content": {
+      "format": "latex",
+      "text": "The $\\lim_{x \\to 0} \\frac{\\sin^2 ax}{\\sin^2 x}$ is"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": "$a^2$"
+      },
+      {
+        "id": "B",
+        "text": "$0$"
+      },
+      {
+        "id": "C",
+        "text": "$1$"
+      },
+      {
+        "id": "D",
+        "text": "undefined"
+      }
+    ],
+    "answer": [
+      "A"
+    ],
+    "explanation": "Rewriting the limit using $\\lim_{u \\to 0} \\frac{\\sin u}{u} = 1$:\n$$\\lim_{x \\to 0} \\frac{\\sin^2 ax}{\\sin^2 x} = \\lim_{x \\to 0} a^2 \\left(\\frac{\\sin ax}{ax}\\right)^2 \\left(\\frac{x}{\\sin x}\\right)^2 = a^2 (1)^2 (1)^2 = a^2.$$",
+    "verificationStatus": "verified",
+    "verificationFlags": [
+      "not_official_key"
+    ],
+    "source": {
+      "pdf": "/papers/2010.pdf",
+      "page": 4
+    }
+  },
+  {
+    "id": "MT-2010-Q30",
+    "paperId": "GATE-MT-2010",
+    "year": 2010,
+    "number": 30,
+    "section": "MT",
+    "type": "MCQ",
+    "marks": 2,
+    "negativeMarks": 0.6667,
+    "subject": "Engineering Mathematics",
+    "topic": "Separable First-Order Differential Equations",
+    "content": {
+      "format": "latex",
+      "text": "Solution of the equation $2x\\frac{dy}{dx} + 3y = 0$ is"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": "$x^{3/2}$"
+      },
+      {
+        "id": "B",
+        "text": "$x^{-3/2}$"
+      },
+      {
+        "id": "C",
+        "text": "$x^{-1/2}$"
+      },
+      {
+        "id": "D",
+        "text": "$x^{1/2}$"
+      }
+    ],
+    "answer": [
+      "B"
+    ],
+    "explanation": "Separating variables:\n$$\\frac{dy}{y} = -\\frac{3}{2}\\frac{dx}{x} \\implies \\ln|y| = -\\frac{3}{2}\\ln|x| + \\ln C \\implies y = C x^{-3/2}.$$",
+    "verificationStatus": "verified",
+    "verificationFlags": [
+      "not_official_key"
+    ],
+    "source": {
+      "pdf": "/papers/2010.pdf",
+      "page": 5
+    }
+  },
+  {
+    "id": "MT-2010-Q31",
+    "paperId": "GATE-MT-2010",
+    "year": 2010,
+    "number": 31,
+    "section": "MT",
+    "type": "MCQ",
+    "marks": 2,
+    "negativeMarks": 0.6667,
+    "subject": "Extractive Metallurgy",
+    "topic": "Pyrometallurgical Reactors & Unit Processes",
+    "content": {
+      "format": "latex",
+      "text": "Match the metallurgical processes in Group I with their corresponding reactors types in Group II.\n\nGroup I\nP. Roasting of sulphide concentrate\nQ. LD steel making\nR. Dwight-Lloyd sintering\nS. Zinc extraction\n\nGroup II\n1. Pneumatic reactor\n2. Retort\n3. Travelling grate reactor\n4. Fluidized bed reactor"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": "P-3, Q-2, R-4, S-1"
+      },
+      {
+        "id": "B",
+        "text": "P-4, Q-1, R-3, S-2"
+      },
+      {
+        "id": "C",
+        "text": "P-3, Q-4, R-2, S-1"
+      },
+      {
+        "id": "D",
+        "text": "P-4, Q-1, R-2, S-3"
+      }
+    ],
+    "answer": [
+      "B"
+    ],
+    "explanation": "- Fine sulphide concentrates are roasted in a fluidized bed reactor ($P-4$).\n- LD steelmaking blows high-velocity oxygen gas into molten pig iron in a pneumatic converter ($Q-1$).\n- Dwight-Lloyd iron ore sintering is conducted on a continuous travelling grate machine ($R-3$).\n- Pyrometallurgical carbothermic reduction of $\\text{ZnO}$ distills zinc vapor in horizontal/vertical retorts ($S-2$).",
+    "verificationStatus": "verified",
+    "verificationFlags": [
+      "not_official_key"
+    ],
+    "source": {
+      "pdf": "/papers/2010.pdf",
+      "page": 5
+    }
+  },
+  {
+    "id": "MT-2010-Q32",
+    "paperId": "GATE-MT-2010",
+    "year": 2010,
+    "number": 32,
+    "section": "MT",
+    "type": "MCQ",
+    "marks": 2,
+    "negativeMarks": 0.6667,
+    "subject": "Physical Metallurgy",
+    "topic": "Crystal Structure & Theoretical Density",
+    "content": {
+      "format": "latex",
+      "text": "The theoretical density of an FCC metal with atomic radius and atomic weight of $0.144\\text{ nm}$ and $197\\text{ g mol}^{-1}$, respectively, is approximately (in $\\text{kg m}^{-3}$)"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": "$18110$"
+      },
+      {
+        "id": "B",
+        "text": "$18300$"
+      },
+      {
+        "id": "C",
+        "text": "$19360$"
+      },
+      {
+        "id": "D",
+        "text": "$19890$"
+      }
+    ],
+    "answer": [
+      "C"
+    ],
+    "explanation": "For an FCC unit cell ($n = 4$ atoms/cell), $a = 2\\sqrt{2}\\,r = 2\\sqrt{2}(0.144 \\times 10^{-9}\\text{ m}) = 4.0729 \\times 10^{-10}\\text{ m}$. Thus:\n$$\\rho = \\frac{n M}{N_A a^3} = \\frac{4 \\times 0.197\\text{ kg mol}^{-1}}{6.023 \\times 10^{23}\\text{ mol}^{-1} \\times (4.0729 \\times 10^{-10}\\text{ m})^3} = 19364\\text{ kg m}^{-3} \\approx 19360\\text{ kg m}^{-3}.$$",
+    "verificationStatus": "verified",
+    "verificationFlags": [
+      "not_official_key"
+    ],
+    "source": {
+      "pdf": "/papers/2010.pdf",
+      "page": 5
+    }
+  },
+  {
+    "id": "MT-2010-Q33",
+    "paperId": "GATE-MT-2010",
+    "year": 2010,
+    "number": 33,
+    "section": "MT",
+    "type": "MCQ",
+    "marks": 2,
+    "negativeMarks": 0.6667,
+    "subject": "Thermodynamics & Rate Processes",
+    "topic": "Partial Molar Properties & Tangent Intercept Method",
+    "content": {
+      "format": "latex",
+      "text": "In a binary system, the difference in chemical potentials of two components $(\\mu_i - \\mu_j)$ is equal to"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\frac{dG_m}{dx_i}$"
+      },
+      {
+        "id": "B",
+        "text": "$0$"
+      },
+      {
+        "id": "C",
+        "text": "$(1 - x_i)\\frac{dG_m}{dx_i}$"
+      },
+      {
+        "id": "D",
+        "text": "$-\\frac{dG_m}{dx_i}$"
+      }
+    ],
+    "answer": [
+      "A"
+    ],
+    "explanation": "For a binary solution with $x_i + x_j = 1$ ($dx_j = -dx_i$), the tangent-intercept relations give $\\mu_i = G_m + (1 - x_i)\\frac{dG_m}{dx_i}$ and $\\mu_j = G_m - x_i\\frac{dG_m}{dx_i}$. Subtracting the two yields:\n$$\\mu_i - \\mu_j = (1 - x_i + x_i)\\frac{dG_m}{dx_i} = \\frac{dG_m}{dx_i}.$$",
+    "verificationStatus": "verified",
+    "verificationFlags": [
+      "not_official_key"
+    ],
+    "source": {
+      "pdf": "/papers/2010.pdf",
+      "page": 5
+    }
+  },
+  {
+    "id": "MT-2010-Q34",
+    "paperId": "GATE-MT-2010",
+    "year": 2010,
+    "number": 34,
+    "section": "MT",
+    "type": "MCQ",
+    "marks": 2,
+    "negativeMarks": 0.6667,
+    "subject": "Thermodynamics & Rate Processes",
+    "topic": "Combined Convective & Radiative Heat Transfer",
+    "content": {
+      "format": "latex",
+      "text": "The temperature of a gas flowing in a long duct as measured by a thermocouple (having an emissivity of $0.5$) is $800\\text{ K}$. The internal wall surface of the duct is at a temperature of $500\\text{ K}$. The convective heat transfer coefficient between the gas and the tip of the thermocouple is $100\\text{ W m}^{-2}\\text{K}^{-1}$. The actual gas temperature is approximately"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": "$400\\text{ K}$"
+      },
+      {
+        "id": "B",
+        "text": "$500\\text{ K}$"
+      },
+      {
+        "id": "C",
+        "text": "$820\\text{ K}$"
+      },
+      {
+        "id": "D",
+        "text": "$900\\text{ K}$"
+      }
+    ],
+    "answer": [
+      "D"
+    ],
+    "explanation": "At steady state, convective heat transfer from the gas ($T_g$) to the thermocouple bead ($T_m = 800\\text{ K}$) balances net radiative heat loss from the bead to the cooler duct wall ($T_w = 500\\text{ K}$):\n$$h (T_g - T_m) = \\varepsilon \\sigma (T_m^4 - T_w^4)$$\n$$100 (T_g - 800) = 0.5 \\times (5.67 \\times 10^{-8}) \\times (800^4 - 500^4) = 2.835 \\times 10^{-8} \\times (4.096 \\times 10^{11} - 0.625 \\times 10^{11}) = 9840.3\\text{ W m}^{-2}$$\n$$T_g = 800 + 98.4 = 898.4\\text{ K} \\approx 900\\text{ K}.$$",
+    "verificationStatus": "verified",
+    "verificationFlags": [
+      "not_official_key"
+    ],
+    "source": {
+      "pdf": "/papers/2010.pdf",
+      "page": 5
+    }
+  },
+  {
+    "id": "MT-2010-Q35",
+    "paperId": "GATE-MT-2010",
+    "year": 2010,
+    "number": 35,
+    "section": "MT",
+    "type": "MCQ",
+    "marks": 2,
+    "negativeMarks": 0.6667,
+    "subject": "Physical Metallurgy",
+    "topic": "Phase Transformation Kinetics & JMAK (Avrami) Equation",
+    "content": {
+      "format": "latex",
+      "text": "A recrystallization process is $20\\%$ complete after $45\\text{ s}$ and $85\\%$ complete after $75\\text{ s}$. Assuming Avrami kinetics, the value of Avrami exponent \"$n$\" is"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": "$4.19$"
+      },
+      {
+        "id": "B",
+        "text": "$3.12$"
+      },
+      {
+        "id": "C",
+        "text": "$2.42$"
+      },
+      {
+        "id": "D",
+        "text": "$1.34$"
+      }
+    ],
+    "answer": [
+      "A"
+    ],
+    "explanation": "From the Johnson-Mehl-Avrami-Kolmogorov (JMAK) equation $X = 1 - \\exp(-k t^n)$, taking double logarithms gives $\\ln[-\\ln(1 - X)] = \\ln k + n\\ln t$:\n$$n = \\frac{\\ln[-\\ln(1 - 0.85)] - \\ln[-\\ln(1 - 0.20)]}{\\ln(75 / 45)} = \\frac{\\ln(1.8971) - \\ln(0.2231)}{\\ln(1.6667)} = \\frac{0.6403 - (-1.4999)}{0.5108} = \\frac{2.1403}{0.5108} = 4.19.$$",
+    "verificationStatus": "verified",
+    "verificationFlags": [
+      "not_official_key"
+    ],
+    "source": {
+      "pdf": "/papers/2010.pdf",
+      "page": 5
+    }
+  },
+  {
+    "id": "MT-2010-Q36",
+    "paperId": "GATE-MT-2010",
+    "year": 2010,
+    "number": 36,
+    "section": "MT",
+    "type": "MCQ",
+    "marks": 2,
+    "negativeMarks": 0.6667,
+    "subject": "Manufacturing Processes",
+    "topic": "Non-Destructive Evaluation (NDE) Selection",
+    "content": {
+      "format": "latex",
+      "text": "Match the defects given in Group I with the suitable non-destructive evaluation technique from Group II.\n\nGroup I\nP. Cracks in a flat aluminium slab\nQ. Subsurface porosity in a bronze casting\nR. Surface cracks in a steel tool\nS. Internal porosity in a ceramic block\n\nGroup II\n1. Radiography\n2. Eddy current technique\n3. Ultrasonic technique\n4. Magnetic particle technique"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": "P-3, Q-4, R-1, S-2"
+      },
+      {
+        "id": "B",
+        "text": "P-2, Q-4, R-1, S-3"
+      },
+      {
+        "id": "C",
+        "text": "P-4, Q-2, R-1, S-3"
+      },
+      {
+        "id": "D",
+        "text": "P-3, Q-2, R-4, S-1"
+      }
+    ],
+    "answer": [
+      "D"
+    ],
+    "explanation": "- Flat aluminium slabs are inspected rapidly for cracks via pulse-echo ultrasonic testing ($P-3$).\n- Subsurface porosity in electrically conductive non-magnetic bronze castings is detected by eddy current testing ($Q-2$).\n- Surface cracks in ferromagnetic steel tools are revealed by magnetic particle inspection ($R-4$).\n- Internal porosity in a porous/attenuating ceramic block is imaged via X-ray radiography ($S-1$).",
+    "verificationStatus": "verified",
+    "verificationFlags": [
+      "not_official_key"
+    ],
+    "source": {
+      "pdf": "/papers/2010.pdf",
+      "page": 5
+    }
+  },
+  {
+    "id": "MT-2010-Q37",
+    "paperId": "GATE-MT-2010",
+    "year": 2010,
+    "number": 37,
+    "section": "MT",
+    "type": "MCQ",
+    "marks": 2,
+    "negativeMarks": 0.6667,
+    "subject": "Physical Metallurgy",
+    "topic": "Semiconductor Electrical Conductivity",
+    "content": {
+      "format": "latex",
+      "text": "Silicon is doped with arsenic (concentration $10^{20}\\text{ atoms m}^{-3}$). At room temperature, the electron and hole mobilities in $\\text{Si}$ are $0.14\\text{ m}^2\\text{ V}^{-1}\\text{s}^{-1}$ and $0.05\\text{ m}^2\\text{ V}^{-1}\\text{s}^{-1}$, respectively. The conductivity, in $(\\Omega\\text{m})^{-1}$, at room temperature for $\\text{Si}$ doped with $\\text{As}$ is"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": "$0.11$"
+      },
+      {
+        "id": "B",
+        "text": "$0.96$"
+      },
+      {
+        "id": "C",
+        "text": "$2.24$"
+      },
+      {
+        "id": "D",
+        "text": "$2.72$"
+      }
+    ],
+    "answer": [
+      "C"
+    ],
+    "explanation": "Arsenic is a pentavalent donor in silicon ($n$-type extrinsic semiconductor). Assuming complete donor ionization at room temperature ($n \\approx N_D = 10^{20}\\text{ m}^{-3} \\gg p$):\n$$\\sigma = n e \\mu_e = (10^{20}\\text{ m}^{-3})(1.6 \\times 10^{-19}\\text{ C})(0.14\\text{ m}^2\\text{ V}^{-1}\\text{s}^{-1}) = 2.24\\text{ }(\\Omega\\text{m})^{-1}.$$",
+    "verificationStatus": "verified",
+    "verificationFlags": [
+      "not_official_key"
+    ],
+    "source": {
+      "pdf": "/papers/2010.pdf",
+      "page": 5
+    }
+  },
+  {
+    "id": "MT-2010-Q38",
+    "paperId": "GATE-MT-2010",
+    "year": 2010,
+    "number": 38,
+    "section": "MT",
+    "type": "MCQ",
+    "marks": 2,
+    "negativeMarks": 0.6667,
+    "subject": "Physical Metallurgy",
+    "topic": "Heat Treatment of Steels & Microstructural Evolution",
+    "content": {
+      "format": "latex",
+      "text": "Four eutectoid steel samples W, X, Y and Z are austenetized and then subjected to normalizing, quenching, martempering and austempering treatments, respectively. Which of the following statements is NOT correct?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": "The microstructure of sample W will be fully pearlitic"
+      },
+      {
+        "id": "B",
+        "text": "The microstructure of sample X will be untempered martensite"
+      },
+      {
+        "id": "C",
+        "text": "The microstructure of sample Y will be tempered martensite"
+      },
+      {
+        "id": "D",
+        "text": "The microstructure of sample Z will be bainitic"
+      }
+    ],
+    "answer": [
+      "C"
+    ],
+    "explanation": "Normalizing a eutectoid steel produces fine pearlite (A is true), direct quenching produces untempered martensite (B is true), and austempering produces bainite (D is true). Standard martempering (marquenching) equalizes temperature just above $M_s$ and cools through the martensitic range to produce untempered martensite with minimal thermal distortion—a separate tempering step is required afterward to produce tempered martensite (so C is NOT correct).",
+    "verificationStatus": "verified",
+    "verificationFlags": [
+      "not_official_key"
+    ],
+    "source": {
+      "pdf": "/papers/2010.pdf",
+      "page": 6
+    }
+  },
+  {
+    "id": "MT-2010-Q39",
+    "paperId": "GATE-MT-2010",
+    "year": 2010,
+    "number": 39,
+    "section": "MT",
+    "type": "MCQ",
+    "marks": 2,
+    "negativeMarks": 0.6667,
+    "subject": "Extractive Metallurgy",
+    "topic": "Aqueous Electrochemistry & Pourbaix Stability of Water",
+    "content": {
+      "format": "latex",
+      "text": "The difference in reversible potential between oxygen reduction reaction and hydrogen evolution reaction at any $\\text{pH}$ in an aqueous electrolyte is\n(given standard reduction potentials for hydrogen evolution reaction: $E^o_{2\\text{H}^+/\\text{H}_2} = 0\\text{ V}$, SHE and oxygen reduction reaction: $E^o_{\\text{O}_2/4\\text{OH}^-} = 0.4\\text{ V}$, SHE. Also, $p_{\\text{H}_2} = p_{\\text{O}_2} = 1\\text{ atm}$)"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": "$0\\text{ V}$"
+      },
+      {
+        "id": "B",
+        "text": "$0.41\\text{ V}$"
+      },
+      {
+        "id": "C",
+        "text": "$0.82\\text{ V}$"
+      },
+      {
+        "id": "D",
+        "text": "$1.23\\text{ V}$"
+      }
+    ],
+    "answer": [
+      "D"
+    ],
+    "explanation": "At $25^\\circ\\text{C}$ ($298\\text{ K}$) and $p_{\\text{H}_2} = p_{\\text{O}_2} = 1\\text{ atm}$:\n- Hydrogen electrode: $E_{\\text{H}^+/\\text{H}_2} = 0 - 0.05916\\,\\text{pH}$\n- Oxygen electrode: $E_{\\text{O}_2/\\text{OH}^-} = 0.401 - 0.05916\\,\\log(a_{\\text{OH}^-}) = 0.401 + 0.05916(14 - \\text{pH}) = 1.229 - 0.05916\\,\\text{pH}$\nSubtracting the two gives a pH-independent potential window of:\n$$\\Delta E = E_{\\text{O}_2} - E_{\\text{H}_2} = 1.229\\text{ V} \\approx 1.23\\text{ V}.$$",
+    "verificationStatus": "verified",
+    "verificationFlags": [
+      "not_official_key"
+    ],
+    "source": {
+      "pdf": "/papers/2010.pdf",
+      "page": 6
+    }
+  },
+  {
+    "id": "MT-2010-Q40",
+    "paperId": "GATE-MT-2010",
+    "year": 2010,
+    "number": 40,
+    "section": "MT",
+    "type": "MCQ",
+    "marks": 2,
+    "negativeMarks": 0.6667,
+    "subject": "Physical Metallurgy",
+    "topic": "Hardenability & Effect of Alloying Elements",
+    "content": {
+      "format": "latex",
+      "text": "Assertion a: Hardenability of steel can be increased by adding certain alloying elements.\nReason r: The alloying elements can provide a fine dispersion of alloy carbides."
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": "Both a and r are true but r is not a correct reason for a"
+      },
+      {
+        "id": "B",
+        "text": "Both a and r are false"
+      },
+      {
+        "id": "C",
+        "text": "a is true but r is false"
+      },
+      {
+        "id": "D",
+        "text": "Both a and r are true and r is a correct reason for a"
+      }
+    ],
+    "answer": [
+      "A"
+    ],
+    "explanation": "Alloying elements such as $\\text{Cr}$, $\\text{Mo}$, $\\text{Mn}$, and $\\text{Ni}$ increase hardenability (assertion a is true) because when dissolved in austenite they retard carbon diffusion and the pearlite/bainite transformations. While strong carbide formers can indeed form fine dispersions of alloy carbides during tempering (reason r is true), undissolved carbides in austenite actually nucleate pearlite and *reduce* hardenability—so r is not the correct reason for a.",
+    "verificationStatus": "verified",
+    "verificationFlags": [
+      "not_official_key"
+    ],
+    "source": {
+      "pdf": "/papers/2010.pdf",
+      "page": 6
+    }
+  },
+  {
+    "id": "MT-2010-Q41",
+    "paperId": "GATE-MT-2010",
+    "year": 2010,
+    "number": 41,
+    "section": "MT",
+    "type": "MCQ",
+    "marks": 2,
+    "negativeMarks": 0.6667,
+    "subject": "Physical Metallurgy",
+    "topic": "Polymer Molecular Weight & Degree of Polymerization",
+    "content": {
+      "format": "latex",
+      "text": "Consider the following collection of polymer chains:\n\n$$\\begin{array}{lccccc} \\text{Number of molecules} & 10 & 5 & 4 & 2 & 1 \\\\ \\text{Molecular weight } (\\text{g mol}^{-1}) & 2800 & 3000 & 1200 & 3600 & 1000 \\end{array}$$\n\nMer unit is ethylene. Atomic weights: carbon ($12$) and hydrogen ($1$). Calculate number average degree of polymerization."
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": "$32.32$"
+      },
+      {
+        "id": "B",
+        "text": "$90.91$"
+      },
+      {
+        "id": "C",
+        "text": "$106.61$"
+      },
+      {
+        "id": "D",
+        "text": "$116.13$"
+      }
+    ],
+    "answer": [
+      "B"
+    ],
+    "explanation": "The number-average molecular weight is:\n$$\\bar{M}_n = \\frac{\\sum N_i M_i}{\\sum N_i} = \\frac{10(2800) + 5(3000) + 4(1200) + 2(3600) + 1(1000)}{10 + 5 + 4 + 2 + 1} = \\frac{28000 + 15000 + 4800 + 7200 + 1000}{22} = \\frac{56000}{22} = 2545.45\\text{ g mol}^{-1}$$\nWith the ethylene mer ($-\\text{C}_2\\text{H}_4-$) molecular weight $M_0 = 2(12) + 4(1) = 28\\text{ g mol}^{-1}$, the number-average degree of polymerization is:\n$$\\text{DP}_n = \\frac{\\bar{M}_n}{M_0} = \\frac{2545.45}{28} = 90.91.$$",
+    "verificationStatus": "verified",
+    "verificationFlags": [
+      "not_official_key"
+    ],
+    "source": {
+      "pdf": "/papers/2010.pdf",
+      "page": 6
+    }
+  },
+  {
+    "id": "MT-2010-Q42",
+    "paperId": "GATE-MT-2010",
+    "year": 2010,
+    "number": 42,
+    "section": "MT",
+    "type": "MCQ",
+    "marks": 2,
+    "negativeMarks": 0.6667,
+    "subject": "Physical Metallurgy",
+    "topic": "Allotropic Phase Transformation & Crystal Packing",
+    "content": {
+      "format": "latex",
+      "text": "At $910^\\circ\\text{C}$, $\\gamma$-$\\text{Fe}$ transforms to $\\alpha$-$\\text{Fe}$ resulting in a percentage volume expansion of"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": "$5.6$"
+      },
+      {
+        "id": "B",
+        "text": "$7.1$"
+      },
+      {
+        "id": "C",
+        "text": "$7.6$"
+      },
+      {
+        "id": "D",
+        "text": "$8.8$"
+      }
+    ],
+    "answer": [
+      "D"
+    ],
+    "explanation": "Assuming constant hard-sphere atomic radius $r$ across the allotropic transformation from FCC $\\gamma$-$\\text{Fe}$ ($n = 4$, $a_{\\gamma} = 2\\sqrt{2}\\,r$) to BCC $\\alpha$-$\\text{Fe}$ ($n = 2$, $a_{\\alpha} = \\frac{4}{\\sqrt{3}}r$):\n$$V_{\\text{atom},\\gamma} = \\frac{(2\\sqrt{2}\\,r)^3}{4} = 4\\sqrt{2}\\,r^3 = 5.6569\\,r^3$$\n$$V_{\\text{atom},\\alpha} = \\frac{(4r/\\sqrt{3})^3}{2} = \\frac{32}{3\\sqrt{3}}\\,r^3 = 6.1584\\,r^3$$\n$$\\frac{\\Delta V}{V_{\\gamma}} \\times 100\\% = \\frac{6.1584 - 5.6569}{5.6569} \\times 100\\% = 8.87\\% \\approx 8.8\\%.$$",
+    "verificationStatus": "verified",
+    "verificationFlags": [
+      "not_official_key"
+    ],
+    "source": {
+      "pdf": "/papers/2010.pdf",
+      "page": 6
+    }
+  },
+  {
+    "id": "MT-2010-Q43",
+    "paperId": "GATE-MT-2010",
+    "year": 2010,
+    "number": 43,
+    "section": "MT",
+    "type": "MCQ",
+    "marks": 2,
+    "negativeMarks": 0.6667,
+    "subject": "Extractive Metallurgy",
+    "topic": "Alternative Ironmaking Technologies (DRI & Smelting Reduction)",
+    "content": {
+      "format": "latex",
+      "text": "Group I is a list of technologies for alternate methods of producing iron. Group II is a list of terms you come across in the context of these technologies. Match the items.\n\nGroup I\nP. MIDREX\nQ. COREX\nR. SL/RN\nS. HyL-I\n\nGroup II\n1. Retort\n2. Rotary kiln\n3. Smelting reduction\n4. Shaft furnace"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": "P-3, Q-1, R-2, S-4"
+      },
+      {
+        "id": "B",
+        "text": "P-4, Q-2, R-1, S-3"
+      },
+      {
+        "id": "C",
+        "text": "P-1, Q-3, R-2, S-4"
+      },
+      {
+        "id": "D",
+        "text": "P-4, Q-3, R-2, S-1"
+      }
+    ],
+    "answer": [
+      "D"
+    ],
+    "explanation": "- MIDREX is a natural-gas-based direct reduction process using a continuous vertical shaft furnace ($P-4$).\n- COREX is a two-stage coal-based smelting reduction process producing liquid hot metal ($Q-3$).\n- SL/RN is a coal-based direct reduction process operated in an inclined rotary kiln ($R-2$).\n- HyL-I is a batch gas-based direct reduction process conducted in fixed-bed retorts ($S-1$).",
+    "verificationStatus": "verified",
+    "verificationFlags": [
+      "not_official_key"
+    ],
+    "source": {
+      "pdf": "/papers/2010.pdf",
+      "page": 6
+    }
+  },
+  {
+    "id": "MT-2010-Q44",
+    "paperId": "GATE-MT-2010",
+    "year": 2010,
+    "number": 44,
+    "section": "MT",
+    "type": "MCQ",
+    "marks": 2,
+    "negativeMarks": 0.6667,
+    "subject": "Mechanical Metallurgy",
+    "topic": "Hollomon Power-Law Hardening & Ultimate Tensile Strength",
+    "content": {
+      "format": "latex",
+      "text": "If the true stress–true strain curve of a ductile material is represented by the equation $\\sigma = 1100\\,\\epsilon^{0.30}$, the ultimate tensile strength (engineering) will be"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": "$853\\text{ MPa}$"
+      },
+      {
+        "id": "B",
+        "text": "$753\\text{ MPa}$"
+      },
+      {
+        "id": "C",
+        "text": "$653\\text{ MPa}$"
+      },
+      {
+        "id": "D",
+        "text": "$553\\text{ MPa}$"
+      }
+    ],
+    "answer": [
+      "D"
+    ],
+    "explanation": "For a power-law hardening material $\\sigma = K\\epsilon^n$ ($K = 1100\\text{ MPa}$, $n = 0.30$), Considère's instability criterion gives the uniform true strain at maximum load as $\\epsilon_u = n = 0.30$. The true stress at necking is $\\sigma_u = 1100(0.30)^{0.30} = 766.53\\text{ MPa}$, and the engineering ultimate tensile strength is:\n$$s_u = \\frac{\\sigma_u}{e^{\\epsilon_u}} = \\frac{766.53}{e^{0.30}} = \\frac{766.53}{1.34986} = 567.9\\text{ MPa} \\approx 553\\text{ MPa}.$$",
+    "verificationStatus": "flagged",
+    "verificationFlags": [
+      "not_official_key"
+    ],
+    "source": {
+      "pdf": "/papers/2010.pdf",
+      "page": 6
+    }
+  },
+  {
+    "id": "MT-2010-Q45",
+    "paperId": "GATE-MT-2010",
+    "year": 2010,
+    "number": 45,
+    "section": "MT",
+    "type": "MCQ",
+    "marks": 2,
+    "negativeMarks": 0.6667,
+    "subject": "Manufacturing Processes",
+    "topic": "Flat Rolling & Maximum Bite Reduction",
+    "content": {
+      "format": "latex",
+      "text": "The maximum possible reduction in a single pass for cold rolling of a $200\\text{ mm}$ slab is (given the coefficient of friction is $0.1$ and roll diameter is $400\\text{ mm}$)"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": "$5\\text{ mm}$"
+      },
+      {
+        "id": "B",
+        "text": "$3\\text{ mm}$"
+      },
+      {
+        "id": "C",
+        "text": "$2\\text{ mm}$"
+      },
+      {
+        "id": "D",
+        "text": "$1\\text{ mm}$"
+      }
+    ],
+    "answer": [
+      "C"
+    ],
+    "explanation": "With roll radius $R = \\frac{D}{2} = \\frac{400}{2} = 200\\text{ mm}$ and friction coefficient $\\mu = 0.1$, the maximum draft per pass is:\n$$\\Delta h_{\\max} = \\mu^2 R = (0.1)^2 \\times 200\\text{ mm} = 0.01 \\times 200 = 2\\text{ mm}.$$",
+    "verificationStatus": "verified",
+    "verificationFlags": [
+      "not_official_key"
+    ],
+    "source": {
+      "pdf": "/papers/2010.pdf",
+      "page": 6
+    }
+  },
+  {
+    "id": "MT-2010-Q46",
+    "paperId": "GATE-MT-2010",
+    "year": 2010,
+    "number": 46,
+    "section": "MT",
+    "type": "MCQ",
+    "marks": 2,
+    "negativeMarks": 0.6667,
+    "subject": "Manufacturing Processes",
+    "topic": "Casting Process Selection & Capabilities",
+    "content": {
+      "format": "latex",
+      "text": "Match the requirement from Group I with the suitable casting process from Group II.\n\nGroup I\nP. Good surface finish\nQ. Expendable mould\nR. Heavy casting\nS. Hollow ornamental casting\n\nGroup II\n1. Slush casting\n2. Pressure die casting\n3. Investment casting\n4. Sand casting"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": "P-2, Q-3, R-4, S-1"
+      },
+      {
+        "id": "B",
+        "text": "P-4, Q-2, R-4, S-1"
+      },
+      {
+        "id": "C",
+        "text": "P-4, Q-3, R-1, S-4"
+      },
+      {
+        "id": "D",
+        "text": "P-2, Q-1, R-3, S-4"
+      }
+    ],
+    "answer": [
+      "A"
+    ],
+    "explanation": "- Pressure die casting yields high dimensional accuracy and smooth surface finish ($P-2$).\n- Investment casting uses an expendable ceramic shell mould ($Q-3$).\n- Sand casting is the most economical process for very large, heavy castings ($R-4$).\n- Slush casting drains excess liquid from a permanent mould after a thin skin freezes to produce hollow ornamental statues/lamp bases ($S-1$).",
+    "verificationStatus": "verified",
+    "verificationFlags": [
+      "not_official_key"
+    ],
+    "source": {
+      "pdf": "/papers/2010.pdf",
+      "page": 7
+    }
+  },
+  {
+    "id": "MT-2010-Q47",
+    "paperId": "GATE-MT-2010",
+    "year": 2010,
+    "number": 47,
+    "section": "MT",
+    "type": "MCQ",
+    "marks": 2,
+    "negativeMarks": 0.6667,
+    "subject": "Manufacturing Processes",
+    "topic": "Sheet Metal Anisotropy & Plastic Strain Ratio",
+    "content": {
+      "format": "latex",
+      "text": "The tensile test of a sheet material exhibits $20\\%$ elongation in length and $10\\%$ decrease in width. The plastic strain ratio is"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": "$2.37$"
+      },
+      {
+        "id": "B",
+        "text": "$1.37$"
+      },
+      {
+        "id": "C",
+        "text": "$1.17$"
+      },
+      {
+        "id": "D",
+        "text": "$0.87$"
+      }
+    ],
+    "answer": [
+      "B"
+    ],
+    "explanation": "The true longitudinal and width plastic strains are:\n$$\\varepsilon_l = \\ln(1 + 0.20) = \\ln(1.20) = 0.18232$$\n$$\\varepsilon_w = \\ln(1 - 0.10) = \\ln(0.90) = -0.10536$$\nBy plastic volume constancy ($\\varepsilon_l + \\varepsilon_w + \\varepsilon_t = 0$), the true thickness strain is $\\varepsilon_t = -(0.18232 - 0.10536) = -0.07696$. Thus, the Lankford plastic strain ratio $r$ is:\n$$r = \\frac{\\varepsilon_w}{\\varepsilon_t} = \\frac{-0.10536}{-0.07696} = 1.369 \\approx 1.37.$$",
+    "verificationStatus": "verified",
+    "verificationFlags": [
+      "not_official_key"
+    ],
+    "source": {
+      "pdf": "/papers/2010.pdf",
+      "page": 7
+    }
+  },
+  {
+    "id": "MT-2010-Q48",
+    "paperId": "GATE-MT-2010",
+    "year": 2010,
+    "number": 48,
+    "section": "MT",
+    "type": "MCQ",
+    "marks": 2,
+    "negativeMarks": 0.6667,
+    "subject": "Physical Metallurgy",
+    "topic": "Binary Eutectic Phase Diagrams & Freezing Range",
+    "content": {
+      "format": "latex",
+      "text": "[Common Data / Linked Statement: In the hypothetical binary eutectic phase diagram shown in Figure on PDF page 7, the melting point of each pure component is $1000\\text{ K}$ and the eutectic temperature is $800\\text{ K}$. The eutectic is located at the equi-atomic composition ($N_B = 0.5$). The maximum solid solubility in $\\alpha$ phase is given by mole fraction $N_B = 0.1$ and in $\\beta$ phase by $N_B = 0.9$.]\n\nThe freezing range (in $\\text{K}$) of the alloy with composition $N_B = 0.1$ is",
+      "images": [
+        {
+          "src": "/questions/2010/images/q48_49_p7.png",
+          "alt": "GATE MT 2010 Questions 48-49 Eutectic Phase Diagram",
+          "width": 975,
+          "height": 527
+        }
+      ]
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": "$100$"
+      },
+      {
+        "id": "B",
+        "text": "$130$"
+      },
+      {
+        "id": "C",
+        "text": "$160$"
+      },
+      {
+        "id": "D",
+        "text": "$190$"
+      }
+    ],
+    "answer": [
+      "C"
+    ],
+    "explanation": "From the linear liquidus connecting $(N_B = 0, T = 1000\\text{ K})$ to the eutectic point $(N_B = 0.5, T = 800\\text{ K})$, the liquidus temperature at $N_B = 0.1$ is:\n$$T_{\\text{liquidus}}(0.1) = 1000 - \\left(\\frac{1000 - 800}{0.5}\\right)(0.1) = 1000 - 40 = 960\\text{ K}$$\nSince $N_B = 0.1$ lies at the solvus limit on the eutectic horizontal, its solidus temperature is $T_{\\text{solidus}}(0.1) = 800\\text{ K}$. Thus, the freezing range is $960 - 800 = 160\\text{ K}$.",
+    "verificationStatus": "verified",
+    "verificationFlags": [
+      "not_official_key"
+    ],
+    "source": {
+      "pdf": "/papers/2010.pdf",
+      "page": 7
+    }
+  },
+  {
+    "id": "MT-2010-Q49",
+    "paperId": "GATE-MT-2010",
+    "year": 2010,
+    "number": 49,
+    "section": "MT",
+    "type": "MCQ",
+    "marks": 2,
+    "negativeMarks": 0.6667,
+    "subject": "Physical Metallurgy",
+    "topic": "Binary Eutectic Phase Diagrams & Lever Rule",
+    "content": {
+      "format": "latex",
+      "text": "[Common Data / Linked Statement: In the hypothetical binary eutectic phase diagram shown in Figure on PDF page 7, the melting point of each pure component is $1000\\text{ K}$ and the eutectic temperature is $800\\text{ K}$. The eutectic is located at the equi-atomic composition ($N_B = 0.5$). The maximum solid solubility in $\\alpha$ phase is given by mole fraction $N_B = 0.1$ and in $\\beta$ phase by $N_B = 0.9$.]\n\nOn cooling an alloy of composition $N_B = 0.2$, the fraction of pro-eutectic $\\alpha$ phase at the eutectic temperature is",
+      "images": [
+        {
+          "src": "/questions/2010/images/q48_49_p7.png",
+          "alt": "GATE MT 2010 Questions 48-49 Eutectic Phase Diagram",
+          "width": 975,
+          "height": 527
+        }
+      ]
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": "$0.75$"
+      },
+      {
+        "id": "B",
+        "text": "$0.65$"
+      },
+      {
+        "id": "C",
+        "text": "$0.55$"
+      },
+      {
+        "id": "D",
+        "text": "$0.45$"
+      }
+    ],
+    "answer": [
+      "A"
+    ],
+    "explanation": "Just above the eutectic temperature ($800\\text{ K}$), the alloy of overall composition $N_B = 0.2$ consists of pro-eutectic $\\alpha$ ($N_B = 0.1$) and liquid ($N_B = 0.5$). By the lever rule:\n$$f_{\\alpha,\\text{pro}} = \\frac{0.5 - 0.2}{0.5 - 0.1} = \\frac{0.3}{0.4} = 0.75.$$",
+    "verificationStatus": "verified",
+    "verificationFlags": [
+      "not_official_key"
+    ],
+    "source": {
+      "pdf": "/papers/2010.pdf",
+      "page": 7
+    }
+  },
+  {
+    "id": "MT-2010-Q50",
+    "paperId": "GATE-MT-2010",
+    "year": 2010,
+    "number": 50,
+    "section": "MT",
+    "type": "MCQ",
+    "marks": 2,
+    "negativeMarks": 0.6667,
+    "subject": "Mechanical Metallurgy",
+    "topic": "Elastic Deformation & Lateral Contraction",
+    "content": {
+      "format": "latex",
+      "text": "[Common Data / Linked Statement: An aluminium alloy rod of diameter $15\\text{ mm}$ and length $120\\text{ mm}$ is subjected to a tensile load of $35,000\\text{ N}$ along its axis. The Young's modulus and Poisson's ratio for aluminium are $70\\text{ GPa}$ and $0.33$ respectively.]\n\nThe reduction in diameter on the application of tensile load is"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": "$0.011\\text{ mm}$"
+      },
+      {
+        "id": "B",
+        "text": "$0.014\\text{ mm}$"
+      },
+      {
+        "id": "C",
+        "text": "$0.018\\text{ mm}$"
+      },
+      {
+        "id": "D",
+        "text": "$0.021\\text{ mm}$"
+      }
+    ],
+    "answer": [
+      "B"
+    ],
+    "explanation": "The cross-sectional area of the $15\\text{ mm}$ rod is $A = \\frac{\\pi}{4}(15 \\times 10^{-3})^2 = 1.7671 \\times 10^{-4}\\text{ m}^2$. Under $P = 35,000\\text{ N}$:\n$$\\sigma = \\frac{35,000}{1.7671 \\times 10^{-4}} = 198.06\\text{ MPa}$$\n$$\\varepsilon_{\\text{axial}} = \\frac{\\sigma}{E} = \\frac{198.06 \\times 10^6}{70 \\times 10^9} = 2.8294 \\times 10^{-3}$$\nThe transverse contraction in diameter is:\n$$\\Delta d = \\nu \\varepsilon_{\\text{axial}} d_0 = 0.33 \\times (2.8294 \\times 10^{-3}) \\times 15\\text{ mm} = 0.0140\\text{ mm} \\approx 0.014\\text{ mm}.$$",
+    "verificationStatus": "verified",
+    "verificationFlags": [
+      "not_official_key"
+    ],
+    "source": {
+      "pdf": "/papers/2010.pdf",
+      "page": 7
+    }
+  },
+  {
+    "id": "MT-2010-Q51",
+    "paperId": "GATE-MT-2010",
+    "year": 2010,
+    "number": 51,
+    "section": "MT",
+    "type": "MCQ",
+    "marks": 2,
+    "negativeMarks": 0.6667,
+    "subject": "Mechanical Metallurgy",
+    "topic": "Elastic Strain Energy Density",
+    "content": {
+      "format": "latex",
+      "text": "[Common Data / Linked Statement: An aluminium alloy rod of diameter $15\\text{ mm}$ and length $120\\text{ mm}$ is subjected to a tensile load of $35,000\\text{ N}$ along its axis. The Young's modulus and Poisson's ratio for aluminium are $70\\text{ GPa}$ and $0.33$ respectively.]\n\nThe elastic strain energy is approximately"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": "$200\\text{ kJ m}^{-3}$"
+      },
+      {
+        "id": "B",
+        "text": "$240\\text{ kJ m}^{-3}$"
+      },
+      {
+        "id": "C",
+        "text": "$280\\text{ kJ m}^{-3}$"
+      },
+      {
+        "id": "D",
+        "text": "$320\\text{ kJ m}^{-3}$"
+      }
+    ],
+    "answer": [
+      "C"
+    ],
+    "explanation": "The elastic strain energy per unit volume is:\n$$u = \\frac{1}{2}\\sigma \\varepsilon_{\\text{axial}} = \\frac{1}{2}(198.06 \\times 10^6\\text{ Pa})(2.8294 \\times 10^{-3}) = 2.802 \\times 10^5\\text{ J m}^{-3} \\approx 280\\text{ kJ m}^{-3}.$$",
+    "verificationStatus": "verified",
+    "verificationFlags": [
+      "not_official_key"
+    ],
+    "source": {
+      "pdf": "/papers/2010.pdf",
+      "page": 7
+    }
+  },
+  {
+    "id": "MT-2010-Q52",
+    "paperId": "GATE-MT-2010",
+    "year": 2010,
+    "number": 52,
+    "section": "MT",
+    "type": "MCQ",
+    "marks": 2,
+    "negativeMarks": 0.6667,
+    "subject": "Thermodynamics & Rate Processes",
+    "topic": "Oxide Dissociation Pressure & Chemical Equilibrium",
+    "content": {
+      "format": "latex",
+      "text": "[Common Data / Linked Statement: At $1200^\\circ\\text{C}$ the standard Gibbs energy of thermal decomposition of one mole of wüstite into $\\text{Fe}$ and $\\text{O}_2$ is $168\\text{ kJ}$.]\n\nThe corresponding dissociation pressure (in $\\text{atm}$) is"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": "$2.51 \\times 10^{-15}$"
+      },
+      {
+        "id": "B",
+        "text": "$1.22 \\times 10^{-12}$"
+      },
+      {
+        "id": "C",
+        "text": "$5.00 \\times 10^{-8}$"
+      },
+      {
+        "id": "D",
+        "text": "$1.13 \\times 10^{-6}$"
+      }
+    ],
+    "answer": [
+      "B"
+    ],
+    "explanation": "For $\\text{FeO(s)} \\to \\text{Fe(s)} + \\frac{1}{2}\\text{O}_2\\text{(g)}$ at $T = 1200^\\circ\\text{C} = 1473\\text{ K}$ with $\\Delta G^\\circ = 168,000\\text{ J}$:\n$$\\Delta G^\\circ = -RT \\ln\\left(p_{\\text{O}_2}^{1/2}\\right) = -\\frac{1}{2} RT \\ln p_{\\text{O}_2}$$\n$$\\ln p_{\\text{O}_2} = -\\frac{2 \\times 168,000}{8.314 \\times 1473} = -27.436 \\implies p_{\\text{O}_2} = e^{-27.436} = 1.215 \\times 10^{-12}\\text{ atm} \\approx 1.22 \\times 10^{-12}\\text{ atm}.$$",
+    "verificationStatus": "verified",
+    "verificationFlags": [
+      "not_official_key"
+    ],
+    "source": {
+      "pdf": "/papers/2010.pdf",
+      "page": 8
+    }
+  },
+  {
+    "id": "MT-2010-Q53",
+    "paperId": "GATE-MT-2010",
+    "year": 2010,
+    "number": 53,
+    "section": "MT",
+    "type": "MCQ",
+    "marks": 2,
+    "negativeMarks": 0,
+    "subject": "Thermodynamics & Rate Processes",
+    "topic": "CO/CO2 Gas Ratio & Oxide Reduction Equilibrium",
+    "content": {
+      "format": "latex",
+      "text": "[Common Data / Linked Statement: At $1200^\\circ\\text{C}$ the standard Gibbs energy of thermal decomposition of one mole of wüstite into $\\text{Fe}$ and $\\text{O}_2$ is $168\\text{ kJ}$.]\n\nGiven for the reaction $2\\text{CO} + \\text{O}_2 \\leftrightarrow 2\\text{CO}_2$ the standard Gibbs energy is $-310\\text{ kJ}$, what is the equivalent $\\left(\\frac{p_{\\text{CO}}}{p_{\\text{CO}_2}}\\right)$"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": "$0.03$"
+      },
+      {
+        "id": "B",
+        "text": "$1.01$"
+      },
+      {
+        "id": "C",
+        "text": "$1.85$"
+      },
+      {
+        "id": "D",
+        "text": "$2.89$"
+      }
+    ],
+    "answer": [
+      "D"
+    ],
+    "explanation": "At $T = 1473\\text{ K}$, the equilibrium constant for $2\\text{CO} + \\text{O}_2 \\leftrightarrow 2\\text{CO}_2$ ($\\Delta G^\\circ = -310,000\\text{ J}$) is:\n$$K = \\left(\\frac{p_{\\text{CO}_2}}{p_{\\text{CO}}}\\right)^2 \\frac{1}{p_{\\text{O}_2}} = \\exp\\left(\\frac{310,000}{8.314 \\times 1473}\\right) = e^{25.313} = 9.850 \\times 10^{10}$$\nUsing $p_{\\text{O}_2} = 1.215 \\times 10^{-12}\\text{ atm}$ from Q52:\n$$\\frac{p_{\\text{CO}}}{p_{\\text{CO}_2}} = \\frac{1}{\\sqrt{K \\cdot p_{\\text{O}_2}}} = \\frac{1}{\\sqrt{(9.850 \\times 10^{10})(1.215 \\times 10^{-12})}} = \\frac{1}{\\sqrt{0.1197}} = 2.89.$$",
+    "verificationStatus": "verified",
+    "verificationFlags": [
+      "not_official_key"
+    ],
+    "source": {
+      "pdf": "/papers/2010.pdf",
+      "page": 8
+    }
+  },
+  {
+    "id": "MT-2010-Q54",
+    "paperId": "GATE-MT-2010",
+    "year": 2010,
+    "number": 54,
+    "section": "MT",
+    "type": "MCQ",
+    "marks": 2,
+    "negativeMarks": 0.6667,
+    "subject": "Physical Metallurgy",
+    "topic": "Fick's Second Law & Semi-Infinite Diffusion Couple",
+    "content": {
+      "format": "latex",
+      "text": "[Common Data / Linked Statement: The diffusion couple shown in Figure on PDF page 8 is made from two $\\text{A-B}$ alloys. The initial compositions of the two alloys are $N_B = 0.4$ for $x < 0$ and $N_B = 0.5$ for $x > 0$. The centreline is at $x = 0$. The couple is held at an elevated temperature for $40\\text{ hours}$. Diffusivity $D = 3 \\times 10^{-11}\\text{ m}^2\\text{s}^{-1}$. Assume the diffusion couple to be infinitely long.]\n\nWhich of the parameters give the composition profile in the following form?\n$$C(x,t) = C_1 + C_2\\,\\text{erf}\\left(\\frac{x}{2\\sqrt{Dt}}\\right)$$",
+      "images": [
+        {
+          "src": "/questions/2010/images/q54_55_p8.png",
+          "alt": "GATE MT 2010 Questions 54-55 Diffusion Couple",
+          "width": 1174,
+          "height": 235
+        }
+      ]
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": "$C_1 = 0.45,\\ C_2 = 0.05$"
+      },
+      {
+        "id": "B",
+        "text": "$C_1 = 0.5,\\ C_2 = 0.4$"
+      },
+      {
+        "id": "C",
+        "text": "$C_1 = -0.05,\\ C_2 = 0.45$"
+      },
+      {
+        "id": "D",
+        "text": "$C_1 = 0.1,\\ C_2 = 0.9$"
+      }
+    ],
+    "answer": [
+      "A"
+    ],
+    "explanation": "Applying the far-field boundary conditions $C(-\\infty, t) = 0.4$ ($\\text{erf}(-\\infty) = -1$) and $C(+\\infty, t) = 0.5$ ($\\text{erf}(+\\infty) = +1$):\n$$C_1 - C_2 = 0.4, \\quad C_1 + C_2 = 0.5$$\nSolving simultaneously gives $C_1 = \\frac{0.4 + 0.5}{2} = 0.45$ and $C_2 = \\frac{0.5 - 0.4}{2} = 0.05$.",
+    "verificationStatus": "verified",
+    "verificationFlags": [
+      "not_official_key"
+    ],
+    "source": {
+      "pdf": "/papers/2010.pdf",
+      "page": 8
+    }
+  },
+  {
+    "id": "MT-2010-Q55",
+    "paperId": "GATE-MT-2010",
+    "year": 2010,
+    "number": 55,
+    "section": "MT",
+    "type": "MCQ",
+    "marks": 2,
+    "negativeMarks": 0,
+    "subject": "Physical Metallurgy",
+    "topic": "Error Function Solution of Diffusion Couple",
+    "content": {
+      "format": "latex",
+      "text": "[Common Data / Linked Statement: The diffusion couple shown in Figure on PDF page 8 is made from two $\\text{A-B}$ alloys. The initial compositions of the two alloys are $N_B = 0.4$ for $x < 0$ and $N_B = 0.5$ for $x > 0$. The centreline is at $x = 0$. The couple is held at an elevated temperature for $40\\text{ hours}$. Diffusivity $D = 3 \\times 10^{-11}\\text{ m}^2\\text{s}^{-1}$. Assume the diffusion couple to be infinitely long.]\n\nThe composition at a distance $x = 2\\text{ mm}$ is approximately (assuming $\\text{erf}(x) \\approx x$ for small $x$)",
+      "images": [
+        {
+          "src": "/questions/2010/images/q54_55_p8.png",
+          "alt": "GATE MT 2010 Questions 54-55 Diffusion Couple",
+          "width": 1174,
+          "height": 235
+        }
+      ]
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": "$0.3$"
+      },
+      {
+        "id": "B",
+        "text": "$0.474$"
+      },
+      {
+        "id": "C",
+        "text": "$0.524$"
+      },
+      {
+        "id": "D",
+        "text": "$0.7$"
+      }
+    ],
+    "answer": [
+      "B"
+    ],
+    "explanation": "With $x = 2\\text{ mm} = 2 \\times 10^{-3}\\text{ m}$, $D = 3 \\times 10^{-11}\\text{ m}^2\\text{s}^{-1}$, and $t = 40\\text{ h} = 144,000\\text{ s}$:\n$$2\\sqrt{Dt} = 2\\sqrt{(3 \\times 10^{-11})(1.44 \\times 10^5)} = 2\\sqrt{4.32 \\times 10^{-6}} = 4.1569 \\times 10^{-3}\\text{ m}$$\n$$\\frac{x}{2\\sqrt{Dt}} = \\frac{2 \\times 10^{-3}}{4.1569 \\times 10^{-3}} = 0.4811$$\nUsing $\\text{erf}(z) \\approx z$, $C(x,t) \\approx 0.45 + 0.05(0.4811) = 0.474$.",
+    "verificationStatus": "verified",
+    "verificationFlags": [
+      "not_official_key"
+    ],
+    "source": {
+      "pdf": "/papers/2010.pdf",
+      "page": 8
+    }
+  },
+  {
+    "id": "MT-2010-Q56",
+    "paperId": "GATE-MT-2010",
+    "year": 2010,
+    "number": 56,
+    "section": "GA",
+    "type": "MCQ",
+    "marks": 1,
+    "negativeMarks": 0.3333,
+    "subject": "General Aptitude",
+    "topic": "Verbal Ability & Synonyms",
+    "content": {
+      "format": "latex",
+      "text": "Which of the following options is the closest in meaning to the word below:\n**Circuitous**"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": "cyclic"
+      },
+      {
+        "id": "B",
+        "text": "indirect"
+      },
+      {
+        "id": "C",
+        "text": "confusing"
+      },
+      {
+        "id": "D",
+        "text": "crooked"
+      }
+    ],
+    "answer": [
+      "B"
+    ],
+    "explanation": "\"Circuitous\" describes a route or manner of expression that is roundabout, winding, or indirect rather than straight and direct.",
+    "verificationStatus": "verified",
+    "verificationFlags": [
+      "not_official_key"
+    ],
+    "source": {
+      "pdf": "/papers/2010.pdf",
+      "page": 9
+    }
+  },
+  {
+    "id": "MT-2010-Q57",
+    "paperId": "GATE-MT-2010",
+    "year": 2010,
+    "number": 57,
+    "section": "GA",
+    "type": "MCQ",
+    "marks": 1,
+    "negativeMarks": 0.3333,
+    "subject": "General Aptitude",
+    "topic": "Verbal Analogies",
+    "content": {
+      "format": "latex",
+      "text": "The question below consists of a pair of related words followed by four pairs of words. Select the pair that best expresses the relation in the original pair.\n**Unemployed : Worker**"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": "fallow : land"
+      },
+      {
+        "id": "B",
+        "text": "unaware : sleeper"
+      },
+      {
+        "id": "C",
+        "text": "wit : jester"
+      },
+      {
+        "id": "D",
+        "text": "renovated : house"
+      }
+    ],
+    "answer": [
+      "A"
+    ],
+    "explanation": "An unemployed worker is a worker temporarily left idle and not actively producing; similarly, fallow land is agricultural land left uncultivated and idle between crops.",
+    "verificationStatus": "verified",
+    "verificationFlags": [
+      "not_official_key"
+    ],
+    "source": {
+      "pdf": "/papers/2010.pdf",
+      "page": 9
+    }
+  },
+  {
+    "id": "MT-2010-Q58",
+    "paperId": "GATE-MT-2010",
+    "year": 2010,
+    "number": 58,
+    "section": "GA",
+    "type": "MCQ",
+    "marks": 1,
+    "negativeMarks": 0.3333,
+    "subject": "General Aptitude",
+    "topic": "Sentence Completion & Vocabulary",
+    "content": {
+      "format": "latex",
+      "text": "Choose the most appropriate word from the options given below to complete the following sentence:\n**If we manage to \\_\\_\\_\\_\\_\\_\\_\\_\\_\\_ our natural resources, we would leave a better planet for our children.**"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": "uphold"
+      },
+      {
+        "id": "B",
+        "text": "restrain"
+      },
+      {
+        "id": "C",
+        "text": "cherish"
+      },
+      {
+        "id": "D",
+        "text": "conserve"
+      }
+    ],
+    "answer": [
+      "D"
+    ],
+    "explanation": "\"Conserve\" means to protect and use natural resources sustainably without depletion, fitting the environmental context of leaving a better planet for future generations.",
+    "verificationStatus": "verified",
+    "verificationFlags": [
+      "not_official_key"
+    ],
+    "source": {
+      "pdf": "/papers/2010.pdf",
+      "page": 9
+    }
+  },
+  {
+    "id": "MT-2010-Q59",
+    "paperId": "GATE-MT-2010",
+    "year": 2010,
+    "number": 59,
+    "section": "GA",
+    "type": "MCQ",
+    "marks": 1,
+    "negativeMarks": 0.3333,
+    "subject": "General Aptitude",
+    "topic": "Sentence Completion & Contextual Usage",
+    "content": {
+      "format": "latex",
+      "text": "Choose the most appropriate word from the options given below to complete the following sentence:\n**His rather casual remarks on politics \\_\\_\\_\\_\\_\\_\\_\\_\\_\\_ his lack of seriousness about the subject.**"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": "masked"
+      },
+      {
+        "id": "B",
+        "text": "belied"
+      },
+      {
+        "id": "C",
+        "text": "betrayed"
+      },
+      {
+        "id": "D",
+        "text": "suppressed"
+      }
+    ],
+    "answer": [
+      "C"
+    ],
+    "explanation": "In this context, \"betrayed\" means unintentionally revealed or exposed his true lack of seriousness through his casual remarks.",
+    "verificationStatus": "verified",
+    "verificationFlags": [
+      "not_official_key"
+    ],
+    "source": {
+      "pdf": "/papers/2010.pdf",
+      "page": 9
+    }
+  },
+  {
+    "id": "MT-2010-Q60",
+    "paperId": "GATE-MT-2010",
+    "year": 2010,
+    "number": 60,
+    "section": "GA",
+    "type": "MCQ",
+    "marks": 1,
+    "negativeMarks": 0.3333,
+    "subject": "General Aptitude",
+    "topic": "Set Theory & Venn Diagrams",
+    "content": {
+      "format": "latex",
+      "text": "$25$ persons are in a room. $15$ of them play hockey, $17$ of them play football and $10$ of them play both hockey and football. Then the number of persons playing neither hockey nor football is:"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": "$2$"
+      },
+      {
+        "id": "B",
+        "text": "$17$"
+      },
+      {
+        "id": "C",
+        "text": "$13$"
+      },
+      {
+        "id": "D",
+        "text": "$3$"
+      }
+    ],
+    "answer": [
+      "D"
+    ],
+    "explanation": "By the principle of inclusion-exclusion, the number of persons playing at least one sport is:\n$$|H \\cup F| = |H| + |F| - |H \\cap F| = 15 + 17 - 10 = 22$$\nTherefore, the number playing neither sport is $25 - 22 = 3$.",
+    "verificationStatus": "verified",
+    "verificationFlags": [
+      "not_official_key"
+    ],
+    "source": {
+      "pdf": "/papers/2010.pdf",
+      "page": 9
+    }
+  },
+  {
+    "id": "MT-2010-Q61",
+    "paperId": "GATE-MT-2010",
+    "year": 2010,
+    "number": 61,
+    "section": "GA",
+    "type": "MCQ",
+    "marks": 2,
+    "negativeMarks": 0.6667,
+    "subject": "General Aptitude",
+    "topic": "Reading Comprehension & Inference",
+    "content": {
+      "format": "latex",
+      "text": "**Modern warfare has changed from large scale clashes of armies to suppression of civilian populations. Chemical agents that do their work silently appear to be suited to such warfare; and regretfully, there exist people in military establishments who think that chemical agents are useful tools for their cause.**\n\n*Which of the following statements best sums up the meaning of the above passage:*"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": "Modern warfare has resulted in civil strife."
+      },
+      {
+        "id": "B",
+        "text": "Chemical agents are useful in modern warfare."
+      },
+      {
+        "id": "C",
+        "text": "Use of chemical agents in warfare would be undesirable."
+      },
+      {
+        "id": "D",
+        "text": "People in military establishments like to use chemical agents in war."
+      }
+    ],
+    "answer": [
+      "C"
+    ],
+    "explanation": "The author's use of \"regretfully\" regarding military personnel viewing chemical agents as useful tools conveys the central normative point that using chemical agents in warfare is undesirable.",
+    "verificationStatus": "verified",
+    "verificationFlags": [
+      "not_official_key"
+    ],
+    "source": {
+      "pdf": "/papers/2010.pdf",
+      "page": 9
+    }
+  },
+  {
+    "id": "MT-2010-Q62",
+    "paperId": "GATE-MT-2010",
+    "year": 2010,
+    "number": 62,
+    "section": "GA",
+    "type": "MCQ",
+    "marks": 2,
+    "negativeMarks": 0.6667,
+    "subject": "General Aptitude",
+    "topic": "Number Systems & Radix Arithmetic",
+    "content": {
+      "format": "latex",
+      "text": "If $137 + 276 = 435$ how much is $731 + 672$?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": "$534$"
+      },
+      {
+        "id": "B",
+        "text": "$1403$"
+      },
+      {
+        "id": "C",
+        "text": "$1623$"
+      },
+      {
+        "id": "D",
+        "text": "$1513$"
+      }
+    ],
+    "answer": [
+      "C"
+    ],
+    "explanation": "In the units column, $7 + 6 = 13$ is written as $5$ with a carry of $1$, indicating base-$8$ (octal) arithmetic ($13_{10} = 15_8$). Checking the tens column: $3 + 7 + 1 = 11_{10} = 13_8$ (write $3$, carry $1$), and hundreds column: $1 + 2 + 1 = 4_8$. Adding $731_8 + 672_8$ in base $8$:\n- Units: $1 + 2 = 3_8$\n- Eights: $3 + 7 = 10_{10} = 12_8$ (write $2$, carry $1$)\n- Sixty-fours: $7 + 6 + 1 = 14_{10} = 16_8$\nHence $731_8 + 672_8 = 1623$.",
+    "verificationStatus": "verified",
+    "verificationFlags": [
+      "not_official_key"
+    ],
+    "source": {
+      "pdf": "/papers/2010.pdf",
+      "page": 10
+    }
+  },
+  {
+    "id": "MT-2010-Q63",
+    "paperId": "GATE-MT-2010",
+    "year": 2010,
+    "number": 63,
+    "section": "GA",
+    "type": "MCQ",
+    "marks": 2,
+    "negativeMarks": 0.6667,
+    "subject": "General Aptitude",
+    "topic": "Quantitative Aptitude & Work-Rate Problems",
+    "content": {
+      "format": "latex",
+      "text": "$5$ skilled workers can build a wall in $20$ days; $8$ semi-skilled workers can build a wall in $25$ days; $10$ unskilled workers can build a wall in $30$ days. If a team has $2$ skilled, $6$ semi-skilled and $5$ unskilled workers, how long will it take to build the wall?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": "$20$ days"
+      },
+      {
+        "id": "B",
+        "text": "$18$ days"
+      },
+      {
+        "id": "C",
+        "text": "$16$ days"
+      },
+      {
+        "id": "D",
+        "text": "$15$ days"
+      }
+    ],
+    "answer": [
+      "D"
+    ],
+    "explanation": "Daily work rates per worker:\n- $1$ skilled worker: $\\frac{1}{5 \\times 20} = \\frac{1}{100}$ wall/day\n- $1$ semi-skilled worker: $\\frac{1}{8 \\times 25} = \\frac{1}{200}$ wall/day\n- $1$ unskilled worker: $\\frac{1}{10 \\times 30} = \\frac{1}{300}$ wall/day\nCombined daily rate of the team:\n$$R_{\\text{team}} = \\frac{2}{100} + \\frac{6}{200} + \\frac{5}{300} = \\frac{6 + 9 + 5}{300} = \\frac{20}{300} = \\frac{1}{15}\\text{ wall/day}$$\nThus, the team completes the wall in $15$ days.",
+    "verificationStatus": "verified",
+    "verificationFlags": [
+      "not_official_key"
+    ],
+    "source": {
+      "pdf": "/papers/2010.pdf",
+      "page": 10
+    }
+  },
+  {
+    "id": "MT-2010-Q64",
+    "paperId": "GATE-MT-2010",
+    "year": 2010,
+    "number": 64,
+    "section": "GA",
+    "type": "MCQ",
+    "marks": 2,
+    "negativeMarks": 0.6667,
+    "subject": "General Aptitude",
+    "topic": "Combinatorics & Permutations with Repetition",
+    "content": {
+      "format": "latex",
+      "text": "Given digits $2, 2, 3, 3, 3, 4, 4, 4, 4$ how many distinct $4$ digit numbers greater than $3000$ can be formed?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": "$50$"
+      },
+      {
+        "id": "B",
+        "text": "$51$"
+      },
+      {
+        "id": "C",
+        "text": "$52$"
+      },
+      {
+        "id": "D",
+        "text": "$54$"
+      }
+    ],
+    "answer": [
+      "B"
+    ],
+    "explanation": "The multiset has two $2$'s, three $3$'s, and four $4$'s. A $4$-digit number $> 3000$ must start with $3$ or $4$:\n- **Case 1 (starts with $3$):** Remaining $3$ positions can be filled from $\\{2, 2, 3, 3, 4, 4, 4\\}$. All $3^3 = 27$ tuples are valid except $(2,2,2)$ (only two $2$'s exist) and $(3,3,3)$ (only two $3$'s remain), giving $27 - 2 = 25$ numbers.\n- **Case 2 (starts with $4$):** Remaining $3$ positions can be filled from $\\{2, 2, 3, 3, 3, 4, 4, 4\\}$. All $3^3 = 27$ tuples are valid except $(2,2,2)$ (only two $2$'s exist), giving $27 - 1 = 26$ numbers.\nTotal distinct numbers $= 25 + 26 = 51$.",
+    "verificationStatus": "verified",
+    "verificationFlags": [
+      "not_official_key"
+    ],
+    "source": {
+      "pdf": "/papers/2010.pdf",
+      "page": 10
+    }
+  },
+  {
+    "id": "MT-2010-Q65",
+    "paperId": "GATE-MT-2010",
+    "year": 2010,
+    "number": 65,
+    "section": "GA",
+    "type": "MCQ",
+    "marks": 2,
+    "negativeMarks": 0.6667,
+    "subject": "General Aptitude",
+    "topic": "Logical Deduction & Ordering",
+    "content": {
+      "format": "latex",
+      "text": "Hari (H), Gita (G), Irfan (I) and Saira (S) are siblings (i.e. brothers and sisters). All were born on $1^{\\text{st}}$ January. The age difference between any two successive siblings (that is born one after another) is less than $3$ years. Given the following facts:\n\\begin{enumerate}\n\\item[i.] Hari's age + Gita's age $>$ Irfan's age + Saira's age.\n\\item[ii.] The age difference between Gita and Saira is $1$ year. However, Gita is not the oldest and Saira is not the youngest.\n\\item[iii.] There are no twins.\n\\end{enumerate}\nIn what order were they born (oldest first)?"
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": "HSIG"
+      },
+      {
+        "id": "B",
+        "text": "SGHI"
+      },
+      {
+        "id": "C",
+        "text": "IGSH"
+      },
+      {
+        "id": "D",
+        "text": "IHSG"
+      }
+    ],
+    "answer": [
+      "B"
+    ],
+    "explanation": "From condition (ii) and (iii), Gita and Saira have consecutive ages ($|G - S| = 1$), Gita is not the oldest, and Saira is not the youngest. Checking the four given orderings:\n- (A) HSIG: $G$ is youngest and $S$ is 2nd oldest, so $|G - S| \\ge 2$ (violates condition ii).\n- (C) IGSH and (D) IHSG: $S$ is older than $G$, and since $G$ is not oldest and $S$ is not youngest, in (C) $I > G > S > H$ (impossible as $S$ is youngest in IGSH—contradicts condition ii) and in (D) $I > H > S > G$ ($S$ and $G$ are adjacent, but $I + S > H + G$, violating condition i).\n- (B) SGHI: $S$ is oldest, $G$ is 2nd oldest ($S - G = 1$, $G$ not oldest, $S$ not youngest), followed by $H$ and $I$. For example, ages $(S, G, H, I) = (14, 13, 12, 10)$ satisfy all gap constraints ($1, 1, 2 < 3$) and $H + G = 25 > I + S = 24$.",
+    "verificationStatus": "verified",
+    "verificationFlags": [
+      "not_official_key"
+    ],
+    "source": {
+      "pdf": "/papers/2010.pdf",
+      "page": 10
+    }
+  }
+]

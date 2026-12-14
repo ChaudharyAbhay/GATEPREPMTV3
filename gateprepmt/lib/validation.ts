@@ -23,12 +23,24 @@ function isRecord(value: unknown): value is Record<string, unknown> {
 
 function isValidNatRange(value: unknown): value is NatAnswerRange {
   if (!isRecord(value)) return false;
-  return (
+  const baseValid =
     typeof value.min === "number" &&
     Number.isFinite(value.min) &&
     typeof value.max === "number" &&
-    Number.isFinite(value.max)
-  );
+    Number.isFinite(value.max);
+  if (!baseValid) return false;
+  if (value.acceptedRanges !== undefined) {
+    if (!Array.isArray(value.acceptedRanges)) return false;
+    return value.acceptedRanges.every(
+      (r) =>
+        isRecord(r) &&
+        typeof r.min === "number" &&
+        Number.isFinite(r.min) &&
+        typeof r.max === "number" &&
+        Number.isFinite(r.max)
+    );
+  }
+  return true;
 }
 
 function isValidOptions(value: unknown): value is QuestionOption[] {

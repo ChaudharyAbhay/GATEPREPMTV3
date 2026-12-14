@@ -36,6 +36,7 @@ export interface NatAnswerRange {
   max: number;
   exact?: number;
   unit?: string;
+  acceptedRanges?: Array<{ min: number; max: number }>;
 }
 
 export type QuestionAnswer = string[] | NatAnswerRange | null;

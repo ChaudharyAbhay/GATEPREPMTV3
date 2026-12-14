@@ -1,0 +1,24 @@
+{
+  "id": "GATE-MT-2021",
+  "year": 2021,
+  "title": "GATE Metallurgical Engineering (MT) 2021",
+  "subject": "Metallurgical Engineering",
+  "durationMinutes": 180,
+  "totalQuestions": 65,
+  "totalMarks": 100,
+  "pdfUrl": "/papers/2021.pdf",
+  "availabilityStatus": "available",
+  "markingScheme": {
+    "mcq1MarkNegative": 0.333333,
+    "mcq2MarkNegative": 0.666667,
+    "msqNegative": 0,
+    "msqPartialCredit": false,
+    "natNegative": 0
+  },
+  "instructions": [
+    "GATE MT 2021 contains 65 questions totaling 100 marks (Duration: 180 minutes).",
+    "General Aptitude (Q1-Q10): 5 x 1-mark and 5 x 2-mark MCQs.",
+    "Metallurgical Engineering (Q11-Q65): 25 x 1-mark and 30 x 2-mark questions across MCQ and NAT formats.",
+    "All 65 answer keys are verified against the official IIT Bombay GATE 2021 Answer Key."
+  ]
+}

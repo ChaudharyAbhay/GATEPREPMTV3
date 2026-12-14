@@ -52,6 +52,11 @@ function formatOfficialAnswer(ev: QuestionEvaluation): string {
     return ans.join(", ");
   }
   const range = ans as NatAnswerRange;
+  if (Array.isArray(range.acceptedRanges) && range.acceptedRanges.length > 0) {
+    return range.acceptedRanges
+      .map((r) => (r.min === r.max ? String(r.min) : `${r.min} to ${r.max}`))
+      .join(" OR ");
+  }
   if (range.min === range.max) {
     return String(range.min);
   }

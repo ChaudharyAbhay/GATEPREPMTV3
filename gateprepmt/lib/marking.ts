@@ -154,7 +154,12 @@ export function evaluateQuestionResponse(
 
   // Allow tiny floating-point tolerance at boundaries
   const eps = 1e-6;
-  const inRange = parsed >= range.min - eps && parsed <= range.max + eps;
+  const inRange =
+    Array.isArray(range.acceptedRanges) && range.acceptedRanges.length > 0
+      ? range.acceptedRanges.some(
+          (r) => parsed >= r.min - eps && parsed <= r.max + eps
+        )
+      : parsed >= range.min - eps && parsed <= range.max + eps;
 
   if (inRange) {
     return {

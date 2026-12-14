@@ -1,0 +1,23 @@
+{
+  "id": "GATE-MT-2009",
+  "year": 2009,
+  "title": "GATE Metallurgical Engineering (MT) 2009",
+  "subject": "Metallurgical Engineering",
+  "durationMinutes": 180,
+  "totalQuestions": 60,
+  "totalMarks": 100,
+  "pdfUrl": "/papers/2009.pdf",
+  "availabilityStatus": "available",
+  "markingScheme": {
+    "mcq1MarkNegative": 0.333333,
+    "mcq2MarkNegative": 0.666667,
+    "msqNegative": 0,
+    "msqPartialCredit": false,
+    "natNegative": 0
+  },
+  "instructions": [
+    "GATE MT 2009 contains 60 single-choice MCQs totaling 100 marks (Duration: 180 minutes).",
+    "Questions 1-20 carry 1 mark (-1/3 negative for wrong answers).",
+    "Questions 21-60 carry 2 marks (-2/3 negative for wrong answers, except linked-answer follow-ups Q58 and Q60 which carry 0 negative marking)."
+  ]
+}

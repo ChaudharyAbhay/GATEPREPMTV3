@@ -1,0 +1,23 @@
+{
+  "id": "GATE-MT-2010",
+  "year": 2010,
+  "title": "GATE Metallurgical Engineering (MT) 2010",
+  "subject": "Metallurgical Engineering",
+  "durationMinutes": 180,
+  "totalQuestions": 65,
+  "totalMarks": 100,
+  "pdfUrl": "/papers/2010.pdf",
+  "availabilityStatus": "available",
+  "markingScheme": {
+    "mcq1MarkNegative": 0.333333,
+    "mcq2MarkNegative": 0.666667,
+    "msqNegative": 0,
+    "msqPartialCredit": false,
+    "natNegative": 0
+  },
+  "instructions": [
+    "GATE MT 2010 contains 65 single-choice MCQs totaling 100 marks (Duration: 180 minutes).",
+    "Core Metallurgy Q1-Q25 (1 mark) and Q26-Q55 (2 marks), plus General Aptitude Q56-Q60 (1 mark) and Q61-Q65 (2 marks).",
+    "Negative marking is 1/3 for 1-mark questions and 2/3 for 2-mark questions (except linked-answer follow-ups Q53 and Q55 which carry 0 negative marking)."
+  ]
+}

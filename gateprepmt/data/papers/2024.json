@@ -1,0 +1,24 @@
+{
+  "id": "GATE-MT-2024",
+  "year": 2024,
+  "title": "GATE Metallurgical Engineering (MT) 2024",
+  "subject": "Metallurgical Engineering",
+  "durationMinutes": 180,
+  "totalQuestions": 65,
+  "totalMarks": 100,
+  "pdfUrl": "/papers/2024.pdf",
+  "availabilityStatus": "available",
+  "markingScheme": {
+    "mcq1MarkNegative": 0.333333,
+    "mcq2MarkNegative": 0.666667,
+    "msqNegative": 0,
+    "msqPartialCredit": false,
+    "natNegative": 0
+  },
+  "instructions": [
+    "GATE MT 2024 (IISc Bengaluru) contains 65 questions totaling 100 marks (Duration: 180 minutes).",
+    "General Aptitude (Q1-Q10): 5 x 1-mark and 5 x 2-mark MCQs.",
+    "Metallurgical Engineering (Q11-Q65): 25 x 1-mark and 30 x 2-mark questions across MCQ, MSQ, and NAT formats.",
+    "Q23 was awarded Marks to All (MTA) in the official IISc GATE 2024 final answer key."
+  ]
+}
