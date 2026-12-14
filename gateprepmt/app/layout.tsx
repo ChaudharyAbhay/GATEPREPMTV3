@@ -4,6 +4,7 @@ import { Geist, Geist_Mono } from "next/font/google";
 import "./globals.css";
 import { Navbar } from "@/components/layout/navbar";
 import { Footer } from "@/components/layout/footer";
+import { AuthProvider } from "@/components/auth/auth-provider";
 import { TooltipProvider } from "@/components/ui/tooltip";
 
 const geistSans = Geist({
@@ -30,15 +31,17 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
       suppressHydrationWarning
     >
       <body className="min-h-full flex flex-col bg-background text-foreground">
-        <TooltipProvider delayDuration={200}>
-          <Suspense fallback={<div className="h-14 border-b border-border bg-card" />}>
-            <Navbar />
-          </Suspense>
-          <div className="flex-1 flex flex-col">{children}</div>
-          <Suspense fallback={null}>
-            <Footer />
-          </Suspense>
-        </TooltipProvider>
+        <AuthProvider>
+          <TooltipProvider delayDuration={200}>
+            <Suspense fallback={<div className="h-14 border-b border-border bg-card" />}>
+              <Navbar />
+            </Suspense>
+            <div className="flex-1 flex flex-col">{children}</div>
+            <Suspense fallback={null}>
+              <Footer />
+            </Suspense>
+          </TooltipProvider>
+        </AuthProvider>
       </body>
     </html>
   );

@@ -2,9 +2,16 @@
 
 import React, { useEffect, useState, useSyncExternalStore } from "react";
 import Link from "next/link";
-import { usePathname } from "next/navigation";
-import { Atom, Moon, Sun, Menu, X } from "lucide-react";
+import { usePathname, useRouter } from "next/navigation";
+import { Atom, LogIn, LogOut, Menu, Moon, Sun, User, X } from "lucide-react";
 import { Button } from "@/components/ui/button";
+import {
+  DropdownMenu,
+  DropdownMenuContent,
+  DropdownMenuItem,
+  DropdownMenuTrigger,
+} from "@/components/ui/dropdown-menu";
+import { useAuth } from "@/components/auth/auth-provider";
 import { cn } from "@/lib/utils";
 
 const NAV_LINKS = [
@@ -30,6 +37,8 @@ function getThemeSnapshot(): boolean {
 
 export function Navbar() {
   const pathname = usePathname();
+  const router = useRouter();
+  const { user, profile, signOut } = useAuth();
   const [mobileOpen, setMobileOpen] = useState(false);
   const dark = useSyncExternalStore(
     subscribeTheme,
@@ -52,6 +61,11 @@ export function Navbar() {
     document.documentElement.classList.toggle("dark", next);
     window.dispatchEvent(new Event(THEME_EVENT));
   };
+
+  const displayName =
+    profile?.full_name?.trim() ||
+    user?.email?.split("@")[0] ||
+    "Student";
 
   return (
     <header className="sticky top-0 z-40 border-b border-border bg-card/95 backdrop-blur-sm">
@@ -103,6 +117,41 @@ export function Navbar() {
             {dark ? <Sun className="h-4 w-4" /> : <Moon className="h-4 w-4" />}
           </Button>
 
+          {user ? (
+            <DropdownMenu>
+              <DropdownMenuTrigger asChild>
+                <Button variant="outline" size="sm" className="gap-1.5">
+                  <User className="h-3.5 w-3.5" />
+                  <span className="hidden sm:inline max-w-28 truncate">
+                    {displayName}
+                  </span>
+                </Button>
+              </DropdownMenuTrigger>
+              <DropdownMenuContent align="end">
+                <DropdownMenuItem onClick={() => router.push("/profile")}>
+                  <User className="h-4 w-4" />
+                  Student Profile
+                </DropdownMenuItem>
+                <DropdownMenuItem
+                  onClick={async () => {
+                    await signOut();
+                    router.refresh();
+                  }}
+                >
+                  <LogOut className="h-4 w-4" />
+                  Sign Out
+                </DropdownMenuItem>
+              </DropdownMenuContent>
+            </DropdownMenu>
+          ) : (
+            <Button asChild variant="outline" size="sm">
+              <Link href="/login">
+                <LogIn className="h-3.5 w-3.5" />
+                <span className="hidden sm:inline">Sign In</span>
+              </Link>
+            </Button>
+          )}
+
           <Button
             type="button"
             variant="ghost"
@@ -145,6 +194,13 @@ export function Navbar() {
                 </Link>
               );
             })}
+            <Link
+              href={user ? "/profile" : "/login"}
+              onClick={() => setMobileOpen(false)}
+              className="rounded-md px-3 py-2 text-sm font-medium text-muted-foreground hover:bg-muted hover:text-foreground"
+            >
+              {user ? `Profile (${displayName})` : "Sign In"}
+            </Link>
           </div>
         </nav>
       )}

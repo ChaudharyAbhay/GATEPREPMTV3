@@ -393,7 +393,10 @@ export function QuestionBankClient({ questions }: QuestionBankClientProps) {
                     onClick={() =>
                       selectedSubject === "all"
                         ? clearAllProgress()
-                        : clearSubjectProgress(selectedSubject)
+                        : clearSubjectProgress(
+                            selectedSubject,
+                            subjectQuestions.map((q) => q.id)
+                          )
                     }
                   >
                     Reset Progress
