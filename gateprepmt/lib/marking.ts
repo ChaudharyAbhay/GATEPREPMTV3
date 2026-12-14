@@ -185,13 +185,19 @@ export function evaluateExamAttempt(
   paper: PaperWithQuestions,
   attempt: ExamAttemptState
 ): ExamResultSummary {
-  const evaluations = paper.questions.map((question) =>
-    evaluateQuestionResponse(
+  const timeMap = attempt.timeSpentSeconds ?? {};
+  const hasTrackedTime = Object.keys(timeMap).length > 0;
+  const evaluations = paper.questions.map((question) => {
+    const base = evaluateQuestionResponse(
       question,
       attempt.answers[question.id],
       paper.markingScheme
-    )
-  );
+    );
+    const tracked = timeMap[question.id];
+    return typeof tracked === "number" && Number.isFinite(tracked)
+      ? { ...base, timeSpentSeconds: Math.max(0, Math.round(tracked)) }
+      : base;
+  });
 
   let attemptedQuestions = 0;
   let correctCount = 0;
@@ -201,8 +207,12 @@ export function evaluateExamAttempt(
   let unverifiedCount = 0;
   let marksObtained = 0;
   let gradableMaxMarks = 0;
+  let trackedTimeSum = 0;
 
   for (const ev of evaluations) {
+    if (typeof ev.timeSpentSeconds === "number") {
+      trackedTimeSum += ev.timeSpentSeconds;
+    }
     if (ev.status !== "unanswered") {
       attemptedQuestions += 1;
     }
@@ -237,6 +247,11 @@ export function evaluateExamAttempt(
       : 0;
 
   const maxMarks = paper.questions.reduce((sum, q) => sum + q.marks, 0);
+  const submittedAt = attempt.submittedAt ?? Date.now();
+  const wallElapsedSeconds = Math.max(
+    0,
+    Math.round((submittedAt - attempt.startedAt) / 1000)
+  );
 
   return {
     attemptId: attempt.attemptId,
@@ -256,7 +271,7 @@ export function evaluateExamAttempt(
       instructions: paper.instructions,
     },
     startedAt: attempt.startedAt,
-    submittedAt: attempt.submittedAt ?? Date.now(),
+    submittedAt,
     submissionReason: attempt.submissionReason ?? "manual",
     totalQuestions: paper.questions.length,
     attemptedQuestions,
@@ -269,6 +284,7 @@ export function evaluateExamAttempt(
     maxMarks,
     gradableMaxMarks,
     accuracyPercentage,
+    totalTimeSpentSeconds: hasTrackedTime ? trackedTimeSum : wallElapsedSeconds,
     evaluations,
   };
 }

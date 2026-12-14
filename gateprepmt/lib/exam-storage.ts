@@ -95,6 +95,7 @@ export function createFreshAttempt(
     markedForReview,
     visited,
     submitted: false,
+    timeSpentSeconds: {},
   };
 }
 

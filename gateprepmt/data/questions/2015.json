@@ -7,27 +7,18 @@
     "section": "GA",
     "type": "MCQ",
     "marks": 1,
+    "negativeMarks": 0.333333,
     "subject": "General Aptitude",
-    "topic": "Quantitative & Analytical Aptitude",
+    "topic": "Verbal Aptitude",
     "content": {
       "format": "latex",
-      "text": "",
-      "images": [
-        {
-          "src": "/questions/2015/images/q01_p2_clip1.png",
-          "alt": "GATE MT 2015 Question 1 (Page 2)",
-          "width": 1367,
-          "height": 520
-        }
-      ]
+      "text": "Choose the appropriate word/phrase, out of the four options given below, to complete the following sentence:\n\nApparent lifelessness ______________ dormant life."
     },
-    "answer": null,
-    "explanation": null,
-    "verificationStatus": "pending",
-    "verificationFlags": [
-      "visual_question_render",
-      "missing_answer_key"
+    "answer": [
+      "A"
     ],
+    "explanation": "\"Harbours\" means gives shelter or holds within, which contrasts \"apparent lifelessness\" with the underlying \"dormant life\". Therefore, option A is correct.",
+    "verificationStatus": "verified",
     "source": {
       "pdf": "/papers/2015.pdf",
       "page": 2
@@ -35,19 +26,19 @@
     "options": [
       {
         "id": "A",
-        "text": "Option A"
+        "text": "harbours"
       },
       {
         "id": "B",
-        "text": "Option B"
+        "text": "leads to"
       },
       {
         "id": "C",
-        "text": "Option C"
+        "text": "supports"
       },
       {
         "id": "D",
-        "text": "Option D"
+        "text": "affects"
       }
     ]
   },
@@ -59,33 +50,18 @@
     "section": "GA",
     "type": "MCQ",
     "marks": 1,
+    "negativeMarks": 0.333333,
     "subject": "General Aptitude",
-    "topic": "Quantitative & Analytical Aptitude",
+    "topic": "Verbal Aptitude",
     "content": {
       "format": "latex",
-      "text": "",
-      "images": [
-        {
-          "src": "/questions/2015/images/q02_p2_clip1.png",
-          "alt": "GATE MT 2015 Question 2 (Page 2)",
-          "width": 1367,
-          "height": 408
-        },
-        {
-          "src": "/questions/2015/images/q02_p3_clip2.png",
-          "alt": "GATE MT 2015 Question 2 (Page 3)",
-          "width": 1367,
-          "height": 537
-        }
-      ]
+      "text": "Fill in the blank with the correct idiom/phrase.\n\nThat boy from the town was a ______________ in the sleepy village."
     },
-    "answer": null,
-    "explanation": null,
-    "verificationStatus": "pending",
-    "verificationFlags": [
-      "visual_question_render",
-      "missing_answer_key"
+    "answer": [
+      "C"
     ],
+    "explanation": "\"A fish out of water\" is the standard English idiom describing someone uncomfortable or out of place in an unfamiliar environment. Therefore, option C is correct.",
+    "verificationStatus": "verified",
     "source": {
       "pdf": "/papers/2015.pdf",
       "page": 2
@@ -93,19 +69,62 @@
     "options": [
       {
         "id": "A",
-        "text": "Option A"
+        "text": "dog out of herd"
       },
       {
         "id": "B",
-        "text": "Option B"
+        "text": "sheep from the heap"
       },
       {
         "id": "C",
-        "text": "Option C"
+        "text": "fish out of water"
       },
       {
         "id": "D",
-        "text": "Option D"
+        "text": "bird from the flock"
+      }
+    ]
+  },
+  {
+    "id": "MT-2015-Q03",
+    "paperId": "GATE-MT-2015",
+    "year": 2015,
+    "number": 3,
+    "section": "GA",
+    "type": "MCQ",
+    "marks": 1,
+    "negativeMarks": 0.333333,
+    "subject": "General Aptitude",
+    "topic": "Verbal Aptitude",
+    "content": {
+      "format": "latex",
+      "text": "Choose the statement where underlined word is used correctly.\n\n*(Note: The evaluated words are 'elusive' in A, 'elusive' in B, 'allusive' in C, and 'allusive' in D.)*"
+    },
+    "answer": [
+      "B"
+    ],
+    "explanation": "\"Elusive\" means difficult to catch or find (relating to 'elude'), which is correctly used in B. In A, C, and D, 'allude' vs 'elude' or 'elusive' vs 'allusive' are confused. Therefore, option B is correct.",
+    "verificationStatus": "verified",
+    "source": {
+      "pdf": "/papers/2015.pdf",
+      "page": 3
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": "When the teacher eludes to different authors, he is being elusive."
+      },
+      {
+        "id": "B",
+        "text": "When the thief keeps eluding the police, he is being elusive."
+      },
+      {
+        "id": "C",
+        "text": "Matters that are difficult to understand, identify or remember are allusive."
+      },
+      {
+        "id": "D",
+        "text": "Mirages can be allusive, but a better way to express them is illusory."
       }
     ]
   },
@@ -117,27 +136,18 @@
     "section": "GA",
     "type": "MCQ",
     "marks": 1,
+    "negativeMarks": 0.333333,
     "subject": "General Aptitude",
-    "topic": "Quantitative & Analytical Aptitude",
+    "topic": "Analytical Reasoning",
     "content": {
       "format": "latex",
-      "text": "",
-      "images": [
-        {
-          "src": "/questions/2015/images/q04_p3_clip1.png",
-          "alt": "GATE MT 2015 Question 4 (Page 3)",
-          "width": 1367,
-          "height": 689
-        }
-      ]
+      "text": "Tanya is older than Eric.\nCliff is older than Tanya.\nEric is older than Cliff.\n\nIf the first two statements are true, then the third statement is:"
     },
-    "answer": null,
-    "explanation": null,
-    "verificationStatus": "pending",
-    "verificationFlags": [
-      "visual_question_render",
-      "missing_answer_key"
+    "answer": [
+      "B"
     ],
+    "explanation": "From statements 1 and 2, $\\text{Cliff} > \\text{Tanya} > \\text{Eric}$, so Cliff is strictly older than Eric. Thus statement 3 is False (option B).",
+    "verificationStatus": "verified",
     "source": {
       "pdf": "/papers/2015.pdf",
       "page": 3
@@ -145,19 +155,19 @@
     "options": [
       {
         "id": "A",
-        "text": "Option A"
+        "text": "True"
       },
       {
         "id": "B",
-        "text": "Option B"
+        "text": "False"
       },
       {
         "id": "C",
-        "text": "Option C"
+        "text": "Uncertain"
       },
       {
         "id": "D",
-        "text": "Option D"
+        "text": "Data insufficient"
       }
     ]
   },
@@ -169,27 +179,18 @@
     "section": "GA",
     "type": "MCQ",
     "marks": 1,
+    "negativeMarks": 0.333333,
     "subject": "General Aptitude",
-    "topic": "Quantitative & Analytical Aptitude",
+    "topic": "Quantitative Aptitude",
     "content": {
       "format": "latex",
-      "text": "",
-      "images": [
-        {
-          "src": "/questions/2015/images/q05_p3_clip1.png",
-          "alt": "GATE MT 2015 Question 5 (Page 3)",
-          "width": 1367,
-          "height": 582
-        }
-      ]
+      "text": "Five teams have to compete in a league, with every team playing every other team exactly once, before going to the next round. How many matches will have to be held to complete the league round of matches?"
     },
-    "answer": null,
-    "explanation": null,
-    "verificationStatus": "pending",
-    "verificationFlags": [
-      "visual_question_render",
-      "missing_answer_key"
+    "answer": [
+      "B"
     ],
+    "explanation": "The number of unique pairings among 5 teams is $\\binom{5}{2} = \\frac{5 \\times 4}{2} = 10$. Therefore, option B is correct.",
+    "verificationStatus": "verified",
     "source": {
       "pdf": "/papers/2015.pdf",
       "page": 3
@@ -197,19 +198,19 @@
     "options": [
       {
         "id": "A",
-        "text": "Option A"
+        "text": "20"
       },
       {
         "id": "B",
-        "text": "Option B"
+        "text": "10"
       },
       {
         "id": "C",
-        "text": "Option C"
+        "text": "8"
       },
       {
         "id": "D",
-        "text": "Option D"
+        "text": "5"
       }
     ]
   },
@@ -221,53 +222,38 @@
     "section": "GA",
     "type": "MCQ",
     "marks": 2,
+    "negativeMarks": 0.666667,
     "subject": "General Aptitude",
-    "topic": "Quantitative & Analytical Aptitude",
+    "topic": "Verbal Aptitude",
     "content": {
       "format": "latex",
-      "text": "",
-      "images": [
-        {
-          "src": "/questions/2015/images/q06_p3_clip1.png",
-          "alt": "GATE MT 2015 Question 6 (Page 3)",
-          "width": 1367,
-          "height": 255
-        },
-        {
-          "src": "/questions/2015/images/q06_p4_clip2.png",
-          "alt": "GATE MT 2015 Question 6 (Page 4)",
-          "width": 1367,
-          "height": 589
-        }
-      ]
+      "text": "Select the appropriate option in place of underlined part of the sentence.\n\n<u>Increased productivity necessary</u> reflects greater efforts made by the employees."
     },
-    "answer": null,
-    "explanation": null,
-    "verificationStatus": "pending",
-    "verificationFlags": [
-      "visual_question_render",
-      "missing_answer_key"
+    "answer": [
+      "C"
     ],
+    "explanation": "An adverb (\"necessarily\") is required to modify the verb \"reflects\", and \"Increase in productivity\" functions as the noun subject phrase. Therefore, option C is correct.",
+    "verificationStatus": "verified",
     "source": {
       "pdf": "/papers/2015.pdf",
-      "page": 3
+      "page": 4
     },
     "options": [
       {
         "id": "A",
-        "text": "Option A"
+        "text": "Increase in productivity necessary"
       },
       {
         "id": "B",
-        "text": "Option B"
+        "text": "Increase productivity is necessary"
       },
       {
         "id": "C",
-        "text": "Option C"
+        "text": "Increase in productivity necessarily"
       },
       {
         "id": "D",
-        "text": "Option D"
+        "text": "No improvement required"
       }
     ]
   },
@@ -279,27 +265,18 @@
     "section": "GA",
     "type": "MCQ",
     "marks": 2,
+    "negativeMarks": 0.666667,
     "subject": "General Aptitude",
-    "topic": "Quantitative & Analytical Aptitude",
+    "topic": "Analytical Reasoning",
     "content": {
       "format": "latex",
-      "text": "",
-      "images": [
-        {
-          "src": "/questions/2015/images/q07_p4_clip1.png",
-          "alt": "GATE MT 2015 Question 7 (Page 4)",
-          "width": 1367,
-          "height": 810
-        }
-      ]
+      "text": "Given below are two statements followed by two conclusions. Assuming these statements to be true, decide which one logically follows.\n\nStatements:\nI. No manager is a leader.\nII. All leaders are executives.\n\nConclusions:\nI. No manager is an executive.\nII. No executive is a manager."
     },
-    "answer": null,
-    "explanation": null,
-    "verificationStatus": "pending",
-    "verificationFlags": [
-      "visual_question_render",
-      "missing_answer_key"
+    "answer": [
+      "C"
     ],
+    "explanation": "All leaders are inside executives, and managers do not overlap with leaders. However, managers may still overlap with executives outside the set of leaders, so neither conclusion necessarily follows (option C).",
+    "verificationStatus": "verified",
     "source": {
       "pdf": "/papers/2015.pdf",
       "page": 4
@@ -307,19 +284,19 @@
     "options": [
       {
         "id": "A",
-        "text": "Option A"
+        "text": "Only conclusion I follows."
       },
       {
         "id": "B",
-        "text": "Option B"
+        "text": "Only conclusion II follows."
       },
       {
         "id": "C",
-        "text": "Option C"
+        "text": "Neither conclusion I nor II follows."
       },
       {
         "id": "D",
-        "text": "Option D"
+        "text": "Both conclusions I and II follow."
       }
     ]
   },
@@ -331,17 +308,18 @@
     "section": "GA",
     "type": "NAT",
     "marks": 2,
+    "negativeMarks": 0,
     "subject": "General Aptitude",
-    "topic": "Quantitative & Analytical Aptitude",
+    "topic": "Quantitative Aptitude",
     "content": {
       "format": "latex",
-      "text": "",
+      "text": "In the given figure angle $Q$ is a right angle, $PS:QS = 3:1$, $RT:QT = 5:2$ and $PU:UR = 1:1$. If area of triangle $QTS$ is $20\\text{ cm}^2$, then the area of triangle $PQR$ in $\\text{cm}^2$ is ______.",
       "images": [
         {
-          "src": "/questions/2015/images/q08_p4_clip1.png",
-          "alt": "GATE MT 2015 Question 8 (Page 4)",
-          "width": 1367,
-          "height": 663
+          "src": "/questions/2015/images/fig_q08.png",
+          "alt": "Right-angled triangle PQR with points S, T, U",
+          "width": 350,
+          "height": 241
         }
       ]
     },
@@ -350,11 +328,8 @@
       "max": 280.0,
       "exact": 280.0
     },
-    "explanation": null,
+    "explanation": "With right angle at $Q$, let $QS = a$, $PS = 3a$ (so $PQ = 4a$) and $QT = 2b$, $RT = 5b$ (so $QR = 7b$). $\\text{Area}(\\triangle QTS) = \\frac{1}{2}(a)(2b) = ab = 20\\text{ cm}^2$. Hence $\\text{Area}(\\triangle PQR) = \\frac{1}{2}(4a)(7b) = 14ab = 14 \\times 20 = 280\\text{ cm}^2$.",
     "verificationStatus": "verified",
-    "verificationFlags": [
-      "visual_question_render"
-    ],
     "source": {
       "pdf": "/papers/2015.pdf",
       "page": 4
@@ -368,27 +343,18 @@
     "section": "GA",
     "type": "MCQ",
     "marks": 2,
+    "negativeMarks": 0.666667,
     "subject": "General Aptitude",
-    "topic": "Quantitative & Analytical Aptitude",
+    "topic": "Quantitative Aptitude",
     "content": {
       "format": "latex",
-      "text": "",
-      "images": [
-        {
-          "src": "/questions/2015/images/q09_p5_clip1.png",
-          "alt": "GATE MT 2015 Question 9 (Page 5)",
-          "width": 1367,
-          "height": 559
-        }
-      ]
+      "text": "Right triangle $PQR$ is to be constructed in the $xy$-plane so that the right angle is at $P$ and line $PR$ is parallel to the $x$-axis. The $x$ and $y$ coordinates of $P$, $Q$, and $R$ are to be integers that satisfy the inequalities: $-4 \\le x \\le 5$ and $6 \\le y \\le 16$. How many different triangles could be constructed with these properties?"
     },
-    "answer": null,
-    "explanation": null,
-    "verificationStatus": "pending",
-    "verificationFlags": [
-      "visual_question_render",
-      "missing_answer_key"
+    "answer": [
+      "C"
     ],
+    "explanation": "There are $10$ integer choices for $x$ ($-4$ to $5$) and $11$ for $y$ ($6$ to $16$). Choose $P$ in $10 \\times 11 = 110$ ways. Since $PR \\parallel x$-axis, $R$ shares $y_P$ with any of $9$ other $x$-values; since $\\angle P = 90^\\circ$, $Q$ shares $x_P$ with any of $10$ other $y$-values. Total triangles $= 110 \\times 9 \\times 10 = 9,900$ (option C).",
+    "verificationStatus": "verified",
     "source": {
       "pdf": "/papers/2015.pdf",
       "page": 5
@@ -396,19 +362,19 @@
     "options": [
       {
         "id": "A",
-        "text": "Option A"
+        "text": "110"
       },
       {
         "id": "B",
-        "text": "Option B"
+        "text": "1,100"
       },
       {
         "id": "C",
-        "text": "Option C"
+        "text": "9,900"
       },
       {
         "id": "D",
-        "text": "Option D"
+        "text": "10,000"
       }
     ]
   },
@@ -420,27 +386,18 @@
     "section": "GA",
     "type": "MCQ",
     "marks": 2,
+    "negativeMarks": 0.666667,
     "subject": "General Aptitude",
-    "topic": "Quantitative & Analytical Aptitude",
+    "topic": "Quantitative Aptitude",
     "content": {
       "format": "latex",
-      "text": "",
-      "images": [
-        {
-          "src": "/questions/2015/images/q10_p5_clip1.png",
-          "alt": "GATE MT 2015 Question 10 (Page 5)",
-          "width": 1367,
-          "height": 846
-        }
-      ]
+      "text": "A coin is tossed thrice. Let $X$ be the event that head occurs in each of the first two tosses. Let $Y$ be the event that a tail occurs on the third toss. Let $Z$ be the event that two tails occur in three tosses. Based on the above information, which one of the following statements is TRUE?"
     },
-    "answer": null,
-    "explanation": null,
-    "verificationStatus": "pending",
-    "verificationFlags": [
-      "visual_question_render",
-      "missing_answer_key"
+    "answer": [
+      "B"
     ],
+    "explanation": "$P(Y) = 1/2$, $P(Z) = 3/8$ (HTT, THT, TTH), while $Y \\cap Z = \\{\\text{HTT}, \\text{THT}\\}$ has probability $2/8 = 1/4$. Since $P(Y)P(Z) = 3/16 \\ne 1/4$, events $Y$ and $Z$ are dependent (option B).",
+    "verificationStatus": "verified",
     "source": {
       "pdf": "/papers/2015.pdf",
       "page": 5
@@ -448,19 +405,19 @@
     "options": [
       {
         "id": "A",
-        "text": "Option A"
+        "text": "$X$ and $Y$ are not independent"
       },
       {
         "id": "B",
-        "text": "Option B"
+        "text": "$Y$ and $Z$ are dependent"
       },
       {
         "id": "C",
-        "text": "Option C"
+        "text": "$Y$ and $Z$ are independent"
       },
       {
         "id": "D",
-        "text": "Option D"
+        "text": "$X$ and $Z$ are independent"
       }
     ]
   },
@@ -472,30 +429,19 @@
     "section": "MT",
     "type": "NAT",
     "marks": 1,
-    "subject": "Metallurgical Engineering",
-    "topic": "Core Metallurgy",
+    "negativeMarks": 0,
+    "subject": "Engineering Mathematics",
+    "topic": "Probability & Statistics",
     "content": {
       "format": "latex",
-      "text": "",
-      "images": [
-        {
-          "src": "/questions/2015/images/q11_p5_clip1.png",
-          "alt": "GATE MT 2015 Question 11 (Page 5)",
-          "width": 1367,
-          "height": 395
-        }
-      ]
+      "text": "Consider the following five readings from an experiment: $19, 17, 15, 13, 11$. The standard deviation of the readings is ______."
     },
     "answer": {
       "min": 3.1,
-      "max": 3.33,
-      "exact": null
+      "max": 3.33
     },
-    "explanation": null,
+    "explanation": "Mean $\\bar{x} = 15$. Sample variance $s^2 = \\frac{4^2 + 2^2 + 0 + (-2)^2 + (-4)^2}{5-1} = \\frac{40}{4} = 10$, giving sample standard deviation $s = \\sqrt{10} \\approx 3.16$ (within official range $3.1$ to $3.33$).",
     "verificationStatus": "verified",
-    "verificationFlags": [
-      "visual_question_render"
-    ],
     "source": {
       "pdf": "/papers/2015.pdf",
       "page": 5
@@ -509,53 +455,38 @@
     "section": "MT",
     "type": "MCQ",
     "marks": 1,
-    "subject": "Metallurgical Engineering",
-    "topic": "Core Metallurgy",
+    "negativeMarks": 0.333333,
+    "subject": "Engineering Mathematics",
+    "topic": "Numerical Methods",
     "content": {
       "format": "latex",
-      "text": "",
-      "images": [
-        {
-          "src": "/questions/2015/images/q12_p5_clip1.png",
-          "alt": "GATE MT 2015 Question 12 (Page 5)",
-          "width": 1367,
-          "height": 182
-        },
-        {
-          "src": "/questions/2015/images/q12_p6_clip2.png",
-          "alt": "GATE MT 2015 Question 12 (Page 6)",
-          "width": 1367,
-          "height": 493
-        }
-      ]
+      "text": "$\\frac{y(x+h)-y(x)}{h}$ is a numerical approximation for"
     },
-    "answer": null,
-    "explanation": null,
-    "verificationStatus": "pending",
-    "verificationFlags": [
-      "visual_question_render",
-      "missing_answer_key"
+    "answer": [
+      "A"
     ],
+    "explanation": "This is the standard forward finite-difference approximation for the first derivative $\\frac{dy}{dx}$ as $h \\to 0$ (option A).",
+    "verificationStatus": "verified",
     "source": {
       "pdf": "/papers/2015.pdf",
-      "page": 5
+      "page": 6
     },
     "options": [
       {
         "id": "A",
-        "text": "Option A"
+        "text": "$\\frac{dy}{dx}$"
       },
       {
         "id": "B",
-        "text": "Option B"
+        "text": "$\\frac{dy}{dh}$"
       },
       {
         "id": "C",
-        "text": "Option C"
+        "text": "$\\int y\\,dx$"
       },
       {
         "id": "D",
-        "text": "Option D"
+        "text": "$\\int x\\,dy$"
       }
     ]
   },
@@ -567,27 +498,18 @@
     "section": "MT",
     "type": "MCQ",
     "marks": 1,
-    "subject": "Metallurgical Engineering",
-    "topic": "Core Metallurgy",
+    "negativeMarks": 0.333333,
+    "subject": "Engineering Mathematics",
+    "topic": "Linear Algebra",
     "content": {
       "format": "latex",
-      "text": "",
-      "images": [
-        {
-          "src": "/questions/2015/images/q13_p6_clip1.png",
-          "alt": "GATE MT 2015 Question 13 (Page 6)",
-          "width": 1367,
-          "height": 449
-        }
-      ]
+      "text": "If $A$ and $B$ are matrices, $(AB)^T =$"
     },
-    "answer": null,
-    "explanation": null,
-    "verificationStatus": "pending",
-    "verificationFlags": [
-      "visual_question_render",
-      "missing_answer_key"
+    "answer": [
+      "D"
     ],
+    "explanation": "By matrix transpose reversal law, $(AB)^T = B^T A^T$ (option D).",
+    "verificationStatus": "verified",
     "source": {
       "pdf": "/papers/2015.pdf",
       "page": 6
@@ -595,19 +517,19 @@
     "options": [
       {
         "id": "A",
-        "text": "Option A"
+        "text": "$A^T B$"
       },
       {
         "id": "B",
-        "text": "Option B"
+        "text": "$B^T A$"
       },
       {
         "id": "C",
-        "text": "Option C"
+        "text": "$A^T B^T$"
       },
       {
         "id": "D",
-        "text": "Option D"
+        "text": "$B^T A^T$"
       }
     ]
   },
@@ -619,27 +541,18 @@
     "section": "MT",
     "type": "MCQ",
     "marks": 1,
-    "subject": "Metallurgical Engineering",
-    "topic": "Core Metallurgy",
+    "negativeMarks": 0.333333,
+    "subject": "Thermodynamics & Rate Processes",
+    "topic": "Metallurgical Thermodynamics",
     "content": {
       "format": "latex",
-      "text": "",
-      "images": [
-        {
-          "src": "/questions/2015/images/q14_p6_clip1.png",
-          "alt": "GATE MT 2015 Question 14 (Page 6)",
-          "width": 1367,
-          "height": 485
-        }
-      ]
+      "text": "Which of the following properties is intensive?"
     },
-    "answer": null,
-    "explanation": null,
-    "verificationStatus": "pending",
-    "verificationFlags": [
-      "visual_question_render",
-      "missing_answer_key"
+    "answer": [
+      "C"
     ],
+    "explanation": "Volume, Gibbs free energy, and entropy scale with system size (extensive), whereas chemical potential $\\mu_i = (\\partial G/\\partial n_i)_{T,P,n_{j\\ne i}}$ is independent of system size (intensive, option C).",
+    "verificationStatus": "verified",
     "source": {
       "pdf": "/papers/2015.pdf",
       "page": 6
@@ -647,19 +560,19 @@
     "options": [
       {
         "id": "A",
-        "text": "Option A"
+        "text": "Volume"
       },
       {
         "id": "B",
-        "text": "Option B"
+        "text": "Gibbs free energy"
       },
       {
         "id": "C",
-        "text": "Option C"
+        "text": "Chemical potential"
       },
       {
         "id": "D",
-        "text": "Option D"
+        "text": "Entropy"
       }
     ]
   },
@@ -671,27 +584,18 @@
     "section": "MT",
     "type": "MCQ",
     "marks": 1,
-    "subject": "Metallurgical Engineering",
-    "topic": "Core Metallurgy",
+    "negativeMarks": 0.333333,
+    "subject": "Thermodynamics & Rate Processes",
+    "topic": "Metallurgical Thermodynamics",
     "content": {
       "format": "latex",
-      "text": "",
-      "images": [
-        {
-          "src": "/questions/2015/images/q15_p6_clip1.png",
-          "alt": "GATE MT 2015 Question 15 (Page 6)",
-          "width": 1367,
-          "height": 550
-        }
-      ]
+      "text": "In an Ellingham diagram, the standard free energy change $\\Delta G^\\circ$ for the oxidation reaction of a metal $M$ given by: $xM(s) + \\text{O}_2(g) \\to M_x\\text{O}_2(s)$, is plotted as a function of temperature. The slope of this line is positive because"
     },
-    "answer": null,
-    "explanation": null,
-    "verificationStatus": "pending",
-    "verificationFlags": [
-      "visual_question_render",
-      "missing_answer_key"
+    "answer": [
+      "B"
     ],
+    "explanation": "Since $\\left(\\frac{\\partial \\Delta G^\\circ}{\\partial T}\\right)_P = -\\Delta S^\\circ$ and 1 mole of gas ($\\text{O}_2$) is consumed forming condensed oxide ($\\Delta S^\\circ < 0$), the slope $-\\Delta S^\\circ$ is positive (option B).",
+    "verificationStatus": "verified",
     "source": {
       "pdf": "/papers/2015.pdf",
       "page": 6
@@ -699,19 +603,19 @@
     "options": [
       {
         "id": "A",
-        "text": "Option A"
+        "text": "$\\Delta S^\\circ$ is positive"
       },
       {
         "id": "B",
-        "text": "Option B"
+        "text": "$\\Delta S^\\circ$ is negative"
       },
       {
         "id": "C",
-        "text": "Option C"
+        "text": "$\\Delta H^\\circ$ is positive"
       },
       {
         "id": "D",
-        "text": "Option D"
+        "text": "$\\Delta H^\\circ$ is negative"
       }
     ]
   },
@@ -723,53 +627,46 @@
     "section": "MT",
     "type": "MCQ",
     "marks": 1,
-    "subject": "Metallurgical Engineering",
-    "topic": "Core Metallurgy",
+    "negativeMarks": 0.333333,
+    "subject": "Extractive Metallurgy",
+    "topic": "Mineral Processing",
     "content": {
       "format": "latex",
-      "text": "",
+      "text": "In froth flotation, hydrophobic mineral particles ascend with air bubbles preferentially over hydrophilic mineral particles. The figure below shows a schematic of a water droplet placed on the surfaces of two mineral $P$ and $Q$.\n\nGiven this information, pick the CORRECT statement from the following:",
       "images": [
         {
-          "src": "/questions/2015/images/q16_p6_clip1.png",
-          "alt": "GATE MT 2015 Question 16 (Page 6)",
-          "width": 1367,
-          "height": 87
-        },
-        {
-          "src": "/questions/2015/images/q16_p7_clip2.png",
-          "alt": "GATE MT 2015 Question 16 (Page 7)",
-          "width": 1367,
-          "height": 1269
+          "src": "/questions/2015/images/fig_q16.png",
+          "alt": "Water droplets on Mineral P and Mineral Q surfaces",
+          "width": 838,
+          "height": 415
         }
       ]
     },
-    "answer": null,
-    "explanation": null,
-    "verificationStatus": "pending",
-    "verificationFlags": [
-      "visual_question_render",
-      "missing_answer_key"
+    "answer": [
+      "A"
     ],
+    "explanation": "Mineral P shows a large contact angle (non-wetting / hydrophobic), so air bubbles attach readily to P and carry it into the froth over hydrophilic Mineral Q (option A).",
+    "verificationStatus": "verified",
     "source": {
       "pdf": "/papers/2015.pdf",
-      "page": 6
+      "page": 7
     },
     "options": [
       {
         "id": "A",
-        "text": "Option A"
+        "text": "Mineral P ascends with air bubbles preferentially over mineral Q."
       },
       {
         "id": "B",
-        "text": "Option B"
+        "text": "Mineral Q ascends with air bubbles preferentially over mineral P."
       },
       {
         "id": "C",
-        "text": "Option C"
+        "text": "Both minerals P and Q ascend with the air bubbles without preference."
       },
       {
         "id": "D",
-        "text": "Option D"
+        "text": "Both minerals P and Q sink to the bottom."
       }
     ]
   },
@@ -781,27 +678,18 @@
     "section": "MT",
     "type": "MCQ",
     "marks": 1,
-    "subject": "Metallurgical Engineering",
-    "topic": "Core Metallurgy",
+    "negativeMarks": 0.333333,
+    "subject": "Extractive Metallurgy",
+    "topic": "Iron & Steelmaking",
     "content": {
       "format": "latex",
-      "text": "",
-      "images": [
-        {
-          "src": "/questions/2015/images/q17_p7_clip1.png",
-          "alt": "GATE MT 2015 Question 17 (Page 7)",
-          "width": 1367,
-          "height": 488
-        }
-      ]
+      "text": "Which of the following oxide addition results in polymerization (i.e., network formation) in a silicate slag?"
     },
-    "answer": null,
-    "explanation": null,
-    "verificationStatus": "pending",
-    "verificationFlags": [
-      "visual_question_render",
-      "missing_answer_key"
+    "answer": [
+      "C"
     ],
+    "explanation": "$\\text{P}_2\\text{O}_5$ is an acidic network-forming oxide in silicate slags, whereas basic oxides ($\\text{CaO}, \\text{MgO}, \\text{Na}_2\\text{O}$) supply $\\text{O}^{2-}$ ions that break silicate bridges (depolymerization). Therefore, option C is correct.",
+    "verificationStatus": "verified",
     "source": {
       "pdf": "/papers/2015.pdf",
       "page": 7
@@ -809,19 +697,19 @@
     "options": [
       {
         "id": "A",
-        "text": "Option A"
+        "text": "$\\text{CaO}$"
       },
       {
         "id": "B",
-        "text": "Option B"
+        "text": "$\\text{MgO}$"
       },
       {
         "id": "C",
-        "text": "Option C"
+        "text": "$\\text{P}_2\\text{O}_5$"
       },
       {
         "id": "D",
-        "text": "Option D"
+        "text": "$\\text{Na}_2\\text{O}$"
       }
     ]
   },
@@ -833,33 +721,18 @@
     "section": "MT",
     "type": "MCQ",
     "marks": 1,
-    "subject": "Metallurgical Engineering",
-    "topic": "Core Metallurgy",
+    "negativeMarks": 0.333333,
+    "subject": "Extractive Metallurgy",
+    "topic": "Non-Ferrous Extraction",
     "content": {
       "format": "latex",
-      "text": "",
-      "images": [
-        {
-          "src": "/questions/2015/images/q18_p7_clip1.png",
-          "alt": "GATE MT 2015 Question 18 (Page 7)",
-          "width": 1367,
-          "height": 305
-        },
-        {
-          "src": "/questions/2015/images/q18_p8_clip2.png",
-          "alt": "GATE MT 2015 Question 18 (Page 8)",
-          "width": 1367,
-          "height": 268
-        }
-      ]
+      "text": "$\\text{Zn}$ is commercially extracted from which of the following minerals?"
     },
-    "answer": null,
-    "explanation": null,
-    "verificationStatus": "pending",
-    "verificationFlags": [
-      "visual_question_render",
-      "missing_answer_key"
+    "answer": [
+      "A"
     ],
+    "explanation": "Sphalerite ($\\text{ZnS}$) is the primary commercial ore of zinc (Magnetite is $\\text{Fe}_3\\text{O}_4$, Chalcopyrite is $\\text{CuFeS}_2$, Galena is $\\text{PbS}$). Therefore, option A is correct.",
+    "verificationStatus": "verified",
     "source": {
       "pdf": "/papers/2015.pdf",
       "page": 7
@@ -867,19 +740,19 @@
     "options": [
       {
         "id": "A",
-        "text": "Option A"
+        "text": "Sphalerite"
       },
       {
         "id": "B",
-        "text": "Option B"
+        "text": "Magnetite"
       },
       {
         "id": "C",
-        "text": "Option C"
+        "text": "Chalcopyrite"
       },
       {
         "id": "D",
-        "text": "Option D"
+        "text": "Galena"
       }
     ]
   },
@@ -891,27 +764,18 @@
     "section": "MT",
     "type": "MCQ",
     "marks": 1,
-    "subject": "Metallurgical Engineering",
-    "topic": "Core Metallurgy",
+    "negativeMarks": 0.333333,
+    "subject": "Extractive Metallurgy",
+    "topic": "Fuels, Furnaces & Refractories",
     "content": {
       "format": "latex",
-      "text": "",
-      "images": [
-        {
-          "src": "/questions/2015/images/q19_p8_clip1.png",
-          "alt": "GATE MT 2015 Question 19 (Page 8)",
-          "width": 1367,
-          "height": 611
-        }
-      ]
+      "text": "Self supporting arches for furnace roofs can be fabricated using silica bricks but not using magnesia bricks. Why?"
     },
-    "answer": null,
-    "explanation": null,
-    "verificationStatus": "pending",
-    "verificationFlags": [
-      "visual_question_render",
-      "missing_answer_key"
+    "answer": [
+      "A"
     ],
+    "explanation": "Above its polymorphic inversion temperatures (~600 °C), silica refractory exhibits near-zero reversible thermal expansion and high load-bearing refractoriness under load, preventing arch distortion compared with high-expansion magnesia bricks (option A).",
+    "verificationStatus": "verified",
     "source": {
       "pdf": "/papers/2015.pdf",
       "page": 8
@@ -919,19 +783,19 @@
     "options": [
       {
         "id": "A",
-        "text": "Option A"
+        "text": "Silica has a significantly lower thermal expansion coefficient than magnesia at high temperatures."
       },
       {
         "id": "B",
-        "text": "Option B"
+        "text": "Silica has a significantly higher thermal conductivity than magnesia at high temperatures."
       },
       {
         "id": "C",
-        "text": "Option C"
+        "text": "Silica has a significantly lower melting point than magnesia."
       },
       {
         "id": "D",
-        "text": "Option D"
+        "text": "Silica is significantly more acidic than magnesia."
       }
     ]
   },
@@ -943,27 +807,18 @@
     "section": "MT",
     "type": "MCQ",
     "marks": 1,
-    "subject": "Metallurgical Engineering",
-    "topic": "Core Metallurgy",
+    "negativeMarks": 0.333333,
+    "subject": "Physical Metallurgy",
+    "topic": "Diffusion in Solids",
     "content": {
       "format": "latex",
-      "text": "",
-      "images": [
-        {
-          "src": "/questions/2015/images/q20_p8_clip1.png",
-          "alt": "GATE MT 2015 Question 20 (Page 8)",
-          "width": 1367,
-          "height": 572
-        }
-      ]
+      "text": "A species can diffuse through the lattice (diffusion coefficient, $D_L$), along grain boundaries (diffusion coefficient, $D_{GB}$), and along free surfaces (diffusion coefficient, $D_S$). Which of the following relations is CORRECT?"
     },
-    "answer": null,
-    "explanation": null,
-    "verificationStatus": "pending",
-    "verificationFlags": [
-      "visual_question_render",
-      "missing_answer_key"
+    "answer": [
+      "D"
     ],
+    "explanation": "Atomic mobility is highest on open free surfaces, intermediate along disordered grain boundaries, and lowest through the dense crystal lattice: $D_S > D_{GB} > D_L$ (option D).",
+    "verificationStatus": "verified",
     "source": {
       "pdf": "/papers/2015.pdf",
       "page": 8
@@ -971,19 +826,19 @@
     "options": [
       {
         "id": "A",
-        "text": "Option A"
+        "text": "$D_L > D_{GB} > D_S$"
       },
       {
         "id": "B",
-        "text": "Option B"
+        "text": "$D_S > D_L > D_{GB}$"
       },
       {
         "id": "C",
-        "text": "Option C"
+        "text": "$D_{GB} > D_S > D_L$"
       },
       {
         "id": "D",
-        "text": "Option D"
+        "text": "$D_S > D_{GB} > D_L$"
       }
     ]
   },
@@ -995,53 +850,46 @@
     "section": "MT",
     "type": "MCQ",
     "marks": 1,
-    "subject": "Metallurgical Engineering",
-    "topic": "Core Metallurgy",
+    "negativeMarks": 0.333333,
+    "subject": "Thermodynamics & Rate Processes",
+    "topic": "Metallurgical Thermodynamics",
     "content": {
       "format": "latex",
-      "text": "",
+      "text": "Select the CORRECT plot of Gibbs free energy ($G$) vs. temperature ($T$) for a single component system from the following:",
       "images": [
         {
-          "src": "/questions/2015/images/q21_p8_clip1.png",
-          "alt": "GATE MT 2015 Question 21 (Page 8)",
-          "width": 1367,
-          "height": 612
-        },
-        {
-          "src": "/questions/2015/images/q21_p9_clip2.png",
-          "alt": "GATE MT 2015 Question 21 (Page 9)",
-          "width": 1367,
-          "height": 1269
+          "src": "/questions/2015/images/fig_q21.png",
+          "alt": "Four G vs T plots P, Q, R, S",
+          "width": 703,
+          "height": 636
         }
       ]
     },
-    "answer": null,
-    "explanation": null,
-    "verificationStatus": "pending",
-    "verificationFlags": [
-      "visual_question_render",
-      "missing_answer_key"
+    "answer": [
+      "B"
     ],
+    "explanation": "$(\\partial G/\\partial T)_P = -S < 0$ (negative slope) and $(\\partial^2 G/\\partial T^2)_P = -(\\partial S/\\partial T)_P = -C_P/T < 0$ (concave downward). Plot Q shows decreasing slope becoming steeper at higher $T$ (option B).",
+    "verificationStatus": "verified",
     "source": {
       "pdf": "/papers/2015.pdf",
-      "page": 8
+      "page": 9
     },
     "options": [
       {
         "id": "A",
-        "text": "Option A"
+        "text": "P"
       },
       {
         "id": "B",
-        "text": "Option B"
+        "text": "Q"
       },
       {
         "id": "C",
-        "text": "Option C"
+        "text": "R"
       },
       {
         "id": "D",
-        "text": "Option D"
+        "text": "S"
       }
     ]
   },
@@ -1053,33 +901,26 @@
     "section": "MT",
     "type": "MCQ",
     "marks": 1,
-    "subject": "Metallurgical Engineering",
-    "topic": "Core Metallurgy",
+    "negativeMarks": 0.333333,
+    "subject": "Thermodynamics & Rate Processes",
+    "topic": "Corrosion & Oxidation",
     "content": {
       "format": "latex",
-      "text": "",
+      "text": "If $\\Delta x$ represents adherent oxide layer thickness and $t$ is time, which of the following curves represents diffusion-controlled oxidation kinetics?",
       "images": [
         {
-          "src": "/questions/2015/images/q22_p9_clip1.png",
-          "alt": "GATE MT 2015 Question 22 (Page 9)",
-          "width": 1367,
-          "height": 792
-        },
-        {
-          "src": "/questions/2015/images/q22_p10_clip2.png",
-          "alt": "GATE MT 2015 Question 22 (Page 10)",
-          "width": 1367,
-          "height": 1278
+          "src": "/questions/2015/images/fig_q22.png",
+          "alt": "Four oxide thickness vs time plots P, Q, R, S",
+          "width": 770,
+          "height": 690
         }
       ]
     },
-    "answer": null,
-    "explanation": null,
-    "verificationStatus": "pending",
-    "verificationFlags": [
-      "visual_question_render",
-      "missing_answer_key"
+    "answer": [
+      "B"
     ],
+    "explanation": "Diffusion-controlled oxidation obeys the parabolic rate law $(\\Delta x)^2 = k_p t \\implies \\Delta x \\propto \\sqrt{t}$, which is concave downward with slope decreasing with $t$ as shown in plot Q (option B).",
+    "verificationStatus": "verified",
     "source": {
       "pdf": "/papers/2015.pdf",
       "page": 9
@@ -1087,19 +928,19 @@
     "options": [
       {
         "id": "A",
-        "text": "Option A"
+        "text": "P"
       },
       {
         "id": "B",
-        "text": "Option B"
+        "text": "Q"
       },
       {
         "id": "C",
-        "text": "Option C"
+        "text": "R"
       },
       {
         "id": "D",
-        "text": "Option D"
+        "text": "S"
       }
     ]
   },
@@ -1111,27 +952,18 @@
     "section": "MT",
     "type": "MCQ",
     "marks": 1,
-    "subject": "Metallurgical Engineering",
-    "topic": "Core Metallurgy",
+    "negativeMarks": 0.333333,
+    "subject": "Thermodynamics & Rate Processes",
+    "topic": "Corrosion & Oxidation",
     "content": {
       "format": "latex",
-      "text": "",
-      "images": [
-        {
-          "src": "/questions/2015/images/q23_p10_clip1.png",
-          "alt": "GATE MT 2015 Question 23 (Page 10)",
-          "width": 1367,
-          "height": 509
-        }
-      ]
+      "text": "Based on the standard galvanic series, select the CORRECT sequence of metals in the increasing order of anodic behaviour:"
     },
-    "answer": null,
-    "explanation": null,
-    "verificationStatus": "pending",
-    "verificationFlags": [
-      "visual_question_render",
-      "missing_answer_key"
+    "answer": [
+      "D"
     ],
+    "explanation": "Moving from noble (cathodic) to active (anodic) in the galvanic series gives $\\text{Pt} \\to \\text{Cu} \\to \\text{Fe} \\to \\text{Zn}$ (option D).",
+    "verificationStatus": "verified",
     "source": {
       "pdf": "/papers/2015.pdf",
       "page": 10
@@ -1139,19 +971,19 @@
     "options": [
       {
         "id": "A",
-        "text": "Option A"
+        "text": "$\\text{Zn}, \\text{Fe}, \\text{Pt}, \\text{Cu}$"
       },
       {
         "id": "B",
-        "text": "Option B"
+        "text": "$\\text{Pt}, \\text{Zn}, \\text{Cu}, \\text{Fe}$"
       },
       {
         "id": "C",
-        "text": "Option C"
+        "text": "$\\text{Fe}, \\text{Pt}, \\text{Cu}, \\text{Zn}$"
       },
       {
         "id": "D",
-        "text": "Option D"
+        "text": "$\\text{Pt}, \\text{Cu}, \\text{Fe}, \\text{Zn}$"
       }
     ]
   },
@@ -1163,33 +995,18 @@
     "section": "MT",
     "type": "MCQ",
     "marks": 1,
-    "subject": "Metallurgical Engineering",
-    "topic": "Core Metallurgy",
+    "negativeMarks": 0.333333,
+    "subject": "Physical Metallurgy",
+    "topic": "Crystal Structures",
     "content": {
       "format": "latex",
-      "text": "",
-      "images": [
-        {
-          "src": "/questions/2015/images/q24_p10_clip1.png",
-          "alt": "GATE MT 2015 Question 24 (Page 10)",
-          "width": 1367,
-          "height": 275
-        },
-        {
-          "src": "/questions/2015/images/q24_p11_clip2.png",
-          "alt": "GATE MT 2015 Question 24 (Page 11)",
-          "width": 1367,
-          "height": 268
-        }
-      ]
+      "text": "In a conventional unit cell of a crystal, $a = b \\ne c$ and $\\alpha = \\beta = \\gamma = 90^\\circ$. This crystal belongs to which of the following systems?"
     },
-    "answer": null,
-    "explanation": null,
-    "verificationStatus": "pending",
-    "verificationFlags": [
-      "visual_question_render",
-      "missing_answer_key"
+    "answer": [
+      "B"
     ],
+    "explanation": "$a = b \\ne c$ with all interaxial angles $90^\\circ$ defines the Tetragonal crystal system (option B).",
+    "verificationStatus": "verified",
     "source": {
       "pdf": "/papers/2015.pdf",
       "page": 10
@@ -1197,19 +1014,19 @@
     "options": [
       {
         "id": "A",
-        "text": "Option A"
+        "text": "Cubic"
       },
       {
         "id": "B",
-        "text": "Option B"
+        "text": "Tetragonal"
       },
       {
         "id": "C",
-        "text": "Option C"
+        "text": "Orthorhombic"
       },
       {
         "id": "D",
-        "text": "Option D"
+        "text": "Triclinic"
       }
     ]
   },
@@ -1221,27 +1038,18 @@
     "section": "MT",
     "type": "MCQ",
     "marks": 1,
-    "subject": "Metallurgical Engineering",
-    "topic": "Core Metallurgy",
+    "negativeMarks": 0.333333,
+    "subject": "Physical Metallurgy",
+    "topic": "X-Ray Diffraction",
     "content": {
       "format": "latex",
-      "text": "",
-      "images": [
-        {
-          "src": "/questions/2015/images/q25_p11_clip1.png",
-          "alt": "GATE MT 2015 Question 25 (Page 11)",
-          "width": 1367,
-          "height": 451
-        }
-      ]
+      "text": "In an X-Ray powder pattern of a simple cubic crystal, the $2^{\\text{nd}}$ peak corresponds to"
     },
-    "answer": null,
-    "explanation": null,
-    "verificationStatus": "pending",
-    "verificationFlags": [
-      "visual_question_render",
-      "missing_answer_key"
+    "answer": [
+      "D"
     ],
+    "explanation": "In simple cubic crystals all $(hkl)$ reflections are allowed. Increasing values of $h^2+k^2+l^2$ give $1\\,(100),\\; 2\\,(110),\\; 3\\,(111),\\; 4\\,(200)$. The 2nd peak is (110) (option D).",
+    "verificationStatus": "verified",
     "source": {
       "pdf": "/papers/2015.pdf",
       "page": 11
@@ -1249,19 +1057,19 @@
     "options": [
       {
         "id": "A",
-        "text": "Option A"
+        "text": "(111)"
       },
       {
         "id": "B",
-        "text": "Option B"
+        "text": "(100)"
       },
       {
         "id": "C",
-        "text": "Option C"
+        "text": "(200)"
       },
       {
         "id": "D",
-        "text": "Option D"
+        "text": "(110)"
       }
     ]
   },
@@ -1273,27 +1081,18 @@
     "section": "MT",
     "type": "MCQ",
     "marks": 1,
-    "subject": "Metallurgical Engineering",
-    "topic": "Core Metallurgy",
+    "negativeMarks": 0.333333,
+    "subject": "Physical Metallurgy",
+    "topic": "Electronic & Magnetic Materials",
     "content": {
       "format": "latex",
-      "text": "",
-      "images": [
-        {
-          "src": "/questions/2015/images/q26_p11_clip1.png",
-          "alt": "GATE MT 2015 Question 26 (Page 11)",
-          "width": 1367,
-          "height": 503
-        }
-      ]
+      "text": "When boron (trivalent) is doped to silicon, the resulting material is"
     },
-    "answer": null,
-    "explanation": null,
-    "verificationStatus": "pending",
-    "verificationFlags": [
-      "visual_question_render",
-      "missing_answer_key"
+    "answer": [
+      "A"
     ],
+    "explanation": "Trivalent boron (Group 13) acts as an acceptor impurity in tetravalent Si, creating excess holes and yielding a p-type semiconductor (option A).",
+    "verificationStatus": "verified",
     "source": {
       "pdf": "/papers/2015.pdf",
       "page": 11
@@ -1301,19 +1100,19 @@
     "options": [
       {
         "id": "A",
-        "text": "Option A"
+        "text": "a p-type semiconductor."
       },
       {
         "id": "B",
-        "text": "Option B"
+        "text": "an n-type semiconductor."
       },
       {
         "id": "C",
-        "text": "Option C"
+        "text": "a superconductor."
       },
       {
         "id": "D",
-        "text": "Option D"
+        "text": "an insulator."
       }
     ]
   },
@@ -1325,27 +1124,18 @@
     "section": "MT",
     "type": "MCQ",
     "marks": 1,
-    "subject": "Metallurgical Engineering",
-    "topic": "Core Metallurgy",
+    "negativeMarks": 0.333333,
+    "subject": "Manufacturing Processes",
+    "topic": "Metal Forming",
     "content": {
       "format": "latex",
-      "text": "",
-      "images": [
-        {
-          "src": "/questions/2015/images/q27_p11_clip1.png",
-          "alt": "GATE MT 2015 Question 27 (Page 11)",
-          "width": 1367,
-          "height": 492
-        }
-      ]
+      "text": "Which of the following metal working operations can be categorized as an indirect compression process?"
     },
-    "answer": null,
-    "explanation": null,
-    "verificationStatus": "pending",
-    "verificationFlags": [
-      "visual_question_render",
-      "missing_answer_key"
+    "answer": [
+      "C"
     ],
+    "explanation": "In extrusion, the ram applies direct force while the die walls exert high indirect compressive reaction forces that force metal through the die orifice (option C).",
+    "verificationStatus": "verified",
     "source": {
       "pdf": "/papers/2015.pdf",
       "page": 11
@@ -1353,19 +1143,19 @@
     "options": [
       {
         "id": "A",
-        "text": "Option A"
+        "text": "Forging"
       },
       {
         "id": "B",
-        "text": "Option B"
+        "text": "Wire drawing"
       },
       {
         "id": "C",
-        "text": "Option C"
+        "text": "Extrusion"
       },
       {
         "id": "D",
-        "text": "Option D"
+        "text": "Stretch forming"
       }
     ]
   },
@@ -1377,33 +1167,18 @@
     "section": "MT",
     "type": "MCQ",
     "marks": 1,
-    "subject": "Metallurgical Engineering",
-    "topic": "Core Metallurgy",
+    "negativeMarks": 0.333333,
+    "subject": "Manufacturing Processes",
+    "topic": "Metal Forming",
     "content": {
       "format": "latex",
-      "text": "",
-      "images": [
-        {
-          "src": "/questions/2015/images/q28_p11_clip1.png",
-          "alt": "GATE MT 2015 Question 28 (Page 11)",
-          "width": 1367,
-          "height": 350
-        },
-        {
-          "src": "/questions/2015/images/q28_p12_clip2.png",
-          "alt": "GATE MT 2015 Question 28 (Page 12)",
-          "width": 1367,
-          "height": 221
-        }
-      ]
+      "text": "Which of the following is a typical rolling defect?"
     },
-    "answer": null,
-    "explanation": null,
-    "verificationStatus": "pending",
-    "verificationFlags": [
-      "visual_question_render",
-      "missing_answer_key"
+    "answer": [
+      "B"
     ],
+    "explanation": "Edge cracking due to secondary tensile stresses at sheet edges during rolling is a classic rolling defect, whereas cold shut and porosity are casting defects (option B).",
+    "verificationStatus": "verified",
     "source": {
       "pdf": "/papers/2015.pdf",
       "page": 11
@@ -1411,19 +1186,19 @@
     "options": [
       {
         "id": "A",
-        "text": "Option A"
+        "text": "Buckling"
       },
       {
         "id": "B",
-        "text": "Option B"
+        "text": "Edge cracking"
       },
       {
         "id": "C",
-        "text": "Option C"
+        "text": "Cold shut"
       },
       {
         "id": "D",
-        "text": "Option D"
+        "text": "Porosity"
       }
     ]
   },
@@ -1435,27 +1210,18 @@
     "section": "MT",
     "type": "MCQ",
     "marks": 1,
-    "subject": "Metallurgical Engineering",
-    "topic": "Core Metallurgy",
+    "negativeMarks": 0.333333,
+    "subject": "Manufacturing Processes",
+    "topic": "Powder Metallurgy",
     "content": {
       "format": "latex",
-      "text": "",
-      "images": [
-        {
-          "src": "/questions/2015/images/q29_p12_clip1.png",
-          "alt": "GATE MT 2015 Question 29 (Page 12)",
-          "width": 1367,
-          "height": 552
-        }
-      ]
+      "text": "Which of the following manufacturing processes is NOT used for producing fine grained metals?"
     },
-    "answer": null,
-    "explanation": null,
-    "verificationStatus": "pending",
-    "verificationFlags": [
-      "visual_question_render",
-      "missing_answer_key"
+    "answer": [
+      "B"
     ],
+    "explanation": "The Czochralski method grows large defect-free single crystals by slowly pulling a seed crystal from a melt, rather than producing fine-grained polycrystalline metals (option B).",
+    "verificationStatus": "verified",
     "source": {
       "pdf": "/papers/2015.pdf",
       "page": 12
@@ -1463,19 +1229,19 @@
     "options": [
       {
         "id": "A",
-        "text": "Option A"
+        "text": "Electrodeposition"
       },
       {
         "id": "B",
-        "text": "Option B"
+        "text": "Czochralski method"
       },
       {
         "id": "C",
-        "text": "Option C"
+        "text": "Equi-Channel Angular Pressing (ECAP)"
       },
       {
         "id": "D",
-        "text": "Option D"
+        "text": "Sintering of milled powders"
       }
     ]
   },
@@ -1487,27 +1253,18 @@
     "section": "MT",
     "type": "MCQ",
     "marks": 1,
-    "subject": "Metallurgical Engineering",
-    "topic": "Core Metallurgy",
+    "negativeMarks": 0.333333,
+    "subject": "Manufacturing Processes",
+    "topic": "Metal Forming",
     "content": {
       "format": "latex",
-      "text": "",
-      "images": [
-        {
-          "src": "/questions/2015/images/q30_p12_clip1.png",
-          "alt": "GATE MT 2015 Question 30 (Page 12)",
-          "width": 1367,
-          "height": 499
-        }
-      ]
+      "text": "Which of the following metal forming techniques is used to produce soft drink cans from aluminium sheets?"
     },
-    "answer": null,
-    "explanation": null,
-    "verificationStatus": "pending",
-    "verificationFlags": [
-      "visual_question_render",
-      "missing_answer_key"
+    "answer": [
+      "C"
     ],
+    "explanation": "Seamless aluminium beverage cans are manufactured commercially by deep drawing followed by wall ironing (option C).",
+    "verificationStatus": "verified",
     "source": {
       "pdf": "/papers/2015.pdf",
       "page": 12
@@ -1515,19 +1272,19 @@
     "options": [
       {
         "id": "A",
-        "text": "Option A"
+        "text": "Rolling"
       },
       {
         "id": "B",
-        "text": "Option B"
+        "text": "Forging"
       },
       {
         "id": "C",
-        "text": "Option C"
+        "text": "Deep drawing"
       },
       {
         "id": "D",
-        "text": "Option D"
+        "text": "Extrusion"
       }
     ]
   },
@@ -1539,27 +1296,18 @@
     "section": "MT",
     "type": "MCQ",
     "marks": 1,
-    "subject": "Metallurgical Engineering",
-    "topic": "Core Metallurgy",
+    "negativeMarks": 0.333333,
+    "subject": "Manufacturing Processes",
+    "topic": "Welding & Joining",
     "content": {
       "format": "latex",
-      "text": "",
-      "images": [
-        {
-          "src": "/questions/2015/images/q31_p12_clip1.png",
-          "alt": "GATE MT 2015 Question 31 (Page 12)",
-          "width": 1367,
-          "height": 483
-        }
-      ]
+      "text": "Which of the following is NOT a solid state metal joining technique?"
     },
-    "answer": null,
-    "explanation": null,
-    "verificationStatus": "pending",
-    "verificationFlags": [
-      "visual_question_render",
-      "missing_answer_key"
+    "answer": [
+      "D"
     ],
+    "explanation": "Electroslag welding is a fusion welding process using a molten slag bath to melt filler metal and base plate edges, whereas ultrasonic, friction, and diffusion joining are solid-state (option D).",
+    "verificationStatus": "verified",
     "source": {
       "pdf": "/papers/2015.pdf",
       "page": 12
@@ -1567,19 +1315,19 @@
     "options": [
       {
         "id": "A",
-        "text": "Option A"
+        "text": "Ultrasonic welding"
       },
       {
         "id": "B",
-        "text": "Option B"
+        "text": "Friction welding"
       },
       {
         "id": "C",
-        "text": "Option C"
+        "text": "Diffusion bonding"
       },
       {
         "id": "D",
-        "text": "Option D"
+        "text": "Electroslag welding"
       }
     ]
   },
@@ -1591,36 +1339,19 @@
     "section": "MT",
     "type": "NAT",
     "marks": 1,
-    "subject": "Metallurgical Engineering",
-    "topic": "Core Metallurgy",
+    "negativeMarks": 0,
+    "subject": "Mechanical Metallurgy",
+    "topic": "Strengthening Mechanisms",
     "content": {
       "format": "latex",
-      "text": "",
-      "images": [
-        {
-          "src": "/questions/2015/images/q32_p12_clip1.png",
-          "alt": "GATE MT 2015 Question 32 (Page 12)",
-          "width": 1367,
-          "height": 309
-        },
-        {
-          "src": "/questions/2015/images/q32_p13_clip2.png",
-          "alt": "GATE MT 2015 Question 32 (Page 13)",
-          "width": 1367,
-          "height": 218
-        }
-      ]
+      "text": "The stress required for Orowan dislocation bypass is $200\\text{ MPa}$ in an alloy when the inter-precipitate spacing is $500\\text{ nm}$. In the same alloy, if the inter-precipitate spacing is reduced to $200\\text{ nm}$, the stress required (in MPa) is ______."
     },
     "answer": {
       "min": 490.0,
-      "max": 510.0,
-      "exact": null
+      "max": 510.0
     },
-    "explanation": null,
+    "explanation": "Orowan bypass stress $\\Delta\\tau \\approx \\frac{Gb}{\\lambda}$ is inversely proportional to inter-precipitate spacing $\\lambda$. Reducing $\\lambda$ from $500\\text{ nm}$ to $200\\text{ nm}$ multiplies stress by $500/200 = 2.5$: $\\sigma = 200 \\times 2.5 = 500\\text{ MPa}$.",
     "verificationStatus": "verified",
-    "verificationFlags": [
-      "visual_question_render"
-    ],
     "source": {
       "pdf": "/papers/2015.pdf",
       "page": 12
@@ -1634,27 +1365,26 @@
     "section": "MT",
     "type": "MCQ",
     "marks": 1,
-    "subject": "Metallurgical Engineering",
-    "topic": "Core Metallurgy",
+    "negativeMarks": 0.333333,
+    "subject": "Mechanical Metallurgy",
+    "topic": "Stress & Strain Analysis",
     "content": {
       "format": "latex",
-      "text": "",
+      "text": "Which of the following Mohr's circles of a plane-stress condition corresponds to equi-biaxial tension?",
       "images": [
         {
-          "src": "/questions/2015/images/q33_p13_clip1.png",
-          "alt": "GATE MT 2015 Question 33 (Page 13)",
-          "width": 1367,
-          "height": 1099
+          "src": "/questions/2015/images/fig_q33.png",
+          "alt": "Four Mohr's circle plots P, Q, R, S",
+          "width": 916,
+          "height": 590
         }
       ]
     },
-    "answer": null,
-    "explanation": null,
-    "verificationStatus": "pending",
-    "verificationFlags": [
-      "visual_question_render",
-      "missing_answer_key"
+    "answer": [
+      "D"
     ],
+    "explanation": "For equi-biaxial tension ($\\sigma_1 = \\sigma_2 = \\sigma > 0$, $\\tau = 0$), the Mohr's circle degenerates into a single point on the positive $\\sigma$-axis at $(\\sigma, 0)$, shown in plot S (option D).",
+    "verificationStatus": "verified",
     "source": {
       "pdf": "/papers/2015.pdf",
       "page": 13
@@ -1662,19 +1392,19 @@
     "options": [
       {
         "id": "A",
-        "text": "Option A"
+        "text": "P"
       },
       {
         "id": "B",
-        "text": "Option B"
+        "text": "Q"
       },
       {
         "id": "C",
-        "text": "Option C"
+        "text": "R"
       },
       {
         "id": "D",
-        "text": "Option D"
+        "text": "S"
       }
     ]
   },
@@ -1686,27 +1416,18 @@
     "section": "MT",
     "type": "MCQ",
     "marks": 1,
-    "subject": "Metallurgical Engineering",
-    "topic": "Core Metallurgy",
+    "negativeMarks": 0.333333,
+    "subject": "Physical Metallurgy",
+    "topic": "Steels & Heat Treatment",
     "content": {
       "format": "latex",
-      "text": "",
-      "images": [
-        {
-          "src": "/questions/2015/images/q34_p13_clip1.png",
-          "alt": "GATE MT 2015 Question 34 (Page 13)",
-          "width": 1367,
-          "height": 591
-        }
-      ]
+      "text": "Select the INCORRECT statement related to the effect of a small amount of carbon addition on mechanical properties of iron."
     },
-    "answer": null,
-    "explanation": null,
-    "verificationStatus": "pending",
-    "verificationFlags": [
-      "visual_question_render",
-      "missing_answer_key"
+    "answer": [
+      "C"
     ],
+    "explanation": "Small carbon additions raise strength, hardenability, DBTT, and cause Cottrell yield-point phenomena in BCC iron, while *reducing* (not increasing) impact toughness (option C).",
+    "verificationStatus": "verified",
     "source": {
       "pdf": "/papers/2015.pdf",
       "page": 13
@@ -1714,19 +1435,19 @@
     "options": [
       {
         "id": "A",
-        "text": "Option A"
+        "text": "Ductile-Brittle-Transition-Temperature (DBTT) increases."
       },
       {
         "id": "B",
-        "text": "Option B"
+        "text": "Hardenability increases."
       },
       {
         "id": "C",
-        "text": "Option C"
+        "text": "Toughness increases."
       },
       {
         "id": "D",
-        "text": "Option D"
+        "text": "Yield point phenomenon occurs."
       }
     ]
   },
@@ -1738,53 +1459,38 @@
     "section": "MT",
     "type": "MCQ",
     "marks": 1,
-    "subject": "Metallurgical Engineering",
-    "topic": "Core Metallurgy",
+    "negativeMarks": 0.333333,
+    "subject": "Mechanical Metallurgy",
+    "topic": "Creep & Fatigue",
     "content": {
       "format": "latex",
-      "text": "",
-      "images": [
-        {
-          "src": "/questions/2015/images/q35_p13_clip1.png",
-          "alt": "GATE MT 2015 Question 35 (Page 13)",
-          "width": 1367,
-          "height": 155
-        },
-        {
-          "src": "/questions/2015/images/q35_p14_clip2.png",
-          "alt": "GATE MT 2015 Question 35 (Page 14)",
-          "width": 1367,
-          "height": 654
-        }
-      ]
+      "text": "In polymers such as epoxies, creep resistance can be enhanced by"
     },
-    "answer": null,
-    "explanation": null,
-    "verificationStatus": "pending",
-    "verificationFlags": [
-      "visual_question_render",
-      "missing_answer_key"
+    "answer": [
+      "B"
     ],
+    "explanation": "Increasing cross-link density in thermosets such as epoxies restricts molecular chain sliding under sustained load, directly increasing creep resistance (option B).",
+    "verificationStatus": "verified",
     "source": {
       "pdf": "/papers/2015.pdf",
-      "page": 13
+      "page": 14
     },
     "options": [
       {
         "id": "A",
-        "text": "Option A"
+        "text": "increasing the bulkiness of side groups."
       },
       {
         "id": "B",
-        "text": "Option B"
+        "text": "increasing the cross-link density."
       },
       {
         "id": "C",
-        "text": "Option C"
+        "text": "addition of plasticizers."
       },
       {
         "id": "D",
-        "text": "Option D"
+        "text": "annealing."
       }
     ]
   },
@@ -1796,30 +1502,20 @@
     "section": "MT",
     "type": "NAT",
     "marks": 2,
-    "subject": "Metallurgical Engineering",
-    "topic": "Core Metallurgy",
+    "negativeMarks": 0,
+    "subject": "Engineering Mathematics",
+    "topic": "Linear Algebra",
     "content": {
       "format": "latex",
-      "text": "",
-      "images": [
-        {
-          "src": "/questions/2015/images/q36_p14_clip1.png",
-          "alt": "GATE MT 2015 Question 36 (Page 14)",
-          "width": 1367,
-          "height": 436
-        }
-      ]
+      "text": "One of the eigenvalues of the matrix $\\begin{bmatrix} -2 & 1 \\\\ 1 & -2 \\end{bmatrix}$ is $-3$. The other eigenvalue is ______."
     },
     "answer": {
       "min": -1.0,
       "max": -1.0,
       "exact": -1.0
     },
-    "explanation": null,
+    "explanation": "Sum of eigenvalues equals trace: $-3 + \\lambda_2 = (-2) + (-2) = -4 \\implies \\lambda_2 = -1$.",
     "verificationStatus": "verified",
-    "verificationFlags": [
-      "visual_question_render"
-    ],
     "source": {
       "pdf": "/papers/2015.pdf",
       "page": 14
@@ -1833,27 +1529,20 @@
     "section": "MT",
     "type": "NAT",
     "marks": 2,
-    "subject": "Metallurgical Engineering",
-    "topic": "Core Metallurgy",
+    "negativeMarks": 0,
+    "subject": "Engineering Mathematics",
+    "topic": "Calculus",
     "content": {
       "format": "latex",
-      "text": "",
-      "images": [
-        {
-          "src": "/questions/2015/images/q37_p14_clip1.png",
-          "alt": "GATE MT 2015 Question 37 (Page 14)",
-          "width": 1367,
-          "height": 416
-        }
-      ]
+      "text": "Consider the scalar function $f = xyz$. The magnitude of the gradient, i.e. $|\\nabla f|$ at the point $(0, 2, 2)$ is ______."
     },
-    "answer": null,
-    "explanation": null,
-    "verificationStatus": "pending",
-    "verificationFlags": [
-      "visual_question_render",
-      "missing_answer_key"
-    ],
+    "answer": {
+      "min": 4.0,
+      "max": 4.0,
+      "exact": 4.0
+    },
+    "explanation": "$\\nabla f = (yz,\\, xz,\\, xy)$. At $(0,2,2)$, $\\nabla f = (4, 0, 0)$, so $|\\nabla f| = 4$.",
+    "verificationStatus": "verified",
     "source": {
       "pdf": "/papers/2015.pdf",
       "page": 14
@@ -1867,30 +1556,20 @@
     "section": "MT",
     "type": "NAT",
     "marks": 2,
-    "subject": "Metallurgical Engineering",
-    "topic": "Core Metallurgy",
+    "negativeMarks": 0,
+    "subject": "Engineering Mathematics",
+    "topic": "Linear Algebra",
     "content": {
       "format": "latex",
-      "text": "",
-      "images": [
-        {
-          "src": "/questions/2015/images/q38_p14_clip1.png",
-          "alt": "GATE MT 2015 Question 38 (Page 14)",
-          "width": 1367,
-          "height": 437
-        }
-      ]
+      "text": "The determinant of the matrix $\\begin{bmatrix} \\cos\\theta & \\sin\\theta & 0 \\\\ -\\sin\\theta & \\cos\\theta & 0 \\\\ 0 & 0 & 1 \\end{bmatrix}$ is ______."
     },
     "answer": {
       "min": 1.0,
       "max": 1.0,
       "exact": 1.0
     },
-    "explanation": null,
+    "explanation": "Expanding along the 3rd row: $1 \\cdot (\\cos^2\\theta + \\sin^2\\theta) = 1$.",
     "verificationStatus": "verified",
-    "verificationFlags": [
-      "visual_question_render"
-    ],
     "source": {
       "pdf": "/papers/2015.pdf",
       "page": 14
@@ -1904,53 +1583,38 @@
     "section": "MT",
     "type": "MCQ",
     "marks": 2,
-    "subject": "Metallurgical Engineering",
-    "topic": "Core Metallurgy",
+    "negativeMarks": 0.666667,
+    "subject": "Engineering Mathematics",
+    "topic": "Differential Equations",
     "content": {
       "format": "latex",
-      "text": "",
-      "images": [
-        {
-          "src": "/questions/2015/images/q39_p14_clip1.png",
-          "alt": "GATE MT 2015 Question 39 (Page 14)",
-          "width": 1367,
-          "height": 121
-        },
-        {
-          "src": "/questions/2015/images/q39_p15_clip2.png",
-          "alt": "GATE MT 2015 Question 39 (Page 15)",
-          "width": 1367,
-          "height": 502
-        }
-      ]
+      "text": "The solution of the ordinary differential equation $\\frac{dy}{dx} = 5x$ for $y|_{x=0} = 0$ is"
     },
-    "answer": null,
-    "explanation": null,
-    "verificationStatus": "pending",
-    "verificationFlags": [
-      "visual_question_render",
-      "missing_answer_key"
+    "answer": [
+      "B"
     ],
+    "explanation": "Integrating $\\frac{dy}{dx} = 5x$ gives $y = \\frac{5x^2}{2} + C$. Using $y(0) = 0$ gives $C = 0$, so $y = \\frac{5x^2}{2}$ (option B).",
+    "verificationStatus": "verified",
     "source": {
       "pdf": "/papers/2015.pdf",
-      "page": 14
+      "page": 15
     },
     "options": [
       {
         "id": "A",
-        "text": "Option A"
+        "text": "$5$"
       },
       {
         "id": "B",
-        "text": "Option B"
+        "text": "$\\frac{5x^2}{2}$"
       },
       {
         "id": "C",
-        "text": "Option C"
+        "text": "$5x^2$"
       },
       {
         "id": "D",
-        "text": "Option D"
+        "text": "$e^{5x}$"
       }
     ]
   },
@@ -1962,30 +1626,20 @@
     "section": "MT",
     "type": "NAT",
     "marks": 2,
-    "subject": "Metallurgical Engineering",
-    "topic": "Core Metallurgy",
+    "negativeMarks": 0,
+    "subject": "Engineering Mathematics",
+    "topic": "Calculus",
     "content": {
       "format": "latex",
-      "text": "",
-      "images": [
-        {
-          "src": "/questions/2015/images/q40_p15_clip1.png",
-          "alt": "GATE MT 2015 Question 40 (Page 15)",
-          "width": 1367,
-          "height": 393
-        }
-      ]
+      "text": "The maximum value of the function $f(x) = -x^2 + 2x$ is ______."
     },
     "answer": {
       "min": 1.0,
       "max": 1.0,
       "exact": 1.0
     },
-    "explanation": null,
+    "explanation": "$f'(x) = -2x + 2 = 0 \\implies x = 1$ (with $f''(1) = -2 < 0$). Hence $f_{\\max} = -(1)^2 + 2(1) = 1$.",
     "verificationStatus": "verified",
-    "verificationFlags": [
-      "visual_question_render"
-    ],
     "source": {
       "pdf": "/papers/2015.pdf",
       "page": 15
@@ -1999,27 +1653,18 @@
     "section": "MT",
     "type": "MCQ",
     "marks": 2,
-    "subject": "Metallurgical Engineering",
-    "topic": "Core Metallurgy",
+    "negativeMarks": 0.666667,
+    "subject": "Extractive Metallurgy",
+    "topic": "Iron & Steelmaking",
     "content": {
       "format": "latex",
-      "text": "",
-      "images": [
-        {
-          "src": "/questions/2015/images/q41_p15_clip1.png",
-          "alt": "GATE MT 2015 Question 41 (Page 15)",
-          "width": 1367,
-          "height": 630
-        }
-      ]
+      "text": "$\\text{C}(s) + \\text{CO}_2(g) \\rightleftharpoons 2\\text{CO}(g)$ is an important reaction in iron making.\nGiven $\\Delta H^0_{298} = 172000\\text{ joules per mole of }\\text{CO}_2$, which of the following conditions will favour the forward reaction?"
     },
-    "answer": null,
-    "explanation": null,
-    "verificationStatus": "pending",
-    "verificationFlags": [
-      "visual_question_render",
-      "missing_answer_key"
+    "answer": [
+      "D"
     ],
+    "explanation": "The Boudouard reaction is endothermic ($\\Delta H^\\circ > 0$, favoured by higher $T$) and increases gas moles from $1$ to $2$ (favoured by lower $P$). Therefore, option D is correct.",
+    "verificationStatus": "verified",
     "source": {
       "pdf": "/papers/2015.pdf",
       "page": 15
@@ -2027,19 +1672,19 @@
     "options": [
       {
         "id": "A",
-        "text": "Option A"
+        "text": "Increasing both temperature and pressure."
       },
       {
         "id": "B",
-        "text": "Option B"
+        "text": "Decreasing temperature and increasing pressure."
       },
       {
         "id": "C",
-        "text": "Option C"
+        "text": "Decreasing both temperature and pressure."
       },
       {
         "id": "D",
-        "text": "Option D"
+        "text": "Increasing temperature and decreasing pressure."
       }
     ]
   },
@@ -2051,30 +1696,19 @@
     "section": "MT",
     "type": "NAT",
     "marks": 2,
-    "subject": "Metallurgical Engineering",
-    "topic": "Core Metallurgy",
+    "negativeMarks": 0,
+    "subject": "Extractive Metallurgy",
+    "topic": "Iron & Steelmaking",
     "content": {
       "format": "latex",
-      "text": "",
-      "images": [
-        {
-          "src": "/questions/2015/images/q42_p15_clip1.png",
-          "alt": "GATE MT 2015 Question 42 (Page 15)",
-          "width": 1367,
-          "height": 538
-        }
-      ]
+      "text": "Consider the reaction:\n$\\text{Fe}_3\\text{O}_4\\,(\\text{solid, pure}) + \\text{CO}\\,(\\text{gas, 1 atm}) \\to 3\\text{FeO}\\,(\\text{solid, pure}) + \\text{CO}_2\\,(\\text{gas, 1 atm})$\n\nFor this reaction, $\\Delta G^0_{1200} = -8000\\text{ joules per mole of }\\text{CO}$ and $R = 8.314\\text{ J mol}^{-1}\\text{K}^{-1}$.\n\nThe equilibrium ratio, $p_{\\text{CO}_2}/p_{\\text{CO}}$ for the reaction at $1200\\text{ K}$ and $1\\text{ atm}$ is ______."
     },
     "answer": {
       "min": 2.1,
-      "max": 2.3,
-      "exact": null
+      "max": 2.3
     },
-    "explanation": null,
+    "explanation": "$K = \\frac{p_{\\text{CO}_2}}{p_{\\text{CO}}} = \\exp\\left(-\\frac{\\Delta G^\\circ}{RT}\\right) = \\exp\\left(\\frac{8000}{8.314 \\times 1200}\\right) = \\exp(0.80186) \\approx 2.23$ (official range $2.1$ to $2.3$).",
     "verificationStatus": "verified",
-    "verificationFlags": [
-      "visual_question_render"
-    ],
     "source": {
       "pdf": "/papers/2015.pdf",
       "page": 15
@@ -2088,30 +1722,19 @@
     "section": "MT",
     "type": "NAT",
     "marks": 2,
-    "subject": "Metallurgical Engineering",
-    "topic": "Core Metallurgy",
+    "negativeMarks": 0,
+    "subject": "Extractive Metallurgy",
+    "topic": "Iron & Steelmaking",
     "content": {
       "format": "latex",
-      "text": "",
-      "images": [
-        {
-          "src": "/questions/2015/images/q43_p16_clip1.png",
-          "alt": "GATE MT 2015 Question 43 (Page 16)",
-          "width": 1367,
-          "height": 523
-        }
-      ]
+      "text": "An iron blast furnace produces hot metal containing $95\\%\\text{ Fe}$. The iron ore charged into the furnace contains $95\\%\\text{ Fe}_2\\text{O}_3$ and the rest is gangue. Assume that all the iron in the ore goes to hot metal. The amount of iron ore (in kg) required for producing $1000\\text{ kg}$ of hot metal is ______.\n\n(Atomic weight of $\\text{Fe} = 56\\text{ g mol}^{-1}$ and that of $\\text{Fe}_2\\text{O}_3 = 160\\text{ g mol}^{-1}$)"
     },
     "answer": {
       "min": 1400.0,
-      "max": 1450.0,
-      "exact": null
+      "max": 1450.0
     },
-    "explanation": null,
+    "explanation": "Iron needed $= 0.95 \\times 1000 = 950\\text{ kg}$. Since $160\\text{ g }\\text{Fe}_2\\text{O}_3$ contains $112\\text{ g Fe}$, ore required is $m = \\frac{950}{0.95 \\times (112/160)} = \\frac{1000 \\times 160}{112} \\approx 1428.6\\text{ kg}$ (official range $1400$ to $1450$).",
     "verificationStatus": "verified",
-    "verificationFlags": [
-      "visual_question_render"
-    ],
     "source": {
       "pdf": "/papers/2015.pdf",
       "page": 16
@@ -2125,27 +1748,26 @@
     "section": "MT",
     "type": "MCQ",
     "marks": 2,
-    "subject": "Metallurgical Engineering",
-    "topic": "Core Metallurgy",
+    "negativeMarks": 0.666667,
+    "subject": "Thermodynamics & Rate Processes",
+    "topic": "Transport Phenomena",
     "content": {
       "format": "latex",
-      "text": "",
+      "text": "The figure below shows water flowing through a pipe. The pressure difference between points $P$ and $Q$ measured using a water-over-mercury manometer is",
       "images": [
         {
-          "src": "/questions/2015/images/q44_p16_clip1.png",
-          "alt": "GATE MT 2015 Question 44 (Page 16)",
-          "width": 1367,
-          "height": 1270
+          "src": "/questions/2015/images/fig_q44.png",
+          "alt": "Pipe flow with water-over-mercury U-tube manometer",
+          "width": 854,
+          "height": 570
         }
       ]
     },
-    "answer": null,
-    "explanation": null,
-    "verificationStatus": "pending",
-    "verificationFlags": [
-      "visual_question_render",
-      "missing_answer_key"
+    "answer": [
+      "C"
     ],
+    "explanation": "Balancing hydrostatic pressures at the lower mercury interface (differential reading $H$) gives $P_P - P_Q = (\\rho_2 - \\rho_1) g H$ (option C).",
+    "verificationStatus": "verified",
     "source": {
       "pdf": "/papers/2015.pdf",
       "page": 16
@@ -2153,19 +1775,19 @@
     "options": [
       {
         "id": "A",
-        "text": "Option A"
+        "text": "$\\rho_2 g H$"
       },
       {
         "id": "B",
-        "text": "Option B"
+        "text": "$\\rho_1 g h$"
       },
       {
         "id": "C",
-        "text": "Option C"
+        "text": "$(\\rho_2 - \\rho_1) g H$"
       },
       {
         "id": "D",
-        "text": "Option D"
+        "text": "$(\\rho_2 - \\rho_1) g h$"
       }
     ]
   },
@@ -2177,53 +1799,38 @@
     "section": "MT",
     "type": "MCQ",
     "marks": 2,
-    "subject": "Metallurgical Engineering",
-    "topic": "Core Metallurgy",
+    "negativeMarks": 0.666667,
+    "subject": "Extractive Metallurgy",
+    "topic": "Non-Ferrous Extraction",
     "content": {
       "format": "latex",
-      "text": "",
-      "images": [
-        {
-          "src": "/questions/2015/images/q45_p16_clip1.png",
-          "alt": "GATE MT 2015 Question 45 (Page 16)",
-          "width": 1367,
-          "height": 120
-        },
-        {
-          "src": "/questions/2015/images/q45_p17_clip2.png",
-          "alt": "GATE MT 2015 Question 45 (Page 17)",
-          "width": 1367,
-          "height": 734
-        }
-      ]
+      "text": "Match the metals listed in **Group I** with the most appropriate extraction routes listed in **Group II**.\n\n**Group I** | **Group II**\nP. $\\text{Al}$ | 1. Blast Furnace\nQ. $\\text{Ti}$ | 2. Matte Smelting\nR. $\\text{Cu}$ | 3. Electrolysis of Fused Salts\nS. $\\text{Fe}$ | 4. Halide Metallurgy"
     },
-    "answer": null,
-    "explanation": null,
-    "verificationStatus": "pending",
-    "verificationFlags": [
-      "visual_question_render",
-      "missing_answer_key"
+    "answer": [
+      "B"
     ],
+    "explanation": "Al is produced by Hall–Héroult fused-salt electrolysis (P-3), Ti by Kroll halide reduction (Q-4), Cu by matte smelting (R-2), and Fe in the blast furnace (S-1). Therefore, option B is correct.",
+    "verificationStatus": "verified",
     "source": {
       "pdf": "/papers/2015.pdf",
-      "page": 16
+      "page": 17
     },
     "options": [
       {
         "id": "A",
-        "text": "Option A"
+        "text": "P-3, Q-2, R-4, S-1"
       },
       {
         "id": "B",
-        "text": "Option B"
+        "text": "P-3, Q-4, R-2, S-1"
       },
       {
         "id": "C",
-        "text": "Option C"
+        "text": "P-2, Q-4, R-3, S-1"
       },
       {
         "id": "D",
-        "text": "Option D"
+        "text": "P-4, Q-1, R-3, S-2"
       }
     ]
   },
@@ -2235,30 +1842,27 @@
     "section": "MT",
     "type": "NAT",
     "marks": 2,
-    "subject": "Metallurgical Engineering",
-    "topic": "Core Metallurgy",
+    "negativeMarks": 0,
+    "subject": "Extractive Metallurgy",
+    "topic": "Mineral Processing",
     "content": {
       "format": "latex",
-      "text": "",
+      "text": "The figure below shows the cumulative size distribution of particles of a crushed mineral. $10\\text{ kg}$ of this material is first passed through a sieve of size $400\\text{ micron}$ and then through a sieve of size $300\\text{ micron}$. The weight of mineral (in kg) that is retained on the $300\\text{ micron}$ sieve is ______.",
       "images": [
         {
-          "src": "/questions/2015/images/q46_p17_clip1.png",
-          "alt": "GATE MT 2015 Question 46 (Page 17)",
-          "width": 1367,
-          "height": 1095
+          "src": "/questions/2015/images/fig_q46.png",
+          "alt": "Cumulative particle size distribution curve",
+          "width": 745,
+          "height": 548
         }
       ]
     },
     "answer": {
       "min": 2.9,
-      "max": 3.1,
-      "exact": null
+      "max": 3.1
     },
-    "explanation": null,
+    "explanation": "From the cumulative passing curve, $40\\%$ passes $400\\,\\mu\\text{m}$ and $10\\%$ passes $300\\,\\mu\\text{m}$. Thus material between $300\\,\\mu\\text{m}$ and $400\\,\\mu\\text{m}$ retained on the $300\\,\\mu\\text{m}$ sieve is $(40\\% - 10\\%) = 30\\%$ of $10\\text{ kg} = 3.0\\text{ kg}$ (official range $2.9$ to $3.1$).",
     "verificationStatus": "verified",
-    "verificationFlags": [
-      "visual_question_render"
-    ],
     "source": {
       "pdf": "/papers/2015.pdf",
       "page": 17
@@ -2272,39 +1876,22 @@
     "section": "MT",
     "type": "NAT",
     "marks": 2,
-    "subject": "Metallurgical Engineering",
-    "topic": "Core Metallurgy",
+    "negativeMarks": 0,
+    "subject": "Extractive Metallurgy",
+    "topic": "Electrometallurgy & Corrosion",
     "content": {
       "format": "latex",
-      "text": "",
-      "images": [
-        {
-          "src": "/questions/2015/images/q47_p17_clip1.png",
-          "alt": "GATE MT 2015 Question 47 (Page 17)",
-          "width": 1367,
-          "height": 233
-        },
-        {
-          "src": "/questions/2015/images/q47_p18_clip2.png",
-          "alt": "GATE MT 2015 Question 47 (Page 18)",
-          "width": 1367,
-          "height": 537
-        }
-      ]
+      "text": "In electrolytic refining of $\\text{Ni}$, the anode is $\\text{Cu}$-$10\\text{ atom }\\%\\text{ Ni}$ and the cathode is pure $\\text{Ni}$. Assuming the $\\text{Cu}$-$\\text{Ni}$ solution to be ideal, the ABSOLUTE value of the minimum voltage (in mV) required for refining is ______.\n\nGiven: Faraday constant $= 96490\\text{ C mol}^{-1}$, Temperature $= 300\\text{ K}$, $R = 8.314\\text{ J mol}^{-1}\\text{ K}^{-1}$."
     },
     "answer": {
       "min": 29.5,
-      "max": 30.0,
-      "exact": null
+      "max": 30.0
     },
-    "explanation": null,
+    "explanation": "For $\\text{Ni(anode, } X_{\\text{Ni}}=0.1) \\to \\text{Ni(pure cathode, } a=1)$, $n=2$ electrons ($\\text{Ni}^{2+}$), $\\Delta G = -RT\\ln(0.1) = RT\\ln 10$, so $|E| = \\frac{RT\\ln 10}{2F} = \\frac{8.314 \\times 300 \\times 2.3026}{2 \\times 96490} \\approx 0.02976\\text{ V} = 29.76\\text{ mV}$ (official range $29.5$ to $30.0$).",
     "verificationStatus": "verified",
-    "verificationFlags": [
-      "visual_question_render"
-    ],
     "source": {
       "pdf": "/papers/2015.pdf",
-      "page": 17
+      "page": 18
     }
   },
   {
@@ -2315,30 +1902,20 @@
     "section": "MT",
     "type": "NAT",
     "marks": 2,
-    "subject": "Metallurgical Engineering",
-    "topic": "Core Metallurgy",
+    "negativeMarks": 0,
+    "subject": "Thermodynamics & Rate Processes",
+    "topic": "Metallurgical Thermodynamics",
     "content": {
       "format": "latex",
-      "text": "",
-      "images": [
-        {
-          "src": "/questions/2015/images/q48_p18_clip1.png",
-          "alt": "GATE MT 2015 Question 48 (Page 18)",
-          "width": 1367,
-          "height": 467
-        }
-      ]
+      "text": "Configurational entropy due to ideal mixing in a binary $A$-$B$ system is expressed as:\n$\\Delta S_{\\text{mix}} = -R(X_A\\ln X_A + X_B\\ln X_B)$, where $X_A$ and $X_B$ are mole fractions of $A$ and $B$ respectively.\n\n$\\Delta S_{\\text{mix}}$ is maximum at $X_A =$ ______."
     },
     "answer": {
       "min": 0.5,
       "max": 0.5,
       "exact": 0.5
     },
-    "explanation": null,
+    "explanation": "Setting $\\frac{d\\Delta S_{\\text{mix}}}{dX_A} = -R\\ln\\left(\\frac{X_A}{1-X_A}\\right) = 0$ yields $X_A = 0.5$.",
     "verificationStatus": "verified",
-    "verificationFlags": [
-      "visual_question_render"
-    ],
     "source": {
       "pdf": "/papers/2015.pdf",
       "page": 18
@@ -2352,30 +1929,19 @@
     "section": "MT",
     "type": "NAT",
     "marks": 2,
-    "subject": "Metallurgical Engineering",
-    "topic": "Core Metallurgy",
+    "negativeMarks": 0,
+    "subject": "Thermodynamics & Rate Processes",
+    "topic": "Metallurgical Thermodynamics",
     "content": {
       "format": "latex",
-      "text": "",
-      "images": [
-        {
-          "src": "/questions/2015/images/q49_p18_clip1.png",
-          "alt": "GATE MT 2015 Question 49 (Page 18)",
-          "width": 1367,
-          "height": 436
-        }
-      ]
+      "text": "Melting point of a metal is $1356\\text{ K}$. When the liquid metal is undercooled to $1256\\text{ K}$, the free energy change for solidification, $\\Delta G^{L\\to S} = -1000\\text{ J mol}^{-1}$. On the other hand, if the liquid metal is undercooled to $1200\\text{ K}$, the free energy change (in $\\text{J mol}^{-1}$) for solidification is ______."
     },
     "answer": {
       "min": -1600.0,
-      "max": -1500.0,
-      "exact": null
+      "max": -1500.0
     },
-    "explanation": null,
+    "explanation": "Approximating $\\Delta G^{L\\to S} \\approx -\\Delta S_f\\,\\Delta T$, proportionality with undercooling $\\Delta T = T_m - T$ gives $\\Delta G(1200\\text{ K}) = -1000 \\times \\frac{1356 - 1200}{1356 - 1256} = -1000 \\times \\frac{156}{100} = -1560\\text{ J mol}^{-1}$ (official range $-1600$ to $-1500$).",
     "verificationStatus": "verified",
-    "verificationFlags": [
-      "visual_question_render"
-    ],
     "source": {
       "pdf": "/papers/2015.pdf",
       "page": 18
@@ -2389,27 +1955,18 @@
     "section": "MT",
     "type": "MCQ",
     "marks": 2,
-    "subject": "Metallurgical Engineering",
-    "topic": "Core Metallurgy",
+    "negativeMarks": 0.666667,
+    "subject": "Physical Metallurgy",
+    "topic": "Phase Diagrams",
     "content": {
       "format": "latex",
-      "text": "",
-      "images": [
-        {
-          "src": "/questions/2015/images/q50_p18_clip1.png",
-          "alt": "GATE MT 2015 Question 50 (Page 18)",
-          "width": 1367,
-          "height": 623
-        }
-      ]
+      "text": "Match the names listed in **Group I** with the reactions listed in **Group II**.\n\n**Group I** | **Group II**\nP. Eutectic | 1. $\\gamma + \\beta \\to \\alpha$\nQ. Peritectic | 2. $L \\to \\alpha + \\beta$\nR. Peritectoid | 3. $L_1 \\to L_2 + \\alpha$\nS. Monotectic | 4. $L + \\beta \\to \\alpha$"
     },
-    "answer": null,
-    "explanation": null,
-    "verificationStatus": "pending",
-    "verificationFlags": [
-      "visual_question_render",
-      "missing_answer_key"
+    "answer": [
+      "C"
     ],
+    "explanation": "Eutectic: $L \\to \\alpha+\\beta$ (P-2); Peritectic: $L+\\beta \\to \\alpha$ (Q-4); Peritectoid: $\\gamma+\\beta \\to \\alpha$ (R-1); Monotectic: $L_1 \\to L_2+\\alpha$ (S-3). Therefore, option C is correct.",
+    "verificationStatus": "verified",
     "source": {
       "pdf": "/papers/2015.pdf",
       "page": 18
@@ -2417,19 +1974,19 @@
     "options": [
       {
         "id": "A",
-        "text": "Option A"
+        "text": "P-2, Q-3, R-1, S-4"
       },
       {
         "id": "B",
-        "text": "Option B"
+        "text": "P-3, Q-4, R-1, S-2"
       },
       {
         "id": "C",
-        "text": "Option C"
+        "text": "P-2, Q-4, R-1, S-3"
       },
       {
         "id": "D",
-        "text": "Option D"
+        "text": "P-4, Q-1, R-2, S-3"
       }
     ]
   },
@@ -2441,30 +1998,20 @@
     "section": "MT",
     "type": "NAT",
     "marks": 2,
-    "subject": "Metallurgical Engineering",
-    "topic": "Core Metallurgy",
+    "negativeMarks": 0,
+    "subject": "Physical Metallurgy",
+    "topic": "Diffusion & Phase Transformations",
     "content": {
       "format": "latex",
-      "text": "",
-      "images": [
-        {
-          "src": "/questions/2015/images/q51_p19_clip1.png",
-          "alt": "GATE MT 2015 Question 51 (Page 19)",
-          "width": 1367,
-          "height": 491
-        }
-      ]
+      "text": "It takes $10\\text{ hours}$ to homogenize an alloy at $1273\\text{ K}$. The time required (in hours) to achieve the same extent of homogenization at $1373\\text{ K}$ is ______.\n\nGiven: Diffusivity, $D_{1373\\text{ K}} = 10^{-18}\\text{ m}^2\\text{ s}^{-1}$ and $D_{1273\\text{ K}} = 10^{-19}\\text{ m}^2\\text{ s}^{-1}$."
     },
     "answer": {
       "min": 1.0,
       "max": 1.0,
       "exact": 1.0
     },
-    "explanation": null,
+    "explanation": "For the same extent of homogenization, $Dt = \\text{constant} \\implies t_2 = t_1 \\frac{D_1}{D_2} = 10 \\times \\frac{10^{-19}}{10^{-18}} = 1\\text{ hour}$.",
     "verificationStatus": "verified",
-    "verificationFlags": [
-      "visual_question_render"
-    ],
     "source": {
       "pdf": "/papers/2015.pdf",
       "page": 19
@@ -2478,27 +2025,18 @@
     "section": "MT",
     "type": "MCQ",
     "marks": 2,
-    "subject": "Metallurgical Engineering",
-    "topic": "Core Metallurgy",
+    "negativeMarks": 0.666667,
+    "subject": "Physical Metallurgy",
+    "topic": "Electronic & Magnetic Materials",
     "content": {
       "format": "latex",
-      "text": "",
-      "images": [
-        {
-          "src": "/questions/2015/images/q52_p19_clip1.png",
-          "alt": "GATE MT 2015 Question 52 (Page 19)",
-          "width": 1367,
-          "height": 704
-        }
-      ]
+      "text": "Match the materials listed in **Group I** with the most appropriate applications listed in **Group II**.\n\n**Group I** | **Group II**\nP. Iron-Silicon alloy | 1. Heating element\nQ. GaAs | 2. Ultrasonic generator\nR. Nichrome | 3. Transformer core\nS. Quartz crystals | 4. Light emitting diode"
     },
-    "answer": null,
-    "explanation": null,
-    "verificationStatus": "pending",
-    "verificationFlags": [
-      "visual_question_render",
-      "missing_answer_key"
+    "answer": [
+      "A"
     ],
+    "explanation": "Fe-Si is a soft magnet for transformer cores (P-3), GaAs is a direct-bandgap LED semiconductor (Q-4), Nichrome is a resistive heating element (R-1), and quartz is piezoelectric for ultrasonic transducers (S-2). Option A is correct.",
+    "verificationStatus": "verified",
     "source": {
       "pdf": "/papers/2015.pdf",
       "page": 19
@@ -2506,19 +2044,19 @@
     "options": [
       {
         "id": "A",
-        "text": "Option A"
+        "text": "P-3, Q-4, R-1, S-2"
       },
       {
         "id": "B",
-        "text": "Option B"
+        "text": "P-2, Q-4, R-1, S-3"
       },
       {
         "id": "C",
-        "text": "Option C"
+        "text": "P-1, Q-3, R-4, S-2"
       },
       {
         "id": "D",
-        "text": "Option D"
+        "text": "P-3, Q-2, R-4, S-1"
       }
     ]
   },
@@ -2530,53 +2068,46 @@
     "section": "MT",
     "type": "MCQ",
     "marks": 2,
-    "subject": "Metallurgical Engineering",
-    "topic": "Core Metallurgy",
+    "negativeMarks": 0.666667,
+    "subject": "Physical Metallurgy",
+    "topic": "Steels & Heat Treatment",
     "content": {
       "format": "latex",
-      "text": "",
+      "text": "Match the heat treatments for an eutectoid steel shown in the TTT diagram below (as $P$, $Q$, $R$ and $S$) with the resulting microstructures listed below:\n\n1. Fine pearlite\n2. Martensite\n3. Bainite\n4. Coarse pearlite",
       "images": [
         {
-          "src": "/questions/2015/images/q53_p19_clip1.png",
-          "alt": "GATE MT 2015 Question 53 (Page 19)",
-          "width": 1367,
-          "height": 693
-        },
-        {
-          "src": "/questions/2015/images/q53_p20_clip2.png",
-          "alt": "GATE MT 2015 Question 53 (Page 20)",
-          "width": 1367,
-          "height": 1536
+          "src": "/questions/2015/images/fig_q53.png",
+          "alt": "TTT diagram for eutectoid steel showing cooling paths P, Q, R, S",
+          "width": 849,
+          "height": 718
         }
       ]
     },
-    "answer": null,
-    "explanation": null,
-    "verificationStatus": "pending",
-    "verificationFlags": [
-      "visual_question_render",
-      "missing_answer_key"
+    "answer": [
+      "B"
     ],
+    "explanation": "Hold just below $A_1$ (P) gives coarse pearlite (4); near upper pearlite nose (Q) gives fine pearlite (1); below the nose above $M_s$ (R) gives bainite (3); quenching below $M_f$ (S) gives martensite (2). Option B is correct.",
+    "verificationStatus": "verified",
     "source": {
       "pdf": "/papers/2015.pdf",
-      "page": 19
+      "page": 20
     },
     "options": [
       {
         "id": "A",
-        "text": "Option A"
+        "text": "P-1, Q-2, R-4, S-3"
       },
       {
         "id": "B",
-        "text": "Option B"
+        "text": "P-4, Q-1, R-3, S-2"
       },
       {
         "id": "C",
-        "text": "Option C"
+        "text": "P-2, Q-1, R-3, S-4"
       },
       {
         "id": "D",
-        "text": "Option D"
+        "text": "P-1, Q-4, R-3, S-2"
       }
     ]
   },
@@ -2588,39 +2119,30 @@
     "section": "MT",
     "type": "NAT",
     "marks": 2,
-    "subject": "Metallurgical Engineering",
-    "topic": "Core Metallurgy",
+    "negativeMarks": 0,
+    "subject": "Physical Metallurgy",
+    "topic": "Phase Diagrams",
     "content": {
       "format": "latex",
-      "text": "",
+      "text": "An alloy of overall composition $X_B = 0.7$ was equilibrated at temperature $T_1$. Microstructural analysis showed two phases, $\\alpha$ and $\\beta$, and that the phase fraction of $\\beta$ was $0.75$. Given that the equilibrium composition of $\\beta$ at $T_1$ is $0.9$ as shown in the phase diagram below, the maximum solubility of $B$ in $\\alpha$ (in mole fraction) at this temperature is ______.",
       "images": [
         {
-          "src": "/questions/2015/images/q54_p20_clip1.png",
-          "alt": "GATE MT 2015 Question 54 (Page 20)",
-          "width": 1367,
-          "height": 525
-        },
-        {
-          "src": "/questions/2015/images/q54_p21_clip2.png",
-          "alt": "GATE MT 2015 Question 54 (Page 21)",
-          "width": 1367,
-          "height": 1049
+          "src": "/questions/2015/images/fig_q54.png",
+          "alt": "Binary eutectic phase diagram with alloy composition X_B = 0.7",
+          "width": 620,
+          "height": 486
         }
       ]
     },
     "answer": {
       "min": 0.09,
-      "max": 0.11,
-      "exact": null
+      "max": 0.11
     },
-    "explanation": null,
+    "explanation": "By the lever rule: $f_\\beta = \\frac{X_B - X_\\alpha}{X_\\beta - X_\\alpha} \\implies 0.75 = \\frac{0.7 - X_\\alpha}{0.9 - X_\\alpha} \\implies 0.675 - 0.75 X_\\alpha = 0.7 - X_\\alpha \\implies 0.25 X_\\alpha = 0.025 \\implies X_\\alpha = 0.10$.",
     "verificationStatus": "verified",
-    "verificationFlags": [
-      "visual_question_render"
-    ],
     "source": {
       "pdf": "/papers/2015.pdf",
-      "page": 20
+      "page": 21
     }
   },
   {
@@ -2631,30 +2153,19 @@
     "section": "MT",
     "type": "NAT",
     "marks": 2,
-    "subject": "Metallurgical Engineering",
-    "topic": "Core Metallurgy",
+    "negativeMarks": 0,
+    "subject": "Manufacturing Processes",
+    "topic": "Metal Forming",
     "content": {
       "format": "latex",
-      "text": "",
-      "images": [
-        {
-          "src": "/questions/2015/images/q55_p21_clip1.png",
-          "alt": "GATE MT 2015 Question 55 (Page 21)",
-          "width": 1367,
-          "height": 419
-        }
-      ]
+      "text": "If a cylindrical billet of height $1.0\\text{ m}$ and diameter $0.5\\text{ m}$ is upset forged to form a cylindrical pancake of height $0.25\\text{ m}$, the diameter of the pancake (in m) is ______."
     },
     "answer": {
       "min": 0.9,
-      "max": 1.1,
-      "exact": null
+      "max": 1.1
     },
-    "explanation": null,
+    "explanation": "By volume constancy, $\\frac{\\pi}{4} D_1^2 h_1 = \\frac{\\pi}{4} D_2^2 h_2 \\implies D_2 = D_1 \\sqrt{\\frac{h_1}{h_2}} = 0.5 \\sqrt{\\frac{1.0}{0.25}} = 0.5 \\times 2 = 1.0\\text{ m}$.",
     "verificationStatus": "verified",
-    "verificationFlags": [
-      "visual_question_render"
-    ],
     "source": {
       "pdf": "/papers/2015.pdf",
       "page": 21
@@ -2668,33 +2179,18 @@
     "section": "MT",
     "type": "MCQ",
     "marks": 2,
-    "subject": "Metallurgical Engineering",
-    "topic": "Core Metallurgy",
+    "negativeMarks": 0.666667,
+    "subject": "Manufacturing Processes",
+    "topic": "Welding & Joining",
     "content": {
       "format": "latex",
-      "text": "",
-      "images": [
-        {
-          "src": "/questions/2015/images/q56_p21_clip1.png",
-          "alt": "GATE MT 2015 Question 56 (Page 21)",
-          "width": 1367,
-          "height": 594
-        },
-        {
-          "src": "/questions/2015/images/q56_p22_clip2.png",
-          "alt": "GATE MT 2015 Question 56 (Page 22)",
-          "width": 1367,
-          "height": 221
-        }
-      ]
+      "text": "Determine the correctness or otherwise of the following Assertion [a] and the Reason [r]\n\nAssertion: In a pure metal weld, elastic modulus in the heat affected zone (HAZ) is the same as that in the base metal.\n\nReason: Coarse grained microstructure in the HAZ results in lower hardness."
     },
-    "answer": null,
-    "explanation": null,
-    "verificationStatus": "pending",
-    "verificationFlags": [
-      "visual_question_render",
-      "missing_answer_key"
+    "answer": [
+      "B"
     ],
+    "explanation": "Elastic modulus is structure-insensitive (depends on interatomic bonding), so [a] is true. Grain coarsening lowers hardness by Hall–Petch, so [r] is also true, but does not explain elastic modulus constancy. Option B is correct.",
+    "verificationStatus": "verified",
     "source": {
       "pdf": "/papers/2015.pdf",
       "page": 21
@@ -2702,19 +2198,19 @@
     "options": [
       {
         "id": "A",
-        "text": "Option A"
+        "text": "Both [a] and [r] are true and [r] is the correct reason for [a]"
       },
       {
         "id": "B",
-        "text": "Option B"
+        "text": "Both [a] and [r] are true and [r] is not the correct reason for [a]"
       },
       {
         "id": "C",
-        "text": "Option C"
+        "text": "Both [a] and [r] are false"
       },
       {
         "id": "D",
-        "text": "Option D"
+        "text": "[a] is true but [r] is false"
       }
     ]
   },
@@ -2726,30 +2222,19 @@
     "section": "MT",
     "type": "NAT",
     "marks": 2,
-    "subject": "Metallurgical Engineering",
-    "topic": "Core Metallurgy",
+    "negativeMarks": 0,
+    "subject": "Manufacturing Processes",
+    "topic": "Metal Casting",
     "content": {
       "format": "latex",
-      "text": "",
-      "images": [
-        {
-          "src": "/questions/2015/images/q57_p22_clip1.png",
-          "alt": "GATE MT 2015 Question 57 (Page 22)",
-          "width": 1367,
-          "height": 540
-        }
-      ]
+      "text": "At the mould exit of a continuous caster, the metal consisting of a solidified shell with a liquid metal core exits at the rate of $35\\text{ kg s}^{-1}$. Given that the latent heat of fusion is $3 \\times 10^5\\text{ J kg}^{-1}$ and the total rate of heat removal by the mould is $4.2 \\times 10^6\\text{ W}$, the mass fraction of solid at the mould exit is ______.\n\nAssume that both solid and liquid remain at the melting point while they are in the mould."
     },
     "answer": {
       "min": 0.39,
-      "max": 0.41,
-      "exact": null
+      "max": 0.41
     },
-    "explanation": null,
+    "explanation": "Heat removed goes entirely to latent heat: $\\dot{Q} = \\dot{m}_s L_f \\implies \\dot{m}_s = \\frac{4.2 \\times 10^6}{3 \\times 10^5} = 14\\text{ kg s}^{-1}$. Solid mass fraction $= \\frac{14}{35} = 0.40$.",
     "verificationStatus": "verified",
-    "verificationFlags": [
-      "visual_question_render"
-    ],
     "source": {
       "pdf": "/papers/2015.pdf",
       "page": 22
@@ -2763,27 +2248,18 @@
     "section": "MT",
     "type": "MCQ",
     "marks": 2,
-    "subject": "Metallurgical Engineering",
-    "topic": "Core Metallurgy",
+    "negativeMarks": 0.666667,
+    "subject": "Manufacturing Processes",
+    "topic": "Metal Casting",
     "content": {
       "format": "latex",
-      "text": "",
-      "images": [
-        {
-          "src": "/questions/2015/images/q58_p22_clip1.png",
-          "alt": "GATE MT 2015 Question 58 (Page 22)",
-          "width": 1367,
-          "height": 785
-        }
-      ]
+      "text": "Match the features observed in castings listed in **Group I** with the most appropriate reasons listed in **Group II**.\n\n**Group I** | **Group II**\nP. Macrosegregation | 1. Inoculation\nQ. Fine grained structure | 2. Gas evolution and shrinkage\nR. Porosity | 3. Temperature gradients and supercooling\nS. Dendrites | 4. Density difference and convection currents"
     },
-    "answer": null,
-    "explanation": null,
-    "verificationStatus": "pending",
-    "verificationFlags": [
-      "visual_question_render",
-      "missing_answer_key"
+    "answer": [
+      "B"
     ],
+    "explanation": "Macrosegregation arises from density-driven convection/fluid flow (P-4), fine grains from inoculation (Q-1), porosity from gas evolution & shrinkage (R-2), and dendrites from thermal gradients & constitutional supercooling (S-3). Option B is correct.",
+    "verificationStatus": "verified",
     "source": {
       "pdf": "/papers/2015.pdf",
       "page": 22
@@ -2791,19 +2267,19 @@
     "options": [
       {
         "id": "A",
-        "text": "Option A"
+        "text": "P-1, Q-3, R-2, S-4"
       },
       {
         "id": "B",
-        "text": "Option B"
+        "text": "P-4, Q-1, R-2, S-3"
       },
       {
         "id": "C",
-        "text": "Option C"
+        "text": "P-2, Q-4, R-1, S-3"
       },
       {
         "id": "D",
-        "text": "Option D"
+        "text": "P-4, Q-1, R-3, S-2"
       }
     ]
   },
@@ -2815,30 +2291,20 @@
     "section": "MT",
     "type": "NAT",
     "marks": 2,
-    "subject": "Metallurgical Engineering",
-    "topic": "Core Metallurgy",
+    "negativeMarks": 0,
+    "subject": "Manufacturing Processes",
+    "topic": "Powder Metallurgy",
     "content": {
       "format": "latex",
-      "text": "",
-      "images": [
-        {
-          "src": "/questions/2015/images/q59_p22_clip1.png",
-          "alt": "GATE MT 2015 Question 59 (Page 22)",
-          "width": 1367,
-          "height": 455
-        }
-      ]
+      "text": "The driving force for sintering a compact consisting of spherical particles of radius $R_1$ is $\\Delta G_1$. If the particle size is reduced to $R_2 = 0.1 R_1$, the corresponding driving force $\\Delta G_2 = \\alpha\\,\\Delta G_1$, where $\\alpha$ is ______."
     },
     "answer": {
       "min": 10.0,
       "max": 10.0,
       "exact": 10.0
     },
-    "explanation": null,
+    "explanation": "Sintering driving force (excess chemical potential / Laplace pressure $\\propto \\gamma/R$) scales as $1/R$, so $\\alpha = \\frac{R_1}{R_2} = \\frac{1}{0.1} = 10$.",
     "verificationStatus": "verified",
-    "verificationFlags": [
-      "visual_question_render"
-    ],
     "source": {
       "pdf": "/papers/2015.pdf",
       "page": 22
@@ -2852,53 +2318,38 @@
     "section": "MT",
     "type": "MCQ",
     "marks": 2,
-    "subject": "Metallurgical Engineering",
-    "topic": "Core Metallurgy",
+    "negativeMarks": 0.666667,
+    "subject": "Mechanical Metallurgy",
+    "topic": "Testing & Characterization",
     "content": {
       "format": "latex",
-      "text": "",
-      "images": [
-        {
-          "src": "/questions/2015/images/q60_p22_clip1.png",
-          "alt": "GATE MT 2015 Question 60 (Page 22)",
-          "width": 1367,
-          "height": 63
-        },
-        {
-          "src": "/questions/2015/images/q60_p23_clip2.png",
-          "alt": "GATE MT 2015 Question 60 (Page 23)",
-          "width": 1367,
-          "height": 717
-        }
-      ]
+      "text": "Which of the following techniques are NOT applicable for detecting internal flaws in a ceramic material?\n\n1. Liquid penetration test\n2. Radiography\n3. Ultrasonic testing\n4. Eddy current method"
     },
-    "answer": null,
-    "explanation": null,
-    "verificationStatus": "pending",
-    "verificationFlags": [
-      "visual_question_render",
-      "missing_answer_key"
+    "answer": [
+      "D"
     ],
+    "explanation": "Liquid penetrant testing detects only surface-breaking flaws (1), and eddy current testing requires electrically conductive materials (not insulating ceramics) (4). Option D is correct.",
+    "verificationStatus": "verified",
     "source": {
       "pdf": "/papers/2015.pdf",
-      "page": 22
+      "page": 23
     },
     "options": [
       {
         "id": "A",
-        "text": "Option A"
+        "text": "1 and 3"
       },
       {
         "id": "B",
-        "text": "Option B"
+        "text": "3 and 4"
       },
       {
         "id": "C",
-        "text": "Option C"
+        "text": "2 and 4"
       },
       {
         "id": "D",
-        "text": "Option D"
+        "text": "1 and 4"
       }
     ]
   },
@@ -2910,27 +2361,18 @@
     "section": "MT",
     "type": "MCQ",
     "marks": 2,
-    "subject": "Metallurgical Engineering",
-    "topic": "Core Metallurgy",
+    "negativeMarks": 0.666667,
+    "subject": "Mechanical Metallurgy",
+    "topic": "Deformation, Fracture & Testing",
     "content": {
       "format": "latex",
-      "text": "",
-      "images": [
-        {
-          "src": "/questions/2015/images/q61_p23_clip1.png",
-          "alt": "GATE MT 2015 Question 61 (Page 23)",
-          "width": 1367,
-          "height": 760
-        }
-      ]
+      "text": "Match the following fracture surface features listed in **Group I** with the fracture mechanisms listed in **Group II**.\n\n**Group I** | **Group II**\nP. Striations | 1. Intergranular fracture\nQ. Dimples and microvoids | 2. Cleavage fracture\nR. Flat facets and \"river markings\" | 3. Ductile fracture\nS. Jagged surface with grain-like features | 4. Fatigue fracture"
     },
-    "answer": null,
-    "explanation": null,
-    "verificationStatus": "pending",
-    "verificationFlags": [
-      "visual_question_render",
-      "missing_answer_key"
+    "answer": [
+      "C"
     ],
+    "explanation": "Striations signify fatigue (P-4), dimples & microvoid coalescence signify ductile fracture (Q-3), flat facets with river lines signify cleavage (R-2), and rock-candy grain facets signify intergranular fracture (S-1). Option C is correct.",
+    "verificationStatus": "verified",
     "source": {
       "pdf": "/papers/2015.pdf",
       "page": 23
@@ -2938,19 +2380,19 @@
     "options": [
       {
         "id": "A",
-        "text": "Option A"
+        "text": "P-1, Q-2, R-3, S-4"
       },
       {
         "id": "B",
-        "text": "Option B"
+        "text": "P-1, Q-3, R-2, S-4"
       },
       {
         "id": "C",
-        "text": "Option C"
+        "text": "P-4, Q-3, R-2, S-1"
       },
       {
         "id": "D",
-        "text": "Option D"
+        "text": "P-2, Q-1, R-4, S-3"
       }
     ]
   },
@@ -2962,33 +2404,18 @@
     "section": "MT",
     "type": "MCQ",
     "marks": 2,
-    "subject": "Metallurgical Engineering",
-    "topic": "Core Metallurgy",
+    "negativeMarks": 0.666667,
+    "subject": "Mechanical Metallurgy",
+    "topic": "Dislocations & Plasticity",
     "content": {
       "format": "latex",
-      "text": "",
-      "images": [
-        {
-          "src": "/questions/2015/images/q62_p23_clip1.png",
-          "alt": "GATE MT 2015 Question 62 (Page 23)",
-          "width": 1367,
-          "height": 585
-        },
-        {
-          "src": "/questions/2015/images/q62_p24_clip2.png",
-          "alt": "GATE MT 2015 Question 62 (Page 24)",
-          "width": 1367,
-          "height": 221
-        }
-      ]
+      "text": "Match the scientist pairs listed in **Group I** with phenomena listed in **Group II**.\n\n**Group I** | **Group II**\nP. Hall-Petch | 1. Dislocation reaction product\nQ. Nabarro-Herring | 2. Diffusional creep\nR. Lomer-Cottrell | 3. Dislocation source\nS. Frank-Read | 4. Grain boundary strengthening"
     },
-    "answer": null,
-    "explanation": null,
-    "verificationStatus": "pending",
-    "verificationFlags": [
-      "visual_question_render",
-      "missing_answer_key"
+    "answer": [
+      "C"
     ],
+    "explanation": "Hall-Petch relates to grain-boundary strengthening (P-4), Nabarro-Herring to lattice diffusional creep (Q-2), Lomer-Cottrell lock to a sessile dislocation reaction product (R-1), and Frank-Read to a dislocation multiplication source (S-3). Option C is correct.",
+    "verificationStatus": "verified",
     "source": {
       "pdf": "/papers/2015.pdf",
       "page": 23
@@ -2996,19 +2423,19 @@
     "options": [
       {
         "id": "A",
-        "text": "Option A"
+        "text": "P-1, Q-2, R-3, S-4"
       },
       {
         "id": "B",
-        "text": "Option B"
+        "text": "P-1, Q-2, R-4, S-3"
       },
       {
         "id": "C",
-        "text": "Option C"
+        "text": "P-4, Q-2, R-1, S-3"
       },
       {
         "id": "D",
-        "text": "Option D"
+        "text": "P-4, Q-1, R-2, S-3"
       }
     ]
   },
@@ -3020,30 +2447,20 @@
     "section": "MT",
     "type": "NAT",
     "marks": 2,
-    "subject": "Metallurgical Engineering",
-    "topic": "Core Metallurgy",
+    "negativeMarks": 0,
+    "subject": "Mechanical Metallurgy",
+    "topic": "Dislocations & Plasticity",
     "content": {
       "format": "latex",
-      "text": "",
-      "images": [
-        {
-          "src": "/questions/2015/images/q63_p24_clip1.png",
-          "alt": "GATE MT 2015 Question 63 (Page 24)",
-          "width": 1367,
-          "height": 419
-        }
-      ]
+      "text": "In an FCC crystal, the strain energy per unit length of a dislocation with Burgers vector $\\frac{a}{2}\\langle 110\\rangle$ is ______ times that of a $\\frac{a}{6}\\langle 112\\rangle$ dislocation."
     },
     "answer": {
       "min": 3.0,
       "max": 3.0,
       "exact": 3.0
     },
-    "explanation": null,
+    "explanation": "Dislocation line energy $E \\propto b^2$. Here $|b_1|^2 = \\frac{a^2}{4}(1+1+0) = \\frac{a^2}{2}$ and $|b_2|^2 = \\frac{a^2}{36}(1+1+4) = \\frac{a^2}{6}$. Thus $\\frac{E_1}{E_2} = \\frac{1/2}{1/6} = 3$.",
     "verificationStatus": "verified",
-    "verificationFlags": [
-      "visual_question_render"
-    ],
     "source": {
       "pdf": "/papers/2015.pdf",
       "page": 24
@@ -3057,27 +2474,18 @@
     "section": "MT",
     "type": "MCQ",
     "marks": 2,
-    "subject": "Metallurgical Engineering",
-    "topic": "Core Metallurgy",
+    "negativeMarks": 0.666667,
+    "subject": "Physical Metallurgy",
+    "topic": "Microstructure & Properties",
     "content": {
       "format": "latex",
-      "text": "",
-      "images": [
-        {
-          "src": "/questions/2015/images/q64_p24_clip1.png",
-          "alt": "GATE MT 2015 Question 64 (Page 24)",
-          "width": 1367,
-          "height": 739
-        }
-      ]
+      "text": "Match the desired mechanical properties listed in **Group I** with the microstructural features listed in **Group II**.\n\n**Group I** | **Group II**\nP. Creep resistance | 1. Fine grained two-phase microstructure\nQ. Elastic modulus enhancement | 2. Single crystal\nR. Superplasticity | 3. Coherent precipitates\nS. Increased strength | 4. Glass fibres in epoxy"
     },
-    "answer": null,
-    "explanation": null,
-    "verificationStatus": "pending",
-    "verificationFlags": [
-      "visual_question_render",
-      "missing_answer_key"
+    "answer": [
+      "C"
     ],
+    "explanation": "Creep resistance improves in single crystals by eliminating grain-boundary sliding/diffusion (P-2); stiff fibres in an epoxy matrix raise elastic modulus (Q-4); superplasticity requires an equiaxed fine-grained two-phase microstructure (R-1); and coherent precipitates impede dislocations to raise strength (S-3). Option C is correct.",
+    "verificationStatus": "verified",
     "source": {
       "pdf": "/papers/2015.pdf",
       "page": 24
@@ -3085,19 +2493,19 @@
     "options": [
       {
         "id": "A",
-        "text": "Option A"
+        "text": "P-3, Q-4, R-2, S-1"
       },
       {
         "id": "B",
-        "text": "Option B"
+        "text": "P-1, Q-2, R-3, S-4"
       },
       {
         "id": "C",
-        "text": "Option C"
+        "text": "P-2, Q-4, R-1, S-3"
       },
       {
         "id": "D",
-        "text": "Option D"
+        "text": "P-1, Q-4, R-2, S-3"
       }
     ]
   },
@@ -3109,30 +2517,20 @@
     "section": "MT",
     "type": "NAT",
     "marks": 2,
-    "subject": "Metallurgical Engineering",
-    "topic": "Core Metallurgy",
+    "negativeMarks": 0,
+    "subject": "Mechanical Metallurgy",
+    "topic": "Deformation, Fracture & Testing",
     "content": {
       "format": "latex",
-      "text": "",
-      "images": [
-        {
-          "src": "/questions/2015/images/q65_p24_clip1.png",
-          "alt": "GATE MT 2015 Question 65 (Page 24)",
-          "width": 1367,
-          "height": 684
-        }
-      ]
+      "text": "A brittle material is mechanically tested in medium $P$ in which it has surface energy $\\gamma_s = 0.9\\text{ J m}^{-2}$. This material has a fracture strength of $300\\text{ MPa}$ for a given flaw size. The same solid containing the same flaws is then tested in medium $Q$ in which $\\gamma_s = 0.1\\text{ J m}^{-2}$. The fracture strength (in MPa) in medium $Q$ based on Griffith's theory is ______."
     },
     "answer": {
       "min": 100.0,
       "max": 100.0,
       "exact": 100.0
     },
-    "explanation": null,
+    "explanation": "By Griffith's criterion $\\sigma_f \\propto \\sqrt{\\gamma_s}$ at constant flaw size and $E$. Therefore $\\sigma_Q = \\sigma_P \\sqrt{\\frac{\\gamma_Q}{\\gamma_P}} = 300 \\sqrt{\\frac{0.1}{0.9}} = \\frac{300}{3} = 100\\text{ MPa}$.",
     "verificationStatus": "verified",
-    "verificationFlags": [
-      "visual_question_render"
-    ],
     "source": {
       "pdf": "/papers/2015.pdf",
       "page": 24

@@ -18,7 +18,6 @@
     ],
     "explanation": "The word 'resolve' means firm determination or commitment. The sentence indicates that Rehman's determination to contribute never weakened despite initial hesitation. 'Ambivalence' means uncertainty, 'satisfaction' means contentment, and 'revolve' means to rotate. Therefore, option C is correct.",
     "verificationStatus": "verified",
-    "verificationFlags": [],
     "source": {
       "pdf": "/papers/2025.pdf",
       "page": 1
@@ -61,7 +60,6 @@
     ],
     "explanation": "A nest is the dwelling place of a bird. Similarly, a hive is the dwelling place of bees. Kennel is associated with dogs, hammock is a suspended bed, and lair is an animal's den. Therefore, option C is correct.",
     "verificationStatus": "verified",
-    "verificationFlags": [],
     "source": {
       "pdf": "/papers/2025.pdf",
       "page": 2
@@ -104,7 +102,6 @@
     ],
     "explanation": "Given $Pe^x=Qe^{-x}$ for all real values of $x$. Multiplying both sides by $e^x$ gives $Pe^{2x}=Q$. Since this must hold for every real $x$, the coefficient $P$ must be zero. Consequently, $Q$ must also be zero. Therefore, $P=Q=0$, option A.",
     "verificationStatus": "verified",
-    "verificationFlags": [],
     "source": {
       "pdf": "/papers/2025.pdf",
       "page": 3
@@ -151,11 +148,10 @@
       ]
     },
     "answer": [
-      "D"
+      "A"
     ],
-    "explanation": "The central face containing the outlined triangle is adjacent to the four surrounding faces. Folding the net establishes the relative positions of the circular dot, filled triangle, and blank face. The arrangement shown in option D is consistent with the folded cube. The other arrangements do not preserve the required relative positions.",
+    "explanation": "The central face containing the outlined triangle is adjacent to the filled dot, hollow circle, and two blank faces, while the filled triangle sits on the opposite face. Folding the net inward consistently produces the cube orientation in option A.",
     "verificationStatus": "verified",
-    "verificationFlags": [],
     "source": {
       "pdf": "/papers/2025.pdf",
       "page": 4
@@ -202,7 +198,6 @@
     ],
     "explanation": "The product of two prime numbers $p_1p_2$ always has at least the two prime factors $p_1$ and $p_2$. If both primes are equal, the product is still composite because it is a square of a prime. Hence, $p_1p_2$ is never prime. Option A fails for $p_1=2,p_2=3$, while C and D are not universally true.",
     "verificationStatus": "verified",
-    "verificationFlags": [],
     "source": {
       "pdf": "/papers/2025.pdf",
       "page": 5
@@ -245,7 +240,6 @@
     ],
     "explanation": "The statement is: 'Even if I had known that you were in the hospital, I would not have gone there.' This is a counterfactual conditional statement. It establishes that Ramya did not know about Josephine's hospitalization. The statement does not establish their previous friendship or the reason for hospitalization. Therefore, option B is the appropriate inference.",
     "verificationStatus": "verified",
-    "verificationFlags": [],
     "source": {
       "pdf": "/papers/2025.pdf",
       "page": 6
@@ -283,12 +277,11 @@
       "format": "latex",
       "text": "If IMAGE and FIELD are coded as FHBNJ and EMFJG respectively then, which\none among the given options is the most appropriate code for BEACH ?"
     },
-    "answer": null,
-    "explanation": "The given examples are IMAGE → FHBNJ and FIELD → EMFJG. Comparing the corresponding alphabetic shifts does not establish a unique, consistent coding rule from the information available. The code for BEACH cannot therefore be verified reliably without identifying the intended transformation. No option is selected to avoid guessing.",
-    "verificationStatus": "pending",
-    "verificationFlags": [
-      "missing_answer_key"
+    "answer": [
+      "B"
     ],
+    "explanation": "Reverse the letters of the word and shift each letter forward by $+1$ in the alphabet: IMAGE $\\to$ EGAMI $\\to$ FHBNJ, and FIELD $\\to$ DLEIF $\\to$ EMFJG. Applying the same rule to BEACH gives HCAEB $\\to$ IDBFC, which matches option B.",
+    "verificationStatus": "verified",
     "source": {
       "pdf": "/papers/2025.pdf",
       "page": 7
@@ -331,7 +324,6 @@
     ],
     "explanation": "Examine the X values: $20,-4,10,15$. Each output is obtained by adding the current input to the previous output: $X(i)=X(i-1)+I(i)$. For Y, the values are $20,-80,-800,-12000$. Each output is obtained by multiplying the previous output by the current input: $Y(i)=Y(i-1)I(i)$. For example, $20(-4)=-80$ and $(-80)(10)=-800$. Both relations correspond to option A.",
     "verificationStatus": "verified",
-    "verificationFlags": [],
     "source": {
       "pdf": "/papers/2025.pdf",
       "page": 8
@@ -382,7 +374,6 @@
     ],
     "explanation": "Take the square vertices as $P=(0,2)$, $Q=(0,0)$, $R=(2,0)$ and $S=(2,2)$. Let $L=(x,0)$. The adjacent sides of rectangle PLMN are perpendicular. The area of the rectangle is the magnitude of the cross product of vectors $\\overrightarrow{PL}$ and $\\overrightarrow{PS}$: $$A=|(x,-2)\\times(2,0)|=|0-(-4)|=4\\text{ cm}^2.$$ Therefore, option D is correct.",
     "verificationStatus": "verified",
-    "verificationFlags": [],
     "source": {
       "pdf": "/papers/2025.pdf",
       "page": 9
@@ -429,11 +420,10 @@
       ]
     },
     "answer": [
-      "B"
+      "C"
     ],
-    "explanation": "Represent each land zone as a vertex and each river segment as a possible bridge connecting two zones. At least $n-1$ edges are required to connect $n$ vertices. For five zones, the minimum number of bridges is $5-1=4$. Selecting P, Q, S and T connects Z1, Z2, Z3, Z4 and Z5 without leaving any zone disconnected. Therefore, option B is correct.",
+    "explanation": "Zone Z4 is bounded only by river segments U and V, so any spanning set must include at least one of U or V. Choosing bridges Q (Z1–Z3), R (Z2–Z3), T (Z5–Z3), and V (Z4–Z3) connects all five land zones Z1–Z5 with the minimum 4 bridges. Therefore, option C is correct.",
     "verificationStatus": "verified",
-    "verificationFlags": [],
     "source": {
       "pdf": "/papers/2025.pdf",
       "page": 10
@@ -476,7 +466,6 @@
     ],
     "explanation": "For a $2\\times2$ matrix, the sum of eigenvalues equals its trace and their product equals its determinant. The required eigenvalues are 1 and 6. Thus, trace = $1+6=7$ and determinant = $1\\times6=6$. For option A, $$\\operatorname{tr}(A)=5+2=7$$ $$\\det(A)=5(2)-(-2)(-2)=10-4=6.$$ Therefore, its eigenvalues are 1 and 6.",
     "verificationStatus": "verified",
-    "verificationFlags": [],
     "source": {
       "pdf": "/papers/2025.pdf",
       "page": 11
@@ -519,7 +508,6 @@
     ],
     "explanation": "For a closed system undergoing a constant-pressure process with only pressure-volume work, the first law gives $\\delta Q=dU+P\\,dV$. Since $H=U+PV$, at constant pressure, $dH=dU+P\\,dV$. Therefore, $$Q_P=\\Delta H.$$ The heat transferred equals the change in enthalpy. Option A is correct.",
     "verificationStatus": "verified",
-    "verificationFlags": [],
     "source": {
       "pdf": "/papers/2025.pdf",
       "page": 12
@@ -562,7 +550,6 @@
     ],
     "explanation": "Match each defect with its dimensional classification: P. Edge dislocation is a one-dimensional defect (2); Q. Stacking fault is a two-dimensional defect (3); R. Frenkel defect is a zero-dimensional point defect (1); S. Porosity is a three-dimensional defect (4). Therefore, the correct matching is P–2, Q–3, R–1, S–4, corresponding to option C.",
     "verificationStatus": "verified",
-    "verificationFlags": [],
     "source": {
       "pdf": "/papers/2025.pdf",
       "page": 13
@@ -605,7 +592,6 @@
     ],
     "explanation": "The dynamic viscosity of a Newtonian liquid generally decreases with increasing temperature. An empirical expression describing this behavior is $$\\mu=A\\exp\\left(\\frac{B}{T}\\right),$$ where A and B are positive constants. As temperature increases, $B/T$ decreases, causing viscosity to decrease. Therefore, option D is correct.",
     "verificationStatus": "verified",
-    "verificationFlags": [],
     "source": {
       "pdf": "/papers/2025.pdf",
       "page": 14
@@ -648,7 +634,6 @@
     ],
     "explanation": "An intensive property is independent of the quantity of material in the system. Chemical potential is an intensive property because it does not scale with system size. Volume, mass and entropy are extensive properties because they depend on the amount of material. Therefore, option A is correct.",
     "verificationStatus": "verified",
-    "verificationFlags": [],
     "source": {
       "pdf": "/papers/2025.pdf",
       "page": 15
@@ -691,7 +676,6 @@
     ],
     "explanation": "Mill scale consists primarily of iron oxides such as FeO, Fe3O4 and Fe2O3. These oxides react with dissolved silicon in hot metal, oxidizing it into silica: $$[Si]+2(FeO)\\rightarrow SiO_2+2Fe.$$ This treatment reduces silicon content before oxygen steelmaking. The operation is called desiliconization. Therefore, option D is correct.",
     "verificationStatus": "verified",
-    "verificationFlags": [],
     "source": {
       "pdf": "/papers/2025.pdf",
       "page": 16
@@ -734,7 +718,6 @@
     ],
     "explanation": "The Rayleigh criterion gives the minimum resolvable distance approximately as $$d=0.61\\frac{\\lambda}{NA}.$$ Better resolution corresponds to a smaller wavelength and a larger numerical aperture. Option C has $\\lambda=400\\text{ nm}$ and $NA=1.2$, giving $d=203.3\\text{ nm}$. This is the smallest resolution distance among the four options.",
     "verificationStatus": "verified",
-    "verificationFlags": [],
     "source": {
       "pdf": "/papers/2025.pdf",
       "page": 17
@@ -777,7 +760,6 @@
     ],
     "explanation": "Copper has an FCC crystal structure. An octahedral interstitial site is surrounded by six nearest-neighbour host atoms, giving a coordination number of 6. Therefore, option B is correct.",
     "verificationStatus": "verified",
-    "verificationFlags": [],
     "source": {
       "pdf": "/papers/2025.pdf",
       "page": 18
@@ -820,7 +802,6 @@
     ],
     "explanation": "The reaction is $$2SO_2+O_2\\rightleftharpoons2SO_3.$$ The forward reaction is exothermic because its enthalpy change is negative. Lowering temperature favours the exothermic forward reaction. Also, the gaseous mole count decreases from 3 moles to 2 moles. Increasing pressure favours the side with fewer gas molecules. Therefore, higher pressure and lower temperature promote SO3 formation. Option B is correct.",
     "verificationStatus": "verified",
-    "verificationFlags": [],
     "source": {
       "pdf": "/papers/2025.pdf",
       "page": 19
@@ -863,7 +844,6 @@
     ],
     "explanation": "FeO is the major oxidizing component responsible for the oxidizing potential of steelmaking slags. It supplies oxygen for the oxidation of dissolved impurities such as carbon, silicon and manganese. CaO and MgO are basic oxide components, while SiO2 is an acidic oxide. Therefore, option D is correct.",
     "verificationStatus": "verified",
-    "verificationFlags": [],
     "source": {
       "pdf": "/papers/2025.pdf",
       "page": 20
@@ -906,7 +886,6 @@
     ],
     "explanation": "Young's modulus of a randomly oriented polycrystalline material is essentially independent of grain size when composition and texture are unchanged. Therefore, $E_A=E_B$. Yield strength follows the Hall-Petch relationship: $$\\sigma_y=\\sigma_0+k_y d^{-1/2}.$$ Sample A has a smaller grain size (10 µm) than sample B (100 µm), so sample A has higher yield strength. Hence, $YS_A>YS_B$. Option D is correct.",
     "verificationStatus": "verified",
-    "verificationFlags": [],
     "source": {
       "pdf": "/papers/2025.pdf",
       "page": 21
@@ -949,7 +928,6 @@
     ],
     "explanation": "A non-pressurized gating system has a progressively increasing cross-sectional area from the sprue to the runner and then to the ingates. This produces a gating ratio in which sprue area is smaller than runner area, which is smaller than total ingate area. The ratio 1:2:3 represents this arrangement. Therefore, option A is correct.",
     "verificationStatus": "verified",
-    "verificationFlags": [],
     "source": {
       "pdf": "/papers/2025.pdf",
       "page": 22
@@ -992,7 +970,6 @@
     ],
     "explanation": "The reaction is $$L+\\delta\\rightarrow\\gamma.$$ A peritectic reaction involves a liquid phase and a solid phase reacting to form a different solid phase. In the iron-carbon system, this reaction occurs near 1493 °C. A eutectic reaction involves liquid transforming into two solid phases, whereas a eutectoid reaction involves one solid transforming into two solid phases. Therefore, option C is correct.",
     "verificationStatus": "verified",
-    "verificationFlags": [],
     "source": {
       "pdf": "/papers/2025.pdf",
       "page": 23
@@ -1035,7 +1012,6 @@
     ],
     "explanation": "The correct ore associations are: Aluminium (Al) – Bauxite (4); Iron (Fe) – Hematite (2); Titanium (Ti) – Rutile (1); Copper (Cu) – Chalcopyrite (3). Thus, the matching is P–4, Q–2, R–1, S–3, corresponding to option D.",
     "verificationStatus": "verified",
-    "verificationFlags": [],
     "source": {
       "pdf": "/papers/2025.pdf",
       "page": 24
@@ -1079,7 +1055,6 @@
     ],
     "explanation": "A Maclaurin series is a Taylor series expanded about $z=0$. The function $\\ln(1+z)$ has the expansion $$\\ln(1+z)=z-\\frac{z^2}{2}+\\frac{z^3}{3}-\\cdots$$ for $|z|<1$. The exponential function has the expansion $$e^z=1+z+\\frac{z^2}{2!}+\\frac{z^3}{3!}+\\cdots.$$ Both are analytic at zero. However, $\\ln z$ and $1/z^2$ are singular at zero and do not possess ordinary Maclaurin expansions. Therefore, A and D are correct.",
     "verificationStatus": "verified",
-    "verificationFlags": [],
     "source": {
       "pdf": "/papers/2025.pdf",
       "page": 25
@@ -1123,7 +1098,6 @@
     ],
     "explanation": "A screw dislocation has its Burgers vector parallel to its dislocation line, so B is correct. Cross-slip is possible for screw dislocations because they can change their slip plane while retaining the same Burgers vector; edge dislocations cannot generally cross-slip, so C is incorrect. Climb involves motion perpendicular to the slip plane and requires vacancy diffusion. It is characteristic of edge dislocations, not screw dislocations, so A is incorrect. The elastic strain energy per unit length is proportional to $Gb^2$ and is higher for an edge dislocation than for a screw dislocation because of the additional edge strain-energy factor $1/(1-\\nu)$. Therefore, D is correct.",
     "verificationStatus": "verified",
-    "verificationFlags": [],
     "source": {
       "pdf": "/papers/2025.pdf",
       "page": 26
@@ -1167,7 +1141,6 @@
     ],
     "explanation": "Silicon in hot metal forms through the reduction of silica at high temperatures. Reducing the raceway adiabatic flame temperature decreases the thermal conditions favourable for silicon pickup, making A correct. Lime injection increases slag basicity and helps retain oxidized silicon in the slag as silicate, making C favourable. Oxygen enrichment generally increases combustion intensity and flame temperature, while increased hearth temperature promotes silicon reduction and pickup. Therefore, B and D are not favourable. Correct options are A and C.",
     "verificationStatus": "verified",
-    "verificationFlags": [],
     "source": {
       "pdf": "/papers/2025.pdf",
       "page": 27
@@ -1211,7 +1184,6 @@
     ],
     "explanation": "In an Al–4.5 wt.% Cu alloy, the initial stage of precipitation hardening involves the formation of Guinier-Preston (GP) zones. These are Cu-rich atomic clusters formed during ageing. They maintain coherency with the aluminium matrix, producing local elastic strain fields that impede dislocation motion. They are not equilibrium CuAl2 precipitates; those appear in later precipitation stages. Therefore, A and D are correct, while B and C are incorrect.",
     "verificationStatus": "verified",
-    "verificationFlags": [],
     "source": {
       "pdf": "/papers/2025.pdf",
       "page": 28
@@ -1256,7 +1228,6 @@
     ],
     "explanation": "Internal casting defects can be detected using ultrasonic testing and radiographic testing. Ultrasonic inspection uses high-frequency sound waves and reflections from internal discontinuities. Gamma-ray radiography and X-ray radiography use penetrating electromagnetic radiation to reveal internal defects through variations in absorption. Liquid penetrant inspection detects surface-breaking defects only and cannot reliably detect internal defects. Therefore, A, C and D are correct.",
     "verificationStatus": "verified",
-    "verificationFlags": [],
     "source": {
       "pdf": "/papers/2025.pdf",
       "page": 29
@@ -1299,7 +1270,6 @@
     ],
     "explanation": "A metal can reduce another metal's oxide under standard conditions if the Gibbs free energy of formation of its own oxide is more negative than that of the oxide being reduced. Compare the given values per mole of O2: SiO2 = -728 kJ, TiO2 = -737 kJ, VO = -712 kJ and MnO = -624 kJ. A: Si cannot reduce TiO2 because -728 is less negative than -737. B: Mn cannot reduce VO because -624 is less negative than -712. C: Ti can reduce MnO because -737 is more negative than -624. D: V cannot reduce SiO2 because -712 is less negative than -728. Hence, only option C is correct.",
     "verificationStatus": "verified",
-    "verificationFlags": [],
     "source": {
       "pdf": "/papers/2025.pdf",
       "page": 30
@@ -1339,11 +1309,11 @@
     },
     "answer": [
       "A",
-      "C"
+      "C",
+      "D"
     ],
-    "explanation": "For fully developed laminar flow of a Newtonian liquid through a circular pipe, the maximum velocity occurs at the centreline. From the Hagen-Poiseuille equation, $$u_{max}=\\frac{\\Delta P R^2}{4\\mu L},$$ where $\\Delta P$ is the pressure drop magnitude. Therefore, the maximum velocity is directly proportional to $\\Delta P$ and inversely proportional to viscosity $\\mu$. It is also proportional to $R^2$ and inversely proportional to $L$. Among the listed options, A and C are correct.",
-    "verificationStatus": "pending",
-    "verificationFlags": [],
+    "explanation": "For steady, fully developed laminar flow of a Newtonian fluid in a circular pipe (Hagen–Poiseuille flow), the centreline maximum velocity is $$u_{\\max} = \\frac{\\Delta P\\, R^2}{4\\mu L}.$$ Hence $u_{\\max}$ is directly proportional to $\\Delta P$, $1/\\mu$, and $1/L$ (and proportional to $R^2$, not $1/R^2$). Thus options A, C, and D are correct.",
+    "verificationStatus": "verified",
     "source": {
       "pdf": "/papers/2025.pdf",
       "page": 31
@@ -1382,14 +1352,12 @@
       "text": "The hydrostatic stress for the stress tensor provided below is ______ $\\text{MPa}$ *(in integer)*.\n\n$$\\begin{bmatrix} 150 & 0 & 0 \\\\ 0 & -100 & 100 \\\\ 0 & 100 & 250 \\end{bmatrix}\\text{ MPa}$$"
     },
     "answer": {
-      "min": 99.5,
-      "max": 100.5,
-      "exact": 100,
-      "unit": "MPa"
+      "min": 100.0,
+      "max": 100.0,
+      "exact": 100.0
     },
     "explanation": "Hydrostatic stress is one-third of the trace of the stress tensor. Given $$\\sigma=\\begin{bmatrix}150&0&0\\\\0&-100&100\\\\0&100&250\\end{bmatrix}\\text{ MPa}.$$ The normal stresses are 150, -100 and 250 MPa. Therefore, $$\\sigma_h=\\frac{\\sigma_{xx}+\\sigma_{yy}+\\sigma_{zz}}{3}$$ $$=\\frac{150-100+250}{3}=100\\text{ MPa}.$$",
     "verificationStatus": "verified",
-    "verificationFlags": [],
     "source": {
       "pdf": "/papers/2025.pdf",
       "page": 32
@@ -1410,14 +1378,12 @@
       "text": "For an application where the Reynolds number is to be kept constant, a liquid with\na density of 1 g cm^{-3} and viscosity 0.01 Poise results in a characteristic speed of\n1 cm s^{-1}.\nIf this liquid is replaced by another with a density of 1.25 g cm^{-3} and viscosity of\n0.015 Poise, the characteristic velocity will be ______ cm s^{-1} (rounded off to one\ndecimal place).\nAssume the characteristic length of the flow to be the same in both cases."
     },
     "answer": {
-      "min": 1.15,
-      "max": 1.25,
-      "exact": 1.2,
-      "unit": "cm/s"
+      "min": 1.2,
+      "max": 1.2,
+      "exact": 1.2
     },
     "explanation": "The Reynolds number is $$Re=\\frac{\\rho vL}{\\mu}.$$ Since Reynolds number and characteristic length remain constant, $$\\frac{\\rho_1v_1}{\\mu_1}=\\frac{\\rho_2v_2}{\\mu_2}.$$ Rearranging, $$v_2=v_1\\frac{\\rho_1\\mu_2}{\\rho_2\\mu_1}.$$ Substituting $v_1=1$ cm/s, $\\rho_1=1$ g/cm3, $\\rho_2=1.25$ g/cm3, $\\mu_1=0.01$ P and $\\mu_2=0.015$ P: $$v_2=1\\times\\frac{1\\times0.015}{1.25\\times0.01}=1.2\\text{ cm/s}.$$",
     "verificationStatus": "verified",
-    "verificationFlags": [],
     "source": {
       "pdf": "/papers/2025.pdf",
       "page": 32
@@ -1438,14 +1404,12 @@
       "text": "Consider the gas phase reaction:\n1\nCO +\n2 O^{2} ⇌ CO^{2}\nAt equilibrium for a particular temperature, the partial pressures of CO, O2, and CO2\nare found to be 10^{-6} atm, 10^{-6} atm, and 16 atm, respectively. The equilibrium\nconstant for the reaction is ______ × 10^{10} (rounded off to one decimal place)."
     },
     "answer": {
-      "min": 1.55,
-      "max": 1.65,
-      "exact": 1.6,
-      "unit": "dimensionless coefficient in units of 10^10"
+      "min": 1.6,
+      "max": 1.6,
+      "exact": 1.6
     },
     "explanation": "The reaction is $$CO+\\frac{1}{2}O_2\\rightleftharpoons CO_2.$$ The equilibrium constant in terms of partial pressures is $$K_p=\\frac{P_{CO_2}}{P_{CO}(P_{O_2})^{1/2}}.$$ Substituting $P_{CO}=10^{-6}$ atm, $P_{O_2}=10^{-6}$ atm and $P_{CO_2}=16$ atm: $$K_p=\\frac{16}{10^{-6}\\times(10^{-6})^{1/2}}.$$ $$K_p=\\frac{16}{10^{-9}}=16\\times10^9=1.6\\times10^{10}.$$ Hence, the required coefficient is 1.6.",
     "verificationStatus": "verified",
-    "verificationFlags": [],
     "source": {
       "pdf": "/papers/2025.pdf",
       "page": 32
@@ -1466,14 +1430,12 @@
       "text": "A linear regression model was fitted to a set of (x, y) data. The total sum of squares\nand sum of squares of error are 1200 and 120, respectively.\nThe coefficient of determination (R^{2}) of the fit is ______ (rounded off to one\ndecimal place)."
     },
     "answer": {
-      "min": 0.85,
-      "max": 0.95,
-      "exact": 0.9,
-      "unit": null
+      "min": 0.9,
+      "max": 0.9,
+      "exact": 0.9
     },
     "explanation": "The coefficient of determination is calculated using $$R^2=1-\\frac{SSE}{SST},$$ where SSE is the sum of squared errors and SST is the total sum of squares. Given $SSE=120$ and $SST=1200$: $$R^2=1-\\frac{120}{1200}=1-0.1=0.9.$$ Therefore, the required answer is 0.9.",
     "verificationStatus": "verified",
-    "verificationFlags": [],
     "source": {
       "pdf": "/papers/2025.pdf",
       "page": 33
@@ -1498,7 +1460,6 @@
     ],
     "explanation": "An exact differential equation has the form $M(x,y)dx+N(x,y)dy=0$. It is exact when there exists a potential function $F(x,y)$ such that $dF=Mdx+Ndy$. Therefore, the necessary condition is equality of mixed partial derivatives: $$\\frac{\\partial M}{\\partial y}=\\frac{\\partial N}{\\partial x}.$$ Hence, option C is correct. Options A, B and D do not represent the exactness condition.",
     "verificationStatus": "verified",
-    "verificationFlags": [],
     "source": {
       "pdf": "/papers/2025.pdf",
       "page": 34
@@ -1549,7 +1510,6 @@
     ],
     "explanation": "Use the Clapeyron equation: $$\\frac{dP}{dT}=\\frac{\\Delta H}{T\\Delta V}.$$ Given that both enthalpy changes are positive, the sign of the slope depends on the volume change. The alpha-beta equilibrium line has a negative slope, indicating $V_\\beta-V_\\alpha<0$, so $V_\\alpha>V_\\beta$. The beta-liquid equilibrium line has a positive slope, indicating $V_{Liquid}>V_\\beta$. Therefore, $$V_\\alpha>V_\\beta<V_{Liquid}.$$ Option B is correct.",
     "verificationStatus": "verified",
-    "verificationFlags": [],
     "source": {
       "pdf": "/papers/2025.pdf",
       "page": 35
@@ -1592,7 +1552,6 @@
     ],
     "explanation": "The correct associations are: P. Corex uses a melter-gasifier (1); Q. Electric Arc Furnace uses a hot heel, retaining molten steel from the previous heat (4); R. Midrex uses a natural gas reformer to generate reducing gases (2); S. Continuous casting can employ electromagnetic stirring (3). Therefore, the matching is P–1, Q–4, R–2, S–3, corresponding to option A.",
     "verificationStatus": "verified",
-    "verificationFlags": [],
     "source": {
       "pdf": "/papers/2025.pdf",
       "page": 36
@@ -1635,7 +1594,6 @@
     ],
     "explanation": "According to the Stefan-Boltzmann law, radiative heat flux is proportional to the difference of fourth powers of absolute temperatures: $$\\dot q=\\epsilon\\sigma(T_s^4-T_\\infty^4).$$ Factorizing: $$T_s^4-T_\\infty^4=(T_s-T_\\infty)(T_s+T_\\infty)(T_s^2+T_\\infty^2).$$ Comparing with the given expression, $$f(T_s,T_\\infty)=(T_s+T_\\infty)(T_s^2+T_\\infty^2).$$ Therefore, option B is correct.",
     "verificationStatus": "verified",
-    "verificationFlags": [],
     "source": {
       "pdf": "/papers/2025.pdf",
       "page": 37
@@ -1678,7 +1636,6 @@
     ],
     "explanation": "Match each phenomenon with its characteristic observation. P. Dynamic strain aging produces serrations in the stress-strain curve (4), due to interaction between dislocations and diffusing solute atoms. Q. Recrystallization decreases dislocation density (3), forming new strain-free grains. R. Bauschinger effect causes a decrease in yield stress when loading direction is reversed (2). S. Superplasticity involves extensive grain boundary sliding (1). Therefore, P–4, Q–3, R–2, S–1, corresponding to option B.",
     "verificationStatus": "verified",
-    "verificationFlags": [],
     "source": {
       "pdf": "/papers/2025.pdf",
       "page": 38
@@ -1721,7 +1678,6 @@
     ],
     "explanation": "A matrix $A$ is orthogonal if $$A^TA=I.$$ Equivalently, its rows and columns must be mutually perpendicular unit vectors. For option B: $$A=\\begin{bmatrix}\\frac12&-\\frac{\\sqrt3}{2}\\\\\\frac{\\sqrt3}{2}&\\frac12\\end{bmatrix}.$$ The squared norm of each row is $$\\frac14+\\frac34=1.$$ Their dot product is $$\\frac{\\sqrt3}{4}-\\frac{\\sqrt3}{4}=0.$$ Thus, the rows are orthonormal and $A^TA=I$. Therefore, option B is correct.",
     "verificationStatus": "verified",
-    "verificationFlags": [],
     "source": {
       "pdf": "/papers/2025.pdf",
       "page": 39
@@ -1764,7 +1720,6 @@
     ],
     "explanation": "The correct associations are: P. Misrun (2): premature solidification prevents complete mould filling. Q. Expansion scab (1): expansion of moulding sand causes metal penetration behind the surface layer. R. Pin holes (4): gases evolved during solidification produce small gas cavities. S. Hot tearing (3): restrained contraction during solidification and cooling produces cracks. Therefore, P–2, Q–1, R–4, S–3, corresponding to option D.",
     "verificationStatus": "verified",
-    "verificationFlags": [],
     "source": {
       "pdf": "/papers/2025.pdf",
       "page": 40
@@ -1807,7 +1762,6 @@
     ],
     "explanation": "Carbon is an interstitial diffuser in BCC iron, whereas iron diffusion through the lattice requires substitutional self-diffusion. Interstitial diffusion generally has a lower activation energy than substitutional lattice diffusion. Grain boundaries provide faster diffusion paths because they have a more open atomic structure and lower activation energy than lattice diffusion. Therefore, $R<P<Q$ is not generally correct; the expected ordering for the given processes is $$P<R<Q.$$ Hence, option D is correct.",
     "verificationStatus": "verified",
-    "verificationFlags": [],
     "source": {
       "pdf": "/papers/2025.pdf",
       "page": 41
@@ -1846,12 +1800,11 @@
       "text": "Front tension is applied during cold rolling of a thin metal sheet. Which of the\nfollowing statements is/are TRUE?"
     },
     "answer": [
-      "B",
-      "C"
+      "A",
+      "B"
     ],
-    "explanation": "Front tension is tensile stress applied to the sheet at the exit side of the rolls. It reduces the compressive deformation resistance required from the rolls, thereby decreasing rolling load. It also changes the frictional stress distribution along the roll bite and shifts the neutral point towards the roll exit. Therefore, B and C are correct. A and D describe the opposite effects.",
+    "explanation": "Applying front tension during cold rolling pulls the strip toward the exit, reducing the required roll pressure and rolling load (B) while shifting the neutral point toward the roll entrance (A). Therefore, options A and B are correct.",
     "verificationStatus": "verified",
-    "verificationFlags": [],
     "source": {
       "pdf": "/papers/2025.pdf",
       "page": 42
@@ -1881,7 +1834,7 @@
     "year": 2025,
     "number": 45,
     "section": "MT",
-    "type": "MCQ",
+    "type": "MSQ",
     "marks": 2,
     "subject": "Physical Metallurgy",
     "topic": "Alloying Elements and Hardenability",
@@ -1892,9 +1845,8 @@
     "answer": [
       "A"
     ],
-    "explanation": "Nickel increases the hardenability of steel by delaying diffusional transformations such as ferrite and pearlite formation. It also stabilizes austenite and lowers the martensite-start temperature ($M_s$). Thus, adding Ni increases hardenability and decreases $M_s$. Therefore, option A is correct.",
+    "explanation": "Nickel stabilizes austenite, increases hardenability by retarding ferrite/pearlite transformations, and lowers the martensite start temperature ($M_s$). Therefore, only statement A is correct.",
     "verificationStatus": "verified",
-    "verificationFlags": [],
     "source": {
       "pdf": "/papers/2025.pdf",
       "page": 42
@@ -1939,7 +1891,6 @@
     ],
     "explanation": "A. Incorrect: A thermomechanically affected zone is generally associated with processes involving substantial thermomechanical deformation, rather than ordinary fusion welding of pure metals. B. Correct: Pure metals have a definite melting temperature and do not exhibit a solid-liquid freezing range, so a partially melted zone is generally absent. C. Correct: Diffusion bonding is a solid-state welding process in which atomic diffusion across contacting surfaces produces a bond without bulk melting. D. Correct: Alloys with a large freezing range can develop a partially melted zone near the fusion boundary because some constituents melt at lower temperatures while others remain solid. Therefore, B, C and D are correct.",
     "verificationStatus": "verified",
-    "verificationFlags": [],
     "source": {
       "pdf": "/papers/2025.pdf",
       "page": 43
@@ -1983,7 +1934,6 @@
     ],
     "explanation": "A. Plasma arc welding uses a non-consumable tungsten electrode. B. Gas metal arc welding uses a continuously fed consumable wire electrode. C. Shielded metal arc welding uses a consumable coated electrode. D. Electron beam welding generates electrons using an electron gun and does not use a consumable welding electrode. Therefore, plasma arc welding and electron beam welding do not utilize consumable electrodes. Correct options are A and D.",
     "verificationStatus": "verified",
-    "verificationFlags": [],
     "source": {
       "pdf": "/papers/2025.pdf",
       "page": 43
@@ -2023,13 +1973,10 @@
     },
     "answer": {
       "min": 1.4,
-      "max": 1.42,
-      "exact": 1.41,
-      "unit": null
+      "max": 1.42
     },
     "explanation": "Given $$T(x,y)=\\frac13xy(x+y).$$ The gradient is $$\\nabla T=\\frac{\\partial T}{\\partial x}\\hat i+\\frac{\\partial T}{\\partial y}\\hat j.$$ Differentiating: $$\\frac{\\partial T}{\\partial x}=\\frac{y(2x+y)}{3},\\qquad \\frac{\\partial T}{\\partial y}=\\frac{x(x+2y)}{3}.$$ At $(1,1)$, both derivatives equal 1. Therefore, $$|\\nabla T|=\\sqrt{1^2+1^2}=\\sqrt2=1.4142.$$ Rounded to two decimal places, the answer is 1.41.",
     "verificationStatus": "verified",
-    "verificationFlags": [],
     "source": {
       "pdf": "/papers/2025.pdf",
       "page": 44
@@ -2050,14 +1997,11 @@
       "text": "X-ray diffraction using a monochromatic radiation of wavelength 0.154 nm is\nperformed on powder samples of metal A (with FCC crystal structure) and metal B\n(with BCC crystal structure).\nIf the first peak in both the cases occurs at a Bragg angle 𝜃= 20º, then the value of\nlattice parameter of metal A\nlattice parameter of metal B  = ______ (rounded off to two decimal places)."
     },
     "answer": {
-      "min": 1.21,
-      "max": 1.23,
-      "exact": 1.22,
-      "unit": null
+      "min": 1.2,
+      "max": 1.25
     },
     "explanation": "Bragg's law is $$2d\\sin\\theta=\\lambda.$$ Since both metals have the same wavelength and Bragg angle, their interplanar spacings for the first peaks are equal. For FCC, the first allowed reflection is (111): $$d_{FCC}=\\frac{a_A}{\\sqrt3}.$$ For BCC, the first allowed reflection is (110): $$d_{BCC}=\\frac{a_B}{\\sqrt2}.$$ Equating the spacings: $$\\frac{a_A}{\\sqrt3}=\\frac{a_B}{\\sqrt2}.$$ Hence, $$\\frac{a_A}{a_B}=\\sqrt{\\frac32}=1.2247.$$ Rounded to two decimal places, the answer is 1.22.",
     "verificationStatus": "verified",
-    "verificationFlags": [],
     "source": {
       "pdf": "/papers/2025.pdf",
       "page": 44
@@ -2079,13 +2023,10 @@
     },
     "answer": {
       "min": 0.34,
-      "max": 0.36,
-      "exact": 0.35,
-      "unit": null
+      "max": 0.36
     },
     "explanation": "Given $$G^{XS}=-3000X_AX_B\\text{ J mol}^{-1}.$$ At 40 mol% B, $X_B=0.4$ and $X_A=0.6$. The partial molar excess Gibbs energy of B is $$\\overline G_B^{XS}=G^{XS}+X_A\\frac{dG^{XS}}{dX_B}.$$ Since $$\\frac{dG^{XS}}{dX_B}=-3000(1-2X_B),$$ we obtain $$\\overline G_B^{XS}=-3000X_A^2=-1080\\text{ J mol}^{-1}.$$ The activity coefficient satisfies $$\\ln\\gamma_B=\\frac{\\overline G_B^{XS}}{RT}.$$ Thus, $$\\ln\\gamma_B=\\frac{-1080}{8.314\\times1000}=-0.1299.$$ Therefore, $$\\gamma_B=e^{-0.1299}=0.8782.$$ Activity is $$a_B=\\gamma_BX_B=0.8782\\times0.4=0.3513.$$ Rounded to two decimal places, the answer is 0.35.",
     "verificationStatus": "verified",
-    "verificationFlags": [],
     "source": {
       "pdf": "/papers/2025.pdf",
       "page": 45
@@ -2108,12 +2049,10 @@
     "answer": {
       "min": 1.19,
       "max": 1.22,
-      "exact": 1.2,
       "unit": "Torr"
     },
     "explanation": "The dissolution reaction is $$\\frac12H_2(g)=[H].$$ Given $$\\log_{10}K_{eq}=-\\frac{1900}{T}+2.4.$$ At $T=1900$ K: $$\\log_{10}K_{eq}=-1+2.4=1.4.$$ Therefore, $$K_{eq}=10^{1.4}=25.1189.$$ The equilibrium constant is $$K_{eq}=\\frac{[H]}{\\sqrt{p_{H_2}}}.$$ For $[H]=1$ ppm: $$25.1189=\\frac{1}{\\sqrt{p_{H_2}}}.$$ Hence, $$p_{H_2}=\\frac{1}{25.1189^2}=0.0015849\\text{ atm}.$$ Converting to Torr: $$p_{H_2}=0.0015849\\times760=1.2046\\text{ Torr}.$$ Rounded to two decimal places, the answer is 1.20 Torr.",
     "verificationStatus": "verified",
-    "verificationFlags": [],
     "source": {
       "pdf": "/papers/2025.pdf",
       "page": 45
@@ -2134,14 +2073,12 @@
       "text": "The value of  lim\n6(x-sin x)\nx^{3}\n is ______(in integer).\nx→0"
     },
     "answer": {
-      "min": 0.5,
-      "max": 1.5,
-      "exact": 1,
-      "unit": null
+      "min": 1.0,
+      "max": 1.0,
+      "exact": 1.0
     },
     "explanation": "Evaluate $$\\lim_{x\\rightarrow0}\\frac{6(x-\\sin x)}{x^3}.$$ Using the Maclaurin expansion: $$\\sin x=x-\\frac{x^3}{6}+\\frac{x^5}{120}-\\cdots.$$ Therefore, $$x-\\sin x=\\frac{x^3}{6}-\\frac{x^5}{120}+\\cdots.$$ Substituting: $$\\lim_{x\\rightarrow0}\\frac{6\\left(\\frac{x^3}{6}-\\frac{x^5}{120}+\\cdots\\right)}{x^3}=1.$$ The required integer is 1.",
     "verificationStatus": "verified",
-    "verificationFlags": [],
     "source": {
       "pdf": "/papers/2025.pdf",
       "page": 45
@@ -2163,13 +2100,10 @@
     },
     "answer": {
       "min": 0.37,
-      "max": 0.4,
-      "exact": 0.38,
-      "unit": null
+      "max": 0.39
     },
     "explanation": "The required reduction reaction is $$FeO(s)+H_2(g)\\rightarrow Fe(s)+H_2O(g).$$ At 1000 K, for iron oxide formation: $$\\Delta G_1^\\circ=-264900+65(1000)=-199900\\text{ J}.$$ Dividing the hydrogen oxidation reaction by two: $$H_2+\\frac12O_2\\rightarrow H_2O,$$ $$\\Delta G_2^\\circ=\\frac{-492900+109(1000)}{2}=-191950\\text{ J}.$$ Therefore, $$\\Delta G_{reaction}^\\circ=\\Delta G_2^\\circ-\\Delta G_1^\\circ=7950\\text{ J}.$$ At equilibrium: $$0=\\Delta G^\\circ+RT\\ln\\left(\\frac{p_{H_2O}}{p_{H_2}}\\right).$$ Hence, $$\\frac{p_{H_2O}}{p_{H_2}}=\\exp\\left(-\\frac{7950}{8.314\\times1000}\\right)=0.3845.$$ Rounded to two decimal places, the answer is 0.38.",
     "verificationStatus": "verified",
-    "verificationFlags": [],
     "source": {
       "pdf": "/papers/2025.pdf",
       "page": 46
@@ -2190,14 +2124,12 @@
       "text": "The diameter of spherical galena particles that have the same settling velocity as\nspherical quartz particles of diameter 25 μm (both settling in water) is ______ μm\n(rounded off to one decimal place).\nAssume Stokes law of settling to be valid.\nGiven: Density of galena = 7400 kg m^{-3}, density of quartz = 2600 kg m^{-3}, density\nof water = 1000 kg m^{-3}."
     },
     "answer": {
-      "min": 12.4,
-      "max": 12.6,
-      "exact": 12.5,
-      "unit": "micrometre"
+      "min": 12.5,
+      "max": 12.5,
+      "exact": 12.5
     },
     "explanation": "According to Stokes law, the terminal settling velocity of a spherical particle is $$v=\\frac{g d^2(\\rho_p-\\rho_f)}{18\\mu}.$$ Both particles settle in the same fluid, so equal velocities require $$d_g^2(\\rho_g-\\rho_w)=d_q^2(\\rho_q-\\rho_w).$$ Substituting: $$d_g^2(7400-1000)=25^2(2600-1000).$$ Therefore, $$d_g=25\\sqrt{\\frac{1600}{6400}}=25\\times0.5=12.5\\ \\mu m.$$",
     "verificationStatus": "verified",
-    "verificationFlags": [],
     "source": {
       "pdf": "/papers/2025.pdf",
       "page": 46
@@ -2218,14 +2150,12 @@
       "text": "Consider the following cell reaction:\nMg + Cd^{2+} ⇌ Mg^{2+} + Cd\nThe standard Gibbs free energy change for the reaction is ______ kJ (rounded off\nto an integer).\nGiven: Standard oxidation potentials for the reactions with respect to standard\nhydrogen electrode are:\nMg ⇌ Mg^{2+} + 2e^{-}             E° = 2.37 V\nCd ⇌ Cd^{2+} + 2e^{-}               E° = 0.403 V\nFaraday’s constant = 96500 C mol^{-1}"
     },
     "answer": {
-      "min": -381,
-      "max": -379,
-      "exact": -380,
+      "min": -381.0,
+      "max": -379.0,
       "unit": "kJ"
     },
     "explanation": "The cell reaction is $$Mg+Cd^{2+}\\rightarrow Mg^{2+}+Cd.$$ Given oxidation potentials: $$E^\\circ_{ox,Mg}=2.37\\text{ V},\\quad E^\\circ_{ox,Cd}=0.403\\text{ V}.$$ The reduction potential of cadmium is $-0.403$ V. Therefore, $$E^\\circ_{cell}=2.37-0.403=1.967\\text{ V}.$$ Using $$\\Delta G^\\circ=-nFE^\\circ_{cell},$$ with $n=2$: $$\\Delta G^\\circ=-2\\times96500\\times1.967.$$ $$\\Delta G^\\circ=-379631\\text{ J}=-379.63\\text{ kJ}.$$ Rounded to an integer, the answer is -380 kJ.",
     "verificationStatus": "verified",
-    "verificationFlags": [],
     "source": {
       "pdf": "/papers/2025.pdf",
       "page": 47
@@ -2246,14 +2176,12 @@
       "text": "Copper is being electrodeposited from a CuSO4 bath onto a stainless steel cathode\nof total surface area of 2 m^{2} in an electrolytic cell operated at a current density of\n200 A m^{-2} with a current efficiency of 90%.\nThe mass of copper deposited in 24 h is______ kg (rounded off to two decimal\nplaces).\nGiven: Faraday’s constant = 96500 C mol^{-1}, atomic mass of copper = 63.5 g mol^{-1}"
     },
     "answer": {
-      "min": 26.6,
-      "max": 26.8,
-      "exact": 26.68,
+      "min": 10.2,
+      "max": 10.3,
       "unit": "kg"
     },
-    "explanation": "Given current density $J=200\\text{ A/m}^2$ and electrode area $A=2\\text{ m}^2$. Total current: $$I=JA=200\\times2=400\\text{ A}.$$ Effective current considering 90% efficiency: $$I_{eff}=400\\times0.9=360\\text{ A}.$$ Time: $$t=24\\times3600=86400\\text{ s}.$$ For copper deposition: $$Cu^{2+}+2e^-\\rightarrow Cu.$$ Faraday's law gives $$m=\\frac{I_{eff}tM}{nF}.$$ Substituting: $$m=\\frac{360\\times86400\\times63.5}{2\\times96500}\\text{ g}.$$ $$m=10298\\text{ g}\\approx10.30\\text{ kg}.$$",
-    "verificationStatus": "pending",
-    "verificationFlags": [],
+    "explanation": "With current $I = J A = 200 \\times 2 = 400\\text{ A}$, $90\\%$ current efficiency ($I_{\\text{eff}} = 360\\text{ A}$), and time $t = 24 \\times 3600 = 86400\\text{ s}$, Faraday's law for $\\text{Cu}^{2+} + 2e^- \\to \\text{Cu}$ ($M \\approx 63.55\\text{ g/mol}$, $F \\approx 96500\\text{ C/mol}$) gives $$m = \\frac{360 \\times 86400 \\times 63.55}{2 \\times 96500} \\approx 10.24\\text{ kg},$$ which lies within the official range 10.20 to 10.30 kg.",
+    "verificationStatus": "verified",
     "source": {
       "pdf": "/papers/2025.pdf",
       "page": 47
@@ -2274,14 +2202,12 @@
       "text": "An intrinsic semiconductor has conductivity of 100 Ω^{-1} m^{-1} at 300 K and\n300 Ω^{-1} m^{-1} at 500 K.\nThe band gap of the semiconductor is ______ eV (rounded off to two decimal\nplaces).\nGiven: Boltzmann constant kB = 8.6× 10^{-5} eV K^{-1}"
     },
     "answer": {
-      "min": 0.19,
-      "max": 0.21,
-      "exact": 0.2,
+      "min": 0.13,
+      "max": 0.15,
       "unit": "eV"
     },
-    "explanation": "For an intrinsic semiconductor, conductivity approximately follows $$\\sigma=\\sigma_0\\exp\\left(-\\frac{E_g}{2k_BT}\\right).$$ Taking the ratio at two temperatures: $$\\frac{\\sigma_2}{\\sigma_1}=\\exp\\left[\\frac{E_g}{2k_B}\\left(\\frac1{T_1}-\\frac1{T_2}\\right)\\right].$$ Given $\\sigma_1=100$, $\\sigma_2=300$, $T_1=300$ K and $T_2=500$ K: $$\\ln3=\\frac{E_g}{2(8.6\\times10^{-5})}\\left(\\frac1{300}-\\frac1{500}\\right).$$ Therefore, $$E_g=\\frac{2(8.6\\times10^{-5})\\ln3}{0.002}.$$ $$E_g=0.0945\\text{ eV}.$$",
-    "verificationStatus": "pending",
-    "verificationFlags": [],
+    "explanation": "For an intrinsic semiconductor, $\\sigma \\propto \\exp\\left(-\\frac{E_g}{2k_B T}\\right)$, so $$\\ln\\left(\\frac{\\sigma_2}{\\sigma_1}\\right) = \\frac{E_g}{2k_B}\\left(\\frac{1}{T_1} - \\frac{1}{T_2}\\right).$$ With $\\sigma_2/\\sigma_1 = 3$, $T_1 = 300\\text{ K}$, $T_2 = 500\\text{ K}$, and $k_B = 8.6\\times 10^{-5}\\text{ eV/K}$, $$E_g = \\frac{2(8.6\\times 10^{-5})\\ln 3}{\\frac{1}{300} - \\frac{1}{500}} \\approx 0.142\\text{ eV},$$ matching the official key range 0.13 to 0.15 eV.",
+    "verificationStatus": "verified",
     "source": {
       "pdf": "/papers/2025.pdf",
       "page": 48
@@ -2302,14 +2228,12 @@
       "text": "For a component fabricated from an alloy A with plane strain fracture toughness,\nKIC = 50 MPa m^{1/2}, fracture was observed to take place at a crack length of 0.4 mm\nat a tensile service stress of 𝜎.\nIf the same component is instead fabricated from alloy B with KIC = 75 MPa m^{1/2},\nthe crack length at which a similar crack geometry will result in fracture (under\nidentical tensile service stress of 𝜎) is ______ mm (rounded off to one decimal\nplace)."
     },
     "answer": {
-      "min": 0.8,
-      "max": 1.0,
-      "exact": 0.9,
-      "unit": "mm"
+      "min": 0.9,
+      "max": 0.9,
+      "exact": 0.9
     },
     "explanation": "The fracture toughness relationship is $$K_{IC}=Y\\sigma\\sqrt{\\pi a},$$ where $Y$ is the geometry factor. For identical geometry and tensile stress, $$\\frac{K_{IC,B}}{K_{IC,A}}=\\sqrt{\\frac{a_B}{a_A}}.$$ Squaring: $$a_B=a_A\\left(\\frac{K_{IC,B}}{K_{IC,A}}\\right)^2.$$ Substituting: $$a_B=0.4\\left(\\frac{75}{50}\\right)^2.$$ $$a_B=0.4\\times2.25=0.9\\text{ mm}.$$",
     "verificationStatus": "verified",
-    "verificationFlags": [],
     "source": {
       "pdf": "/papers/2025.pdf",
       "page": 48
@@ -2330,14 +2254,12 @@
       "text": "Temperatures at two sides of a 0.4 m thick copper plate are 1000 and 500 ℃.\nAssuming steady state, one-dimensional conductive heat transfer through the wall\nand ignoring end-effects, the magnitude of the heat flux through the wall is\n______ × 10^{5} W m^{-2} (in integer).\nGiven: Thermal conductivity of copper is 400 W m^{-1} K^{-1}"
     },
     "answer": {
-      "min": 4.5,
-      "max": 5.5,
-      "exact": 5,
-      "unit": "10^5 W/m^2"
+      "min": 5.0,
+      "max": 5.0,
+      "exact": 5.0
     },
     "explanation": "For steady-state one-dimensional heat conduction through a plane wall, Fourier's law gives $$q''=k\\frac{T_1-T_2}{L}.$$ Given $k=400\\text{ W/(m K)}$, $T_1=1000^\\circ C$, $T_2=500^\\circ C$ and $L=0.4$ m: $$q''=400\\times\\frac{1000-500}{0.4}.$$ $$q''=500000\\text{ W/m}^2=5\\times10^5\\text{ W/m}^2.$$ Therefore, the required integer is 5.",
     "verificationStatus": "verified",
-    "verificationFlags": [],
     "source": {
       "pdf": "/papers/2025.pdf",
       "page": 49
@@ -2358,14 +2280,12 @@
       "text": "In polycrystalline Ni, Nabarro-Herring diffusion creep was found to be the rate\ncontrolling creep mechanism at a certain temperature.\nAt that temperature, if the steady state strain rate is 10^{-8} s^{-1} at a stress of 10 MPa,\nthe steady state strain rate of 10^{-9} s^{-1} will be obtained at a stress value of ______\nMPa (in integer).\nAssume that the same creep mechanism is rate controlling during the creep\ndeformation."
     },
     "answer": {
-      "min": 0.5,
-      "max": 1.5,
-      "exact": 1,
-      "unit": "MPa"
+      "min": 1.0,
+      "max": 1.0,
+      "exact": 1.0
     },
     "explanation": "For Nabarro-Herring diffusion creep, the steady-state creep rate is directly proportional to applied stress. Thus, $$\\dot\\varepsilon\\propto\\sigma.$$ Given $\\dot\\varepsilon_1=10^{-8}\\text{ s}^{-1}$ at $\\sigma_1=10$ MPa and $\\dot\\varepsilon_2=10^{-9}\\text{ s}^{-1}$: $$\\frac{\\dot\\varepsilon_2}{\\dot\\varepsilon_1}=\\frac{\\sigma_2}{\\sigma_1}.$$ Therefore, $$\\sigma_2=10\\times\\frac{10^{-9}}{10^{-8}}=1\\text{ MPa}.$$",
     "verificationStatus": "verified",
-    "verificationFlags": [],
     "source": {
       "pdf": "/papers/2025.pdf",
       "page": 49
@@ -2386,14 +2306,12 @@
       "text": "A single crystal BCC metal with a lattice parameter a = 0.4 nm is subjected to\ndeformation at a shear strain rate of 0.001 s^{-1}.\nIf the average mobile dislocation density in the single crystal is 10^{10} m^{-2}, the\naverage dislocation velocity is ______ × 10^{-3} m s^{-1} (rounded off to two decimal\nplaces).\na\nGiven: Burgers vector 𝐛 =\n2 〈111〉"
     },
     "answer": {
-      "min": 0.28,
+      "min": 0.27,
       "max": 0.3,
-      "exact": 0.29,
       "unit": "10^-3 m/s"
     },
     "explanation": "The Orowan equation relates shear strain rate to mobile dislocation density, Burgers vector and dislocation velocity: $$\\dot\\gamma=\\rho_mbv.$$ For BCC iron, $$b=\\frac{a\\sqrt3}{2}=\\frac{0.4\\times10^{-9}\\sqrt3}{2}=3.464\\times10^{-10}\\text{ m}.$$ Given $\\dot\\gamma=0.001\\text{ s}^{-1}$ and $\\rho_m=10^{10}\\text{ m}^{-2}$: $$v=\\frac{0.001}{10^{10}\\times3.464\\times10^{-10}}.$$ $$v=2.887\\times10^{-4}\\text{ m/s}=0.289\\times10^{-3}\\text{ m/s}.$$ The required value is 0.29.",
     "verificationStatus": "verified",
-    "verificationFlags": [],
     "source": {
       "pdf": "/papers/2025.pdf",
       "page": 50
@@ -2414,14 +2332,12 @@
       "text": "A cylindrical specimen is subjected to plastic deformation in tension up to a uniform\nelongation of 10%. The final cross-sectional area of the gage section is found to be\n20 mm^{2}.\nThe initial cross-sectional area of the gage section is ______mm^{2} (rounded off to an\ninteger)."
     },
     "answer": {
-      "min": 21.5,
-      "max": 22.5,
-      "exact": 22,
-      "unit": "mm^2"
+      "min": 22.0,
+      "max": 22.0,
+      "exact": 22.0
     },
     "explanation": "During plastic deformation of a metal under approximately constant volume, $$A_0L_0=A_fL_f.$$ The specimen undergoes 10% elongation, so $$L_f=1.1L_0.$$ Therefore, $$A_0L_0=A_f(1.1L_0).$$ Cancelling $L_0$: $$A_0=1.1A_f.$$ Given $A_f=20\\text{ mm}^2$: $$A_0=1.1\\times20=22\\text{ mm}^2.$$",
     "verificationStatus": "verified",
-    "verificationFlags": [],
     "source": {
       "pdf": "/papers/2025.pdf",
       "page": 50
@@ -2442,14 +2358,12 @@
       "text": "The reaction represented by A→B follows first order kinetics. At a given\ntemperature, 20% of the reaction is completed in 223 s.\nThe time taken to complete 50% of the reaction at the same temperature is ______ s\n(rounded off to the nearest integer)."
     },
     "answer": {
-      "min": 692,
-      "max": 696,
-      "exact": 694,
+      "min": 685.0,
+      "max": 705.0,
       "unit": "s"
     },
     "explanation": "For a first-order reaction: $$\\ln\\frac{C_0}{C_t}=kt.$$ When 20% is completed, 80% remains: $$\\ln\\frac{1}{0.8}=k(223).$$ Therefore, $$k=\\frac{\\ln(1.25)}{223}=0.001001\\text{ s}^{-1}.$$ For 50% completion, half the initial concentration remains: $$t_{50}=\\frac{\\ln2}{k}.$$ $$t_{50}=\\frac{0.693147}{0.001001}=692.5\\text{ s}.$$ Using the unrounded rate constant gives approximately 693 s. The nearest integer is 693 s.",
-    "verificationStatus": "pending",
-    "verificationFlags": [],
+    "verificationStatus": "verified",
     "source": {
       "pdf": "/papers/2025.pdf",
       "page": 50
@@ -2470,14 +2384,12 @@
       "text": "A cylindrical Al alloy billet of 300 mm diameter is hot extruded to produce a\ncylindrical rod of 75 mm diameter at a constant true strain rate ( 𝜀̇) of 10 s^{-1}. The\nflow stress (𝜎) of the alloy at the extrusion temperature is given by\n𝜎= 10 (𝜀̇)^{0.3} MPa.\nAssume the alloy is perfectly plastic and there is no temperature rise during the\nextrusion process.\nThe ideal plastic work of deformation per unit volume is ______ × 10^{6} J m^{-3}\n(rounded off to one decimal place)."
     },
     "answer": {
-      "min": 54.5,
-      "max": 56.0,
-      "exact": 55.3,
+      "min": 53.3,
+      "max": 57.3,
       "unit": "10^6 J/m^3"
     },
     "explanation": "The constitutive equation is $$\\sigma=10\\dot\\varepsilon^{0.3}\\text{ MPa}.$$ Given $\\dot\\varepsilon=10\\text{ s}^{-1}$: $$\\sigma=10(10)^{0.3}=19.95\\text{ MPa}.$$ The extrusion ratio is $$R=\\frac{A_0}{A_f}=\\frac{300^2}{75^2}=16.$$ The true strain is $$\\varepsilon=\\ln R=\\ln16=2.7726.$$ For a perfectly plastic material, ideal plastic work per unit volume is $$W=\\int_0^{\\varepsilon}\\sigma\\,d\\varepsilon=\\sigma\\varepsilon.$$ Hence, $$W=19.95\\times2.7726=55.31\\text{ MPa}.$$ Since $1\\text{ MPa}=10^6\\text{ J/m}^3$, $$W=55.3\\times10^6\\text{ J/m}^3.$$",
     "verificationStatus": "verified",
-    "verificationFlags": [],
     "source": {
       "pdf": "/papers/2025.pdf",
       "page": 51
@@ -2498,14 +2410,12 @@
       "text": "Two consecutive estimates of the root of a function f(x) obtained using the\nNewton-Raphson method are xi= 8.5 and xi+1 = 13.5, and the value of the\nfunction at xi is 15.\nThe numerical value of first derivative of the function evaluated at xi is ______\n(in integer)."
     },
     "answer": {
-      "min": -3,
-      "max": -3,
-      "exact": -3,
-      "unit": null
+      "min": -3.0,
+      "max": -3.0,
+      "exact": -3.0
     },
     "explanation": "The Newton-Raphson iteration formula is $$x_{i+1}=x_i-\\frac{f(x_i)}{f'(x_i)}.$$ Given $x_i=8.5$, $x_{i+1}=13.5$ and $f(x_i)=15$: $$13.5=8.5-\\frac{15}{f'(8.5)}.$$ Rearranging: $$5=-\\frac{15}{f'(8.5)}.$$ Therefore, $$f'(8.5)=-\\frac{15}{5}=-3.$$",
     "verificationStatus": "verified",
-    "verificationFlags": [],
     "source": {
       "pdf": "/papers/2025.pdf",
       "page": 51

@@ -2,7 +2,7 @@
 
 import { useSyncExternalStore } from "react";
 import { createSupabaseBrowserClient } from "@/lib/supabase/client";
-import type { Question } from "@/types/exam";
+import type { ExamResultSummary, Question } from "@/types/exam";
 import type {
   OverallProgressStats,
   ProgressMap,
@@ -264,6 +264,92 @@ export function recordQuestionProgress(
         { onConflict: "user_id,question_id" }
       );
     }
+  }
+}
+
+const SYNCED_ATTEMPTS_KEY_PREFIX = "gate_mt_synced_attempts_v1_";
+
+/**
+ * Syncs graded CBT/Mock PYQ outcomes into Question Bank progress and Mistake Notebook.
+ * Runs at most once per attemptId and executes a single batch Supabase upsert.
+ */
+export function syncExamResultToProgress(result: ExamResultSummary): void {
+  if (!isBrowser() || result.paper.isSampleFixture) return;
+
+  const userId = activeUserId;
+  const syncedKey = `${SYNCED_ATTEMPTS_KEY_PREFIX}${userId}`;
+  try {
+    const rawSynced = window.localStorage.getItem(syncedKey);
+    const syncedIds = rawSynced
+      ? (JSON.parse(rawSynced) as Record<string, boolean>)
+      : {};
+    if (syncedIds[result.attemptId]) return;
+
+    const current = readProgressSnapshot(userId);
+    const next: ProgressMap = { ...current };
+    const toUpload: Array<{
+      user_id: string;
+      question_id: string;
+      outcome: number;
+      updated_at: string;
+    }> = [];
+    const stamp = result.submittedAt || Date.now();
+    let changed = false;
+
+    for (const ev of result.evaluations) {
+      if (ev.status !== "correct" && ev.status !== "incorrect") continue;
+      const q = ev.question;
+      // Only sync canonical PYQ IDs compatible with question_progress.question_id varchar(16)
+      if (!q.id.startsWith("MT-") || q.id.length > 16) continue;
+
+      const existing = next[q.id];
+      if (existing && existing.updatedAt > stamp) continue;
+
+      const outcome: QuestionAttemptOutcome = ev.status;
+      next[q.id] = {
+        questionId: q.id,
+        year: q.year,
+        subject: q.subject,
+        topic: q.topic,
+        outcome,
+        userResponse: ev.userAnswer,
+        updatedAt: stamp,
+      };
+      changed = true;
+
+      if (userId !== "guest") {
+        toUpload.push({
+          user_id: userId,
+          question_id: q.id,
+          outcome: OUTCOME_TO_CODE[outcome],
+          updated_at: new Date(stamp).toISOString(),
+        });
+      }
+    }
+
+    if (changed) {
+      writeProgressSnapshot(next, userId);
+    }
+
+    if (userId !== "guest" && toUpload.length > 0) {
+      const supabase = createSupabaseBrowserClient();
+      if (supabase) {
+        void supabase
+          .from("question_progress")
+          .upsert(toUpload, { onConflict: "user_id,question_id" });
+      }
+    }
+
+    syncedIds[result.attemptId] = true;
+    const keys = Object.keys(syncedIds);
+    if (keys.length > 100) {
+      for (const oldKey of keys.slice(0, keys.length - 100)) {
+        delete syncedIds[oldKey];
+      }
+    }
+    window.localStorage.setItem(syncedKey, JSON.stringify(syncedIds));
+  } catch {
+    // Ignore storage quota or JSON parse failures
   }
 }
 

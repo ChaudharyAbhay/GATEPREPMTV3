@@ -128,6 +128,7 @@ export interface ExamAttemptState {
   submitted: boolean;
   submittedAt?: number;
   submissionReason?: "manual" | "auto_timeout";
+  timeSpentSeconds?: Record<string, number>;
 }
 
 export interface QuestionEvaluation {
@@ -136,6 +137,7 @@ export interface QuestionEvaluation {
   status: "correct" | "incorrect" | "partial" | "unanswered" | "unverified";
   marksAwarded: number;
   maxMarks: number;
+  timeSpentSeconds?: number;
 }
 
 export interface ExamResultSummary {
@@ -155,5 +157,6 @@ export interface ExamResultSummary {
   maxMarks: number;
   gradableMaxMarks: number;
   accuracyPercentage: number;
+  totalTimeSpentSeconds?: number;
   evaluations: QuestionEvaluation[];
 }

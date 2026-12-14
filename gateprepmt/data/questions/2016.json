@@ -13,12 +13,11 @@
       "format": "latex",
       "text": "If I were you, I __________ that laptop. It’s much too expensive."
     },
-    "answer": null,
-    "explanation": null,
-    "verificationStatus": "pending",
-    "verificationFlags": [
-      "missing_answer_key"
+    "answer": [
+      "C"
     ],
+    "explanation": null,
+    "verificationStatus": "verified",
     "source": {
       "pdf": "/papers/2016.pdf",
       "page": 1
@@ -56,12 +55,11 @@
       "format": "latex",
       "text": "He turned a deaf ear to my request.\nWhat does the underlined phrasal verb mean?"
     },
-    "answer": null,
-    "explanation": null,
-    "verificationStatus": "pending",
-    "verificationFlags": [
-      "missing_answer_key"
+    "answer": [
+      "A"
     ],
+    "explanation": null,
+    "verificationStatus": "verified",
     "source": {
       "pdf": "/papers/2016.pdf",
       "page": 1
@@ -107,12 +105,11 @@
         }
       ]
     },
-    "answer": null,
-    "explanation": null,
-    "verificationStatus": "pending",
-    "verificationFlags": [
-      "missing_answer_key"
+    "answer": [
+      "C"
     ],
+    "explanation": null,
+    "verificationStatus": "verified",
     "source": {
       "pdf": "/papers/2016.pdf",
       "page": 1
@@ -150,12 +147,11 @@
       "format": "latex",
       "text": "(x % of y) + (y % of x) is equivalent to            ."
     },
-    "answer": null,
-    "explanation": null,
-    "verificationStatus": "pending",
-    "verificationFlags": [
-      "missing_answer_key"
+    "answer": [
+      "A"
     ],
+    "explanation": null,
+    "verificationStatus": "verified",
     "source": {
       "pdf": "/papers/2016.pdf",
       "page": 1
@@ -193,12 +189,11 @@
       "format": "latex",
       "text": "The sum of the digits of a two digit number is 12. If the new number formed by reversing the digits\nis greater than the original number by 54, find the original number."
     },
-    "answer": null,
-    "explanation": null,
-    "verificationStatus": "pending",
-    "verificationFlags": [
-      "missing_answer_key"
+    "answer": [
+      "A"
     ],
+    "explanation": null,
+    "verificationStatus": "verified",
     "source": {
       "pdf": "/papers/2016.pdf",
       "page": 1
@@ -244,12 +239,11 @@
         }
       ]
     },
-    "answer": null,
-    "explanation": null,
-    "verificationStatus": "pending",
-    "verificationFlags": [
-      "missing_answer_key"
+    "answer": [
+      "D"
     ],
+    "explanation": null,
+    "verificationStatus": "verified",
     "source": {
       "pdf": "/papers/2016.pdf",
       "page": 2
@@ -287,12 +281,11 @@
       "format": "latex",
       "text": "Today, we consider Ashoka as a great ruler because of the copious evidence he left behind in the\nform of stone carved edicts. Historians tend to correlate greatness of a king at his time with the\navailability of evidence today.\nWhich of the following can be logically inferred from the above sentences?"
     },
-    "answer": null,
-    "explanation": null,
-    "verificationStatus": "pending",
-    "verificationFlags": [
-      "missing_answer_key"
+    "answer": [
+      "D"
     ],
+    "explanation": null,
+    "verificationStatus": "verified",
     "source": {
       "pdf": "/papers/2016.pdf",
       "page": 2
@@ -330,12 +323,11 @@
       "format": "latex",
       "text": "Fact 1: Humans are mammals.\nFact 2: Some humans are engineers.\nFact 3: Engineers build houses.\nIf the above statements are facts, which of the following can be logically inferred?\nI.\nAll mammals build houses.\nII.\nEngineers are mammals.\nIII.\nSome humans are not engineers."
     },
-    "answer": null,
-    "explanation": null,
-    "verificationStatus": "pending",
-    "verificationFlags": [
-      "missing_answer_key"
+    "answer": [
+      "B"
     ],
+    "explanation": null,
+    "verificationStatus": "verified",
     "source": {
       "pdf": "/papers/2016.pdf",
       "page": 3
@@ -373,12 +365,11 @@
       "format": "latex",
       "text": "A square pyramid has a base perimeter x, and the slant height is half of the perimeter. What is the\nlateral surface area of the pyramid?"
     },
-    "answer": null,
-    "explanation": null,
-    "verificationStatus": "pending",
-    "verificationFlags": [
-      "missing_answer_key"
+    "answer": [
+      "D"
     ],
+    "explanation": null,
+    "verificationStatus": "verified",
     "source": {
       "pdf": "/papers/2016.pdf",
       "page": 3
@@ -416,12 +407,11 @@
       "format": "latex",
       "text": "Ananth takes 6 hours and Bharath takes 4 hours to read a book. Both started reading copies of the\nbook at the same time. After how many hours is the number of pages to be read by Ananth, twice\nthat to be read by Bharath? Assume Ananth and Bharath read all the pages with constant pace."
     },
-    "answer": null,
-    "explanation": null,
-    "verificationStatus": "pending",
-    "verificationFlags": [
-      "missing_answer_key"
+    "answer": [
+      "C"
     ],
+    "explanation": null,
+    "verificationStatus": "verified",
     "source": {
       "pdf": "/papers/2016.pdf",
       "page": 3
@@ -467,12 +457,12 @@
         }
       ]
     },
-    "answer": null,
+    "answer": {
+      "min": 0.99,
+      "max": 1.01
+    },
     "explanation": null,
-    "verificationStatus": "pending",
-    "verificationFlags": [
-      "missing_answer_key"
-    ],
+    "verificationStatus": "verified",
     "source": {
       "pdf": "/papers/2016.pdf",
       "page": 4
@@ -500,12 +490,11 @@
         }
       ]
     },
-    "answer": null,
-    "explanation": null,
-    "verificationStatus": "pending",
-    "verificationFlags": [
-      "missing_answer_key"
+    "answer": [
+      "D"
     ],
+    "explanation": null,
+    "verificationStatus": "verified",
     "source": {
       "pdf": "/papers/2016.pdf",
       "page": 4
@@ -551,12 +540,11 @@
         }
       ]
     },
-    "answer": null,
-    "explanation": null,
-    "verificationStatus": "pending",
-    "verificationFlags": [
-      "missing_answer_key"
+    "answer": [
+      "C"
     ],
+    "explanation": null,
+    "verificationStatus": "verified",
     "source": {
       "pdf": "/papers/2016.pdf",
       "page": 4
@@ -594,12 +582,11 @@
       "format": "latex",
       "text": "The first law of thermodynamics can be stated as"
     },
-    "answer": null,
-    "explanation": null,
-    "verificationStatus": "pending",
-    "verificationFlags": [
-      "missing_answer_key"
+    "answer": [
+      "A"
     ],
+    "explanation": null,
+    "verificationStatus": "verified",
     "source": {
       "pdf": "/papers/2016.pdf",
       "page": 4
@@ -645,12 +632,11 @@
         }
       ]
     },
-    "answer": null,
-    "explanation": null,
-    "verificationStatus": "pending",
-    "verificationFlags": [
-      "missing_answer_key"
+    "answer": [
+      "B"
     ],
+    "explanation": null,
+    "verificationStatus": "verified",
     "source": {
       "pdf": "/papers/2016.pdf",
       "page": 4
@@ -696,12 +682,11 @@
         }
       ]
     },
-    "answer": null,
-    "explanation": null,
-    "verificationStatus": "pending",
-    "verificationFlags": [
-      "missing_answer_key"
+    "answer": [
+      "D"
     ],
+    "explanation": null,
+    "verificationStatus": "verified",
     "source": {
       "pdf": "/papers/2016.pdf",
       "page": 5
@@ -739,12 +724,11 @@
       "format": "latex",
       "text": "The passive film in stainless steel forms above the"
     },
-    "answer": null,
-    "explanation": null,
-    "verificationStatus": "pending",
-    "verificationFlags": [
-      "missing_answer_key"
+    "answer": [
+      "A"
     ],
+    "explanation": null,
+    "verificationStatus": "verified",
     "source": {
       "pdf": "/papers/2016.pdf",
       "page": 5
@@ -782,12 +766,11 @@
       "format": "latex",
       "text": "During the roasting of a sulfide ore of a metal M, the possible solid phases are M, MS, MO\nand MSO4. Assuming that both SO2 and O2 are always present in the roaster, the solid\nphases that can co-exist at thermodynamic equilibrium are"
     },
-    "answer": null,
-    "explanation": null,
-    "verificationStatus": "pending",
-    "verificationFlags": [
-      "missing_answer_key"
+    "answer": [
+      "C"
     ],
+    "explanation": null,
+    "verificationStatus": "verified",
     "source": {
       "pdf": "/papers/2016.pdf",
       "page": 5
@@ -825,12 +808,11 @@
       "format": "latex",
       "text": "Match the entities in Column I with the corresponding processes in Column II.\n\nColumn I | Column II\n(P) Xanthate salts | (1) Extraction of Al\n(Q) Thiobacillus Ferrooxidans | (2) Flotation\n(R) Hydrocyclone | (3) Classification\n(S) Anode effect | (4) Bacterial Leaching"
     },
-    "answer": null,
-    "explanation": null,
-    "verificationStatus": "pending",
-    "verificationFlags": [
-      "missing_answer_key"
+    "answer": [
+      "B"
     ],
+    "explanation": null,
+    "verificationStatus": "verified",
     "source": {
       "pdf": "/papers/2016.pdf",
       "page": 5
@@ -868,12 +850,11 @@
       "format": "latex",
       "text": "A sub-lance is used to monitor composition and temperature in"
     },
-    "answer": null,
-    "explanation": null,
-    "verificationStatus": "pending",
-    "verificationFlags": [
-      "missing_answer_key"
+    "answer": [
+      "A"
     ],
+    "explanation": null,
+    "verificationStatus": "verified",
     "source": {
       "pdf": "/papers/2016.pdf",
       "page": 5
@@ -911,12 +892,11 @@
       "format": "latex",
       "text": "The chemical formula of wüstite is"
     },
-    "answer": null,
-    "explanation": null,
-    "verificationStatus": "pending",
-    "verificationFlags": [
-      "missing_answer_key"
+    "answer": [
+      "D"
     ],
+    "explanation": null,
+    "verificationStatus": "verified",
     "source": {
       "pdf": "/papers/2016.pdf",
       "page": 5
@@ -954,12 +934,12 @@
       "format": "latex",
       "text": "The lattice parameter of face-centered cubic iron (γ-Fe) is 0.3571 nm. The radius (in nm) of\nthe octahedral void in γ-Fe is ___________"
     },
-    "answer": null,
+    "answer": {
+      "min": 0.045,
+      "max": 0.06
+    },
     "explanation": null,
-    "verificationStatus": "pending",
-    "verificationFlags": [
-      "missing_answer_key"
-    ],
+    "verificationStatus": "verified",
     "source": {
       "pdf": "/papers/2016.pdf",
       "page": 5
@@ -979,12 +959,11 @@
       "format": "latex",
       "text": "For an ideal hexagonal-closed packed structure, the c/a ratio and packing efficiency\nrespectively are"
     },
-    "answer": null,
-    "explanation": null,
-    "verificationStatus": "pending",
-    "verificationFlags": [
-      "missing_answer_key"
+    "answer": [
+      "B"
     ],
+    "explanation": null,
+    "verificationStatus": "verified",
     "source": {
       "pdf": "/papers/2016.pdf",
       "page": 6
@@ -1030,12 +1009,11 @@
         }
       ]
     },
-    "answer": null,
-    "explanation": null,
-    "verificationStatus": "pending",
-    "verificationFlags": [
-      "missing_answer_key"
+    "answer": [
+      "B"
     ],
+    "explanation": null,
+    "verificationStatus": "verified",
     "source": {
       "pdf": "/papers/2016.pdf",
       "page": 6
@@ -1081,12 +1059,11 @@
         }
       ]
     },
-    "answer": null,
-    "explanation": null,
-    "verificationStatus": "pending",
-    "verificationFlags": [
-      "missing_answer_key"
+    "answer": [
+      "B"
     ],
+    "explanation": null,
+    "verificationStatus": "verified",
     "source": {
       "pdf": "/papers/2016.pdf",
       "page": 6
@@ -1132,12 +1109,12 @@
         }
       ]
     },
-    "answer": null,
+    "answer": {
+      "min": 54.0,
+      "max": 55.5
+    },
     "explanation": null,
-    "verificationStatus": "pending",
-    "verificationFlags": [
-      "missing_answer_key"
-    ],
+    "verificationStatus": "verified",
     "source": {
       "pdf": "/papers/2016.pdf",
       "page": 7
@@ -1165,12 +1142,12 @@
         }
       ]
     },
-    "answer": null,
+    "answer": {
+      "min": 1.7,
+      "max": 1.9
+    },
     "explanation": null,
-    "verificationStatus": "pending",
-    "verificationFlags": [
-      "missing_answer_key"
-    ],
+    "verificationStatus": "verified",
     "source": {
       "pdf": "/papers/2016.pdf",
       "page": 7
@@ -1190,12 +1167,11 @@
       "format": "latex",
       "text": "A plastically deformed metal crystal at low temperature exhibits wavy slip line pattern due\nto"
     },
-    "answer": null,
-    "explanation": null,
-    "verificationStatus": "pending",
-    "verificationFlags": [
-      "missing_answer_key"
+    "answer": [
+      "B"
     ],
+    "explanation": null,
+    "verificationStatus": "verified",
     "source": {
       "pdf": "/papers/2016.pdf",
       "page": 7
@@ -1233,12 +1209,11 @@
       "format": "latex",
       "text": "Creep resistance decreases due to"
     },
-    "answer": null,
-    "explanation": null,
-    "verificationStatus": "pending",
-    "verificationFlags": [
-      "missing_answer_key"
+    "answer": [
+      "A"
     ],
+    "explanation": null,
+    "verificationStatus": "verified",
     "source": {
       "pdf": "/papers/2016.pdf",
       "page": 7
@@ -1276,12 +1251,11 @@
       "format": "latex",
       "text": "The operation NOT associated with casting is"
     },
-    "answer": null,
-    "explanation": null,
-    "verificationStatus": "pending",
-    "verificationFlags": [
-      "missing_answer_key"
+    "answer": [
+      "D"
     ],
+    "explanation": null,
+    "verificationStatus": "verified",
     "source": {
       "pdf": "/papers/2016.pdf",
       "page": 7
@@ -1319,12 +1293,11 @@
       "format": "latex",
       "text": "Of the following welding processes\n[P]\nLaser Beam Welding\n[Q]\nSubmerged Arc Welding\n[R]\nMetal Inert Gas Welding\nthe width of the heat-affected zone in decreasing order is"
     },
-    "answer": null,
-    "explanation": null,
-    "verificationStatus": "pending",
-    "verificationFlags": [
-      "missing_answer_key"
+    "answer": [
+      "B"
     ],
+    "explanation": null,
+    "verificationStatus": "verified",
     "source": {
       "pdf": "/papers/2016.pdf",
       "page": 8
@@ -1362,12 +1335,11 @@
       "format": "latex",
       "text": "Railway tracks are typically manufactured using"
     },
-    "answer": null,
-    "explanation": null,
-    "verificationStatus": "pending",
-    "verificationFlags": [
-      "missing_answer_key"
+    "answer": [
+      "D"
     ],
+    "explanation": null,
+    "verificationStatus": "verified",
     "source": {
       "pdf": "/papers/2016.pdf",
       "page": 8
@@ -1405,12 +1377,11 @@
       "format": "latex",
       "text": "For dye-penetrant test, identify the CORRECT statement"
     },
-    "answer": null,
-    "explanation": null,
-    "verificationStatus": "pending",
-    "verificationFlags": [
-      "missing_answer_key"
+    "answer": [
+      "D"
     ],
+    "explanation": null,
+    "verificationStatus": "verified",
     "source": {
       "pdf": "/papers/2016.pdf",
       "page": 8
@@ -1448,12 +1419,12 @@
       "format": "latex",
       "text": "Aluminium powder having an apparent density of 810 kg.m^{-3} is compacted in a cylindrical\ndie at 600 MPa. The density of the as-pressed aluminium compact is 1755 kg.m^{-3}. If the\nheight of the as-pressed compact is 12 mm, the fill height (in mm) required is\n___________"
     },
-    "answer": null,
+    "answer": {
+      "min": 25.5,
+      "max": 26.5
+    },
     "explanation": null,
-    "verificationStatus": "pending",
-    "verificationFlags": [
-      "missing_answer_key"
-    ],
+    "verificationStatus": "verified",
     "source": {
       "pdf": "/papers/2016.pdf",
       "page": 8
@@ -1473,12 +1444,12 @@
       "format": "latex",
       "text": "A rolling mill has a roll diameter of 200 mm. If coefficient of friction is 0.1, then the\nmaximum possible reduction (in mm) during rolling of a 250 mm thick plate is\n___________"
     },
-    "answer": null,
+    "answer": {
+      "min": 0.9,
+      "max": 1.1
+    },
     "explanation": null,
-    "verificationStatus": "pending",
-    "verificationFlags": [
-      "missing_answer_key"
-    ],
+    "verificationStatus": "verified",
     "source": {
       "pdf": "/papers/2016.pdf",
       "page": 8
@@ -1506,12 +1477,12 @@
         }
       ]
     },
-    "answer": null,
+    "answer": {
+      "min": 19.9,
+      "max": 20.1
+    },
     "explanation": null,
-    "verificationStatus": "pending",
-    "verificationFlags": [
-      "missing_answer_key"
-    ],
+    "verificationStatus": "verified",
     "source": {
       "pdf": "/papers/2016.pdf",
       "page": 8
@@ -1539,12 +1510,12 @@
         }
       ]
     },
-    "answer": null,
+    "answer": {
+      "min": 0.49,
+      "max": 0.51
+    },
     "explanation": null,
-    "verificationStatus": "pending",
-    "verificationFlags": [
-      "missing_answer_key"
-    ],
+    "verificationStatus": "verified",
     "source": {
       "pdf": "/papers/2016.pdf",
       "page": 8
@@ -1564,12 +1535,12 @@
       "format": "latex",
       "text": "A coin is tossed three times. It is known that out of the three tosses, one is a HEAD.  The\nprobability of the other two tosses also being HEADs is _____________"
     },
-    "answer": null,
+    "answer": {
+      "min": 0.135,
+      "max": 0.15
+    },
     "explanation": null,
-    "verificationStatus": "pending",
-    "verificationFlags": [
-      "missing_answer_key"
-    ],
+    "verificationStatus": "verified",
     "source": {
       "pdf": "/papers/2016.pdf",
       "page": 8
@@ -1597,12 +1568,11 @@
         }
       ]
     },
-    "answer": null,
-    "explanation": null,
-    "verificationStatus": "pending",
-    "verificationFlags": [
-      "missing_answer_key"
+    "answer": [
+      "A"
     ],
+    "explanation": null,
+    "verificationStatus": "verified",
     "source": {
       "pdf": "/papers/2016.pdf",
       "page": 9
@@ -1648,12 +1618,12 @@
         }
       ]
     },
-    "answer": null,
+    "answer": {
+      "min": 0.99,
+      "max": 1.01
+    },
     "explanation": null,
-    "verificationStatus": "pending",
-    "verificationFlags": [
-      "missing_answer_key"
-    ],
+    "verificationStatus": "verified",
     "source": {
       "pdf": "/papers/2016.pdf",
       "page": 9
@@ -1673,12 +1643,11 @@
       "format": "latex",
       "text": "The grain sizes (in µm) measured at five locations in an alloy sample are: 16, 14, 18, 15\nand 13. The mean, median and standard deviation of grain sizes respectively are (in µm)"
     },
-    "answer": null,
-    "explanation": null,
-    "verificationStatus": "pending",
-    "verificationFlags": [
-      "missing_answer_key"
+    "answer": [
+      "B"
     ],
+    "explanation": null,
+    "verificationStatus": "verified",
     "source": {
       "pdf": "/papers/2016.pdf",
       "page": 9
@@ -1716,12 +1685,12 @@
       "format": "latex",
       "text": "The change of standard state from pure liquid to 1 wt.% for Si dissolved in liquid Fe at\n1873 K is expressed as\nSi (liq.) = Si (1 wt.%)\nGiven that the activity coefficient of Si at infinite dilution in Fe is 10^{-3}, the standard Gibbs\nfree energy change (in kJ) for this equilibrium is_____________"
     },
-    "answer": null,
+    "answer": {
+      "min": -168.7,
+      "max": -168.1
+    },
     "explanation": null,
-    "verificationStatus": "pending",
-    "verificationFlags": [
-      "missing_answer_key"
-    ],
+    "verificationStatus": "verified",
     "source": {
       "pdf": "/papers/2016.pdf",
       "page": 9
@@ -1749,12 +1718,12 @@
         }
       ]
     },
-    "answer": null,
+    "answer": {
+      "min": 0.499,
+      "max": 0.501
+    },
     "explanation": null,
-    "verificationStatus": "pending",
-    "verificationFlags": [
-      "missing_answer_key"
-    ],
+    "verificationStatus": "verified",
     "source": {
       "pdf": "/papers/2016.pdf",
       "page": 9
@@ -1782,12 +1751,12 @@
         }
       ]
     },
-    "answer": null,
+    "answer": {
+      "min": 0.42,
+      "max": 0.44
+    },
     "explanation": null,
-    "verificationStatus": "pending",
-    "verificationFlags": [
-      "missing_answer_key"
-    ],
+    "verificationStatus": "verified",
     "source": {
       "pdf": "/papers/2016.pdf",
       "page": 10
@@ -1807,12 +1776,12 @@
       "format": "latex",
       "text": "The height of a liquid metal column in a cylindrical vessel is 3.2 m. At time t=0, liquid\nmetal is drained out from the vessel through a small nozzle located at the base of the vessel.\nNeglecting frictional losses, the initial mass flow rate (in kg.s^{-1}) through the\nnozzle is ________________\nGiven data:\nDensity of liquid metal\n=  7000 kg.m^{-3}\nNozzle diameter\n=  30 mm\nNozzle discharge coefficient\n=  0.80"
     },
-    "answer": null,
+    "answer": {
+      "min": 31.0,
+      "max": 32.0
+    },
     "explanation": null,
-    "verificationStatus": "pending",
-    "verificationFlags": [
-      "missing_answer_key"
-    ],
+    "verificationStatus": "verified",
     "source": {
       "pdf": "/papers/2016.pdf",
       "page": 10
@@ -1832,12 +1801,11 @@
       "format": "latex",
       "text": "Match entities listed in Column I with their correct dimensions given in Column II:\n\nColumn I | Column II\n(P) Drag coefficient | (1) ML^{-1}T^{-1}\n(Q) Mass transfer coefficient | (2) ML^{-2}T^{-1}\n(R) Viscosity | (3) M^{0} L^{0}T^{0}\n(S) Mass flux | (4) M^{0}LT^{-1}"
     },
-    "answer": null,
-    "explanation": null,
-    "verificationStatus": "pending",
-    "verificationFlags": [
-      "missing_answer_key"
+    "answer": [
+      "A"
     ],
+    "explanation": null,
+    "verificationStatus": "verified",
     "source": {
       "pdf": "/papers/2016.pdf",
       "page": 10
@@ -1875,12 +1843,12 @@
       "format": "latex",
       "text": "Direct Reduced Iron (DRI) produced from a gas based process contains Fe, FeO, C and\nremainder being gangue. The chemical composition of DRI is: Total Fe = 92 wt.% and\nMetallic Fe = 84 wt.%.  The weight percent of FeO in DRI is  _________________"
     },
-    "answer": null,
+    "answer": {
+      "min": 10.0,
+      "max": 10.5
+    },
     "explanation": null,
-    "verificationStatus": "pending",
-    "verificationFlags": [
-      "missing_answer_key"
-    ],
+    "verificationStatus": "verified",
     "source": {
       "pdf": "/papers/2016.pdf",
       "page": 10
@@ -1908,12 +1876,12 @@
         }
       ]
     },
-    "answer": null,
+    "answer": {
+      "min": 2.0,
+      "max": 2.5
+    },
     "explanation": null,
-    "verificationStatus": "pending",
-    "verificationFlags": [
-      "missing_answer_key"
-    ],
+    "verificationStatus": "verified",
     "source": {
       "pdf": "/papers/2016.pdf",
       "page": 11
@@ -1933,12 +1901,12 @@
       "format": "latex",
       "text": "In BOF steelmaking, 5 metric ton of lime containing 90 wt.% CaO is used to refine 100\nmetric ton of hot metal containing 93.2 wt.% Fe. The slag produced during refining\ncontains 40 wt.% CaO and 22 wt.% FeO. Neglecting material losses, the yield of Fe (in %)\nis _________________"
     },
-    "answer": null,
+    "answer": {
+      "min": 97.5,
+      "max": 98.3
+    },
     "explanation": null,
-    "verificationStatus": "pending",
-    "verificationFlags": [
-      "missing_answer_key"
-    ],
+    "verificationStatus": "verified",
     "source": {
       "pdf": "/papers/2016.pdf",
       "page": 11
@@ -1958,12 +1926,12 @@
       "format": "latex",
       "text": "In vacuum degassing of steel, 14 ppm of dissolved nitrogen is in equilibrium with 1 mbar\nof nitrogen gas at 1873 K. At the same temperature, if the pressure is lowered to 0.7 mbar,\nthe equilibrium nitrogen content (in ppm) is _____________"
     },
-    "answer": null,
+    "answer": {
+      "min": 11.6,
+      "max": 11.8
+    },
     "explanation": null,
-    "verificationStatus": "pending",
-    "verificationFlags": [
-      "missing_answer_key"
-    ],
+    "verificationStatus": "verified",
     "source": {
       "pdf": "/papers/2016.pdf",
       "page": 11
@@ -1991,12 +1959,12 @@
         }
       ]
     },
-    "answer": null,
+    "answer": {
+      "min": 0.81,
+      "max": 0.87
+    },
     "explanation": null,
-    "verificationStatus": "pending",
-    "verificationFlags": [
-      "missing_answer_key"
-    ],
+    "verificationStatus": "verified",
     "source": {
       "pdf": "/papers/2016.pdf",
       "page": 11
@@ -2024,12 +1992,11 @@
         }
       ]
     },
-    "answer": null,
-    "explanation": null,
-    "verificationStatus": "pending",
-    "verificationFlags": [
-      "missing_answer_key"
+    "answer": [
+      "A"
     ],
+    "explanation": null,
+    "verificationStatus": "verified",
     "source": {
       "pdf": "/papers/2016.pdf",
       "page": 11
@@ -2068,10 +2035,10 @@
       "text": "The critical nucleus size (in nm) when copper melt is under-cooled by 100 K is\nGiven data:\nMelting point:\n1356 K\nDensity:\n8900 kg.m^{-3}\nSolid-liquid interfacial energy:\n0.5  Jm^{-2}\nLatent heat of freezing:\n13000 J.mol^{-1}\nMolar volume:\n7×10^{-6} m^{-3}mol^{-1}"
     },
     "answer": null,
-    "explanation": null,
-    "verificationStatus": "pending",
+    "explanation": "Official GATE 2016 Final Answer Key declared this question **MTA (Marks to All)**.",
+    "verificationStatus": "flagged",
     "verificationFlags": [
-      "missing_answer_key"
+      "marks_to_all_official"
     ],
     "source": {
       "pdf": "/papers/2016.pdf",
@@ -2110,12 +2077,11 @@
       "format": "latex",
       "text": "The density and corresponding crystallinity of two poly-propylene material are given below\n\nDensity, $\\text{kg}\\cdot\\text{m}^{-3}$ | Crystallinity, $\\%$\n904 | 62.8\n895 | 54.4\n\nThe density of totally amorphous poly-propylene (in $\\text{kg}\\cdot\\text{m}^{-3}$) is:"
     },
-    "answer": null,
-    "explanation": null,
-    "verificationStatus": "pending",
-    "verificationFlags": [
-      "missing_answer_key"
+    "answer": [
+      "B"
     ],
+    "explanation": null,
+    "verificationStatus": "verified",
     "source": {
       "pdf": "/papers/2016.pdf",
       "page": 12
@@ -2161,12 +2127,11 @@
         }
       ]
     },
-    "answer": null,
-    "explanation": null,
-    "verificationStatus": "pending",
-    "verificationFlags": [
-      "missing_answer_key"
+    "answer": [
+      "B"
     ],
+    "explanation": null,
+    "verificationStatus": "verified",
     "source": {
       "pdf": "/papers/2016.pdf",
       "page": 13
@@ -2212,12 +2177,12 @@
         }
       ]
     },
-    "answer": null,
+    "answer": {
+      "min": 40.0,
+      "max": 40.2
+    },
     "explanation": null,
-    "verificationStatus": "pending",
-    "verificationFlags": [
-      "missing_answer_key"
-    ],
+    "verificationStatus": "verified",
     "source": {
       "pdf": "/papers/2016.pdf",
       "page": 13
@@ -2245,12 +2210,12 @@
         }
       ]
     },
-    "answer": null,
+    "answer": {
+      "min": 2630.0,
+      "max": 2650.0
+    },
     "explanation": null,
-    "verificationStatus": "pending",
-    "verificationFlags": [
-      "missing_answer_key"
-    ],
+    "verificationStatus": "verified",
     "source": {
       "pdf": "/papers/2016.pdf",
       "page": 14
@@ -2270,12 +2235,12 @@
       "format": "latex",
       "text": "A glass plate has two parallel cracks. One of them is an internal crack of length 5 μm and\nthe other is a surface crack of length 3 μm. A tensile stress is applied perpendicular to the\ncrack surfaces. The fracture stress (in MPa) is ___________\nGiven data (for glass plate):\nYoung’s Modulus\n= 70 GPa\nSurface energy per unit area  = 1 J.m^{-2}"
     },
-    "answer": null,
+    "answer": {
+      "min": 115.0,
+      "max": 125.0
+    },
     "explanation": null,
-    "verificationStatus": "pending",
-    "verificationFlags": [
-      "missing_answer_key"
-    ],
+    "verificationStatus": "verified",
     "source": {
       "pdf": "/papers/2016.pdf",
       "page": 14
@@ -2295,12 +2260,12 @@
       "format": "latex",
       "text": "A tensile stress is applied along the [100] direction in a FCC metal crystal. The critical\nresolved shear stress is 6 MPa. The tensile stress (in MPa) required for initiating slip on the\n(111) slip plane is_____________"
     },
-    "answer": null,
+    "answer": {
+      "min": 14.0,
+      "max": 15.5
+    },
     "explanation": null,
-    "verificationStatus": "pending",
-    "verificationFlags": [
-      "missing_answer_key"
-    ],
+    "verificationStatus": "verified",
     "source": {
       "pdf": "/papers/2016.pdf",
       "page": 14
@@ -2320,12 +2285,12 @@
       "format": "latex",
       "text": "For a bcc metal the ratio of the surface energy per unit area of the (100) plane to that of the\n(110) plane is ______________"
     },
-    "answer": null,
+    "answer": {
+      "min": 1.3,
+      "max": 1.5
+    },
     "explanation": null,
-    "verificationStatus": "pending",
-    "verificationFlags": [
-      "missing_answer_key"
-    ],
+    "verificationStatus": "verified",
     "source": {
       "pdf": "/papers/2016.pdf",
       "page": 14
@@ -2345,12 +2310,11 @@
       "format": "latex",
       "text": "For a polymer reinforced with 40 vol.% glass fiber, the elastic modulus (in GPa) along the\ntransverse direction is"
     },
-    "answer": null,
-    "explanation": null,
-    "verificationStatus": "pending",
-    "verificationFlags": [
-      "missing_answer_key"
+    "answer": [
+      "A"
     ],
+    "explanation": null,
+    "verificationStatus": "verified",
     "source": {
       "pdf": "/papers/2016.pdf",
       "page": 14
@@ -2388,12 +2352,12 @@
       "format": "latex",
       "text": "In a sand-mould, a sprue of 0.25 m height and a top cross-section area of 2.2 m^{2} is provided\nto maintain the melt flow rate at 4 m^{3}.s^{-1}. To prevent aspiration of molten metal, the\nmaximum cross-section area (in m^{2}) at the base of the sprue is ____________"
     },
-    "answer": null,
+    "answer": {
+      "min": 1.7,
+      "max": 1.9
+    },
     "explanation": null,
-    "verificationStatus": "pending",
-    "verificationFlags": [
-      "missing_answer_key"
-    ],
+    "verificationStatus": "verified",
     "source": {
       "pdf": "/papers/2016.pdf",
       "page": 15
@@ -2413,12 +2377,11 @@
       "format": "latex",
       "text": "For casting a cylindrical aluminum bloom having a length of 1000 mm and diameter of\n750 mm, the approximate solidification time (in minutes) estimated using Chvorinov’s rule\nis\n[The mould constant is 2 s/mm^{2}]"
     },
-    "answer": null,
-    "explanation": null,
-    "verificationStatus": "pending",
-    "verificationFlags": [
-      "missing_answer_key"
+    "answer": [
+      "D"
     ],
+    "explanation": null,
+    "verificationStatus": "verified",
     "source": {
       "pdf": "/papers/2016.pdf",
       "page": 15
@@ -2456,12 +2419,11 @@
       "format": "latex",
       "text": "A liquid phase sintered SiC-Ni composite has a solid-solid grain boundary energy (γSiC-SiC)\nof 0.80 J.m^{-2} and a solid-liquid (γSiC-Ni) interfacial energy of 0.45 J.m^{-2}. For a SiC grain size\nof 20 µm, the average interparticle (SiC-SiC) neck size (in µm) is:"
     },
-    "answer": null,
-    "explanation": null,
-    "verificationStatus": "pending",
-    "verificationFlags": [
-      "missing_answer_key"
+    "answer": [
+      "C"
     ],
+    "explanation": null,
+    "verificationStatus": "verified",
     "source": {
       "pdf": "/papers/2016.pdf",
       "page": 15
@@ -2499,12 +2461,11 @@
       "format": "latex",
       "text": "Match the deformation processes in Column I with the corresponding stress states listed in Column II\n\nColumn I | Column II\n(P) Wire Drawing | (1) Direct Compression\n(Q) Forging | (2) Indirect Compression\n(R) Stretch Forming | (3) Tension\n(S) Cutting | (4) Shear"
     },
-    "answer": null,
-    "explanation": null,
-    "verificationStatus": "pending",
-    "verificationFlags": [
-      "missing_answer_key"
+    "answer": [
+      "C"
     ],
+    "explanation": null,
+    "verificationStatus": "verified",
     "source": {
       "pdf": "/papers/2016.pdf",
       "page": 15

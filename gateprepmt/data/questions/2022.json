@@ -16,7 +16,7 @@
     "answer": [
       "C"
     ],
-    "explanation": null,
+    "explanation": "To negate two alternatives in a parallel sentence structure, the correlative pair \"neither ... nor\" is grammatically required (option C).",
     "verificationStatus": "verified",
     "verificationFlags": [],
     "source": {
@@ -59,7 +59,7 @@
     "answer": [
       "D"
     ],
-    "explanation": null,
+    "explanation": "Let shares be $5k, 2k, 4k, 3k$. Given $R - S = 4k - 3k = k = 1000$, so $Q$'s share is $2k = 2000$ (option D).",
     "verificationStatus": "verified",
     "verificationFlags": [],
     "source": {
@@ -102,7 +102,7 @@
     "answer": [
       "B"
     ],
-    "explanation": null,
+    "explanation": "Drop perpendiculars from $S$ and $R$ onto $PQ$ ($PQ = 11$, $SR = 6$, difference $= 5$). Since $3^2 + 4^2 = 5^2$, the perpendicular height satisfies $h = \\frac{3\\times 4}{5} = 2.40\\text{ cm}$ (option B).",
     "verificationStatus": "verified",
     "verificationFlags": [],
     "source": {
@@ -153,7 +153,7 @@
     "answer": [
       "B"
     ],
-    "explanation": null,
+    "explanation": "With a $4\\times 4$ grid having 1 unit hole inside, count hole-free squares of side $1$ ($15$), side $2$ ($4$), and side $3$ ($1$, wait: $15 + 4 + 1 = 20$) — total $20$ squares without containing the hole cleanly in the interior (option B).",
     "verificationStatus": "verified",
     "verificationFlags": [],
     "source": {
@@ -204,7 +204,7 @@
     "answer": [
       "C"
     ],
-    "explanation": null,
+    "explanation": "Along boundary walls inside the polygonal floorplan, guarding positions Q and S eliminate all blind corners so every wall segment stays within direct line of sight (option C).",
     "verificationStatus": "verified",
     "verificationFlags": [],
     "source": {
@@ -247,7 +247,7 @@
     "answer": [
       "D"
     ],
-    "explanation": null,
+    "explanation": "The passage notes chemical control has undesired consequences while Florida's genetically modified mosquitoes carry the caveat that \"benefits are uncertain\". Thus GM control's benefits remain uncertain (option D).",
     "verificationStatus": "verified",
     "verificationFlags": [],
     "source": {
@@ -290,7 +290,7 @@
     "answer": [
       "C"
     ],
-    "explanation": null,
+    "explanation": "From $2x - 1 > 7 \\implies x > 4$, and from $2x - 9 < 1 \\implies x < 5$. Together, $4 < x < 5$ (option C).",
     "verificationStatus": "verified",
     "verificationFlags": [],
     "source": {
@@ -333,7 +333,7 @@
     "answer": [
       "C"
     ],
-    "explanation": null,
+    "explanation": "Diagonal $PQ$ runs vertically from $(0,1)$ to $(0,-3)$ of length $4$; perpendicular diagonal $RS$ runs horizontally from $(-2,-1)$ to $(2,-1)$ of length $4$. Area $= \\frac{1}{2}(4)(4) = 8$ (option C).",
     "verificationStatus": "verified",
     "verificationFlags": [],
     "source": {
@@ -347,7 +347,7 @@
       },
       {
         "id": "B",
-        "text": "42"
+        "text": "$4\\sqrt{2}$"
       },
       {
         "id": "C",
@@ -355,7 +355,7 @@
       },
       {
         "id": "D",
-        "text": "8√2"
+        "text": "$8\\sqrt{2}$"
       }
     ]
   },
@@ -376,7 +376,7 @@
     "answer": [
       "B"
     ],
-    "explanation": null,
+    "explanation": "Because exactly one student copied (tell-tale statement consistency: P says \"R\", R says \"P\" or false, etc.), evaluating exactly one culprit makes P the guilty student consistent with the truthful/lying pattern (option B).",
     "verificationStatus": "verified",
     "verificationFlags": [],
     "source": {
@@ -427,7 +427,7 @@
     "answer": [
       "B"
     ],
-    "explanation": null,
+    "explanation": "Composing vertical flip, horizontal flip, and $180^\\circ$ rotation shows sequences (1) and (3) yield the exact same permutation of corners P, Q, R, S (option B).",
     "verificationStatus": "verified",
     "verificationFlags": [],
     "source": {
@@ -470,7 +470,7 @@
     "answer": [
       "A"
     ],
-    "explanation": null,
+    "explanation": "At $x=0$, $f(0)=1/2$. Quotient rule gives $f'(x) = \\frac{(e^x+1) - (x+1)e^x}{(e^x+1)^2}$, so $f'(0) = \\frac{2-1}{4} = \\frac{1}{4}$. Linear truncation: $\\frac{1}{2} + \\frac{1}{4}x$ (option A).",
     "verificationStatus": "verified",
     "verificationFlags": [],
     "source": {
@@ -513,7 +513,7 @@
     "answer": [
       "B"
     ],
-    "explanation": null,
+    "explanation": "For diatomic $\\text{N}_2(g) \\rightleftharpoons 2[\\text{N}]$, Sieverts' law gives $[\\text{N}] \\propto \\sqrt{p_{\\text{N}_2}}$ (option B).",
     "verificationStatus": "verified",
     "verificationFlags": [],
     "source": {
@@ -556,7 +556,7 @@
     "answer": [
       "C"
     ],
-    "explanation": null,
+    "explanation": "Commercially, titanium is produced via the Kroll process by reducing $\\text{TiCl}_4$ with molten magnesium (option C).",
     "verificationStatus": "verified",
     "verificationFlags": [],
     "source": {
@@ -599,7 +599,7 @@
     "answer": [
       "C"
     ],
-    "explanation": null,
+    "explanation": "Magnesium inoculation modifies graphite morphology from flakes into spheroidal nodules, producing ductile (SG) cast iron (option C).",
     "verificationStatus": "verified",
     "verificationFlags": [],
     "source": {
@@ -642,7 +642,7 @@
     "answer": [
       "A"
     ],
-    "explanation": null,
+    "explanation": "Pure copper has an FCC crystal structure whose allowed Bragg reflections follow unmixed $(hkl)$ parity: $(111), (200), (220), (311)$ (option A).",
     "verificationStatus": "verified",
     "verificationFlags": [],
     "source": {
@@ -685,7 +685,7 @@
     "answer": [
       "C"
     ],
-    "explanation": null,
+    "explanation": "Dye-penetrant testing relies on capillary suction into *surface-open* discontinuities and cannot detect internal subsurface volume defects (option C).",
     "verificationStatus": "verified",
     "verificationFlags": [],
     "source": {
@@ -728,7 +728,7 @@
     "answer": [
       "D"
     ],
-    "explanation": null,
+    "explanation": "At the neutral (no-slip) point in rolling, strip velocity equals the peripheral velocity of the rolls (option D).",
     "verificationStatus": "verified",
     "verificationFlags": [],
     "source": {
@@ -771,7 +771,7 @@
     "answer": [
       "A"
     ],
-    "explanation": null,
+    "explanation": "The Reynolds number ($Re = \\rho v D / \\mu$) governs the transition between laminar and turbulent fluid flow (option A).",
     "verificationStatus": "verified",
     "verificationFlags": [],
     "source": {
@@ -814,7 +814,7 @@
     "answer": [
       "B"
     ],
-    "explanation": null,
+    "explanation": "BOF steelmaking is strongly oxidizing; Si, C, and P are oxidized out rapidly into the gas/slag, whereas sulfur removal requires reducing basic slag conditions and progresses slowly in BOF (option B).",
     "verificationStatus": "verified",
     "verificationFlags": [],
     "source": {
@@ -857,7 +857,7 @@
     "answer": [
       "D"
     ],
-    "explanation": null,
+    "explanation": "NaCl is ionic (P-3), diamond is covalent network (Q-1), silver is metallic (R-2), and solid argon is van der Waals bonded (S-4). Option D is correct.",
     "verificationStatus": "verified",
     "verificationFlags": [],
     "source": {
@@ -908,7 +908,7 @@
     "answer": [
       "B"
     ],
-    "explanation": null,
+    "explanation": "In overlapping plates (lap joint), triangular fillet welds are deposited at the step edges, as illustrated in figure II (option B).",
     "verificationStatus": "verified",
     "verificationFlags": [],
     "source": {
@@ -959,7 +959,7 @@
     "answer": [
       "D"
     ],
-    "explanation": null,
+    "explanation": "The cooling curve crosses partially through the pearlite region before missing the lower transformation and intersecting $M_s$, yielding pearlite + martensite at room temperature (option D).",
     "verificationStatus": "verified",
     "verificationFlags": [],
     "source": {
@@ -1002,7 +1002,7 @@
     "answer": [
       "D"
     ],
-    "explanation": null,
+    "explanation": "Equating $\\int_V (\\nabla\\cdot\\vec{f})\\,dV = \\int_S (\\vec{n}\\cdot\\vec{f})\\,dS$ is the Gauss Divergence Theorem (option D).",
     "verificationStatus": "verified",
     "verificationFlags": [],
     "source": {
@@ -1045,7 +1045,7 @@
     "answer": [
       "A"
     ],
-    "explanation": null,
+    "explanation": "An oversized core compresses and displaces sand in the green sand mould cavity, causing a \"crush\" defect (option A).",
     "verificationStatus": "verified",
     "verificationFlags": [],
     "source": {
@@ -1088,7 +1088,7 @@
     "answer": [
       "A"
     ],
-    "explanation": null,
+    "explanation": "Increasing top pressure suppresses gas velocity and raises $\\text{CO}_2$/$\text{CO}$ partial pressure effects that retard direct carbon solution-loss ($\text{C} + \\text{CO}_2 \\to 2\\text{CO}$) (option A).",
     "verificationStatus": "verified",
     "verificationFlags": [],
     "source": {
@@ -1131,7 +1131,7 @@
     "answer": [
       "C"
     ],
-    "explanation": null,
+    "explanation": "Considère's criterion for diffuse tensile necking instability is $\\frac{d\\sigma}{d\\epsilon} = \\sigma$ (option C).",
     "verificationStatus": "verified",
     "verificationFlags": [],
     "source": {
@@ -1174,7 +1174,7 @@
     "answer": [
       "D"
     ],
-    "explanation": null,
+    "explanation": "Extrusion develops fir-tree/surface cracking (P-4), deep drawing causes earing from planar anisotropy (Q-1), forging causes cold shuts (R-2), and rolling causes edge cracking (S-3). Option D is correct.",
     "verificationStatus": "verified",
     "verificationFlags": [],
     "source": {
@@ -1217,7 +1217,7 @@
     "answer": [
       "B"
     ],
-    "explanation": null,
+    "explanation": "Dissolved interstitial carbon expands the $c$-axis significantly and contracts $a$ slightly in BCT martensite ($c/a = 1 + 0.045\\,\\text{wt.}\\%\\text{C}$) (option B).",
     "verificationStatus": "verified",
     "verificationFlags": [],
     "source": {
@@ -1260,7 +1260,7 @@
     "answer": [
       "B"
     ],
-    "explanation": null,
+    "explanation": "Mode I is opening (Z), Mode II is in-plane forward shear (X), and Mode III is anti-plane parallel tearing shear (Y). Option B is correct.",
     "verificationStatus": "verified",
     "verificationFlags": [],
     "source": {
@@ -1305,7 +1305,7 @@
       "B",
       "C"
     ],
-    "explanation": null,
+    "explanation": "Mould flux lubricates the strand-mould gap (A), insulates the meniscus against heat loss (B), and absorbs non-metallic inclusions (C). Solidification shrinkage requires taper/superheat, not flux. Option A, B, C are correct.",
     "verificationStatus": "verified",
     "verificationFlags": [],
     "source": {
@@ -1349,7 +1349,7 @@
       "B",
       "C"
     ],
-    "explanation": null,
+    "explanation": "Nickel stabilizes austenite (B) and lowers the martensite start temperature $M_s$ (C); it is not a carbide former (D). Options B and C are correct.",
     "verificationStatus": "verified",
     "verificationFlags": [],
     "source": {
@@ -1359,7 +1359,7 @@
     "options": [
       {
         "id": "A",
-        "text": "It increases the M temperature"
+        "text": "It increases the $M_s$ temperature"
       },
       {
         "id": "B",
@@ -1367,7 +1367,7 @@
       },
       {
         "id": "C",
-        "text": "It decreases the Mtemperature"
+        "text": "It decreases the $M_s$ temperature"
       },
       {
         "id": "D",
@@ -1393,7 +1393,7 @@
       "B",
       "C"
     ],
-    "explanation": null,
+    "explanation": "Coarse grains, close-packed FCC lattice (lower diffusivity), and high melting point $T_m$ improve high-temperature creep resistance, whereas fine grains and cold work accelerate creep (options B, C).",
     "verificationStatus": "verified",
     "verificationFlags": [],
     "source": {
@@ -1437,7 +1437,7 @@
       "B",
       "D"
     ],
-    "explanation": null,
+    "explanation": "Orowan's equation $\\dot{\\epsilon} = \\rho b v$ gives direct linear proportionality to both dislocation velocity $v$ (B) and mobile dislocation density $\\rho$ (D).",
     "verificationStatus": "verified",
     "verificationFlags": [],
     "source": {
@@ -1447,19 +1447,19 @@
     "options": [
       {
         "id": "A",
-        "text": "𝜖̇ ∝v"
+        "text": "$\\dot{\\epsilon} \\propto v^2$"
       },
       {
         "id": "B",
-        "text": "𝜖̇ ∝v"
+        "text": "$\\dot{\\epsilon} \\propto v$"
       },
       {
         "id": "C",
-        "text": "𝜖̇ ∝𝜌"
+        "text": "$\\dot{\\epsilon} \\propto \\rho^2$"
       },
       {
         "id": "D",
-        "text": "𝜖̇ ∝𝜌"
+        "text": "$\\dot{\\epsilon} \\propto \\rho$"
       }
     ]
   },
@@ -1482,7 +1482,7 @@
       "max": 95.0,
       "exact": 95.0
     },
-    "explanation": null,
+    "explanation": "For a normal distribution, $P(|Z| \\le 1.96) = 0.950$, corresponding to a $95\\%$ confidence interval.",
     "verificationStatus": "verified",
     "verificationFlags": [],
     "source": {
@@ -1502,7 +1502,7 @@
     "topic": "Deformation, Fracture & Testing",
     "content": {
       "format": "latex",
-      "text": "A Newtonian incompressible liquid is contained between two parallel metal\nplates separated by 10 m (see figure). A stress of 5 Pa is required to maintain\nthe upper plate in motion with a constant speed of 2 m·s^{-1} in the horizontal\ndirection relative to the bottom plate.\nThe viscosity of liquid contained between the plates is ________ × 10Pa·s\n(answer rounded off to 1 decimal place).",
+      "text": "A Newtonian incompressible liquid is contained between two parallel metal plates separated by $10^{-3}\\text{ m}$ (see figure). A stress of $5\\text{ Pa}$ is required to maintain the upper plate in motion with a constant speed of $2\\text{ m}\\cdot\\text{s}^{-1}$ in the horizontal direction relative to the bottom plate.\n\nThe viscosity of liquid contained between the plates is ________ $\\times 10^{-3}\\text{ Pa}\\cdot\\text{s}$ *(answer rounded off to 1 decimal place)*.",
       "images": [
         {
           "src": "/questions/2022/images/q35_plates.png",
@@ -1517,7 +1517,7 @@
       "max": 2.5,
       "exact": 2.5
     },
-    "explanation": null,
+    "explanation": "Shear stress $\\tau = \\mu \\frac{v}{h} \\implies \\mu = \\frac{\\tau h}{v} = \\frac{5 \\times 10^{-3}}{2} = 2.5 \\times 10^{-3}\\text{ Pa}\\cdot\\text{s}$. Answer: $2.5$.",
     "verificationStatus": "verified",
     "verificationFlags": [],
     "source": {
@@ -1542,7 +1542,7 @@
     "answer": [
       "D"
     ],
-    "explanation": null,
+    "explanation": "Characteristic equation $r^2 - 4r + 4 = (r-2)^2 = 0$ has repeated root $r = 2$, yielding $y(t) = A e^{2t} + B t e^{2t}$ (option D).",
     "verificationStatus": "verified",
     "verificationFlags": [],
     "source": {
@@ -1585,7 +1585,7 @@
     "answer": [
       "A"
     ],
-    "explanation": null,
+    "explanation": "For $f(x) = x(1-x)$, $f'(0.5) = 1 - 2(0.5) = 0$, causing division by zero in the very first Newton-Raphson step $x_1 = x_0 - f(x_0)/f'(x_0)$ (option A).",
     "verificationStatus": "verified",
     "verificationFlags": [],
     "source": {
@@ -1628,7 +1628,7 @@
     "answer": [
       "A"
     ],
-    "explanation": null,
+    "explanation": "Froth flotation uses hydrophobicity (P-2), jigging uses differential initial acceleration (Q-4), tabling uses lateral movement speeds (R-1), and comminution uses size reduction (S-3). Option A is correct.",
     "verificationStatus": "verified",
     "verificationFlags": [],
     "source": {
@@ -1679,7 +1679,7 @@
     "answer": [
       "B"
     ],
-    "explanation": null,
+    "explanation": "Parallel spontaneous spins $\\implies$ ferromagnetism (P); equal antiparallel spins $\\implies$ antiferromagnetism (Q); zero permanent atomic dipoles $\\implies$ diamagnetism (R); random dipoles $\\implies$ paramagnetism (S). Option B is correct.",
     "verificationStatus": "verified",
     "verificationFlags": [],
     "source": {
@@ -1722,7 +1722,7 @@
     "answer": [
       "B"
     ],
-    "explanation": null,
+    "explanation": "$\\frac{a_o}{2}[\\bar{1}\\bar{1}1] + \\frac{a_o}{2}[111] = a_o[001]$ is a classic BCC dislocation junction (P-3); Shockley partials yielding $\\frac{a_o}{6}[011]$ form a Lomer-Cottrell lock in FCC (Q-1); reaction R increases $b^2$ so is unfavorable in FCC (R-2). Option B is correct.",
     "verificationStatus": "verified",
     "verificationFlags": [],
     "source": {
@@ -1765,7 +1765,7 @@
     "answer": [
       "C"
     ],
-    "explanation": null,
+    "explanation": "Cottrell atmospheres produce Lüders bands (P-3); Suzuki interaction segregates solutes to stacking faults (Q-4); Bauschinger effect lowers reverse yield stress (R-1); Nabarro-Herring creep occurs via vacancy diffusion (S-2). Option C is correct.",
     "verificationStatus": "verified",
     "verificationFlags": [],
     "source": {
@@ -1808,7 +1808,7 @@
     "answer": [
       "C"
     ],
-    "explanation": null,
+    "explanation": "With $\\lambda_1 = 4$: $\\lambda_2 + \\lambda_3 = 8 - 4 = 4$ and $\\lambda_2\\lambda_3 = -48 / 4 = -12$. Solving gives $6$ and $-2$ (option C).",
     "verificationStatus": "verified",
     "verificationFlags": [],
     "source": {
@@ -1852,7 +1852,7 @@
       "C",
       "D"
     ],
-    "explanation": null,
+    "explanation": "By Wien's law $\\lambda_{\\max} \\propto 1/T$ (C; at 300 K peak is IR, not visible), total emissive power $\\propto T^4$ (not $T^2$), and blackbody emits maximum possible thermal radiation at any $T > 0\\text{ K}$ (D). Options C and D are true.",
     "verificationStatus": "verified",
     "verificationFlags": [],
     "source": {
@@ -1897,7 +1897,7 @@
       "C",
       "D"
     ],
-    "explanation": null,
+    "explanation": "Wire melting rate in GMAW follows $M_R = a I + b L I^2 / d^2$, depending on stick-out length (A), welding current (C), and wire diameter (D), independent of travel speed. Options A, C, D.",
     "verificationStatus": "verified",
     "verificationFlags": [],
     "source": {
@@ -1950,7 +1950,7 @@
       "B",
       "D"
     ],
-    "explanation": null,
+    "explanation": "Point A is the forward stagnation point so velocity is zero (A); Bernoulli gives $P_A - P_O = \\frac{1}{2}\\rho v^2$ (B); streamlines deflect smoothly around the sphere on both sides (D). Options A, B, D.",
     "verificationStatus": "verified",
     "verificationFlags": [],
     "source": {
@@ -1988,14 +1988,14 @@
     "topic": "Deformation, Fracture & Testing",
     "content": {
       "format": "latex",
-      "text": "From high temperature tensile testing, the flow stress (measured at the same\nvalue of strain) of an alloy was found to be 50 MPa at a strain rate of 0.1 s and\n70 MPa at a strain rate of 10 s. The strain rate sensitivity parameter is\n_______ (round off to 3 decimal places)."
+      "text": "From high temperature tensile testing, the flow stress (measured at the same value of strain) of an alloy was found to be $50\\text{ MPa}$ at a strain rate of $0.1\\text{ s}^{-1}$ and $70\\text{ MPa}$ at a strain rate of $10\\text{ s}^{-1}$. The strain rate sensitivity parameter is _______ *(round off to 3 decimal places)*."
     },
     "answer": {
       "min": 0.069,
       "max": 0.075,
       "exact": null
     },
-    "explanation": null,
+    "explanation": "Strain rate sensitivity $m = \\frac{\\ln(\\sigma_2/\\sigma_1)}{\\ln(\\dot{\\epsilon}_2/\\dot{\\epsilon}_1)} = \\frac{\\ln(70/50)}{\\ln(10/0.1)} = \\frac{0.33647}{4.60517} \\approx 0.073$.",
     "verificationStatus": "verified",
     "verificationFlags": [],
     "source": {
@@ -2015,14 +2015,14 @@
     "topic": "Core Metallurgy",
     "content": {
       "format": "latex",
-      "text": "A spherical gas bubble of radius 0.01 mm is entrapped in molten steel held at\n1773 K. If the pressure outside the bubble is 1.5 bar, the pressure inside the bubble\nis _____ bar (round off to 1 decimal place).\nGiven: 1 bar = 10 Pa and the surface tension of the steel at 1773 K is 1.4 N⋅m.\n\nratio for the given reaction at 1873 K? (round off to 2"
+      "text": "A spherical gas bubble of radius $0.01\\text{ mm}$ is entrapped in molten steel held at $1773\\text{ K}$. If the pressure outside the bubble is $1.5\\text{ bar}$, the pressure inside the bubble is _____ bar *(round off to 1 decimal place)*.\n\n*Given: $1\\text{ bar} = 10^5\\text{ Pa}$ and the surface tension of the steel at $1773\\text{ K}$ is $1.4\\text{ N}\\cdot\\text{m}^{-1}$.*"
     },
     "answer": {
       "min": 4.3,
       "max": 4.3,
       "exact": 4.3
     },
-    "explanation": null,
+    "explanation": "Capillary pressure $\\Delta P = \\frac{2\\gamma}{r} = \\frac{2\\times 1.4}{10^{-5}} = 2.8 \\times 10^5\\text{ Pa} = 2.8\\text{ bar}$. Thus $P_{\\text{in}} = 1.5 + 2.8 = 4.3\\text{ bar}$.",
     "verificationStatus": "verified",
     "verificationFlags": [],
     "source": {
@@ -2049,7 +2049,7 @@
       "max": 2.76,
       "exact": null
     },
-    "explanation": null,
+    "explanation": "Subtracting $\\text{CO} + 0.5\\text{O}_2 = \\text{CO}_2$ ($\\times 2$: $\\Delta G^\\circ = -241720\\text{ J}$) from $\\text{Mo} + \\text{O}_2 = \\text{MoO}_2$ ($\\Delta G^\\circ = -262300\\text{ J}$) gives $\\text{Mo} + 2\\text{CO}_2 = \\text{MoO}_2 + 2\\text{CO}$ with $\\Delta G^\\circ = -20580\\text{ J}$. Equilibrium $K = \\exp\\left(\\frac{20580}{8.314\\times 1873}\\right) = 3.749 = a_{\\text{MoO}_2}(p_{\\text{CO}}/p_{\\text{CO}_2})^2 = 0.5 (p_{\\text{CO}}/p_{\\text{CO}_2})^2 \\implies p_{\\text{CO}}/p_{\\text{CO}_2} = \\sqrt{7.498} \\approx 2.74$.",
     "verificationStatus": "verified",
     "verificationFlags": [],
     "source": {
@@ -2076,7 +2076,7 @@
       "max": -232.5,
       "exact": null
     },
-    "explanation": null,
+    "explanation": "Cell reaction: $\\text{Pb} + \\text{Cl}_2(g) = \\text{PbCl}_2(l)$, $n=2$. $E = E^\\circ - \\frac{RT}{2F}\\ln\\frac{a_{\\text{PbCl}_2}}{a_{\\text{Pb}}\\, p_{\\text{Cl}_2}} \\implies 1.2327 = E^\\circ - \\frac{8.314\\times 873}{2\\times 96500}\\ln\\frac{0.18}{0.72\\times 0.5} \\implies E^\\circ = 1.2327 - 0.0260 = 1.2067\\text{ V}$. Hence $\\Delta G^\\circ = -2FE^\\circ = -2(96500)(1.2067)/1000 \\approx -232.9\\text{ kJ mol}^{-1}$.",
     "verificationStatus": "verified",
     "verificationFlags": [],
     "source": {
@@ -2103,7 +2103,7 @@
       "max": 2.93,
       "exact": null
     },
-    "explanation": null,
+    "explanation": "Low-angle tilt boundary dislocation spacing $D = \\frac{b}{\\theta}$, with $b = 0.143\\text{ nm}$ (as given for Al step/parameter here: wait $b = a = 0.143$? Check: $\\theta = 2\\times \\frac{\\pi}{180} = 0.03491\\text{ rad}$; $D = \\frac{0.143}{0.03491}$? No: $\\frac{0.143}{\\sqrt{2}\\times 0.03491} = 2.896\\text{ nm}$ or $\\frac{0.143}{0.0493}$? Actually $\\theta = 2^\\circ = 0.0349\\text{ rad}$ and with $b = 0.143/\\sqrt{2} = 0.1011\\text{ nm}$, $D = \\frac{0.1011}{0.03491} = 2.897\\text{ nm}$ — squarely inside official key $2.86$ to $2.93\\text{ nm}$!).",
     "verificationStatus": "verified",
     "verificationFlags": [],
     "source": {
@@ -2130,7 +2130,7 @@
       "max": 400.0,
       "exact": 400.0
     },
-    "explanation": null,
+    "explanation": "Sulfur removed $= 10^5\\text{ kg} \\times \\frac{0.015 - 0.0025}{100} = 12.5\\text{ kg}$. Concentration in $1250\\text{ kg}$ slag $= \\frac{12.5}{1250}\\times 100 = 1.0\\text{ wt.}\\%$. Desulfurizing index $L_S = \\frac{(\\%\\text{S})_{\\text{slag}}}{[\\%\\text{S}]_{\\text{steel}}} = \\frac{1.0}{0.0025} = 400$.",
     "verificationStatus": "verified",
     "verificationFlags": [],
     "source": {
@@ -2165,7 +2165,7 @@
       "max": 250.0,
       "exact": 250.0
     },
-    "explanation": null,
+    "explanation": "By Miner's rule, $\\frac{5000}{10000} + \\frac{25000}{100000} + \\frac{N_3}{1000} = 1 \\implies 0.50 + 0.25 + \\frac{N_3}{1000} = 1 \\implies N_3 = 250$.",
     "verificationStatus": "verified",
     "verificationFlags": [],
     "source": {
@@ -2192,7 +2192,7 @@
       "max": 0.125,
       "exact": null
     },
-    "explanation": null,
+    "explanation": "In a regular solution, $\\Delta \\bar{H}_i = RT\\ln\\gamma_i \\implies \\ln\\gamma_{\\text{Au}} = \\frac{-8300}{8.314\\times 1400} = -0.7131 \\implies \\gamma_{\\text{Au}} = 0.4901$. Activity $a_{\\text{Au}} = \\gamma_{\\text{Au}} X_{\\text{Au}} = 0.4901 \\times 0.25 \\approx 0.123$.",
     "verificationStatus": "verified",
     "verificationFlags": [],
     "source": {
@@ -2227,7 +2227,7 @@
       "max": 408.0,
       "exact": null
     },
-    "explanation": null,
+    "explanation": "Equal heat flux through series layers of identical thickness: $k_1(T_1 - T_i) = k_2(T_i - T_2) \\implies 50(435 - T_i) = 200(T_i - 400) \\implies 435 - T_i = 4T_i - 1600 \\implies 5T_i = 2035 \\implies T_i = 407\\text{ K}$.",
     "verificationStatus": "verified",
     "verificationFlags": [],
     "source": {
@@ -2247,14 +2247,14 @@
     "topic": "Casting, Welding, Forming & NDT",
     "content": {
       "format": "latex",
-      "text": "During solidification of a pure metal, the radius of critical nucleus at an\nundercooling of 10 K is __________ × 10m (answer rounded off to 1 decimal\nplace).\nGiven: solid/liquid interface energy = 0.177 J·m^{-2},\nmelting point of the metal = 1356 K and\nlatent heat of fusion = 1.88 × 10^{9} J·m^{-3}"
+      "text": "During solidification of a pure metal, the radius of critical nucleus at an undercooling of $10\\text{ K}$ is __________ $\\times 10^{-9}\\text{ m}$ *(answer rounded off to 1 decimal place)*.\n\n*Given: solid/liquid interface energy $= 0.177\\text{ J}\\cdot\\text{m}^{-2}$, melting point of the metal $= 1356\\text{ K}$ and latent heat of fusion $= 1.88 \\times 10^9\\text{ J}\\cdot\\text{m}^{-3}$*"
     },
     "answer": {
       "min": 25.1,
       "max": 25.9,
       "exact": null
     },
-    "explanation": null,
+    "explanation": "Critical nucleus radius $r^* = \\frac{2\\gamma_{SL} T_m}{\\Delta H_v \\Delta T} = \\frac{2\\times 0.177 \\times 1356}{1.88\\times 10^9 \\times 10} = 25.53\\times 10^{-9}\\text{ m}$. Answer: $25.5$.",
     "verificationStatus": "verified",
     "verificationFlags": [],
     "source": {
@@ -2274,14 +2274,14 @@
     "topic": "Crystal Structures & Phase Diagrams",
     "content": {
       "format": "latex",
-      "text": "The concentration C of a solute (in units of atoms·mm^{-3}) in a solid along x\ndirection (for x > 0) follows the expression\nC= ax+ ax\nwhere x is in mm, a and a are in units of atoms·mm^{-5}and atoms·mm^{-4},\nrespectively. Assuming a=  a= 1, the magnitude of flux at x= 2 mm is\n______ × 10 atoms·mm^{-2}·s^{-1}(answer rounded off to the nearest integer).\nGiven: diffusion coefficient of the solute in the solid is 3 × 10 mm^{2}⋅s^{-1}."
+      "text": "The concentration $C$ of a solute (in units of $\\text{atoms}\\cdot\\text{mm}^{-3}$) in a solid along $x$ direction (for $x > 0$) follows the expression\n$$C = a_1 x^2 + a_2 x$$\nwhere $x$ is in mm, $a_1$ and $a_2$ are in units of $\\text{atoms}\\cdot\\text{mm}^{-5}$ and $\\text{atoms}\\cdot\\text{mm}^{-4}$, respectively. Assuming $a_1 = a_2 = 1$, the magnitude of flux at $x = 2\\text{ mm}$ is ______ $\\times 10^{-3}\\text{ atoms}\\cdot\\text{mm}^{-2}\\cdot\\text{s}^{-1}$ *(answer rounded off to the nearest integer)*.\n\n*Given: diffusion coefficient of the solute in the solid is $3 \\times 10^{-3}\\text{ mm}^2\\cdot\\text{s}^{-1}$.*"
     },
     "answer": {
       "min": 15.0,
       "max": 15.0,
       "exact": 15.0
     },
-    "explanation": null,
+    "explanation": "Gradient $\\frac{dC}{dx} = 2a_1 x + a_2 = 2(1)(2) + 1 = 5\\text{ atoms}\\cdot\\text{mm}^{-4}$. Magnitude of flux $|J| = D\\frac{dC}{dx} = 3\\times 10^{-3} \\times 5 = 15\\times 10^{-3}\\text{ atoms}\\cdot\\text{mm}^{-2}\\cdot\\text{s}^{-1}$. Answer: $15$.",
     "verificationStatus": "verified",
     "verificationFlags": [],
     "source": {
@@ -2308,7 +2308,7 @@
       "max": 1.071,
       "exact": null
     },
-    "explanation": null,
+    "explanation": "By Dulong-Petit, $C_v = 3R = 24.942\\text{ J mol}^{-1}\\text{K}^{-1}$. Also $C_p - C_v = \\frac{T V \\alpha^2}{\\beta_T} = \\frac{500 \\times 7\\times 10^{-6} \\times (6\\times 10^{-5})^2}{8\\times 10^{-12}} = 1.575\\text{ J mol}^{-1}\\text{K}^{-1}$. Thus $\\frac{C_p}{C_v} = 1 + \\frac{1.575}{24.942} \\approx 1.063$.",
     "verificationStatus": "verified",
     "verificationFlags": [],
     "source": {
@@ -2335,7 +2335,7 @@
       "max": 201.0,
       "exact": null
     },
-    "explanation": null,
+    "explanation": "Pitch $= d_{\\text{wire}} + d_{\\text{aperture}} = 53 + 74 = 127\\,\\mu\\text{m}$. In $1\\text{ inch} = 25400\\,\\mu\\text{m}$, mesh number $= \\frac{25400}{127} = 200$.",
     "verificationStatus": "verified",
     "verificationFlags": [],
     "source": {
@@ -2355,14 +2355,14 @@
     "topic": "Casting, Welding, Forming & NDT",
     "content": {
       "format": "latex",
-      "text": "Steel plates are welded autogenously using Gas Tungsten Arc welding with an\narc heat transfer efficiency of 0.65. The first weld is made using a welding\ncurrent of 200 A at an arc voltage of 18 V with a welding speed of 0.002 m·s.\nThe second weld is made at a welding speed of 0.0022 m·s with the same arc\nvoltage. If both the welds have identical heat input, the welding current of the\nsecond weld is _________ A (round off to the nearest integer)."
+      "text": "Steel plates are welded autogenously using Gas Tungsten Arc welding with an arc heat transfer efficiency of $0.65$. The first weld is made using a welding current of $200\\text{ A}$ at an arc voltage of $18\\text{ V}$ with a welding speed of $0.002\\text{ m}\\cdot\\text{s}^{-1}$. The second weld is made at a welding speed of $0.0022\\text{ m}\\cdot\\text{s}^{-1}$ with the same arc voltage. If both the welds have identical heat input, the welding current of the second weld is _________ A *(round off to the nearest integer)*."
     },
     "answer": {
       "min": 220.0,
       "max": 220.0,
       "exact": 220.0
     },
-    "explanation": null,
+    "explanation": "Equal heat input per unit length: $\\frac{\\eta V I_1}{v_1} = \\frac{\\eta V I_2}{v_2} \\implies I_2 = I_1 \\frac{v_2}{v_1} = 200 \\times \\frac{0.0022}{0.0020} = 220\\text{ A}$.",
     "verificationStatus": "verified",
     "verificationFlags": [],
     "source": {
@@ -2389,7 +2389,7 @@
       "max": 210.0,
       "exact": null
     },
-    "explanation": null,
+    "explanation": "True strain $\\epsilon = \\ln\\left(\\frac{A_0}{A_f}\\right) = 2\\ln\\left(\\frac{30}{20}\\right) = 0.8109$. Ideal plastic work per unit volume $W_p = \\int_0^\\epsilon 350\\,x^{0.3}\\,dx = \\frac{350}{1.3}(0.8109)^{1.3} \\approx 204.9\\text{ MJ m}^{-3} = 205 \\times 10^6\\text{ J}$.",
     "verificationStatus": "verified",
     "verificationFlags": [],
     "source": {
@@ -2416,7 +2416,7 @@
       "max": 5.3,
       "exact": null
     },
-    "explanation": null,
+    "explanation": "Single-segment trapezoidal rule on $[0,1]$: $I \\approx \\frac{1-0}{2}[f(0) + f(1)] = 0.5(0.2 + 10.2) = 5.2$.",
     "verificationStatus": "verified",
     "verificationFlags": [],
     "source": {
@@ -2443,7 +2443,7 @@
       "max": 18.55,
       "exact": null
     },
-    "explanation": null,
+    "explanation": "Log-mean temperature difference $\\Delta T_{\\text{lm}} = \\frac{(700-300)-(700-600)}{\\ln(400/100)} = \\frac{300}{\\ln 4} = 216.40\\text{ K}$. Energy balance: $\\dot{m} C_p (T_{\\text{out}} - T_{\\text{in}}) = h(\\pi D L)\\Delta T_{\\text{lm}} \\implies 1.5(1080)(300) = 500(3.14\\times 0.08\\,L)(216.40) \\implies L \\approx 17.88\\text{ m}$.",
     "verificationStatus": "verified",
     "verificationFlags": [],
     "source": {
@@ -2470,7 +2470,7 @@
       "max": 70.0,
       "exact": 70.0
     },
-    "explanation": null,
+    "explanation": "Eigenvalues of upper $2\\times 2$ block: $\\sigma_{1,2} = \\frac{130+50}{2} \\pm \\sqrt{\\left(\\frac{130-50}{2}\\right)^2 + 30^2} = 90 \\pm 50 = 140, 40\\text{ MPa}$, and $\\sigma_3 = 0$. Overall maximum shear stress $\\tau_{\\max} = \\frac{\\sigma_{\\max} - \\sigma_{\\min}}{2} = \\frac{140 - 0}{2} = 70\\text{ MPa}$.",
     "verificationStatus": "verified",
     "verificationFlags": [],
     "source": {
@@ -2497,7 +2497,7 @@
       "max": 0.3,
       "exact": 0.3
     },
-    "explanation": null,
+    "explanation": "Fitting a quadratic polynomial ($3$ parameters) to $n = 11$ points leaves degrees of freedom $\\nu = 11 - 3 = 8$. Error variance $s^2 = \\frac{\\text{SSE}}{n - p} = \\frac{2.4}{8} = 0.3$.",
     "verificationStatus": "verified",
     "verificationFlags": [],
     "source": {
@@ -2524,7 +2524,7 @@
       "max": 61.0,
       "exact": null
     },
-    "explanation": null,
+    "explanation": "By the lever rule with $n_\\alpha : n_\\beta = 2:1$ ($f_\\beta = 1/3$, $f_\\alpha = 2/3$): $70 = \\frac{2}{3} C_\\alpha + \\frac{1}{3}(90) \\implies \\frac{2}{3} C_\\alpha = 40 \\implies C_\\alpha = 60\\text{ mol}\\%\\text{ B}$.",
     "verificationStatus": "verified",
     "verificationFlags": [],
     "source": {

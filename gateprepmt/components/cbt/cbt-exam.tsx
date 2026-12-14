@@ -88,6 +88,19 @@ export function CBTExam({ paper }: CBTExamProps) {
   return <CBTExamSession paper={paper} />;
 }
 
+function addQuestionSeconds(
+  prevMap: Record<string, number> | undefined,
+  questionId: string | undefined,
+  deltaSec: number
+): Record<string, number> {
+  const base = prevMap ?? {};
+  if (!questionId || deltaSec <= 0) return base;
+  return {
+    ...base,
+    [questionId]: (base[questionId] ?? 0) + deltaSec,
+  };
+}
+
 function CBTExamSession({ paper }: CBTExamProps) {
   const router = useRouter();
   const [attempt, setAttempt] = useState<ExamAttemptState>(() =>
@@ -100,6 +113,25 @@ function CBTExamSession({ paper }: CBTExamProps) {
   const [paperModalOpen, setPaperModalOpen] = useState(false);
   const [fontSize, setFontSize] = useState<ExamFontSize>("base");
   const submittingRef = useRef(false);
+  const lastTickAtRef = useRef<number>(0);
+  const remainderMsRef = useRef<number>(0);
+  const isHiddenRef = useRef<boolean>(false);
+
+  const consumeElapsedSeconds = useCallback((pausedNext?: boolean) => {
+    const now = Date.now();
+    let wholeSec = 0;
+    if (!isHiddenRef.current && lastTickAtRef.current > 0) {
+      const deltaMs =
+        Math.max(0, now - lastTickAtRef.current) + remainderMsRef.current;
+      wholeSec = Math.floor(deltaMs / 1000);
+      remainderMsRef.current = deltaMs % 1000;
+    }
+    lastTickAtRef.current = now;
+    if (pausedNext !== undefined) {
+      isHiddenRef.current = pausedNext;
+    }
+    return wholeSec;
+  }, []);
 
   const finalizeAndRedirect = useCallback(
     async (current: ExamAttemptState, reason: "manual" | "auto_timeout") => {
@@ -107,8 +139,15 @@ function CBTExamSession({ paper }: CBTExamProps) {
       submittingRef.current = true;
       setSubmitting(true);
 
+      const deltaSec = consumeElapsedSeconds(true);
+      const activeQuestion = paper.questions[current.currentQuestionIndex];
       const locked: ExamAttemptState = {
         ...current,
+        timeSpentSeconds: addQuestionSeconds(
+          current.timeSpentSeconds,
+          activeQuestion?.id,
+          deltaSec
+        ),
         submitted: true,
         submittedAt: Date.now(),
         submissionReason: reason,
@@ -132,7 +171,7 @@ function CBTExamSession({ paper }: CBTExamProps) {
 
       router.replace(`/results/${locked.attemptId}`);
     },
-    [router]
+    [consumeElapsedSeconds, paper.questions, router]
   );
 
   useEffect(() => {
@@ -169,12 +208,59 @@ function CBTExamSession({ paper }: CBTExamProps) {
     []
   );
 
+  useEffect(() => {
+    if (attempt.submitted || submitting) return;
+
+    if (lastTickAtRef.current === 0) {
+      lastTickAtRef.current = Date.now();
+    }
+
+    const flushActiveQuestion = (pausedNext?: boolean) => {
+      const deltaSec = consumeElapsedSeconds(pausedNext);
+      if (deltaSec <= 0) return;
+      updateAttempt((prev) => {
+        const activeQ = paper.questions[prev.currentQuestionIndex];
+        return {
+          ...prev,
+          timeSpentSeconds: addQuestionSeconds(
+            prev.timeSpentSeconds,
+            activeQ?.id,
+            deltaSec
+          ),
+        };
+      });
+    };
+
+    const handleVisibilityChange = () => {
+      if (document.hidden) {
+        flushActiveQuestion(true);
+      } else {
+        isHiddenRef.current = false;
+        lastTickAtRef.current = Date.now();
+      }
+    };
+
+    const checkpointId = window.setInterval(() => {
+      if (!document.hidden) {
+        flushActiveQuestion();
+      }
+    }, 10000);
+
+    document.addEventListener("visibilitychange", handleVisibilityChange);
+    return () => {
+      window.clearInterval(checkpointId);
+      document.removeEventListener("visibilitychange", handleVisibilityChange);
+    };
+  }, [attempt.submitted, submitting, consumeElapsedSeconds, paper.questions, updateAttempt]);
+
   const navigateToIndex = useCallback(
     (targetIndex: number) => {
+      const deltaSec = consumeElapsedSeconds();
       updateAttempt((prev) => {
         if (targetIndex < 0 || targetIndex >= paper.questions.length) {
           return prev;
         }
+        const leavingQ = paper.questions[prev.currentQuestionIndex];
         const targetQ = paper.questions[targetIndex];
         const nextVisited = { ...prev.visited, [targetQ.id]: true };
         const nextStatus = resolveQuestionStatus(
@@ -189,11 +275,16 @@ function CBTExamSession({ paper }: CBTExamProps) {
           currentQuestionIndex: targetIndex,
           visited: nextVisited,
           statuses: { ...prev.statuses, [targetQ.id]: nextStatus },
+          timeSpentSeconds: addQuestionSeconds(
+            prev.timeSpentSeconds,
+            leavingQ?.id,
+            deltaSec
+          ),
         };
       });
       setMobilePaletteOpen(false);
     },
-    [paper.questions, updateAttempt]
+    [consumeElapsedSeconds, paper.questions, updateAttempt]
   );
 
   const currentQuestion =
@@ -223,6 +314,7 @@ function CBTExamSession({ paper }: CBTExamProps) {
 
   const handleSaveAndNext = useCallback(() => {
     if (!currentQuestion) return;
+    const deltaSec = consumeElapsedSeconds();
     const nextIdx =
       attempt.currentQuestionIndex < paper.questions.length - 1
         ? attempt.currentQuestionIndex + 1
@@ -262,12 +354,24 @@ function CBTExamSession({ paper }: CBTExamProps) {
         },
         visited: nextVisited,
         statuses: nextStatuses,
+        timeSpentSeconds: addQuestionSeconds(
+          prev.timeSpentSeconds,
+          currentQuestion.id,
+          deltaSec
+        ),
       };
     });
-  }, [attempt.currentQuestionIndex, currentQuestion, paper.questions, updateAttempt]);
+  }, [
+    attempt.currentQuestionIndex,
+    consumeElapsedSeconds,
+    currentQuestion,
+    paper.questions,
+    updateAttempt,
+  ]);
 
   const handleMarkForReviewAndNext = useCallback(() => {
     if (!currentQuestion) return;
+    const deltaSec = consumeElapsedSeconds();
     const nextIdx =
       attempt.currentQuestionIndex < paper.questions.length - 1
         ? attempt.currentQuestionIndex + 1
@@ -306,9 +410,20 @@ function CBTExamSession({ paper }: CBTExamProps) {
           [nextQ.id]: true,
         },
         statuses: nextStatuses,
+        timeSpentSeconds: addQuestionSeconds(
+          prev.timeSpentSeconds,
+          currentQuestion.id,
+          deltaSec
+        ),
       };
     });
-  }, [attempt.currentQuestionIndex, currentQuestion, paper.questions, updateAttempt]);
+  }, [
+    attempt.currentQuestionIndex,
+    consumeElapsedSeconds,
+    currentQuestion,
+    paper.questions,
+    updateAttempt,
+  ]);
 
   const handleClearResponse = useCallback(() => {
     if (!currentQuestion) return;

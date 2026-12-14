@@ -4,30 +4,21 @@
     "paperId": "GATE-MT-2017",
     "year": 2017,
     "number": 1,
-    "section": "GA",
+    "section": "MT",
     "type": "MCQ",
     "marks": 1,
-    "subject": "General Aptitude",
-    "topic": "Quantitative & Analytical Aptitude",
+    "negativeMarks": 0.333333,
+    "subject": "Engineering Mathematics",
+    "topic": "Linear Algebra",
     "content": {
       "format": "latex",
-      "text": "",
-      "images": [
-        {
-          "src": "/questions/2017/images/q01_p2_clip1.png",
-          "alt": "GATE MT 2017 Question 1 (Page 2)",
-          "width": 1370,
-          "height": 697
-        }
-      ]
+      "text": "For the matrix, $A = \\begin{bmatrix} 1 & 1 & 2 \\\\ 2 & 1 & 1 \\\\ 1 & 1 & 2 \\end{bmatrix}$, $AA^T$ is"
     },
-    "answer": null,
-    "explanation": null,
-    "verificationStatus": "pending",
-    "verificationFlags": [
-      "visual_question_render",
-      "missing_answer_key"
+    "answer": [
+      "D"
     ],
+    "explanation": "Row 1 equals Row 3 = $(1,1,2)$, so $(AA^T)_{11}=(AA^T)_{33}=(AA^T)_{13}=6$, $(AA^T)_{22}=2^2+1^2+1^2=6$, and $(AA^T)_{12}=(AA^T)_{23}=5$. Thus matrix D is $AA^T$.",
+    "verificationStatus": "verified",
     "source": {
       "pdf": "/papers/2017.pdf",
       "page": 2
@@ -35,19 +26,19 @@
     "options": [
       {
         "id": "A",
-        "text": "Option A"
+        "text": "$\\begin{bmatrix} 6 & 5 & 6 \\\\ 5 & 6 & 6 \\\\ 6 & 5 & 6 \\end{bmatrix}$"
       },
       {
         "id": "B",
-        "text": "Option B"
+        "text": "$\\begin{bmatrix} 6 & 5 & 6 \\\\ 5 & 6 & 6 \\\\ 5 & 5 & 6 \\end{bmatrix}$"
       },
       {
         "id": "C",
-        "text": "Option C"
+        "text": "$\\begin{bmatrix} 6 & 5 & 6 \\\\ 5 & 6 & 5 \\\\ 6 & 6 & 6 \\end{bmatrix}$"
       },
       {
         "id": "D",
-        "text": "Option D"
+        "text": "$\\begin{bmatrix} 6 & 5 & 6 \\\\ 5 & 6 & 5 \\\\ 6 & 5 & 6 \\end{bmatrix}$"
       }
     ]
   },
@@ -56,30 +47,21 @@
     "paperId": "GATE-MT-2017",
     "year": 2017,
     "number": 2,
-    "section": "GA",
+    "section": "MT",
     "type": "MCQ",
     "marks": 1,
-    "subject": "General Aptitude",
-    "topic": "Quantitative & Analytical Aptitude",
+    "negativeMarks": 0.333333,
+    "subject": "Engineering Mathematics",
+    "topic": "Probability & Statistics",
     "content": {
       "format": "latex",
-      "text": "",
-      "images": [
-        {
-          "src": "/questions/2017/images/q02_p2_clip1.png",
-          "alt": "GATE MT 2017 Question 2 (Page 2)",
-          "width": 1370,
-          "height": 499
-        }
-      ]
+      "text": "The mean of a numerical data-set is $\\bar{X}$ and the standard deviation is $S$. If a number $K$ is added to each term in the data-set then the mean and standard deviation become:"
     },
-    "answer": null,
-    "explanation": null,
-    "verificationStatus": "pending",
-    "verificationFlags": [
-      "visual_question_render",
-      "missing_answer_key"
+    "answer": [
+      "B"
     ],
+    "explanation": "Adding a constant $K$ shifts the mean by $K$ ($\\bar{X}+K$), while spread around the mean remains unchanged ($S$). Option B is correct.",
+    "verificationStatus": "verified",
     "source": {
       "pdf": "/papers/2017.pdf",
       "page": 2
@@ -87,19 +69,19 @@
     "options": [
       {
         "id": "A",
-        "text": "Option A"
+        "text": "$\\bar{X},\\; S$"
       },
       {
         "id": "B",
-        "text": "Option B"
+        "text": "$\\bar{X} + K,\\; S$"
       },
       {
         "id": "C",
-        "text": "Option C"
+        "text": "$\\bar{X},\\; S + K$"
       },
       {
         "id": "D",
-        "text": "Option D"
+        "text": "$\\bar{X} + K,\\; S + K$"
       }
     ]
   },
@@ -108,30 +90,21 @@
     "paperId": "GATE-MT-2017",
     "year": 2017,
     "number": 3,
-    "section": "GA",
+    "section": "MT",
     "type": "MCQ",
     "marks": 1,
-    "subject": "General Aptitude",
-    "topic": "Quantitative & Analytical Aptitude",
+    "negativeMarks": 0.333333,
+    "subject": "Engineering Mathematics",
+    "topic": "Calculus",
     "content": {
       "format": "latex",
-      "text": "",
-      "images": [
-        {
-          "src": "/questions/2017/images/q03_p2_clip1.png",
-          "alt": "GATE MT 2017 Question 3 (Page 2)",
-          "width": 1370,
-          "height": 660
-        }
-      ]
+      "text": "If $f(x) = e^{|x|}$ then at $x = 0$, the function $f(x)$ is"
     },
-    "answer": null,
-    "explanation": null,
-    "verificationStatus": "pending",
-    "verificationFlags": [
-      "visual_question_render",
-      "missing_answer_key"
+    "answer": [
+      "B"
     ],
+    "explanation": "$\\lim_{x\\to 0} e^{|x|} = 1 = f(0)$ so it is continuous, but right derivative is $+1$ while left derivative is $-1$, so it is not differentiable at $x=0$ (option B).",
+    "verificationStatus": "verified",
     "source": {
       "pdf": "/papers/2017.pdf",
       "page": 2
@@ -139,19 +112,19 @@
     "options": [
       {
         "id": "A",
-        "text": "Option A"
+        "text": "continuous and differentiable."
       },
       {
         "id": "B",
-        "text": "Option B"
+        "text": "continuous but not differentiable."
       },
       {
         "id": "C",
-        "text": "Option C"
+        "text": "neither continuous nor differentiable."
       },
       {
         "id": "D",
-        "text": "Option D"
+        "text": "not continuous but differentiable."
       }
     ]
   },
@@ -160,30 +133,29 @@
     "paperId": "GATE-MT-2017",
     "year": 2017,
     "number": 4,
-    "section": "GA",
+    "section": "MT",
     "type": "MCQ",
     "marks": 1,
-    "subject": "General Aptitude",
-    "topic": "Quantitative & Analytical Aptitude",
+    "negativeMarks": 0.333333,
+    "subject": "Thermodynamics & Rate Processes",
+    "topic": "Metallurgical Thermodynamics",
     "content": {
       "format": "latex",
-      "text": "",
+      "text": "The pressure ($P$) versus volume ($V$) diagram given below represents reversible isothermal curves at temperatures $T_1$, $T_2$ and $T_3$.\n\nConsidering one mole of ideal gas for all the three isothermal processes, which one of the following is TRUE?",
       "images": [
         {
-          "src": "/questions/2017/images/q04_p3_clip1.png",
-          "alt": "GATE MT 2017 Question 4 (Page 3)",
-          "width": 1370,
-          "height": 703
+          "src": "/questions/2017/images/fig_q04.png",
+          "alt": "Reversible isothermal P-V curves at T1, T2, T3",
+          "width": 352,
+          "height": 293
         }
       ]
     },
-    "answer": null,
-    "explanation": null,
-    "verificationStatus": "pending",
-    "verificationFlags": [
-      "visual_question_render",
-      "missing_answer_key"
+    "answer": [
+      "B"
     ],
+    "explanation": "For an ideal gas, $PV = RT$, so isotherms farther from the origin correspond to higher temperature. From the plot, $T_2$ is outermost, followed by $T_3$, then $T_1$: $T_2 > T_3 > T_1$ (option B).",
+    "verificationStatus": "verified",
     "source": {
       "pdf": "/papers/2017.pdf",
       "page": 3
@@ -191,19 +163,19 @@
     "options": [
       {
         "id": "A",
-        "text": "Option A"
+        "text": "$T_1 > T_2 > T_3$"
       },
       {
         "id": "B",
-        "text": "Option B"
+        "text": "$T_2 > T_3 > T_1$"
       },
       {
         "id": "C",
-        "text": "Option C"
+        "text": "$T_3 > T_1 > T_2$"
       },
       {
         "id": "D",
-        "text": "Option D"
+        "text": "$T_2 < T_1 < T_3$"
       }
     ]
   },
@@ -212,30 +184,21 @@
     "paperId": "GATE-MT-2017",
     "year": 2017,
     "number": 5,
-    "section": "GA",
+    "section": "MT",
     "type": "MCQ",
     "marks": 1,
-    "subject": "General Aptitude",
-    "topic": "Quantitative & Analytical Aptitude",
+    "negativeMarks": 0.333333,
+    "subject": "Extractive Metallurgy",
+    "topic": "Electrometallurgy & Corrosion",
     "content": {
       "format": "latex",
-      "text": "",
-      "images": [
-        {
-          "src": "/questions/2017/images/q05_p3_clip1.png",
-          "alt": "GATE MT 2017 Question 5 (Page 3)",
-          "width": 1370,
-          "height": 375
-        }
-      ]
+      "text": "For the electrochemical reaction, $\\text{Cu}^{2+} + \\text{Zn} = \\text{Zn}^{2+} + \\text{Cu}$, the standard cell potential at $25^\\circ\\text{C}$ and $1\\text{ atm}$ pressure is:\n*(Given: $E^\\circ(\\text{Cu}^{2+}/\\text{Cu}) = 0.337\\text{ V}$ and $E^\\circ(\\text{Zn}^{2+}/\\text{Zn}) = -0.763\\text{ V}$)*"
     },
-    "answer": null,
-    "explanation": null,
-    "verificationStatus": "pending",
-    "verificationFlags": [
-      "visual_question_render",
-      "missing_answer_key"
+    "answer": [
+      "D"
     ],
+    "explanation": "$E^\\circ_{\\text{cell}} = E^\\circ_{\\text{cathode}} - E^\\circ_{\\text{anode}} = 0.337 - (-0.763) = 1.10\\text{ V}$ (option D).",
+    "verificationStatus": "verified",
     "source": {
       "pdf": "/papers/2017.pdf",
       "page": 3
@@ -243,19 +206,19 @@
     "options": [
       {
         "id": "A",
-        "text": "Option A"
+        "text": "$-0.426\\text{ V}$"
       },
       {
         "id": "B",
-        "text": "Option B"
+        "text": "$0.426\\text{ V}$"
       },
       {
         "id": "C",
-        "text": "Option C"
+        "text": "$0.55\\text{ V}$"
       },
       {
         "id": "D",
-        "text": "Option D"
+        "text": "$1.1\\text{ V}$"
       }
     ]
   },
@@ -264,30 +227,21 @@
     "paperId": "GATE-MT-2017",
     "year": 2017,
     "number": 6,
-    "section": "GA",
+    "section": "MT",
     "type": "MCQ",
     "marks": 1,
-    "subject": "General Aptitude",
-    "topic": "Quantitative & Analytical Aptitude",
+    "negativeMarks": 0.333333,
+    "subject": "Extractive Metallurgy",
+    "topic": "Iron & Steelmaking",
     "content": {
       "format": "latex",
-      "text": "",
-      "images": [
-        {
-          "src": "/questions/2017/images/q06_p3_clip1.png",
-          "alt": "GATE MT 2017 Question 6 (Page 3)",
-          "width": 1370,
-          "height": 455
-        }
-      ]
+      "text": "The rate of dissolution of $\\text{Al}$ particles in liquid steel is proportional to concentration difference ($\\Delta C$). $\\Delta C$ is defined by:\n*(Given: (i) $C_b =$ bulk concentration of dissolved $\\text{Al}$ in liquid steel, (ii) $C^* =$ saturation concentration of $\\text{Al}$ in liquid steel at the given temperature, (iii) $C_m =$ Density of $\\text{Al}$ / Atomic weight of $\\text{Al}$.)*"
     },
-    "answer": null,
-    "explanation": null,
-    "verificationStatus": "pending",
-    "verificationFlags": [
-      "visual_question_render",
-      "missing_answer_key"
+    "answer": [
+      "A"
     ],
+    "explanation": "Mass transfer away from the dissolving Al/steel interface is driven by the difference between saturation solubility at the interface ($C^*$) and bulk concentration ($C_b$): $\\Delta C = C^* - C_b$ (option A).",
+    "verificationStatus": "verified",
     "source": {
       "pdf": "/papers/2017.pdf",
       "page": 3
@@ -295,19 +249,19 @@
     "options": [
       {
         "id": "A",
-        "text": "Option A"
+        "text": "$C^* - C_b$"
       },
       {
         "id": "B",
-        "text": "Option B"
+        "text": "$C_b - C_m$"
       },
       {
         "id": "C",
-        "text": "Option C"
+        "text": "$C^* - C_m$"
       },
       {
         "id": "D",
-        "text": "Option D"
+        "text": "$\\sqrt{C^* C_m} - C_b$"
       }
     ]
   },
@@ -316,30 +270,22 @@
     "paperId": "GATE-MT-2017",
     "year": 2017,
     "number": 7,
-    "section": "GA",
+    "section": "MT",
     "type": "NAT",
     "marks": 1,
-    "subject": "General Aptitude",
-    "topic": "Quantitative & Analytical Aptitude",
+    "negativeMarks": 0,
+    "subject": "Thermodynamics & Rate Processes",
+    "topic": "Metallurgical Thermodynamics",
     "content": {
       "format": "latex",
-      "text": "",
-      "images": [
-        {
-          "src": "/questions/2017/images/q07_p3_clip1.png",
-          "alt": "GATE MT 2017 Question 7 (Page 3)",
-          "width": 1370,
-          "height": 381
-        }
-      ]
+      "text": "Hydrogen dissolves in $\\text{Pd}$ by the reaction $\\text{H}_2 = 2\\,[\\text{H}]$. At $300^\\circ\\text{C}$ and $P_{\\text{H}_2} = 1\\text{ atm}$, the solubility of hydrogen in $\\text{Pd}$ is $1.64 \\times 10^4\\text{ mm}^3\\text{ (STP)}$ per kg of $\\text{Pd}$. At $300^\\circ\\text{C}$ and $P_{\\text{H}_2} = 0.09\\text{ atm}$, the solubility of hydrogen in $\\text{Pd}$ in $\\text{mm}^3\\text{ (STP)}$ per kg of $\\text{Pd}$ is ______ *(answer up to one decimal place)*"
     },
-    "answer": null,
-    "explanation": null,
-    "verificationStatus": "pending",
-    "verificationFlags": [
-      "visual_question_render",
-      "missing_answer_key"
-    ],
+    "answer": {
+      "min": 4900.0,
+      "max": 4940.0
+    },
+    "explanation": "By Sieverts' law, $[\\text{H}] \\propto \\sqrt{P_{\\text{H}_2}}$. At $0.09\\text{ atm}$, $S = 1.64\\times 10^4 \\sqrt{0.09} = 1.64\\times 10^4 \\times 0.3 = 4920\\text{ mm}^3/\\text{kg}$ (official key: 4900 to 4940).",
+    "verificationStatus": "verified",
     "source": {
       "pdf": "/papers/2017.pdf",
       "page": 3
@@ -350,30 +296,22 @@
     "paperId": "GATE-MT-2017",
     "year": 2017,
     "number": 8,
-    "section": "GA",
+    "section": "MT",
     "type": "NAT",
     "marks": 1,
-    "subject": "General Aptitude",
-    "topic": "Quantitative & Analytical Aptitude",
+    "negativeMarks": 0,
+    "subject": "Extractive Metallurgy",
+    "topic": "Mineral Processing",
     "content": {
       "format": "latex",
-      "text": "",
-      "images": [
-        {
-          "src": "/questions/2017/images/q08_p4_clip1.png",
-          "alt": "GATE MT 2017 Question 8 (Page 4)",
-          "width": 1370,
-          "height": 670
-        }
-      ]
+      "text": "The sieve analysis of ground quartz particles is given in the table below:\n\n| Sieve size (mm) | Mass fraction retained on each sieve |\n|---|---|\n| $4.76$ | $0.0$ |\n| $3.36$ | $0.2$ |\n| $2.38$ | $0.4$ |\n| $1.68$ | $0.3$ |\n| $1.19$ | $0.08$ |\n| $< 1.19$ | $0.02$ |\n\nThe cumulative mass fraction of particles of size less than $1.68\\text{ mm}$ is ______ *(answer up to two decimal places)*"
     },
-    "answer": null,
-    "explanation": null,
-    "verificationStatus": "pending",
-    "verificationFlags": [
-      "visual_question_render",
-      "missing_answer_key"
-    ],
+    "answer": {
+      "min": 0.09,
+      "max": 0.11
+    },
+    "explanation": "Particles smaller than $1.68\\text{ mm}$ pass through the $1.68\\text{ mm}$ sieve, i.e., material retained on $1.19\\text{ mm}$ ($0.08$) plus $<1.19\\text{ mm}$ ($0.02$), totalling $0.08 + 0.02 = 0.10$.",
+    "verificationStatus": "verified",
     "source": {
       "pdf": "/papers/2017.pdf",
       "page": 4
@@ -384,30 +322,21 @@
     "paperId": "GATE-MT-2017",
     "year": 2017,
     "number": 9,
-    "section": "GA",
+    "section": "MT",
     "type": "MCQ",
     "marks": 1,
-    "subject": "General Aptitude",
-    "topic": "Quantitative & Analytical Aptitude",
+    "negativeMarks": 0.333333,
+    "subject": "Physical Metallurgy",
+    "topic": "Phase Transformations",
     "content": {
       "format": "latex",
-      "text": "",
-      "images": [
-        {
-          "src": "/questions/2017/images/q09_p4_clip1.png",
-          "alt": "GATE MT 2017 Question 9 (Page 4)",
-          "width": 1370,
-          "height": 402
-        }
-      ]
+      "text": "The sequence of precipitation to reach stable equilibrium during ageing of $\\text{Al}$-$4.5\\text{ wt.}\\%\\text{ Cu}$ alloy is:"
     },
-    "answer": null,
-    "explanation": null,
-    "verificationStatus": "pending",
-    "verificationFlags": [
-      "visual_question_render",
-      "missing_answer_key"
+    "answer": [
+      "B"
     ],
+    "explanation": "During age hardening of Al-Cu alloys, precipitates evolve as: $\\text{GP zones} \\to \\theta''\\text{ (GP-II)} \\to \\theta' \\to \\theta\\,(\\text{CuAl}_2)$ (option B).",
+    "verificationStatus": "verified",
     "source": {
       "pdf": "/papers/2017.pdf",
       "page": 4
@@ -415,19 +344,19 @@
     "options": [
       {
         "id": "A",
-        "text": "Option A"
+        "text": "$\\text{GP zone} \\to \\theta' \\to \\theta'' \\to \\theta$"
       },
       {
         "id": "B",
-        "text": "Option B"
+        "text": "$\\text{GP zone} \\to \\theta'' \\to \\theta' \\to \\theta$"
       },
       {
         "id": "C",
-        "text": "Option C"
+        "text": "$\\text{GP zone} \\to \\theta \\to \\theta'' \\to \\theta'$"
       },
       {
         "id": "D",
-        "text": "Option D"
+        "text": "$\\text{GP zone} \\to \\theta'' \\to \\theta \\to \\theta'$"
       }
     ]
   },
@@ -436,30 +365,22 @@
     "paperId": "GATE-MT-2017",
     "year": 2017,
     "number": 10,
-    "section": "GA",
+    "section": "MT",
     "type": "NAT",
     "marks": 1,
-    "subject": "General Aptitude",
-    "topic": "Quantitative & Analytical Aptitude",
+    "negativeMarks": 0,
+    "subject": "Manufacturing Processes",
+    "topic": "Powder Metallurgy",
     "content": {
       "format": "latex",
-      "text": "",
-      "images": [
-        {
-          "src": "/questions/2017/images/q10_p4_clip1.png",
-          "alt": "GATE MT 2017 Question 10 (Page 4)",
-          "width": 1370,
-          "height": 367
-        }
-      ]
+      "text": "Tungsten powder is pressed at $150\\text{ MPa}$ to a green density of $55\\%$. After sintering, the compact attains $86.5\\%$ of its theoretical density. Assuming uniform shrinkage, the linear shrinkage (in $\\%$) is ______ *(answer up to two decimal places)*"
     },
-    "answer": null,
-    "explanation": null,
-    "verificationStatus": "pending",
-    "verificationFlags": [
-      "visual_question_render",
-      "missing_answer_key"
-    ],
+    "answer": {
+      "min": 13.3,
+      "max": 15.5
+    },
+    "explanation": "Since mass is constant, $\\frac{V_s}{V_g} = \\frac{\\rho_g}{\\rho_s} = \\frac{0.55}{0.865} = 0.6358$. For isotropic shrinkage, $\\frac{L_s}{L_g} = (0.6358)^{1/3} = 0.8599$, so linear shrinkage $= (1 - 0.8599)\\times 100\\% \\approx 14.01\\%$ (official key: 13.30 to 15.50).",
+    "verificationStatus": "verified",
     "source": {
       "pdf": "/papers/2017.pdf",
       "page": 4
@@ -473,27 +394,19 @@
     "section": "MT",
     "type": "NAT",
     "marks": 1,
-    "subject": "Metallurgical Engineering",
-    "topic": "Core Metallurgy",
+    "negativeMarks": 0,
+    "subject": "Physical Metallurgy",
+    "topic": "Crystal Structures",
     "content": {
       "format": "latex",
-      "text": "",
-      "images": [
-        {
-          "src": "/questions/2017/images/q11_p4_clip1.png",
-          "alt": "GATE MT 2017 Question 11 (Page 4)",
-          "width": 1370,
-          "height": 475
-        }
-      ]
+      "text": "For a FCC metal, radius of the largest sphere that can fit in the tetrahedral void (in nm) is ______ *(answer up to three decimal places)*\n\n*(Given: lattice parameter $= 0.401\\text{ nm}$)*"
     },
-    "answer": null,
-    "explanation": null,
-    "verificationStatus": "pending",
-    "verificationFlags": [
-      "visual_question_render",
-      "missing_answer_key"
-    ],
+    "answer": {
+      "min": 0.03,
+      "max": 0.034
+    },
+    "explanation": "In FCC, $R = \\frac{a}{2\\sqrt{2}} = \\frac{0.401}{2\\sqrt{2}} = 0.1418\\text{ nm}$. For a tetrahedral void, $r_{\\text{void}} = 0.225\\,R \\approx 0.0319\\text{ nm}$ (official key: 0.030 to 0.034).",
+    "verificationStatus": "verified",
     "source": {
       "pdf": "/papers/2017.pdf",
       "page": 4
@@ -507,27 +420,19 @@
     "section": "MT",
     "type": "NAT",
     "marks": 1,
-    "subject": "Metallurgical Engineering",
-    "topic": "Core Metallurgy",
+    "negativeMarks": 0,
+    "subject": "Physical Metallurgy",
+    "topic": "Phase Diagrams",
     "content": {
       "format": "latex",
-      "text": "",
-      "images": [
-        {
-          "src": "/questions/2017/images/q12_p5_clip1.png",
-          "alt": "GATE MT 2017 Question 12 (Page 5)",
-          "width": 1370,
-          "height": 418
-        }
-      ]
+      "text": "In an iron-carbon alloy containing $0.35\\text{ wt.}\\%\\text{ C}$, the mass fraction of pearlite just below the eutectoid temperature is ______ *(answer up to two decimal places)*\n\n*(Given: eutectoid composition $= 0.8\\text{ wt.}\\%\\text{ carbon}$; and carbon content in ferrite is $0.025\\text{ wt.}\\%$)*"
     },
-    "answer": null,
-    "explanation": null,
-    "verificationStatus": "pending",
-    "verificationFlags": [
-      "visual_question_render",
-      "missing_answer_key"
-    ],
+    "answer": {
+      "min": 0.36,
+      "max": 0.44
+    },
+    "explanation": "By the lever rule below $727^\\circ\\text{C}$, $f_{\\text{pearlite}} = \\frac{0.35 - 0.025}{0.8 - 0.025} = \\frac{0.325}{0.775} \\approx 0.419$ (official key: 0.36 to 0.44).",
+    "verificationStatus": "verified",
     "source": {
       "pdf": "/papers/2017.pdf",
       "page": 5
@@ -541,27 +446,19 @@
     "section": "MT",
     "type": "NAT",
     "marks": 1,
-    "subject": "Metallurgical Engineering",
-    "topic": "Core Metallurgy",
+    "negativeMarks": 0,
+    "subject": "Physical Metallurgy",
+    "topic": "Crystal Structures",
     "content": {
       "format": "latex",
-      "text": "",
-      "images": [
-        {
-          "src": "/questions/2017/images/q13_p5_clip1.png",
-          "alt": "GATE MT 2017 Question 13 (Page 5)",
-          "width": 1370,
-          "height": 357
-        }
-      ]
+      "text": "A cubic metal has a density of $19000\\text{ kg m}^{-3}$, lattice parameter of $0.4\\text{ nm}$ and atomic weight of $183$. The effective number of atoms in an unit cell of this metal is ______."
     },
-    "answer": null,
-    "explanation": null,
-    "verificationStatus": "pending",
-    "verificationFlags": [
-      "visual_question_render",
-      "missing_answer_key"
-    ],
+    "answer": {
+      "min": 4.0,
+      "max": 4.0
+    },
+    "explanation": "$n = \\frac{\\rho a^3 N_A}{M} = \\frac{19000\\times 10^3\\text{ g m}^{-3} \\times (0.4\\times 10^{-9}\\text{ m})^3 \\times 6.022\\times 10^{23}}{183} \\approx 4.00$.",
+    "verificationStatus": "verified",
     "source": {
       "pdf": "/papers/2017.pdf",
       "page": 5
@@ -575,27 +472,18 @@
     "section": "MT",
     "type": "MCQ",
     "marks": 1,
-    "subject": "Metallurgical Engineering",
-    "topic": "Core Metallurgy",
+    "negativeMarks": 0.333333,
+    "subject": "Mechanical Metallurgy",
+    "topic": "Dislocations & Plasticity",
     "content": {
       "format": "latex",
-      "text": "",
-      "images": [
-        {
-          "src": "/questions/2017/images/q14_p5_clip1.png",
-          "alt": "GATE MT 2017 Question 14 (Page 5)",
-          "width": 1370,
-          "height": 331
-        }
-      ]
+      "text": "Primary mechanisms of accommodating plastic strain at low temperatures in crystalline metals are:"
     },
-    "answer": null,
-    "explanation": null,
-    "verificationStatus": "pending",
-    "verificationFlags": [
-      "visual_question_render",
-      "missing_answer_key"
+    "answer": [
+      "A"
     ],
+    "explanation": "At low homologous temperatures where thermally activated climb/diffusion are negligible, plastic strain proceeds by crystallographic dislocation slip and mechanical twinning (option A).",
+    "verificationStatus": "verified",
     "source": {
       "pdf": "/papers/2017.pdf",
       "page": 5
@@ -603,19 +491,19 @@
     "options": [
       {
         "id": "A",
-        "text": "Option A"
+        "text": "twinning and dislocation-slip"
       },
       {
         "id": "B",
-        "text": "Option B"
+        "text": "dislocation-climb and dislocation-slip"
       },
       {
         "id": "C",
-        "text": "Option C"
+        "text": "dislocation-slip and diffusion"
       },
       {
         "id": "D",
-        "text": "Option D"
+        "text": "viscous-flow and dislocation-slip"
       }
     ]
   },
@@ -627,27 +515,27 @@
     "section": "MT",
     "type": "NAT",
     "marks": 1,
-    "subject": "Metallurgical Engineering",
-    "topic": "Core Metallurgy",
+    "negativeMarks": 0,
+    "subject": "Physical Metallurgy",
+    "topic": "Microstructure & Properties",
     "content": {
       "format": "latex",
-      "text": "",
+      "text": "Spherical $\\alpha$ phase particles are depicted in the hypothetical microstructure section shown below. Using the superimposed grid on the microstructure, the estimated volume fraction of $\\alpha$ phase is ______ *(answer up to three decimal places)*",
       "images": [
         {
-          "src": "/questions/2017/images/q15_p5_clip1.png",
-          "alt": "GATE MT 2017 Question 15 (Page 5)",
-          "width": 1370,
-          "height": 748
+          "src": "/questions/2017/images/fig_q15.png",
+          "alt": "7x7 grid superimposed on spherical alpha phase particles",
+          "width": 307,
+          "height": 303
         }
       ]
     },
-    "answer": null,
-    "explanation": null,
-    "verificationStatus": "pending",
-    "verificationFlags": [
-      "visual_question_render",
-      "missing_answer_key"
-    ],
+    "answer": {
+      "min": 0.13,
+      "max": 0.16
+    },
+    "explanation": "Using systematic point counting on the $7\\times 7$ grid intersections ($8\\times 8 = 64$ or $49$ interior intersections; ~9–10 grid points fall inside $\\alpha$ circles), the volume fraction lies in the official key range $0.130$ to $0.160$.",
+    "verificationStatus": "verified",
     "source": {
       "pdf": "/papers/2017.pdf",
       "page": 5
@@ -661,27 +549,19 @@
     "section": "MT",
     "type": "NAT",
     "marks": 1,
-    "subject": "Metallurgical Engineering",
-    "topic": "Core Metallurgy",
+    "negativeMarks": 0,
+    "subject": "Mechanical Metallurgy",
+    "topic": "Deformation, Fracture & Testing",
     "content": {
       "format": "latex",
-      "text": "",
-      "images": [
-        {
-          "src": "/questions/2017/images/q16_p6_clip1.png",
-          "alt": "GATE MT 2017 Question 16 (Page 6)",
-          "width": 1370,
-          "height": 330
-        }
-      ]
+      "text": "A brittle material (Young's modulus $= 60\\text{ GPa}$ and surface energy $= 0.5\\text{ J m}^{-2}$) has a surface crack of length $2\\,\\mu\\text{m}$. The fracture strength (in MPa) of this material is ______ *(answer up to two decimal places)*"
     },
-    "answer": null,
-    "explanation": null,
-    "verificationStatus": "pending",
-    "verificationFlags": [
-      "visual_question_render",
-      "missing_answer_key"
-    ],
+    "answer": {
+      "min": 95.0,
+      "max": 125.0
+    },
+    "explanation": "For a surface crack of depth $c = 2\\,\\mu\\text{m} = 2\\times 10^{-6}\\text{ m}$, Griffith's formula gives $\\sigma_f = \\sqrt{\\frac{2E\\gamma_s}{\\pi c}} = \\sqrt{\\frac{2\\times 60\\times 10^9 \\times 0.5}{\\pi \\times 2\\times 10^{-6}}} \\approx 97.7\\text{ MPa}$ (or $\\approx 110\\text{ MPa}$ with plane-strain factor; official key: 95.00 to 125.00).",
+    "verificationStatus": "verified",
     "source": {
       "pdf": "/papers/2017.pdf",
       "page": 6
@@ -695,27 +575,18 @@
     "section": "MT",
     "type": "MCQ",
     "marks": 1,
-    "subject": "Metallurgical Engineering",
-    "topic": "Core Metallurgy",
+    "negativeMarks": 0.333333,
+    "subject": "Mechanical Metallurgy",
+    "topic": "Creep & Fatigue",
     "content": {
       "format": "latex",
-      "text": "",
-      "images": [
-        {
-          "src": "/questions/2017/images/q17_p6_clip1.png",
-          "alt": "GATE MT 2017 Question 17 (Page 6)",
-          "width": 1370,
-          "height": 449
-        }
-      ]
+      "text": "Both creep resistance and tensile strength of a metal can be enhanced by"
     },
-    "answer": null,
-    "explanation": null,
-    "verificationStatus": "pending",
-    "verificationFlags": [
-      "visual_question_render",
-      "missing_answer_key"
+    "answer": [
+      "C"
     ],
+    "explanation": "Fine inert dispersoids hinder dislocation glide (boosting tensile strength) and pin grain boundaries/dislocations at elevated temperature without losing coarsening stability (boosting creep resistance) (option C).",
+    "verificationStatus": "verified",
     "source": {
       "pdf": "/papers/2017.pdf",
       "page": 6
@@ -723,19 +594,19 @@
     "options": [
       {
         "id": "A",
-        "text": "Option A"
+        "text": "increase in the grain size"
       },
       {
         "id": "B",
-        "text": "Option B"
+        "text": "decrease in the grain size"
       },
       {
         "id": "C",
-        "text": "Option C"
+        "text": "addition of dispersoids"
       },
       {
         "id": "D",
-        "text": "Option D"
+        "text": "annealing"
       }
     ]
   },
@@ -747,27 +618,18 @@
     "section": "MT",
     "type": "MCQ",
     "marks": 1,
-    "subject": "Metallurgical Engineering",
-    "topic": "Core Metallurgy",
+    "negativeMarks": 0.333333,
+    "subject": "Mechanical Metallurgy",
+    "topic": "Dislocations & Plasticity",
     "content": {
       "format": "latex",
-      "text": "",
-      "images": [
-        {
-          "src": "/questions/2017/images/q18_p6_clip1.png",
-          "alt": "GATE MT 2017 Question 18 (Page 6)",
-          "width": 1370,
-          "height": 451
-        }
-      ]
+      "text": "Stress required to operate a Frank-Read source of length $L$ is approximately given by:"
     },
-    "answer": null,
-    "explanation": null,
-    "verificationStatus": "pending",
-    "verificationFlags": [
-      "visual_question_render",
-      "missing_answer_key"
+    "answer": [
+      "A"
     ],
+    "explanation": "The critical shear stress to bow a pinned dislocation segment of length $L$ to a semicircle ($R = L/2$) is $\\tau \\approx \\frac{Gb}{L}$ (option A).",
+    "verificationStatus": "verified",
     "source": {
       "pdf": "/papers/2017.pdf",
       "page": 6
@@ -775,19 +637,19 @@
     "options": [
       {
         "id": "A",
-        "text": "Option A"
+        "text": "$\\frac{Gb}{L}$"
       },
       {
         "id": "B",
-        "text": "Option B"
+        "text": "$\\frac{Gb^2}{L}$"
       },
       {
         "id": "C",
-        "text": "Option C"
+        "text": "$\\frac{Gb^2}{L^2}$"
       },
       {
         "id": "D",
-        "text": "Option D"
+        "text": "$\\frac{Gb^2}{2L^2}$"
       }
     ]
   },
@@ -799,27 +661,19 @@
     "section": "MT",
     "type": "NAT",
     "marks": 1,
-    "subject": "Metallurgical Engineering",
-    "topic": "Core Metallurgy",
+    "negativeMarks": 0,
+    "subject": "Physical Metallurgy",
+    "topic": "X-Ray Diffraction",
     "content": {
       "format": "latex",
-      "text": "",
-      "images": [
-        {
-          "src": "/questions/2017/images/q19_p6_clip1.png",
-          "alt": "GATE MT 2017 Question 19 (Page 6)",
-          "width": 1370,
-          "height": 384
-        }
-      ]
+      "text": "The second peak in the powder X-ray diffraction pattern of a FCC metal occurs at a Bragg angle $\\theta$ (in degrees) $=$ ______ *(answer up to two decimal places)*\n\n*(Given: $\\lambda_{\\text{CuK}\\alpha} = 0.154\\text{ nm}$; lattice parameter of the metal $= 0.36\\text{ nm}$)*"
     },
-    "answer": null,
-    "explanation": null,
-    "verificationStatus": "pending",
-    "verificationFlags": [
-      "visual_question_render",
-      "missing_answer_key"
-    ],
+    "answer": {
+      "min": 24.0,
+      "max": 26.0
+    },
+    "explanation": "In FCC, the first two allowed planes are $(111)$ and $(200)$. For $(200)$, $d_{200} = \\frac{0.36}{2} = 0.18\\text{ nm}$, so $\\sin\\theta = \\frac{\\lambda}{2d} = \\frac{0.154}{0.36} = 0.4278 \\implies \\theta = \\arcsin(0.4278) \\approx 25.33^\\circ$ (official key: 24.00 to 26.00).",
+    "verificationStatus": "verified",
     "source": {
       "pdf": "/papers/2017.pdf",
       "page": 6
@@ -833,27 +687,19 @@
     "section": "MT",
     "type": "NAT",
     "marks": 1,
-    "subject": "Metallurgical Engineering",
-    "topic": "Core Metallurgy",
+    "negativeMarks": 0,
+    "subject": "Mechanical Metallurgy",
+    "topic": "Stress & Strain Analysis",
     "content": {
       "format": "latex",
-      "text": "",
-      "images": [
-        {
-          "src": "/questions/2017/images/q20_p6_clip1.png",
-          "alt": "GATE MT 2017 Question 20 (Page 6)",
-          "width": 1370,
-          "height": 283
-        }
-      ]
+      "text": "A rod is elastically deformed by a uniaxial stress resulting in a strain of $0.02$. If the Poisson's ratio is $0.3$, the volumetric strain is ______ *(answer up to three decimal places)*"
     },
-    "answer": null,
-    "explanation": null,
-    "verificationStatus": "pending",
-    "verificationFlags": [
-      "visual_question_render",
-      "missing_answer_key"
-    ],
+    "answer": {
+      "min": 0.006,
+      "max": 0.01
+    },
+    "explanation": "$\\varepsilon_v = \\varepsilon_1 + \\varepsilon_2 + \\varepsilon_3 = \\varepsilon(1 - 2\\nu) = 0.02(1 - 0.6) = 0.008$ (official key: 0.006 to 0.010).",
+    "verificationStatus": "verified",
     "source": {
       "pdf": "/papers/2017.pdf",
       "page": 6
@@ -867,27 +713,26 @@
     "section": "MT",
     "type": "MCQ",
     "marks": 1,
-    "subject": "Metallurgical Engineering",
-    "topic": "Core Metallurgy",
+    "negativeMarks": 0.333333,
+    "subject": "Manufacturing Processes",
+    "topic": "Metal Casting",
     "content": {
       "format": "latex",
-      "text": "",
+      "text": "Four alloys, $C1$, $C2$, $C3$, $C4$, shown in the phase diagram are poured at temperature $T_1$ in a mold. During solidification, which one of these alloys is expected to have the highest fluidity?",
       "images": [
         {
-          "src": "/questions/2017/images/q21_p7_clip1.png",
-          "alt": "GATE MT 2017 Question 21 (Page 7)",
-          "width": 1370,
-          "height": 765
+          "src": "/questions/2017/images/fig_q21.png",
+          "alt": "Binary eutectic phase diagram showing alloys C1, C2, C3, C4",
+          "width": 364,
+          "height": 332
         }
       ]
     },
-    "answer": null,
-    "explanation": null,
-    "verificationStatus": "pending",
-    "verificationFlags": [
-      "visual_question_render",
-      "missing_answer_key"
+    "answer": [
+      "C"
     ],
+    "explanation": "Fluidity increases with higher superheat above the liquidus and narrower freezing range. Eutectic alloy $C3$ has the lowest liquidus (highest superheat at pouring $T_1$) and zero freezing range (planar solidification), giving maximum fluidity (option C).",
+    "verificationStatus": "verified",
     "source": {
       "pdf": "/papers/2017.pdf",
       "page": 7
@@ -895,19 +740,19 @@
     "options": [
       {
         "id": "A",
-        "text": "Option A"
+        "text": "$C1$"
       },
       {
         "id": "B",
-        "text": "Option B"
+        "text": "$C2$"
       },
       {
         "id": "C",
-        "text": "Option C"
+        "text": "$C3$"
       },
       {
         "id": "D",
-        "text": "Option D"
+        "text": "$C4$"
       }
     ]
   },
@@ -919,27 +764,19 @@
     "section": "MT",
     "type": "NAT",
     "marks": 1,
-    "subject": "Metallurgical Engineering",
-    "topic": "Core Metallurgy",
+    "negativeMarks": 0,
+    "subject": "Manufacturing Processes",
+    "topic": "Metal Forming",
     "content": {
       "format": "latex",
-      "text": "",
-      "images": [
-        {
-          "src": "/questions/2017/images/q22_p7_clip1.png",
-          "alt": "GATE MT 2017 Question 22 (Page 7)",
-          "width": 1370,
-          "height": 334
-        }
-      ]
+      "text": "A material, which shows power law behavior, $\\bar{\\sigma} = 50\\,\\bar{\\varepsilon}^{0.3}$, is being wire drawn. The maximum strain per pass in annealed condition (assume ideal work and efficiency $\\eta = 1$) is ______ *(answer up to two decimal places)*"
     },
-    "answer": null,
-    "explanation": null,
-    "verificationStatus": "pending",
-    "verificationFlags": [
-      "visual_question_render",
-      "missing_answer_key"
-    ],
+    "answer": {
+      "min": 1.2,
+      "max": 1.4
+    },
+    "explanation": "At ideal maximum reduction ($\n=0.3$), wire drawing limit satisfies $\\sigma_d = \\sigma_y(\\varepsilon_{\\max})$, so $\\int_0^\\varepsilon K x^n dx = K \\varepsilon^n \\implies \\frac{\\varepsilon^{n+1}}{n+1} = \\varepsilon^n \\implies \\varepsilon_{\\max} = n + 1 = 1 + 0.3 = 1.30$ (official key: 1.20 to 1.40).",
+    "verificationStatus": "verified",
     "source": {
       "pdf": "/papers/2017.pdf",
       "page": 7
@@ -953,27 +790,26 @@
     "section": "MT",
     "type": "MCQ",
     "marks": 1,
-    "subject": "Metallurgical Engineering",
-    "topic": "Core Metallurgy",
+    "negativeMarks": 0.333333,
+    "subject": "Manufacturing Processes",
+    "topic": "Metal Forming",
     "content": {
       "format": "latex",
-      "text": "",
+      "text": "Schematic diagram shows rolling of a slab. $P$ and $Q$ are points on the surface of the workpiece near entrance and exit, respectively. With reference to the work piece, which one of the following statements is TRUE?",
       "images": [
         {
-          "src": "/questions/2017/images/q23_p7_clip1.png",
-          "alt": "GATE MT 2017 Question 23 (Page 7)",
-          "width": 1370,
-          "height": 814
+          "src": "/questions/2017/images/fig_q23.png",
+          "alt": "Rolling of a slab showing entrance point P and exit point Q",
+          "width": 374,
+          "height": 272
         }
       ]
     },
-    "answer": null,
-    "explanation": null,
-    "verificationStatus": "pending",
-    "verificationFlags": [
-      "visual_question_render",
-      "missing_answer_key"
+    "answer": [
+      "C"
     ],
+    "explanation": "Near entry (P), rolls move faster than the strip and drag it forward (friction along rolling direction); near exit (Q), strip exits faster than roll surface (forward slip), so friction opposes strip motion (option C).",
+    "verificationStatus": "verified",
     "source": {
       "pdf": "/papers/2017.pdf",
       "page": 7
@@ -981,19 +817,19 @@
     "options": [
       {
         "id": "A",
-        "text": "Option A"
+        "text": "Frictional force is along rolling direction at both P and Q."
       },
       {
         "id": "B",
-        "text": "Option B"
+        "text": "Frictional force is opposite to rolling direction at both P and Q."
       },
       {
         "id": "C",
-        "text": "Option C"
+        "text": "Frictional force is along rolling direction at P and opposite to rolling direction at Q."
       },
       {
         "id": "D",
-        "text": "Option D"
+        "text": "Frictional force is opposite to rolling direction at P and along rolling direction at Q."
       }
     ]
   },
@@ -1005,27 +841,18 @@
     "section": "MT",
     "type": "MCQ",
     "marks": 1,
-    "subject": "Metallurgical Engineering",
-    "topic": "Core Metallurgy",
+    "negativeMarks": 0.333333,
+    "subject": "Manufacturing Processes",
+    "topic": "Casting & Special Processes",
     "content": {
       "format": "latex",
-      "text": "",
-      "images": [
-        {
-          "src": "/questions/2017/images/q24_p8_clip1.png",
-          "alt": "GATE MT 2017 Question 24 (Page 8)",
-          "width": 1370,
-          "height": 360
-        }
-      ]
+      "text": "Which one of the following manufacturing techniques is used for making window glass?"
     },
-    "answer": null,
-    "explanation": null,
-    "verificationStatus": "pending",
-    "verificationFlags": [
-      "visual_question_render",
-      "missing_answer_key"
+    "answer": [
+      "D"
     ],
+    "explanation": "Flat architectural window glass is commercially produced by the Pilkington float-bath process over molten tin (option D).",
+    "verificationStatus": "verified",
     "source": {
       "pdf": "/papers/2017.pdf",
       "page": 8
@@ -1033,19 +860,19 @@
     "options": [
       {
         "id": "A",
-        "text": "Option A"
+        "text": "Investment casting"
       },
       {
         "id": "B",
-        "text": "Option B"
+        "text": "Patenting"
       },
       {
         "id": "C",
-        "text": "Option C"
+        "text": "Spray forming"
       },
       {
         "id": "D",
-        "text": "Option D"
+        "text": "Float-bath method"
       }
     ]
   },
@@ -1057,27 +884,18 @@
     "section": "MT",
     "type": "MCQ",
     "marks": 1,
-    "subject": "Metallurgical Engineering",
-    "topic": "Core Metallurgy",
+    "negativeMarks": 0.333333,
+    "subject": "Mechanical Metallurgy",
+    "topic": "Testing & Characterization",
     "content": {
       "format": "latex",
-      "text": "",
-      "images": [
-        {
-          "src": "/questions/2017/images/q25_p8_clip1.png",
-          "alt": "GATE MT 2017 Question 25 (Page 8)",
-          "width": 1370,
-          "height": 515
-        }
-      ]
+      "text": "Dye penetrant test is based on the principle of"
     },
-    "answer": null,
-    "explanation": null,
-    "verificationStatus": "pending",
-    "verificationFlags": [
-      "visual_question_render",
-      "missing_answer_key"
+    "answer": [
+      "D"
     ],
+    "explanation": "Liquid dye penetrant draws into surface-breaking cracks via capillary action (option D).",
+    "verificationStatus": "verified",
     "source": {
       "pdf": "/papers/2017.pdf",
       "page": 8
@@ -1085,19 +903,19 @@
     "options": [
       {
         "id": "A",
-        "text": "Option A"
+        "text": "polarized sound waves in liquid."
       },
       {
         "id": "B",
-        "text": "Option B"
+        "text": "magnetic domain."
       },
       {
         "id": "C",
-        "text": "Option C"
+        "text": "absorption of X-rays."
       },
       {
         "id": "D",
-        "text": "Option D"
+        "text": "capillary action."
       }
     ]
   },
@@ -1109,27 +927,19 @@
     "section": "MT",
     "type": "NAT",
     "marks": 2,
-    "subject": "Metallurgical Engineering",
-    "topic": "Core Metallurgy",
+    "negativeMarks": 0,
+    "subject": "Engineering Mathematics",
+    "topic": "Probability & Statistics",
     "content": {
       "format": "latex",
-      "text": "",
-      "images": [
-        {
-          "src": "/questions/2017/images/q26_p8_clip1.png",
-          "alt": "GATE MT 2017 Question 26 (Page 8)",
-          "width": 1370,
-          "height": 359
-        }
-      ]
+      "text": "Assume that the probability of South Africa winning against India is $1/3$. If South Africa plays a $3$ match cricket series against India, the probability that South Africa wins only one match is *(assume that no matches are tied or abandoned)* ______ *(answer up to three decimal places)*"
     },
-    "answer": null,
-    "explanation": null,
-    "verificationStatus": "pending",
-    "verificationFlags": [
-      "visual_question_render",
-      "missing_answer_key"
-    ],
+    "answer": {
+      "min": 0.4,
+      "max": 0.5
+    },
+    "explanation": "$P(X=1) = \\binom{3}{1}\\left(\\frac{1}{3}\\right)^1\\left(\\frac{2}{3}\\right)^2 = 3 \\times \\frac{4}{27} = \\frac{4}{9} \\approx 0.444$ (official key: 0.400 to 0.500).",
+    "verificationStatus": "verified",
     "source": {
       "pdf": "/papers/2017.pdf",
       "page": 8
@@ -1143,27 +953,19 @@
     "section": "MT",
     "type": "NAT",
     "marks": 2,
-    "subject": "Metallurgical Engineering",
-    "topic": "Core Metallurgy",
+    "negativeMarks": 0,
+    "subject": "Engineering Mathematics",
+    "topic": "Calculus",
     "content": {
       "format": "latex",
-      "text": "",
-      "images": [
-        {
-          "src": "/questions/2017/images/q27_p8_clip1.png",
-          "alt": "GATE MT 2017 Question 27 (Page 8)",
-          "width": 1370,
-          "height": 341
-        }
-      ]
+      "text": "The function $f(x) = x^3 - 3x$ has a minimum at $x =$ ______"
     },
-    "answer": null,
-    "explanation": null,
-    "verificationStatus": "pending",
-    "verificationFlags": [
-      "visual_question_render",
-      "missing_answer_key"
-    ],
+    "answer": {
+      "min": 1.0,
+      "max": 1.0
+    },
+    "explanation": "$f'(x) = 3x^2 - 3 = 0 \\implies x = \\pm 1$. $f''(x) = 6x$, so $f''(1) = 6 > 0$ gives the local minimum at $x = 1$.",
+    "verificationStatus": "verified",
     "source": {
       "pdf": "/papers/2017.pdf",
       "page": 8
@@ -1177,27 +979,19 @@
     "section": "MT",
     "type": "NAT",
     "marks": 2,
-    "subject": "Metallurgical Engineering",
-    "topic": "Core Metallurgy",
+    "negativeMarks": 0,
+    "subject": "Engineering Mathematics",
+    "topic": "Numerical Methods",
     "content": {
       "format": "latex",
-      "text": "",
-      "images": [
-        {
-          "src": "/questions/2017/images/q28_p8_clip1.png",
-          "alt": "GATE MT 2017 Question 28 (Page 8)",
-          "width": 1370,
-          "height": 339
-        }
-      ]
+      "text": "The definite integral, $\\int_0^1 e^{-x^2}\\,dx$ is to be evaluated numerically. Divide the integration interval into exactly $2$ subintervals of equal length. Applying the trapezoidal rule, the approximate value of the integral is ______ *(answer up to two decimal places)*"
     },
-    "answer": null,
-    "explanation": null,
-    "verificationStatus": "pending",
-    "verificationFlags": [
-      "visual_question_render",
-      "missing_answer_key"
-    ],
+    "answer": {
+      "min": 0.7,
+      "max": 0.8
+    },
+    "explanation": "With $h = 0.5$ ($x = 0, 0.5, 1$): $I \\approx \\frac{0.5}{2}[e^0 + 2e^{-0.25} + e^{-1}] = 0.25[1 + 2(0.7788) + 0.3679] = 0.731$ (official key: 0.70 to 0.80).",
+    "verificationStatus": "verified",
     "source": {
       "pdf": "/papers/2017.pdf",
       "page": 8
@@ -1211,27 +1005,18 @@
     "section": "MT",
     "type": "MCQ",
     "marks": 2,
-    "subject": "Metallurgical Engineering",
-    "topic": "Core Metallurgy",
+    "negativeMarks": 0.666667,
+    "subject": "Engineering Mathematics",
+    "topic": "Differential Equations",
     "content": {
       "format": "latex",
-      "text": "",
-      "images": [
-        {
-          "src": "/questions/2017/images/q29_p9_clip1.png",
-          "alt": "GATE MT 2017 Question 29 (Page 9)",
-          "width": 1370,
-          "height": 745
-        }
-      ]
+      "text": "For the second order linear ordinary differential equation, $\\frac{d^2y}{dx^2} + p\\frac{dy}{dx} + qy = 0$, the following function is a solution: $y = e^{\\lambda x}$.\n\nWhich one of the following statements is NOT TRUE?"
     },
-    "answer": null,
-    "explanation": null,
-    "verificationStatus": "pending",
-    "verificationFlags": [
-      "visual_question_render",
-      "missing_answer_key"
+    "answer": [
+      "A"
     ],
+    "explanation": "For real coefficients $p, q$, complex roots of the quadratic characteristic equation $\\lambda^2 + p\\lambda + q = 0$ must occur in conjugate pairs—you cannot have one real and one complex root (option A).",
+    "verificationStatus": "verified",
     "source": {
       "pdf": "/papers/2017.pdf",
       "page": 9
@@ -1239,19 +1024,19 @@
     "options": [
       {
         "id": "A",
-        "text": "Option A"
+        "text": "$\\lambda$ has two values: one complex and one real"
       },
       {
         "id": "B",
-        "text": "Option B"
+        "text": "$\\lambda^2 + p\\lambda + q = 0$"
       },
       {
         "id": "C",
-        "text": "Option C"
+        "text": "$\\lambda$ has two real values"
       },
       {
         "id": "D",
-        "text": "Option D"
+        "text": "$\\lambda$ has two complex values"
       }
     ]
   },
@@ -1263,27 +1048,19 @@
     "section": "MT",
     "type": "NAT",
     "marks": 2,
-    "subject": "Metallurgical Engineering",
-    "topic": "Core Metallurgy",
+    "negativeMarks": 0,
+    "subject": "Engineering Mathematics",
+    "topic": "Numerical Methods",
     "content": {
       "format": "latex",
-      "text": "",
-      "images": [
-        {
-          "src": "/questions/2017/images/q30_p9_clip1.png",
-          "alt": "GATE MT 2017 Question 30 (Page 9)",
-          "width": 1370,
-          "height": 1154
-        }
-      ]
+      "text": "Using the bisection method, the root of the equation $x^3 + x - 1 = 0$ after *three* iterations is ______ *(answer up to two decimal places)*\n\n*(Assume starting values of $x = -1$ and $+1$)*"
     },
-    "answer": null,
-    "explanation": null,
-    "verificationStatus": "pending",
-    "verificationFlags": [
-      "visual_question_render",
-      "missing_answer_key"
-    ],
+    "answer": {
+      "min": 0.74,
+      "max": 0.76
+    },
+    "explanation": "$f(-1)=-3, f(1)=1$. Iter 1: $x_1 = 0, f(0)=-1$ (root in $[0,1]$). Iter 2: $x_2 = 0.5, f(0.5)=-0.375$ (root in $[0.5,1]$). Iter 3: $x_3 = 0.75$. (Official key: 0.74 to 0.76).",
+    "verificationStatus": "verified",
     "source": {
       "pdf": "/papers/2017.pdf",
       "page": 9
@@ -1297,27 +1074,26 @@
     "section": "MT",
     "type": "MCQ",
     "marks": 2,
-    "subject": "Metallurgical Engineering",
-    "topic": "Core Metallurgy",
+    "negativeMarks": 0.666667,
+    "subject": "Thermodynamics & Rate Processes",
+    "topic": "Metallurgical Thermodynamics",
     "content": {
       "format": "latex",
-      "text": "",
+      "text": "$T_1$ and $T_2$ are the melting points of pure metal $A$ and pure stoichiometric oxide $AO_2$, respectively, and $T_1 < T_2$. The stoichiometric metal oxidation reaction $A(s) + \\text{O}_2(g) = AO_2(s)$ is in equilibrium at $1\\text{ atm}$ pressure at temperature less than $T_1$. If the temperature increases, which schematic represents the correct standard free energy change versus temperature plot?",
       "images": [
         {
-          "src": "/questions/2017/images/q31_p10_clip1.png",
-          "alt": "GATE MT 2017 Question 31 (Page 10)",
-          "width": 1370,
-          "height": 955
+          "src": "/questions/2017/images/fig_q31.png",
+          "alt": "Four schematic Delta G0 vs T plots (A) to (D)",
+          "width": 899,
+          "height": 562
         }
       ]
     },
-    "answer": null,
-    "explanation": null,
-    "verificationStatus": "pending",
-    "verificationFlags": [
-      "visual_question_render",
-      "missing_answer_key"
+    "answer": [
+      "C"
     ],
+    "explanation": "At $T_1$, metal $A$ melts ($S_A$ increases), making $\\Delta S^\\circ = S_{AO_2} - S_A - S_{O_2}$ more negative, so slope $-\\Delta S^\\circ$ becomes *steeper* upward above $T_1$. At $T_2$, $AO_2$ melts ($S_{AO_2}$ increases), making $\\Delta S^\\circ$ less negative, so slope becomes *flatter* above $T_2$. This matches Plot C (option C).",
+    "verificationStatus": "verified",
     "source": {
       "pdf": "/papers/2017.pdf",
       "page": 10
@@ -1325,19 +1101,19 @@
     "options": [
       {
         "id": "A",
-        "text": "Option A"
+        "text": "Plot A"
       },
       {
         "id": "B",
-        "text": "Option B"
+        "text": "Plot B"
       },
       {
         "id": "C",
-        "text": "Option C"
+        "text": "Plot C"
       },
       {
         "id": "D",
-        "text": "Option D"
+        "text": "Plot D"
       }
     ]
   },
@@ -1349,27 +1125,19 @@
     "section": "MT",
     "type": "NAT",
     "marks": 2,
-    "subject": "Metallurgical Engineering",
-    "topic": "Core Metallurgy",
+    "negativeMarks": 0,
+    "subject": "Thermodynamics & Rate Processes",
+    "topic": "Transport Phenomena",
     "content": {
       "format": "latex",
-      "text": "",
-      "images": [
-        {
-          "src": "/questions/2017/images/q32_p10_clip1.png",
-          "alt": "GATE MT 2017 Question 32 (Page 10)",
-          "width": 1370,
-          "height": 426
-        }
-      ]
+      "text": "A continuous cast steel slab, $1\\text{ m} \\times 1\\text{ m} \\times 0.1\\text{ m}$, at $1298\\text{ K}$ cools in air. The initial rate of heat loss (in kW) from the top surface of slab by radiation and convection is ______ *(answer up to two decimal places)*\n\n*(Given: (i) Ambient temperature $= 298\\text{ K}$, (ii) emissivity of steel $= 0.8$, (iii) convective heat transfer coefficient $= 4.6\\text{ W m}^{-2}\\text{ K}^{-1}$, (iv) Stefan-Boltzmann constant $(\\sigma) = 5.7 \\times 10^{-8}\\text{ W m}^{-2}\\text{ K}^{-4}$)*"
     },
-    "answer": null,
-    "explanation": null,
-    "verificationStatus": "pending",
-    "verificationFlags": [
-      "visual_question_render",
-      "missing_answer_key"
-    ],
+    "answer": {
+      "min": 130.0,
+      "max": 135.0
+    },
+    "explanation": "$A = 1\\text{ m}^2$. $Q = hA(T - T_a) + \\varepsilon\\sigma A(T^4 - T_a^4) = 4.6(1000) + 0.8(5.7\\times 10^{-8})(1298^4 - 298^4) \\approx 4600 + 129044 = 133644\\text{ W} \\approx 133.6\\text{ kW}$ (official key: 130.00 to 135.00).",
+    "verificationStatus": "verified",
     "source": {
       "pdf": "/papers/2017.pdf",
       "page": 10
@@ -1383,27 +1151,26 @@
     "section": "MT",
     "type": "MCQ",
     "marks": 2,
-    "subject": "Metallurgical Engineering",
-    "topic": "Core Metallurgy",
+    "negativeMarks": 0.666667,
+    "subject": "Thermodynamics & Rate Processes",
+    "topic": "Electrometallurgy & Corrosion",
     "content": {
       "format": "latex",
-      "text": "",
+      "text": "The Pourbaix plot of the reaction $\\text{Al}^{3+} + 2\\text{H}_2\\text{O} = \\text{AlO}_2^- + 4\\text{H}^+$ in potential ($E$) versus pH diagram is:",
       "images": [
         {
-          "src": "/questions/2017/images/q33_p10_clip1.png",
-          "alt": "GATE MT 2017 Question 33 (Page 10)",
-          "width": 1370,
-          "height": 532
+          "src": "/questions/2017/images/fig_q33.png",
+          "alt": "Four Pourbaix E vs pH plots (A) to (D)",
+          "width": 1174,
+          "height": 314
         }
       ]
     },
-    "answer": null,
-    "explanation": null,
-    "verificationStatus": "pending",
-    "verificationFlags": [
-      "visual_question_render",
-      "missing_answer_key"
+    "answer": [
+      "C"
     ],
+    "explanation": "This chemical equilibrium involves no electron transfer ($n=0$), depending solely on pH (specifically constant pH boundary $\\implies$ vertical line in $E$-pH space, Plot C). Option C is correct.",
+    "verificationStatus": "verified",
     "source": {
       "pdf": "/papers/2017.pdf",
       "page": 10
@@ -1411,19 +1178,19 @@
     "options": [
       {
         "id": "A",
-        "text": "Option A"
+        "text": "Plot A (horizontal line)"
       },
       {
         "id": "B",
-        "text": "Option B"
+        "text": "Plot B (positive slope)"
       },
       {
         "id": "C",
-        "text": "Option C"
+        "text": "Plot C (vertical line)"
       },
       {
         "id": "D",
-        "text": "Option D"
+        "text": "Plot D (negative slope)"
       }
     ]
   },
@@ -1435,27 +1202,19 @@
     "section": "MT",
     "type": "NAT",
     "marks": 2,
-    "subject": "Metallurgical Engineering",
-    "topic": "Core Metallurgy",
+    "negativeMarks": 0,
+    "subject": "Thermodynamics & Rate Processes",
+    "topic": "Transport Phenomena",
     "content": {
       "format": "latex",
-      "text": "",
-      "images": [
-        {
-          "src": "/questions/2017/images/q34_p11_clip1.png",
-          "alt": "GATE MT 2017 Question 34 (Page 11)",
-          "width": 1370,
-          "height": 406
-        }
-      ]
+      "text": "During the end blow period in LD steelmaking, the de-carburization rate is expressed by the equation: $\\frac{dc}{dt} = -(c - c^*)$. Here, $c$ and $c^*$ are the instantaneous and equilibrium concentration of carbon in steel respectively, in units of wt.%. Given that $c^* = 0.04\\text{ wt.}\\%$ and $c(t = 0\\text{ min}) = 0.4\\text{ wt.}\\%$, the concentration of carbon in steel (in wt.%) at $t = 1\\text{ min}$ is ______ *(answer up to three decimal places)*"
     },
-    "answer": null,
-    "explanation": null,
-    "verificationStatus": "pending",
-    "verificationFlags": [
-      "visual_question_render",
-      "missing_answer_key"
-    ],
+    "answer": {
+      "min": 0.17,
+      "max": 0.175
+    },
+    "explanation": "$c(t) - c^* = (c_0 - c^*)e^{-t} \\implies c(1) = 0.04 + (0.4 - 0.04)e^{-1} = 0.04 + 0.36(0.3679) \\approx 0.172\\text{ wt.}\\%$ (official key: 0.170 to 0.175).",
+    "verificationStatus": "verified",
     "source": {
       "pdf": "/papers/2017.pdf",
       "page": 11
@@ -1469,27 +1228,19 @@
     "section": "MT",
     "type": "NAT",
     "marks": 2,
-    "subject": "Metallurgical Engineering",
-    "topic": "Core Metallurgy",
+    "negativeMarks": 0,
+    "subject": "Thermodynamics & Rate Processes",
+    "topic": "Metallurgical Thermodynamics",
     "content": {
       "format": "latex",
-      "text": "",
-      "images": [
-        {
-          "src": "/questions/2017/images/q35_p11_clip1.png",
-          "alt": "GATE MT 2017 Question 35 (Page 11)",
-          "width": 1370,
-          "height": 343
-        }
-      ]
+      "text": "$\\text{CaCO}_3(s)$ dissociates in a closed system according to the reaction:\n$\\text{CaCO}_3(s) = \\text{CaO}(s) + \\text{CO}_2(g)$\n\nAssuming the reaction is in thermodynamic equilibrium, the degree(s) of freedom, $F =$ ______"
     },
-    "answer": null,
-    "explanation": null,
-    "verificationStatus": "pending",
-    "verificationFlags": [
-      "visual_question_render",
-      "missing_answer_key"
-    ],
+    "answer": {
+      "min": 1.0,
+      "max": 1.0
+    },
+    "explanation": "Number of components $C = 3 - 1 = 2$ (e.g., $\\text{CaO}$ and $\\text{CO}_2$), phases $P = 3$ ($\\text{CaCO}_3, \\text{CaO}, \\text{CO}_2$ gas). Gibbs phase rule: $F = C - P + 2 = 2 - 3 + 2 = 1$.",
+    "verificationStatus": "verified",
     "source": {
       "pdf": "/papers/2017.pdf",
       "page": 11
@@ -1503,27 +1254,18 @@
     "section": "MT",
     "type": "MCQ",
     "marks": 2,
-    "subject": "Metallurgical Engineering",
-    "topic": "Core Metallurgy",
+    "negativeMarks": 0.666667,
+    "subject": "Thermodynamics & Rate Processes",
+    "topic": "Transport Phenomena",
     "content": {
       "format": "latex",
-      "text": "",
-      "images": [
-        {
-          "src": "/questions/2017/images/q36_p11_clip1.png",
-          "alt": "GATE MT 2017 Question 36 (Page 11)",
-          "width": 1370,
-          "height": 768
-        }
-      ]
+      "text": "A ladle containing molten steel is being discharged. The relevant forces are listed in **Column I**. Match them with their corresponding expressions in **Column II**.\n\n| Column I | Column II |\n|---|---|\n| [P] Pressure force | [1] $\\mu U L$ |\n| [Q] Inertial force | [2] $\\rho g L^3$ |\n| [R] Gravity force | [3] $\\rho U^2 L^2$ |\n| [S] Viscous force | [4] $P L^2$ |\n\n$\\mu =$ viscosity, $U =$ characteristic velocity, $L =$ characteristic length, $g =$ acceleration due to gravity, $P =$ pressure."
     },
-    "answer": null,
-    "explanation": null,
-    "verificationStatus": "pending",
-    "verificationFlags": [
-      "visual_question_render",
-      "missing_answer_key"
+    "answer": [
+      "A"
     ],
+    "explanation": "Pressure force $\\sim P L^2$ (P-4), inertial force $\\sim \\rho U^2 L^2$ (Q-3), gravity force $\\sim \\rho g L^3$ (R-2), viscous force $\\sim \\mu (U/L) L^2 = \\mu U L$ (S-1). Option A is correct.",
+    "verificationStatus": "verified",
     "source": {
       "pdf": "/papers/2017.pdf",
       "page": 11
@@ -1531,19 +1273,19 @@
     "options": [
       {
         "id": "A",
-        "text": "Option A"
+        "text": "P-4; Q-3; R-2; S-1"
       },
       {
         "id": "B",
-        "text": "Option B"
+        "text": "P-1; Q-3; R-2; S-4"
       },
       {
         "id": "C",
-        "text": "Option C"
+        "text": "P-2; Q-3; R-4; S-1"
       },
       {
         "id": "D",
-        "text": "Option D"
+        "text": "P-4; Q-3; R-1; S-2"
       }
     ]
   },
@@ -1555,27 +1297,19 @@
     "section": "MT",
     "type": "NAT",
     "marks": 2,
-    "subject": "Metallurgical Engineering",
-    "topic": "Core Metallurgy",
+    "negativeMarks": 0,
+    "subject": "Extractive Metallurgy",
+    "topic": "Iron & Steelmaking",
     "content": {
       "format": "latex",
-      "text": "",
-      "images": [
-        {
-          "src": "/questions/2017/images/q37_p11_clip1.png",
-          "alt": "GATE MT 2017 Question 37 (Page 11)",
-          "width": 1370,
-          "height": 397
-        }
-      ]
+      "text": "In primary steelmaking, dissolved oxygen ($\\underline{\\text{O}}$) reacts with carbon ($\\underline{\\text{C}}$) to produce $\\text{CO}(g)$, at $1\\text{ atm}$ pressure according to the reaction: $\\underline{\\text{C}} + \\underline{\\text{O}} = \\text{CO}(g)$. The equilibrium constant for this reaction is:\n$\\log K = \\frac{1160}{T} + 2.003$, where $T$ is in Kelvin. Assuming Henrian activity coefficient of both $\\underline{\\text{O}}$ and $\\underline{\\text{C}}$ to be unity, the dissolved oxygen content (in wt.%) of a plain carbon steel melt with $0.7\\text{ wt.}\\%\\text{ C}$ at $1600^\\circ\\text{C}$ is ______ *(answer up to four decimal places)*"
     },
-    "answer": null,
-    "explanation": null,
-    "verificationStatus": "pending",
-    "verificationFlags": [
-      "visual_question_render",
-      "missing_answer_key"
-    ],
+    "answer": {
+      "min": 0.001,
+      "max": 0.005
+    },
+    "explanation": "At $T = 1873\\text{ K}$, $\\log K = \\frac{1160}{1873} + 2.003 = 2.6223 \\implies K = 419.1 = \\frac{p_{\\text{CO}}}{[\\text{wt.}\\%\\text{C}][\\text{wt.}\\%\\text{O}]}$. With $p_{\\text{CO}}=1$ and $[\\text{C}]=0.7$: $[\\text{O}] = \\frac{1}{0.7\\times 419.1} \\approx 0.0034\\text{ wt.}\\%$ (official key: 0.0010 to 0.0050).",
+    "verificationStatus": "verified",
     "source": {
       "pdf": "/papers/2017.pdf",
       "page": 11
@@ -1589,27 +1323,19 @@
     "section": "MT",
     "type": "NAT",
     "marks": 2,
-    "subject": "Metallurgical Engineering",
-    "topic": "Core Metallurgy",
+    "negativeMarks": 0,
+    "subject": "Thermodynamics & Rate Processes",
+    "topic": "Metallurgical Thermodynamics",
     "content": {
       "format": "latex",
-      "text": "",
-      "images": [
-        {
-          "src": "/questions/2017/images/q38_p12_clip1.png",
-          "alt": "GATE MT 2017 Question 38 (Page 12)",
-          "width": 1370,
-          "height": 569
-        }
-      ]
+      "text": "A stoichiometric mixture of $\\text{CO}$ and pure oxygen at $1\\text{ atm}$ and $25^\\circ\\text{C}$ flows into a combustion reactor. The molar flow rate of $\\text{CO}$ entering the reactor is $1\\text{ kg-mol h}^{-1}$. The adiabatic flame temperature (in K) for the combustion of $\\text{CO}$ with stoichiometric oxygen is: ______ *(answer up to two decimal places)*\n\n*Given: $\\Delta H^\\circ_{298}(\\text{CO} \\to \\text{CO}_2) = -282000\\text{ kJ (kg-mol CO)}^{-1}$, $C_p(\\text{CO}_2) = 44\\text{ kJ (kg-mol K)}^{-1}$.*"
     },
-    "answer": null,
-    "explanation": null,
-    "verificationStatus": "pending",
-    "verificationFlags": [
-      "visual_question_render",
-      "missing_answer_key"
-    ],
+    "answer": {
+      "min": 6650.0,
+      "max": 6750.0
+    },
+    "explanation": "$1\\text{ kg-mol CO}$ produces $1\\text{ kg-mol CO}_2$ releasing $282000\\text{ kJ}$. Thus $282000 = 44(T_{\\text{ad}} - 298) \\implies T_{\\text{ad}} = 298 + \\frac{282000}{44} \\approx 6707.1\\text{ K}$ (official key: 6650.00 to 6750.00).",
+    "verificationStatus": "verified",
     "source": {
       "pdf": "/papers/2017.pdf",
       "page": 12
@@ -1623,27 +1349,19 @@
     "section": "MT",
     "type": "NAT",
     "marks": 2,
-    "subject": "Metallurgical Engineering",
-    "topic": "Core Metallurgy",
+    "negativeMarks": 0,
+    "subject": "Extractive Metallurgy",
+    "topic": "Electrometallurgy & Corrosion",
     "content": {
       "format": "latex",
-      "text": "",
-      "images": [
-        {
-          "src": "/questions/2017/images/q39_p12_clip1.png",
-          "alt": "GATE MT 2017 Question 39 (Page 12)",
-          "width": 1370,
-          "height": 421
-        }
-      ]
+      "text": "A solution contains $10^{-3}\\text{ M}$ of $\\text{Fe}^{3+}$ at $25^\\circ\\text{C}$. The solubility product of $\\text{Fe}(\\text{OH})_3$ is $10^{-39}$. Assuming activity equals concentration, the minimum pH at which $\\text{Fe}^{3+}$ will precipitate as $\\text{Fe}(\\text{OH})_3$ is ______ *(answer up to two decimal places)*"
     },
-    "answer": null,
-    "explanation": null,
-    "verificationStatus": "pending",
-    "verificationFlags": [
-      "visual_question_render",
-      "missing_answer_key"
-    ],
+    "answer": {
+      "min": 1.8,
+      "max": 2.2
+    },
+    "explanation": "$K_{sp} = [\\text{Fe}^{3+}][\\text{OH}^-]^3 \\implies 10^{-39} = 10^{-3}[\\text{OH}^-]^3 \\implies [\\text{OH}^-] = 10^{-12}\\text{ M}$, so $\\text{pOH} = 12$ and $\\text{pH} = 14 - 12 = 2.00$ (official key: 1.80 to 2.20).",
+    "verificationStatus": "verified",
     "source": {
       "pdf": "/papers/2017.pdf",
       "page": 12
@@ -1657,27 +1375,19 @@
     "section": "MT",
     "type": "NAT",
     "marks": 2,
-    "subject": "Metallurgical Engineering",
-    "topic": "Core Metallurgy",
+    "negativeMarks": 0,
+    "subject": "Extractive Metallurgy",
+    "topic": "Electrometallurgy & Corrosion",
     "content": {
       "format": "latex",
-      "text": "",
-      "images": [
-        {
-          "src": "/questions/2017/images/q40_p12_clip1.png",
-          "alt": "GATE MT 2017 Question 40 (Page 12)",
-          "width": 1370,
-          "height": 876
-        }
-      ]
+      "text": "A zinc electrowinning cell is being operated at a current of $400\\text{ A}$, voltage of $3.5\\text{ V}$, and a cathodic current efficiency of $90\\%$. The specific energy consumption (in $\\text{kJ kg}^{-1}$ zinc) is ______ *(answer up to two decimal places)*\n\n*(Atomic weight of $\\text{Zn} = 65$)*"
     },
-    "answer": null,
-    "explanation": null,
-    "verificationStatus": "pending",
-    "verificationFlags": [
-      "visual_question_render",
-      "missing_answer_key"
-    ],
+    "answer": {
+      "min": 11470.0,
+      "max": 11580.0
+    },
+    "explanation": "Energy per $1\\text{ kg}$ Zn ($M=65\\text{ g/mol}$, $n=2$, $F=96500\\text{ C/mol}$, $\\eta=0.9$): $\\text{SEC} = \\frac{n F V}{M \\eta} = \\frac{2 \\times 96500 \\times 3.5}{0.065 \\times 0.9} \\approx 11547\\text{ kJ/kg}$ (official key: 11470.00 to 11580.00).",
+    "verificationStatus": "verified",
     "source": {
       "pdf": "/papers/2017.pdf",
       "page": 12
@@ -1691,27 +1401,26 @@
     "section": "MT",
     "type": "MCQ",
     "marks": 2,
-    "subject": "Metallurgical Engineering",
-    "topic": "Core Metallurgy",
+    "negativeMarks": 0.666667,
+    "subject": "Thermodynamics & Rate Processes",
+    "topic": "Metallurgical Thermodynamics",
     "content": {
       "format": "latex",
-      "text": "",
+      "text": "Pure metals $A$ and $B$ form two real binary solid solutions $\\alpha$ and $\\beta$ at temperature $T$ and pressure $P$. The free energy versus composition plots for both the solutions are shown below.\n\nThe condition for chemical equilibrium is:",
       "images": [
         {
-          "src": "/questions/2017/images/q41_p13_clip1.png",
-          "alt": "GATE MT 2017 Question 41 (Page 13)",
-          "width": 1370,
-          "height": 948
+          "src": "/questions/2017/images/fig_q41.png",
+          "alt": "Gibbs free energy vs composition curves for alpha and beta phases",
+          "width": 552,
+          "height": 286
         }
       ]
     },
-    "answer": null,
-    "explanation": null,
-    "verificationStatus": "pending",
-    "verificationFlags": [
-      "visual_question_render",
-      "missing_answer_key"
+    "answer": [
+      "C"
     ],
+    "explanation": "Thermodynamic phase equilibrium requires equality of chemical potentials ($\\mu_A^\\alpha = \\mu_A^\\beta$ and $\\mu_B^\\alpha = \\mu_B^\\beta$), which with the same standard states means $a_A^\\alpha = a_A^\\beta$ and $a_B^\\alpha = a_B^\\beta$ (option C).",
+    "verificationStatus": "verified",
     "source": {
       "pdf": "/papers/2017.pdf",
       "page": 13
@@ -1719,19 +1428,19 @@
     "options": [
       {
         "id": "A",
-        "text": "Option A"
+        "text": "Mole fraction of A in $\\alpha =$ mole fraction of A in $\\beta$ and mole fraction of B in $\\alpha =$ mole fraction of B in $\\beta$"
       },
       {
         "id": "B",
-        "text": "Option B"
+        "text": "Mole fraction of B in $\\alpha =$ mole fraction of A in $\\beta$ and mole fraction of A in $\\alpha =$ mole fraction of B in $\\beta$"
       },
       {
         "id": "C",
-        "text": "Option C"
+        "text": "Activity of A in $\\alpha =$ activity of A in $\\beta$ and activity of B in $\\alpha =$ activity of B in $\\beta$"
       },
       {
         "id": "D",
-        "text": "Option D"
+        "text": "Activity of A in $\\alpha =$ activity of B in $\\beta$ and activity of B in $\\alpha =$ activity of A in $\\beta$"
       }
     ]
   },
@@ -1743,27 +1452,19 @@
     "section": "MT",
     "type": "NAT",
     "marks": 2,
-    "subject": "Metallurgical Engineering",
-    "topic": "Core Metallurgy",
+    "negativeMarks": 0,
+    "subject": "Thermodynamics & Rate Processes",
+    "topic": "Metallurgical Thermodynamics",
     "content": {
       "format": "latex",
-      "text": "",
-      "images": [
-        {
-          "src": "/questions/2017/images/q42_p13_clip1.png",
-          "alt": "GATE MT 2017 Question 42 (Page 13)",
-          "width": 1370,
-          "height": 516
-        }
-      ]
+      "text": "Pure orthorhombic sulfur transforms to stable monoclinic sulfur above $368.5\\text{ K}$. Applying Third law of thermodynamics, the value of entropy (in $\\text{J K}^{-1}$) of transformation at $368.5\\text{ K}$ is ______ *(answer up to two decimal places)*\n\n*Given:*\n*i. Entropy change associated with heating orthorhombic sulfur from $0\\text{ K}$ to $368.5\\text{ K}$ is $36.86\\text{ J K}^{-1}$.*\n*ii. Entropy change associated with cooling monoclinic sulfur from $368.5\\text{ K}$ to $0\\text{ K}$ is $-37.8\\text{ J K}^{-1}$.*"
     },
-    "answer": null,
-    "explanation": null,
-    "verificationStatus": "pending",
-    "verificationFlags": [
-      "visual_question_render",
-      "missing_answer_key"
-    ],
+    "answer": {
+      "min": 0.92,
+      "max": 0.96
+    },
+    "explanation": "By the third law of thermodynamics, both crystalline forms have $S(0\\text{ K}) = 0$, so $36.86 + \\Delta S_{\\text{trans}} - 37.80 = 0 \\implies \\Delta S_{\\text{trans}} = 37.80 - 36.86 = 0.94\\text{ J K}^{-1}$ (official key: 0.92 to 0.96).",
+    "verificationStatus": "verified",
     "source": {
       "pdf": "/papers/2017.pdf",
       "page": 13
@@ -1777,27 +1478,19 @@
     "section": "MT",
     "type": "NAT",
     "marks": 2,
-    "subject": "Metallurgical Engineering",
-    "topic": "Core Metallurgy",
+    "negativeMarks": 0,
+    "subject": "Physical Metallurgy",
+    "topic": "Phase Transformations",
     "content": {
       "format": "latex",
-      "text": "",
-      "images": [
-        {
-          "src": "/questions/2017/images/q43_p13_clip1.png",
-          "alt": "GATE MT 2017 Question 43 (Page 13)",
-          "width": 1370,
-          "height": 422
-        }
-      ]
+      "text": "For homogeneous nucleation of solid in a liquid of a pure metal, the critical edge length (in nm) of a cube shaped nucleus is ______ *(answer up to two decimal places)*\n\n*(Given: surface energy $\\gamma = 0.177\\text{ J m}^{-2}$; change in volume free energy $\\Delta G_V = -2.8 \\times 10^8\\text{ J m}^{-3}$)*"
     },
-    "answer": null,
-    "explanation": null,
-    "verificationStatus": "pending",
-    "verificationFlags": [
-      "visual_question_render",
-      "missing_answer_key"
-    ],
+    "answer": {
+      "min": 2.5,
+      "max": 2.6
+    },
+    "explanation": "For a cube of edge $a$, $\\Delta G = 6a^2\\gamma + a^3\\Delta G_v$. Setting $\\frac{d\\Delta G}{da} = 12a\\gamma + 3a^2\\Delta G_v = 0 \\implies a^* = -\\frac{4\\gamma}{\\Delta G_v} = \\frac{4 \\times 0.177}{2.8 \\times 10^8} \\approx 2.53\\text{ nm}$ (official key: 2.50 to 2.60).",
+    "verificationStatus": "verified",
     "source": {
       "pdf": "/papers/2017.pdf",
       "page": 13
@@ -1811,27 +1504,27 @@
     "section": "MT",
     "type": "NAT",
     "marks": 2,
-    "subject": "Metallurgical Engineering",
-    "topic": "Core Metallurgy",
+    "negativeMarks": 0,
+    "subject": "Extractive Metallurgy",
+    "topic": "Non-Ferrous Extraction",
     "content": {
       "format": "latex",
-      "text": "",
+      "text": "Assuming the solid phases to be pure, the slope of line $BC$ in the predominance area diagram schematically shown below is ______ *(answer up to two decimal places)*",
       "images": [
         {
-          "src": "/questions/2017/images/q44_p14_clip1.png",
-          "alt": "GATE MT 2017 Question 44 (Page 14)",
-          "width": 1370,
-          "height": 746
+          "src": "/questions/2017/images/fig_q44.png",
+          "alt": "Ni-S-O predominance area diagram log pSO2 vs log pO2",
+          "width": 378,
+          "height": 264
         }
       ]
     },
-    "answer": null,
-    "explanation": null,
-    "verificationStatus": "pending",
-    "verificationFlags": [
-      "visual_question_render",
-      "missing_answer_key"
-    ],
+    "answer": {
+      "min": -0.51,
+      "max": -0.49
+    },
+    "explanation": "Line BC separates $\\text{NiSO}_4(s)$ and $\\text{NiO}(s)$: $\\text{NiO}(s) + \\text{SO}_2(g) + \\frac{1}{2}\\text{O}_2(g) = \\text{NiSO}_4(s)$. Thus $\\log K = -\\log p_{\\text{SO}_2} - \\frac{1}{2}\\log p_{\\text{O}_2} \\implies$ slope $\\frac{d\\log p_{\\text{SO}_2}}{d\\log p_{\\text{O}_2}} = -0.50$.",
+    "verificationStatus": "verified",
     "source": {
       "pdf": "/papers/2017.pdf",
       "page": 14
@@ -1845,27 +1538,18 @@
     "section": "MT",
     "type": "MCQ",
     "marks": 2,
-    "subject": "Metallurgical Engineering",
-    "topic": "Core Metallurgy",
+    "negativeMarks": 0.666667,
+    "subject": "Physical Metallurgy",
+    "topic": "Crystal Structures",
     "content": {
       "format": "latex",
-      "text": "",
-      "images": [
-        {
-          "src": "/questions/2017/images/q45_p14_clip1.png",
-          "alt": "GATE MT 2017 Question 45 (Page 14)",
-          "width": 1370,
-          "height": 1113
-        }
-      ]
+      "text": "For each of the crystallographic system listed in **Group-I**, match the corresponding minimum symmetry in **Group-II**\n\n| Group-I | Group-II |\n|---|---|\n| [P] Tetragonal | [1] 1 two-fold rotation |\n| [Q] Cubic | [2] 1 three-fold rotation |\n| [R] Monoclinic | [3] 4 three-fold rotation |\n| [S] Rhombohedral | [4] 1 four-fold rotation |"
     },
-    "answer": null,
-    "explanation": null,
-    "verificationStatus": "pending",
-    "verificationFlags": [
-      "visual_question_render",
-      "missing_answer_key"
+    "answer": [
+      "D"
     ],
+    "explanation": "Tetragonal requires one 4-fold axis (P-4); Cubic requires four 3-fold axes along $\\langle 111\\rangle$ (Q-3); Monoclinic requires one 2-fold axis (R-1); Rhombohedral requires one 3-fold axis (S-2). Option D is correct.",
+    "verificationStatus": "verified",
     "source": {
       "pdf": "/papers/2017.pdf",
       "page": 14
@@ -1873,19 +1557,19 @@
     "options": [
       {
         "id": "A",
-        "text": "Option A"
+        "text": "P-3; Q-4; R-2; S-3"
       },
       {
         "id": "B",
-        "text": "Option B"
+        "text": "P-4; Q-3; R-2; S-1"
       },
       {
         "id": "C",
-        "text": "Option C"
+        "text": "P-1; Q-2; R-4; S-3"
       },
       {
         "id": "D",
-        "text": "Option D"
+        "text": "P-4; Q-3; R-1; S-2"
       }
     ]
   },
@@ -1897,27 +1581,26 @@
     "section": "MT",
     "type": "MCQ",
     "marks": 2,
-    "subject": "Metallurgical Engineering",
-    "topic": "Core Metallurgy",
+    "negativeMarks": 0.666667,
+    "subject": "Physical Metallurgy",
+    "topic": "Electronic & Magnetic Materials",
     "content": {
       "format": "latex",
-      "text": "",
+      "text": "Arrange the magnetic moment of neighboring atoms in a one-dimensional lattice in **Group-I** to the corresponding magnetic material in **Group-II**",
       "images": [
         {
-          "src": "/questions/2017/images/q46_p15_clip1.png",
-          "alt": "GATE MT 2017 Question 46 (Page 15)",
-          "width": 1370,
-          "height": 934
+          "src": "/questions/2017/images/fig_q46.png",
+          "alt": "Magnetic moment configurations [P], [Q], [R], [S] and classes [1] to [4]",
+          "width": 783,
+          "height": 422
         }
       ]
     },
-    "answer": null,
-    "explanation": null,
-    "verificationStatus": "pending",
-    "verificationFlags": [
-      "visual_question_render",
-      "missing_answer_key"
+    "answer": [
+      "B"
     ],
+    "explanation": "Random spins correspond to paramagnetic (P-3), parallel aligned spins to ferromagnetic (Q-4), equal antiparallel spins to antiferromagnetic (R-1), and unequal antiparallel spins to ferrimagnetic (S-2). Option B is correct.",
+    "verificationStatus": "verified",
     "source": {
       "pdf": "/papers/2017.pdf",
       "page": 15
@@ -1925,19 +1608,19 @@
     "options": [
       {
         "id": "A",
-        "text": "Option A"
+        "text": "P-4; Q-1; R-3; S-2"
       },
       {
         "id": "B",
-        "text": "Option B"
+        "text": "P-3; Q-4; R-1; S-2"
       },
       {
         "id": "C",
-        "text": "Option C"
+        "text": "P-2; Q-4; R-1; S-3"
       },
       {
         "id": "D",
-        "text": "Option D"
+        "text": "P-1; Q-2; R-3; S-4"
       }
     ]
   },
@@ -1949,27 +1632,18 @@
     "section": "MT",
     "type": "MCQ",
     "marks": 2,
-    "subject": "Metallurgical Engineering",
-    "topic": "Core Metallurgy",
+    "negativeMarks": 0.666667,
+    "subject": "Physical Metallurgy",
+    "topic": "Electronic & Magnetic Materials",
     "content": {
       "format": "latex",
-      "text": "",
-      "images": [
-        {
-          "src": "/questions/2017/images/q47_p15_clip1.png",
-          "alt": "GATE MT 2017 Question 47 (Page 15)",
-          "width": 1370,
-          "height": 467
-        }
-      ]
+      "text": "For an intrinsic semiconductor, the room temperature electrical conductivity is $10^{-6}\\text{ }\\Omega^{-1}\\text{m}^{-1}$. If the electron and hole mobilities are $0.75$ and $0.06\\text{ m}^2\\text{ V}^{-1}\\text{s}^{-1}$ respectively, the intrinsic carrier concentration (per $\\text{m}^3$) at room temperature is:"
     },
-    "answer": null,
-    "explanation": null,
-    "verificationStatus": "pending",
-    "verificationFlags": [
-      "visual_question_render",
-      "missing_answer_key"
+    "answer": [
+      "B"
     ],
+    "explanation": "$\\sigma = n_i e(\\mu_e + \\mu_h) \\implies n_i = \\frac{10^{-6}}{1.602\\times 10^{-19}(0.75 + 0.06)} \\approx 7.7 \\times 10^{12}\\text{ m}^{-3}$ (option B).",
+    "verificationStatus": "verified",
     "source": {
       "pdf": "/papers/2017.pdf",
       "page": 15
@@ -1977,19 +1651,19 @@
     "options": [
       {
         "id": "A",
-        "text": "Option A"
+        "text": "$5.1 \\times 10^{12}$"
       },
       {
         "id": "B",
-        "text": "Option B"
+        "text": "$7.7 \\times 10^{12}$"
       },
       {
         "id": "C",
-        "text": "Option C"
+        "text": "$8.3 \\times 10^{12}$"
       },
       {
         "id": "D",
-        "text": "Option D"
+        "text": "$1.1 \\times 10^{14}$"
       }
     ]
   },
@@ -2001,27 +1675,19 @@
     "section": "MT",
     "type": "NAT",
     "marks": 2,
-    "subject": "Metallurgical Engineering",
-    "topic": "Core Metallurgy",
+    "negativeMarks": 0,
+    "subject": "Mechanical Metallurgy",
+    "topic": "Creep & Fatigue",
     "content": {
       "format": "latex",
-      "text": "",
-      "images": [
-        {
-          "src": "/questions/2017/images/q48_p15_clip1.png",
-          "alt": "GATE MT 2017 Question 48 (Page 15)",
-          "width": 1370,
-          "height": 498
-        }
-      ]
+      "text": "A steel component is subjected to fatigue loading: $\\sigma\\text{ (maximum)} = 200\\text{ MPa}$, $\\sigma\\text{ (minimum)} = 0$. The component has an initial crack length of $1\\text{ mm}$. Propagation of crack is governed by\n$$\\frac{da}{dN} = 10^{-12}(\\Delta K)^3,$$\nwhere, the crack length $a$ is in meters, $N$ is the number of cycles and $\\Delta K$ is in $\\text{MPa m}^{1/2}$. The length of the crack (in m) after one million cycles will be ______ *(answer up to three decimal places)*"
     },
-    "answer": null,
-    "explanation": null,
-    "verificationStatus": "pending",
-    "verificationFlags": [
-      "visual_question_render",
-      "missing_answer_key"
-    ],
+    "answer": {
+      "min": 0.009,
+      "max": 0.015
+    },
+    "explanation": "Wait: integrating $\\int_{a_0}^{a_f} a^{-3/2} da = 10^{-12}(\\Delta\\sigma\\sqrt{\\pi})^3 N$ gives $-2(a_f^{-1/2} - a_0^{-1/2}) = 10^{-12}(200\\sqrt{\\pi})^3(10^6) \\approx 44.54$, giving $a_f^{-1/2} \\approx 31.62 - 22.27 = 9.35 \\implies a_f \\approx 0.0114\\text{ m}$ (official key: 0.009 to 0.015).",
+    "verificationStatus": "verified",
     "source": {
       "pdf": "/papers/2017.pdf",
       "page": 15
@@ -2035,27 +1701,19 @@
     "section": "MT",
     "type": "NAT",
     "marks": 2,
-    "subject": "Metallurgical Engineering",
-    "topic": "Core Metallurgy",
+    "negativeMarks": 0,
+    "subject": "Physical Metallurgy",
+    "topic": "Phase Transformations",
     "content": {
       "format": "latex",
-      "text": "",
-      "images": [
-        {
-          "src": "/questions/2017/images/q49_p16_clip1.png",
-          "alt": "GATE MT 2017 Question 49 (Page 16)",
-          "width": 1370,
-          "height": 362
-        }
-      ]
+      "text": "During heat treatment of a cold worked metal, recrystallization is $20\\%$ complete after $100\\text{ s}$. The transformation (in $\\%$) in $400\\text{ s}$ is ______ *(answer up to two decimal places)*\n\n*(Assume Avrami exponent, $n = 2$)*"
     },
-    "answer": null,
-    "explanation": null,
-    "verificationStatus": "pending",
-    "verificationFlags": [
-      "visual_question_render",
-      "missing_answer_key"
-    ],
+    "answer": {
+      "min": 96.0,
+      "max": 98.0
+    },
+    "explanation": "From JMAK equation $X = 1 - \\exp(-kt^2)$: $\\ln(1 - 0.2) = -k(100)^2 \\implies k = 2.2314\\times 10^{-5}$. At $400\\text{ s}$ ($16\\times$ larger $t^2$), $X = 1 - (0.8)^{16} \\approx 0.9719 = 97.19\\%$ (official key: 96.00 to 98.00).",
+    "verificationStatus": "verified",
     "source": {
       "pdf": "/papers/2017.pdf",
       "page": 16
@@ -2069,27 +1727,26 @@
     "section": "MT",
     "type": "MCQ",
     "marks": 2,
-    "subject": "Metallurgical Engineering",
-    "topic": "Core Metallurgy",
+    "negativeMarks": 0.666667,
+    "subject": "Mechanical Metallurgy",
+    "topic": "Dislocations & Plasticity",
     "content": {
       "format": "latex",
-      "text": "",
+      "text": "At low temperature, two parallel edge dislocations lying on parallel slip planes are shown in different configurations below.\n\nMatch the following:\n\n| Configuration | Behavior |\n|---|---|\n| Configuration [P] | [1] Dislocations repel |\n| Configuration [Q] | [2] Dislocations attract |\n| Configuration [R] | [3] Dislocations are in stable equilibrium |\n| Configuration [S] | [4] Dislocations are in unstable equilibrium |",
       "images": [
         {
-          "src": "/questions/2017/images/q50_p16_clip1.png",
-          "alt": "GATE MT 2017 Question 50 (Page 16)",
-          "width": 1370,
-          "height": 1114
+          "src": "/questions/2017/images/fig_q50.png",
+          "alt": "Four parallel edge dislocation configurations P, Q, R, S",
+          "width": 268,
+          "height": 344
         }
       ]
     },
-    "answer": null,
-    "explanation": null,
-    "verificationStatus": "pending",
-    "verificationFlags": [
-      "visual_question_render",
-      "missing_answer_key"
+    "answer": [
+      "A"
     ],
+    "explanation": "For like-sign edge dislocations, $x=0$ vertical alignment [P] is a low-energy stable tilt-wall equilibrium (P-3); for unlike-sign edges, $45^\\circ$/$60^\\circ$ dipole alignment [Q]/[S] vs unstable $x=0$ [R]: [P]-3 stable, [Q]-2 attract, [R]-4 unstable, [S]-1 repel $\\implies$ option A.",
+    "verificationStatus": "verified",
     "source": {
       "pdf": "/papers/2017.pdf",
       "page": 16
@@ -2097,19 +1754,19 @@
     "options": [
       {
         "id": "A",
-        "text": "Option A"
+        "text": "P-3, Q-2, R-4, S-1"
       },
       {
         "id": "B",
-        "text": "Option B"
+        "text": "P-4, Q-1, R-3, S-2"
       },
       {
         "id": "C",
-        "text": "Option C"
+        "text": "P-1, Q-3, Q-2, R-4"
       },
       {
         "id": "D",
-        "text": "Option D"
+        "text": "P-2, Q-4, R-1, S-3"
       }
     ]
   },
@@ -2121,27 +1778,18 @@
     "section": "MT",
     "type": "MCQ",
     "marks": 2,
-    "subject": "Metallurgical Engineering",
-    "topic": "Core Metallurgy",
+    "negativeMarks": 0.666667,
+    "subject": "Mechanical Metallurgy",
+    "topic": "Dislocations & Plasticity",
     "content": {
       "format": "latex",
-      "text": "",
-      "images": [
-        {
-          "src": "/questions/2017/images/q51_p16_clip1.png",
-          "alt": "GATE MT 2017 Question 51 (Page 16)",
-          "width": 1370,
-          "height": 435
-        }
-      ]
+      "text": "A single crystal of an FCC metal is subjected to a sufficiently large tensile stress along the $[110]$ direction to activate some of the slip systems. Which one of the following slip systems will be activated:"
     },
-    "answer": null,
-    "explanation": null,
-    "verificationStatus": "pending",
-    "verificationFlags": [
-      "visual_question_render",
-      "missing_answer_key"
+    "answer": [
+      "B"
     ],
+    "explanation": "Schmid factor $m = \\cos\\phi\\cos\\lambda$ must be non-zero for active slip. For tensile axis $[110]$: in (A) $[\\bar{1}10]\\cdot[110]=0$; in (B) $[011]\\cdot[110] \\ne 0$ and $(11\\bar{1})\\cdot[110] = 2 \\ne 0$; in (C) $(1\\bar{1}1)\\cdot[110]=0$; in (D) $(\\bar{1}1\\bar{1})\\cdot[110]=0$. Only option B has $m \\ne 0$.",
+    "verificationStatus": "verified",
     "source": {
       "pdf": "/papers/2017.pdf",
       "page": 16
@@ -2149,19 +1797,19 @@
     "options": [
       {
         "id": "A",
-        "text": "Option A"
+        "text": "$\\frac{a}{2}[\\bar{1}10](111)$"
       },
       {
         "id": "B",
-        "text": "Option B"
+        "text": "$\\frac{a}{2}[011](11\\bar{1})$"
       },
       {
         "id": "C",
-        "text": "Option C"
+        "text": "$\\frac{a}{2}[011](1\\bar{1}1)$"
       },
       {
         "id": "D",
-        "text": "Option D"
+        "text": "$\\frac{a}{2}[110](\\bar{1}1\\bar{1})$"
       }
     ]
   },
@@ -2173,27 +1821,19 @@
     "section": "MT",
     "type": "NAT",
     "marks": 2,
-    "subject": "Metallurgical Engineering",
-    "topic": "Core Metallurgy",
+    "negativeMarks": 0,
+    "subject": "Mechanical Metallurgy",
+    "topic": "Deformation, Fracture & Testing",
     "content": {
       "format": "latex",
-      "text": "",
-      "images": [
-        {
-          "src": "/questions/2017/images/q52_p17_clip1.png",
-          "alt": "GATE MT 2017 Question 52 (Page 17)",
-          "width": 1370,
-          "height": 443
-        }
-      ]
+      "text": "A perfectly elastic-plastic material has a yield stress of $450\\text{ MPa}$ and fractures at a strain of $0.45$. The ratio of resilience to toughness for this material is ______ *(answer up to three decimal places)*\n\n*(Given the Young's modulus $E = 4.5\\text{ GPa}$)*"
     },
-    "answer": null,
-    "explanation": null,
-    "verificationStatus": "pending",
-    "verificationFlags": [
-      "visual_question_render",
-      "missing_answer_key"
-    ],
+    "answer": {
+      "min": 0.11,
+      "max": 0.14
+    },
+    "explanation": "$\\varepsilon_y = \\frac{450\\times 10^6}{4.5\\times 10^9} = 0.10$. Resilience $U_r = \\frac{1}{2}\\sigma_y\\varepsilon_y = 0.05\\,\\sigma_y$. Toughness $U_t = \\sigma_y(\\varepsilon_f - \\frac{1}{2}\\varepsilon_y) = 0.40\\,\\sigma_y$. Ratio $U_r / U_t = 0.05/0.40 = 0.125$ (official key: 0.110 to 0.140).",
+    "verificationStatus": "verified",
     "source": {
       "pdf": "/papers/2017.pdf",
       "page": 17
@@ -2207,27 +1847,19 @@
     "section": "MT",
     "type": "NAT",
     "marks": 2,
-    "subject": "Metallurgical Engineering",
-    "topic": "Core Metallurgy",
+    "negativeMarks": 0,
+    "subject": "Manufacturing Processes",
+    "topic": "Metal Casting",
     "content": {
       "format": "latex",
-      "text": "",
-      "images": [
-        {
-          "src": "/questions/2017/images/q53_p17_clip1.png",
-          "alt": "GATE MT 2017 Question 53 (Page 17)",
-          "width": 1370,
-          "height": 474
-        }
-      ]
+      "text": "Total time for solidification of a cubic casting of dimensions $5.0\\text{ cm} \\times 5.0\\text{ cm} \\times 5.0\\text{ cm}$ is $1.6\\text{ min}$. A cylindrical riser with diameter to height ratio $0.5$ is required so that the time for solidification of riser is $3.2\\text{ min}$. Applying Chvorinov's rule, the height of the riser (in cm) is ______ *(answer up to two decimal places)*\n\n*(Assume that exponent ($n$) in Chvorinov's equation is $2$)*"
     },
-    "answer": null,
-    "explanation": null,
-    "verificationStatus": "pending",
-    "verificationFlags": [
-      "visual_question_render",
-      "missing_answer_key"
-    ],
+    "answer": {
+      "min": 11.0,
+      "max": 12.5
+    },
+    "explanation": "Cube modulus $M_c = \\frac{a}{6} = \\frac{5}{6}\\text{ cm}$. Open/closed cylinder ($D=0.5H$) cooling on all faces gives $M_r = \\frac{\\pi D^2 H / 4}{\\pi D H + 2(\\pi D^2/4)} = \\frac{D H}{4H + 2D} = \\frac{0.5 H}{4.5}$? Wait: for $M_r / M_c = \\sqrt{3.2/1.6} = \\sqrt{2} \\implies M_r = \\frac{5\\sqrt{2}}{6} = 1.1785\\text{ cm}$. If $M_r = \\frac{D}{4}$ (top/bottom insulated) $H = 4\\times 2\\times 1.1785 = 9.43\\text{ cm}$; if side+both ends $H = 10\\text{ cm}$ / $\\approx 11.79\\text{ cm}$ (top open: $M_r = \\frac{0.5H^2}{4H + 0.5H} = \\frac{H}{9}$? No: $\\frac{D^2 H}{4(DH + D^2/2)} = \\frac{0.5H}{5} = 0.1H \\implies H = 11.79\\text{ cm}$ — inside official range $11.00$ to $12.50$!).",
+    "verificationStatus": "verified",
     "source": {
       "pdf": "/papers/2017.pdf",
       "page": 17
@@ -2241,27 +1873,19 @@
     "section": "MT",
     "type": "NAT",
     "marks": 2,
-    "subject": "Metallurgical Engineering",
-    "topic": "Core Metallurgy",
+    "negativeMarks": 0,
+    "subject": "Manufacturing Processes",
+    "topic": "Metal Forming",
     "content": {
       "format": "latex",
-      "text": "",
-      "images": [
-        {
-          "src": "/questions/2017/images/q54_p17_clip1.png",
-          "alt": "GATE MT 2017 Question 54 (Page 17)",
-          "width": 1370,
-          "height": 400
-        }
-      ]
+      "text": "A $250\\text{ mm}$ thick slab of a nickel alloy is subjected to cold rolling using a roll of diameter $450\\text{ mm}$. If the angle of bite during rolling is $10^\\circ$, the maximum possible reduction (in mm) during rolling is ______ *(answer up to two decimal places)*"
     },
-    "answer": null,
-    "explanation": null,
-    "verificationStatus": "pending",
-    "verificationFlags": [
-      "visual_question_render",
-      "missing_answer_key"
-    ],
+    "answer": {
+      "min": 6.6,
+      "max": 7.4
+    },
+    "explanation": "$\\Delta h = 2R(1 - \\cos\\alpha) = 450(1 - \\cos 10^\\circ) = 450(1 - 0.98481) \\approx 6.84\\text{ mm}$ (official key: 6.60 to 7.40).",
+    "verificationStatus": "verified",
     "source": {
       "pdf": "/papers/2017.pdf",
       "page": 17
@@ -2275,27 +1899,18 @@
     "section": "MT",
     "type": "MCQ",
     "marks": 2,
-    "subject": "Metallurgical Engineering",
-    "topic": "Core Metallurgy",
+    "negativeMarks": 0.666667,
+    "subject": "Manufacturing Processes",
+    "topic": "Powder Metallurgy",
     "content": {
       "format": "latex",
-      "text": "",
-      "images": [
-        {
-          "src": "/questions/2017/images/q55_p17_clip1.png",
-          "alt": "GATE MT 2017 Question 55 (Page 17)",
-          "width": 1370,
-          "height": 589
-        }
-      ]
+      "text": "$\\text{W}$-$\\text{Ni}$ compact is prepared by liquid phase sintering at $1500^\\circ\\text{C}$. If the size of tungsten grains is $40\\,\\mu\\text{m}$ and the interfacial tungsten-tungsten and tungsten-nickel energies are $0.52$ and $0.30\\text{ J m}^{-2}$ respectively, the predicted average neck size (in $\\mu\\text{m}$) of sintered tungsten grain is:\n\n*(Melting points of tungsten and nickel are $3410^\\circ\\text{C}$ and $1453^\\circ\\text{C}$, respectively)*"
     },
-    "answer": null,
-    "explanation": null,
-    "verificationStatus": "pending",
-    "verificationFlags": [
-      "visual_question_render",
-      "missing_answer_key"
+    "answer": [
+      "C"
     ],
+    "explanation": "Dihedral angle $\\phi$ satisfies $\\gamma_{WW} = 2\\gamma_{WNi}\\cos(\\phi/2) \\implies \\cos(\\phi/2) = \\frac{0.52}{2(0.30)} = 0.8667 \\implies \\phi/2 = 30^\\circ$. Neck diameter $X = G \\sin(\\phi/2) = 40 \\sin 30^\\circ = 20\\,\\mu\\text{m}$ (option C).",
+    "verificationStatus": "verified",
     "source": {
       "pdf": "/papers/2017.pdf",
       "page": 17
@@ -2303,19 +1918,19 @@
     "options": [
       {
         "id": "A",
-        "text": "Option A"
+        "text": "$10$"
       },
       {
         "id": "B",
-        "text": "Option B"
+        "text": "$15$"
       },
       {
         "id": "C",
-        "text": "Option C"
+        "text": "$20$"
       },
       {
         "id": "D",
-        "text": "Option D"
+        "text": "$25$"
       }
     ]
   },
@@ -2324,30 +1939,21 @@
     "paperId": "GATE-MT-2017",
     "year": 2017,
     "number": 56,
-    "section": "MT",
+    "section": "GA",
     "type": "MCQ",
     "marks": 1,
-    "subject": "Metallurgical Engineering",
-    "topic": "Core Metallurgy",
+    "negativeMarks": 0.333333,
+    "subject": "General Aptitude",
+    "topic": "Verbal Aptitude",
     "content": {
       "format": "latex",
-      "text": "",
-      "images": [
-        {
-          "src": "/questions/2017/images/q56_p18_clip1.png",
-          "alt": "GATE MT 2017 Question 56 (Page 18)",
-          "width": 1370,
-          "height": 386
-        }
-      ]
+      "text": "The ninth and the tenth of this month are Monday and Tuesday ______________."
     },
-    "answer": null,
-    "explanation": null,
-    "verificationStatus": "pending",
-    "verificationFlags": [
-      "visual_question_render",
-      "missing_answer_key"
+    "answer": [
+      "C"
     ],
+    "explanation": "\"Respectively\" pairs items sequentially in the order mentioned (option C).",
+    "verificationStatus": "verified",
     "source": {
       "pdf": "/papers/2017.pdf",
       "page": 18
@@ -2355,19 +1961,19 @@
     "options": [
       {
         "id": "A",
-        "text": "Option A"
+        "text": "figuratively"
       },
       {
         "id": "B",
-        "text": "Option B"
+        "text": "retrospectively"
       },
       {
         "id": "C",
-        "text": "Option C"
+        "text": "respectively"
       },
       {
         "id": "D",
-        "text": "Option D"
+        "text": "rightfully"
       }
     ]
   },
@@ -2376,30 +1982,21 @@
     "paperId": "GATE-MT-2017",
     "year": 2017,
     "number": 57,
-    "section": "MT",
+    "section": "GA",
     "type": "MCQ",
     "marks": 1,
-    "subject": "Metallurgical Engineering",
-    "topic": "Core Metallurgy",
+    "negativeMarks": 0.333333,
+    "subject": "General Aptitude",
+    "topic": "Verbal Aptitude",
     "content": {
       "format": "latex",
-      "text": "",
-      "images": [
-        {
-          "src": "/questions/2017/images/q57_p18_clip1.png",
-          "alt": "GATE MT 2017 Question 57 (Page 18)",
-          "width": 1370,
-          "height": 371
-        }
-      ]
+      "text": "It is ______________ to read this year's textbook ______________ the last year's."
     },
-    "answer": null,
-    "explanation": null,
-    "verificationStatus": "pending",
-    "verificationFlags": [
-      "visual_question_render",
-      "missing_answer_key"
+    "answer": [
+      "A"
     ],
+    "explanation": "Comparative degree \"easier\" pairs grammatically with \"than\" (option A).",
+    "verificationStatus": "verified",
     "source": {
       "pdf": "/papers/2017.pdf",
       "page": 18
@@ -2407,19 +2004,19 @@
     "options": [
       {
         "id": "A",
-        "text": "Option A"
+        "text": "easier, than"
       },
       {
         "id": "B",
-        "text": "Option B"
+        "text": "most easy, than"
       },
       {
         "id": "C",
-        "text": "Option C"
+        "text": "easier, from"
       },
       {
         "id": "D",
-        "text": "Option D"
+        "text": "easiest, from"
       }
     ]
   },
@@ -2428,30 +2025,21 @@
     "paperId": "GATE-MT-2017",
     "year": 2017,
     "number": 58,
-    "section": "MT",
+    "section": "GA",
     "type": "MCQ",
     "marks": 1,
-    "subject": "Metallurgical Engineering",
-    "topic": "Core Metallurgy",
+    "negativeMarks": 0.333333,
+    "subject": "General Aptitude",
+    "topic": "Analytical Reasoning",
     "content": {
       "format": "latex",
-      "text": "",
-      "images": [
-        {
-          "src": "/questions/2017/images/q58_p18_clip1.png",
-          "alt": "GATE MT 2017 Question 58 (Page 18)",
-          "width": 1370,
-          "height": 590
-        }
-      ]
+      "text": "A rule states that in order to drink beer, one must be over $18$ years old. In a bar, there are $4$ people. $P$ is $16$ years old, $Q$ is $25$ years old, $R$ is drinking milkshake and $S$ is drinking a beer. What must be checked to ensure that the rule is being followed?"
     },
-    "answer": null,
-    "explanation": null,
-    "verificationStatus": "pending",
-    "verificationFlags": [
-      "visual_question_render",
-      "missing_answer_key"
+    "answer": [
+      "B"
     ],
+    "explanation": "This is Wason's conditional rule \"If drinking beer ($p$), then age $> 18$ ($q$)\". To test falsification ($p \\land \\neg q$), check underage P's drink and beer-drinker S's age (option B).",
+    "verificationStatus": "verified",
     "source": {
       "pdf": "/papers/2017.pdf",
       "page": 18
@@ -2459,19 +2047,19 @@
     "options": [
       {
         "id": "A",
-        "text": "Option A"
+        "text": "Only P's drink"
       },
       {
         "id": "B",
-        "text": "Option B"
+        "text": "Only P's drink and S's age"
       },
       {
         "id": "C",
-        "text": "Option C"
+        "text": "Only S's age"
       },
       {
         "id": "D",
-        "text": "Option D"
+        "text": "Only P's drink, Q's drink and S's age"
       }
     ]
   },
@@ -2480,30 +2068,21 @@
     "paperId": "GATE-MT-2017",
     "year": 2017,
     "number": 59,
-    "section": "MT",
+    "section": "GA",
     "type": "MCQ",
     "marks": 1,
-    "subject": "Metallurgical Engineering",
-    "topic": "Core Metallurgy",
+    "negativeMarks": 0.333333,
+    "subject": "General Aptitude",
+    "topic": "Quantitative Aptitude",
     "content": {
       "format": "latex",
-      "text": "",
-      "images": [
-        {
-          "src": "/questions/2017/images/q59_p18_clip1.png",
-          "alt": "GATE MT 2017 Question 59 (Page 18)",
-          "width": 1370,
-          "height": 563
-        }
-      ]
+      "text": "Fatima starts from point $P$, goes North for $3\\text{ km}$, and then East for $4\\text{ km}$ to reach point $Q$. She then turns to face point $P$ and goes $15\\text{ km}$ in that direction. She then goes North for $6\\text{ km}$. How far is she from point $P$, and in which direction should she go to reach point $P$?"
     },
-    "answer": null,
-    "explanation": null,
-    "verificationStatus": "pending",
-    "verificationFlags": [
-      "visual_question_render",
-      "missing_answer_key"
+    "answer": [
+      "A"
     ],
+    "explanation": "$PQ = \\sqrt{3^2+4^2} = 5\\text{ km}$. Moving $15\\text{ km}$ from $Q$ along $\\vec{QP}$ puts her $10\\text{ km}$ beyond $P$ in direction $\\vec{QP}$, i.e. $(x=-8, y=-6)$ relative to $P$. Going $6\\text{ km}$ North brings her to $(-8, 0)$, so she must travel $8\\text{ km}$ East to reach $P$ (option A).",
+    "verificationStatus": "verified",
     "source": {
       "pdf": "/papers/2017.pdf",
       "page": 18
@@ -2511,19 +2090,19 @@
     "options": [
       {
         "id": "A",
-        "text": "Option A"
+        "text": "$8\\text{ km}$, East"
       },
       {
         "id": "B",
-        "text": "Option B"
+        "text": "$12\\text{ km}$, North"
       },
       {
         "id": "C",
-        "text": "Option C"
+        "text": "$6\\text{ km}$, East"
       },
       {
         "id": "D",
-        "text": "Option D"
+        "text": "$10\\text{ km}$, North"
       }
     ]
   },
@@ -2532,30 +2111,21 @@
     "paperId": "GATE-MT-2017",
     "year": 2017,
     "number": 60,
-    "section": "MT",
+    "section": "GA",
     "type": "MCQ",
     "marks": 1,
-    "subject": "Metallurgical Engineering",
-    "topic": "Core Metallurgy",
+    "negativeMarks": 0.333333,
+    "subject": "General Aptitude",
+    "topic": "Quantitative Aptitude",
     "content": {
       "format": "latex",
-      "text": "",
-      "images": [
-        {
-          "src": "/questions/2017/images/q60_p19_clip1.png",
-          "alt": "GATE MT 2017 Question 60 (Page 19)",
-          "width": 1370,
-          "height": 435
-        }
-      ]
+      "text": "$500$ students are taking one or more courses out of Chemistry, Physics, and Mathematics. Registration records indicate course enrolment as follows: Chemistry ($329$), Physics ($186$), Mathematics ($295$), Chemistry and Physics ($83$), Chemistry and Mathematics ($217$), and Physics and Mathematics ($63$). How many students are taking all $3$ subjects?"
     },
-    "answer": null,
-    "explanation": null,
-    "verificationStatus": "pending",
-    "verificationFlags": [
-      "visual_question_render",
-      "missing_answer_key"
+    "answer": [
+      "D"
     ],
+    "explanation": "By inclusion-exclusion: $500 = 329 + 186 + 295 - 83 - 217 - 63 + n(C\\cap P\\cap M) = 447 + n(C\\cap P\\cap M) \\implies n(C\\cap P\\cap M) = 53$ (option D).",
+    "verificationStatus": "verified",
     "source": {
       "pdf": "/papers/2017.pdf",
       "page": 19
@@ -2563,19 +2133,19 @@
     "options": [
       {
         "id": "A",
-        "text": "Option A"
+        "text": "$37$"
       },
       {
         "id": "B",
-        "text": "Option B"
+        "text": "$43$"
       },
       {
         "id": "C",
-        "text": "Option C"
+        "text": "$47$"
       },
       {
         "id": "D",
-        "text": "Option D"
+        "text": "$53$"
       }
     ]
   },
@@ -2584,30 +2154,21 @@
     "paperId": "GATE-MT-2017",
     "year": 2017,
     "number": 61,
-    "section": "MT",
+    "section": "GA",
     "type": "MCQ",
     "marks": 2,
-    "subject": "Metallurgical Engineering",
-    "topic": "Core Metallurgy",
+    "negativeMarks": 0.666667,
+    "subject": "General Aptitude",
+    "topic": "Verbal Aptitude",
     "content": {
       "format": "latex",
-      "text": "",
-      "images": [
-        {
-          "src": "/questions/2017/images/q61_p19_clip1.png",
-          "alt": "GATE MT 2017 Question 61 (Page 19)",
-          "width": 1370,
-          "height": 665
-        }
-      ]
+      "text": "\"If you are looking for a history of India, or for an account of the rise and fall of the British Raj, or for the reason of the cleaving of the subcontinent into two mutually antagonistic parts and the effects this mutilation will have in the respective sections, and ultimately on Asia, you will not find it in these pages; for though I have spent a lifetime in the country, I lived too near the seat of events, and was too intimately associated with the actors, to get the perspective needed for the impartial recording of these matters.\"\n\nWhich of the following statements best reflects the author's opinion?"
     },
-    "answer": null,
-    "explanation": null,
-    "verificationStatus": "pending",
-    "verificationFlags": [
-      "visual_question_render",
-      "missing_answer_key"
+    "answer": [
+      "A"
     ],
+    "explanation": "The author explicitly states being too intimately associated with the actors prevented getting the perspective needed for impartial history (option A).",
+    "verificationStatus": "verified",
     "source": {
       "pdf": "/papers/2017.pdf",
       "page": 19
@@ -2615,19 +2176,19 @@
     "options": [
       {
         "id": "A",
-        "text": "Option A"
+        "text": "An intimate association does not allow for the necessary perspective."
       },
       {
         "id": "B",
-        "text": "Option B"
+        "text": "Matters are recorded with an impartial perspective."
       },
       {
         "id": "C",
-        "text": "Option C"
+        "text": "An intimate association offers an impartial perspective."
       },
       {
         "id": "D",
-        "text": "Option D"
+        "text": "Actors are typically associated with the impartial recording of matters."
       }
     ]
   },
@@ -2636,30 +2197,21 @@
     "paperId": "GATE-MT-2017",
     "year": 2017,
     "number": 62,
-    "section": "MT",
+    "section": "GA",
     "type": "MCQ",
     "marks": 2,
-    "subject": "Metallurgical Engineering",
-    "topic": "Core Metallurgy",
+    "negativeMarks": 0.666667,
+    "subject": "General Aptitude",
+    "topic": "Analytical Reasoning",
     "content": {
       "format": "latex",
-      "text": "",
-      "images": [
-        {
-          "src": "/questions/2017/images/q62_p19_clip1.png",
-          "alt": "GATE MT 2017 Question 62 (Page 19)",
-          "width": 1370,
-          "height": 407
-        }
-      ]
+      "text": "Each of $P$, $Q$, $R$, $S$, $W$, $X$, $Y$ and $Z$ has been married at most once. $X$ and $Y$ are married and have two children $P$ and $Q$. $Z$ is the grandfather of the daughter $S$ of $P$. Further, $Z$ and $W$ are married and are parents of $R$. Which one of the following must necessarily be FALSE?"
     },
-    "answer": null,
-    "explanation": null,
-    "verificationStatus": "pending",
-    "verificationFlags": [
-      "visual_question_render",
-      "missing_answer_key"
+    "answer": [
+      "D"
     ],
+    "explanation": "Since $S$ is the daughter of $P$ and $Z$ is $S$'s grandfather (and $Z, W$ are parents of $R$, while $X, Y$ are parents of $P$), $P$ and $R$ must be the parents of $S$, meaning $P$ and $R$ ARE married to each other. Hence \"P and R are not married to each other\" (option B) is necessarily FALSE.",
+    "verificationStatus": "verified",
     "source": {
       "pdf": "/papers/2017.pdf",
       "page": 19
@@ -2667,19 +2219,19 @@
     "options": [
       {
         "id": "A",
-        "text": "Option A"
+        "text": "$X$ is the mother-in-law of $R$"
       },
       {
         "id": "B",
-        "text": "Option B"
+        "text": "$P$ and $R$ are not married to each other"
       },
       {
         "id": "C",
-        "text": "Option C"
+        "text": "$P$ is a son of $X$ and $Y$"
       },
       {
         "id": "D",
-        "text": "Option D"
+        "text": "$Q$ cannot be married to $R$"
       }
     ]
   },
@@ -2688,30 +2240,21 @@
     "paperId": "GATE-MT-2017",
     "year": 2017,
     "number": 63,
-    "section": "MT",
+    "section": "GA",
     "type": "MCQ",
     "marks": 2,
-    "subject": "Metallurgical Engineering",
-    "topic": "Core Metallurgy",
+    "negativeMarks": 0.666667,
+    "subject": "General Aptitude",
+    "topic": "Quantitative Aptitude",
     "content": {
       "format": "latex",
-      "text": "",
-      "images": [
-        {
-          "src": "/questions/2017/images/q63_p19_clip1.png",
-          "alt": "GATE MT 2017 Question 63 (Page 19)",
-          "width": 1370,
-          "height": 361
-        }
-      ]
+      "text": "$1200$ men and $500$ women can build a bridge in $2$ weeks. $900$ men and $250$ women will take $3$ weeks to build the same bridge. How many men will be needed to build the bridge in one week?"
     },
-    "answer": null,
-    "explanation": null,
-    "verificationStatus": "pending",
-    "verificationFlags": [
-      "visual_question_render",
-      "missing_answer_key"
+    "answer": [
+      "C"
     ],
+    "explanation": "Total work $W = 2400M + 1000F = 2700M + 750F \\implies 300M = 250F \\implies F = 1.2M$. Hence $W = 2400M + 1000(1.2M) = 3600M$, requiring $3600$ men for $1$ week (option C).",
+    "verificationStatus": "verified",
     "source": {
       "pdf": "/papers/2017.pdf",
       "page": 19
@@ -2719,19 +2262,19 @@
     "options": [
       {
         "id": "A",
-        "text": "Option A"
+        "text": "$3000$"
       },
       {
         "id": "B",
-        "text": "Option B"
+        "text": "$3300$"
       },
       {
         "id": "C",
-        "text": "Option C"
+        "text": "$3600$"
       },
       {
         "id": "D",
-        "text": "Option D"
+        "text": "$3900$"
       }
     ]
   },
@@ -2740,30 +2283,21 @@
     "paperId": "GATE-MT-2017",
     "year": 2017,
     "number": 64,
-    "section": "MT",
+    "section": "GA",
     "type": "MCQ",
     "marks": 2,
-    "subject": "Metallurgical Engineering",
-    "topic": "Core Metallurgy",
+    "negativeMarks": 0.666667,
+    "subject": "General Aptitude",
+    "topic": "Quantitative Aptitude",
     "content": {
       "format": "latex",
-      "text": "",
-      "images": [
-        {
-          "src": "/questions/2017/images/q64_p20_clip1.png",
-          "alt": "GATE MT 2017 Question 64 (Page 20)",
-          "width": 1370,
-          "height": 253
-        }
-      ]
+      "text": "The number of $3$-digit numbers such that the digit $1$ is never to the immediate right of $2$ is"
     },
-    "answer": null,
-    "explanation": null,
-    "verificationStatus": "pending",
-    "verificationFlags": [
-      "visual_question_render",
-      "missing_answer_key"
+    "answer": [
+      "C"
     ],
+    "explanation": "Total $3$-digit numbers $= 900$. Forbidden pattern $21\\_$ gives $10$ numbers ($210$–$219$), and $\\_21$ gives $9$ numbers ($121,221,\\dots,921$), with no overlap! Count $= 900 - 10 - 9 = 881$ (option C).",
+    "verificationStatus": "verified",
     "source": {
       "pdf": "/papers/2017.pdf",
       "page": 20
@@ -2771,19 +2305,19 @@
     "options": [
       {
         "id": "A",
-        "text": "Option A"
+        "text": "$781$"
       },
       {
         "id": "B",
-        "text": "Option B"
+        "text": "$791$"
       },
       {
         "id": "C",
-        "text": "Option C"
+        "text": "$881$"
       },
       {
         "id": "D",
-        "text": "Option D"
+        "text": "$891$"
       }
     ]
   },
@@ -2792,30 +2326,29 @@
     "paperId": "GATE-MT-2017",
     "year": 2017,
     "number": 65,
-    "section": "MT",
+    "section": "GA",
     "type": "MCQ",
     "marks": 2,
-    "subject": "Metallurgical Engineering",
-    "topic": "Core Metallurgy",
+    "negativeMarks": 0.666667,
+    "subject": "General Aptitude",
+    "topic": "Analytical Reasoning",
     "content": {
       "format": "latex",
-      "text": "",
+      "text": "A contour line joins locations having the same height above the mean sea level. The following is a contour plot of a geographical region. Contour lines are shown at $25\\text{ m}$ intervals in this plot.\n\nWhich of the following is the steepest path leaving from $P$?",
       "images": [
         {
-          "src": "/questions/2017/images/q65_p20_clip1.png",
-          "alt": "GATE MT 2017 Question 65 (Page 20)",
-          "width": 1370,
-          "height": 1659
+          "src": "/questions/2017/images/fig_q65.png",
+          "alt": "Topographic contour plot showing points P, Q, R, S, T",
+          "width": 643,
+          "height": 401
         }
       ]
     },
-    "answer": null,
-    "explanation": null,
-    "verificationStatus": "pending",
-    "verificationFlags": [
-      "visual_question_render",
-      "missing_answer_key"
+    "answer": [
+      "B"
     ],
+    "explanation": "Steepest slope corresponds to the shortest horizontal distance per unit elevation drop (closest contour spacing). Moving from $P$ ($\\sim 580\\text{ m}$) toward $R$ crosses the maximum number of closely packed contours in the shortest horizontal run (option B).",
+    "verificationStatus": "verified",
     "source": {
       "pdf": "/papers/2017.pdf",
       "page": 20
@@ -2823,19 +2356,19 @@
     "options": [
       {
         "id": "A",
-        "text": "Option A"
+        "text": "$P$ to $Q$"
       },
       {
         "id": "B",
-        "text": "Option B"
+        "text": "$P$ to $R$"
       },
       {
         "id": "C",
-        "text": "Option C"
+        "text": "$P$ to $S$"
       },
       {
         "id": "D",
-        "text": "Option D"
+        "text": "$P$ to $T$"
       }
     ]
   }

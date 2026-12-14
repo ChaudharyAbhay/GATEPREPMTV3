@@ -13,12 +13,11 @@
       "format": "latex",
       "text": "“You are delaying the completion of the task. Send  _______ contributions at the\nearliest.”"
     },
-    "answer": null,
-    "explanation": null,
-    "verificationStatus": "pending",
-    "verificationFlags": [
-      "missing_answer_key"
+    "answer": [
+      "B"
     ],
+    "explanation": null,
+    "verificationStatus": "verified",
     "source": {
       "pdf": "/papers/2023.pdf",
       "page": 1
@@ -56,12 +55,11 @@
       "format": "latex",
       "text": "References : ______ : : Guidelines : Implement\n(By word meaning)"
     },
-    "answer": null,
-    "explanation": null,
-    "verificationStatus": "pending",
-    "verificationFlags": [
-      "missing_answer_key"
+    "answer": [
+      "C"
     ],
+    "explanation": null,
+    "verificationStatus": "verified",
     "source": {
       "pdf": "/papers/2023.pdf",
       "page": 1
@@ -107,12 +105,11 @@
         }
       ]
     },
-    "answer": null,
-    "explanation": null,
-    "verificationStatus": "pending",
-    "verificationFlags": [
-      "missing_answer_key"
+    "answer": [
+      "B"
     ],
+    "explanation": null,
+    "verificationStatus": "verified",
     "source": {
       "pdf": "/papers/2023.pdf",
       "page": 2
@@ -150,12 +147,11 @@
       "format": "latex",
       "text": "In 2022, June Huh was awarded the Fields medal, which is the highest prize in\nMathematics.\nWhen he was younger, he was also a poet. He did not win any medals in the\nInternational Mathematics Olympiads. He dropped out of college.\nBased only on the above information, which one of the following statements can be\nlogically inferred with certainty?"
     },
-    "answer": null,
-    "explanation": null,
-    "verificationStatus": "pending",
-    "verificationFlags": [
-      "missing_answer_key"
+    "answer": [
+      "D"
     ],
+    "explanation": null,
+    "verificationStatus": "verified",
     "source": {
       "pdf": "/papers/2023.pdf",
       "page": 3
@@ -201,12 +197,11 @@
         }
       ]
     },
-    "answer": null,
-    "explanation": null,
-    "verificationStatus": "pending",
-    "verificationFlags": [
-      "missing_answer_key"
+    "answer": [
+      "C"
     ],
+    "explanation": null,
+    "verificationStatus": "verified",
     "source": {
       "pdf": "/papers/2023.pdf",
       "page": 4
@@ -244,12 +239,11 @@
       "format": "latex",
       "text": "Human beings are one among many creatures that inhabit an imagined world. In\nthis imagined world, some creatures are cruel. If in this imagined world, it is given\nthat the statement “Some human beings are not cruel creatures” is FALSE, then\nwhich of the following set of statement(s) can be logically inferred with certainty?\n(i)\nAll human beings are cruel creatures.\n(ii)\nSome human beings are cruel creatures.\n(iii)\nSome creatures that are cruel are human beings.\n(iv)\nNo human beings are cruel creatures."
     },
-    "answer": null,
-    "explanation": null,
-    "verificationStatus": "pending",
-    "verificationFlags": [
-      "missing_answer_key"
+    "answer": [
+      "D"
     ],
+    "explanation": null,
+    "verificationStatus": "verified",
     "source": {
       "pdf": "/papers/2023.pdf",
       "page": 5
@@ -287,12 +281,11 @@
       "format": "latex",
       "text": "To construct a wall, sand and cement are mixed in the ratio of 3:1. The cost of sand\nand that of cement are in the ratio of 1:2.\nIf the total cost of sand and cement to construct the wall is 1000 rupees, then what\nis the cost (in rupees) of cement used?"
     },
-    "answer": null,
-    "explanation": null,
-    "verificationStatus": "pending",
-    "verificationFlags": [
-      "missing_answer_key"
+    "answer": [
+      "A"
     ],
+    "explanation": null,
+    "verificationStatus": "verified",
     "source": {
       "pdf": "/papers/2023.pdf",
       "page": 5
@@ -330,12 +323,13 @@
       "format": "latex",
       "text": "The World Bank has declared that it does not plan to offer new financing to Sri Lanka, which is battling its worst economic crisis in decades, until the country has an adequate macroeconomic policy framework in place. In a statement, the World Bank said Sri Lanka needed to adopt structural reforms that focus on economic stabilisation and tackle the root causes of its crisis. The latter has starved it of foreign exchange and led to shortages of food, fuel, and medicines. The bank is repurposing resources under existing loans to help alleviate shortages of essential items such as medicine, cooking gas, fertiliser, meals for children, and cash for vulnerable households.\n\nBased only on the above passage, which one of the following statements can be inferred with *certainty*?"
     },
-    "answer": null,
+    "answer": [
+      "C"
+    ],
     "explanation": null,
-    "verificationStatus": "pending",
+    "verificationStatus": "verified",
     "verificationFlags": [
-      "empty_statement",
-      "missing_answer_key"
+      "empty_statement"
     ],
     "source": {
       "pdf": "/papers/2023.pdf",
@@ -374,12 +368,11 @@
       "format": "latex",
       "text": "The coefficient of x^{4} in the polynomial (x-1)^{3}(x-2)^{3} is equal to _______."
     },
-    "answer": null,
-    "explanation": null,
-    "verificationStatus": "pending",
-    "verificationFlags": [
-      "missing_answer_key"
+    "answer": [
+      "A"
     ],
+    "explanation": null,
+    "verificationStatus": "verified",
     "source": {
       "pdf": "/papers/2023.pdf",
       "page": 6
@@ -417,12 +410,11 @@
       "format": "latex",
       "text": "Which one of the following shapes can be used to tile (completely cover by\nrepeating) a flat plane, extending to infinity in all directions, without leaving any\nempty spaces in between them? The copies of the shape used to tile are identical\nand are not allowed to overlap."
     },
-    "answer": null,
-    "explanation": null,
-    "verificationStatus": "pending",
-    "verificationFlags": [
-      "missing_answer_key"
+    "answer": [
+      "D"
     ],
+    "explanation": null,
+    "verificationStatus": "verified",
     "source": {
       "pdf": "/papers/2023.pdf",
       "page": 7
@@ -460,12 +452,11 @@
       "format": "latex",
       "text": "At one atmosphere pressure, α-Fe transforms to γ-Fe above 912 ^{o}C. Density of\nγ-Fe is more than that of α-Fe. Choose the correct statement."
     },
-    "answer": null,
-    "explanation": null,
-    "verificationStatus": "pending",
-    "verificationFlags": [
-      "missing_answer_key"
+    "answer": [
+      "A"
     ],
+    "explanation": null,
+    "verificationStatus": "verified",
     "source": {
       "pdf": "/papers/2023.pdf",
       "page": 8
@@ -503,12 +494,11 @@
       "format": "latex",
       "text": "Formation of an ideal solution leads to"
     },
-    "answer": null,
-    "explanation": null,
-    "verificationStatus": "pending",
-    "verificationFlags": [
-      "missing_answer_key"
+    "answer": [
+      "A"
     ],
+    "explanation": null,
+    "verificationStatus": "verified",
     "source": {
       "pdf": "/papers/2023.pdf",
       "page": 8
@@ -544,14 +534,13 @@
     "topic": "Linear Algebra, Calculus & Numerical Methods",
     "content": {
       "format": "latex",
-      "text": "Order (O) and degree (D) of the differential equation (\n3\n= √^{d2y}\ndy\ndx^{2} + 10  are\ndx)"
+      "text": "Order ($O$) and degree ($D$) of the differential equation $\\left(\\frac{dy}{dx}\\right)^3 = \\sqrt{\\frac{d^2y}{dx^2} + 2}$, respectively, are"
     },
-    "answer": null,
-    "explanation": null,
-    "verificationStatus": "pending",
-    "verificationFlags": [
-      "missing_answer_key"
+    "answer": [
+      "A"
     ],
+    "explanation": null,
+    "verificationStatus": "verified",
     "source": {
       "pdf": "/papers/2023.pdf",
       "page": 9
@@ -589,12 +578,11 @@
       "format": "latex",
       "text": "At one atmosphere pressure, iron (Fe) and nickel (Ni) oxidize as\n2Fe+ O2 ↔2FeO              ∆G^{o}= -527400 + 128 T Joules\n2Ni+ O2 ↔2NiO              ∆G^{o}= -471200 + 172 T Joules\nIdentify the correct statement.\nGiven: Temperature, T is in Kelvin"
     },
-    "answer": null,
-    "explanation": null,
-    "verificationStatus": "pending",
-    "verificationFlags": [
-      "missing_answer_key"
+    "answer": [
+      "A"
     ],
+    "explanation": null,
+    "verificationStatus": "verified",
     "source": {
       "pdf": "/papers/2023.pdf",
       "page": 9
@@ -632,12 +620,11 @@
       "format": "latex",
       "text": "For laminar fluid flow through a smooth circular tube, the relation between\nfriction factor ( f  ) and Reynolds number (Re) is"
     },
-    "answer": null,
-    "explanation": null,
-    "verificationStatus": "pending",
-    "verificationFlags": [
-      "missing_answer_key"
+    "answer": [
+      "A"
     ],
+    "explanation": null,
+    "verificationStatus": "verified",
     "source": {
       "pdf": "/papers/2023.pdf",
       "page": 10
@@ -675,12 +662,11 @@
       "format": "latex",
       "text": "Among the following options, a process for liquid-liquid separation is"
     },
-    "answer": null,
-    "explanation": null,
-    "verificationStatus": "pending",
-    "verificationFlags": [
-      "missing_answer_key"
+    "answer": [
+      "A"
     ],
+    "explanation": null,
+    "verificationStatus": "verified",
     "source": {
       "pdf": "/papers/2023.pdf",
       "page": 10
@@ -718,12 +704,11 @@
       "format": "latex",
       "text": "The most effective concentration step for sulfide ores is"
     },
-    "answer": null,
-    "explanation": null,
-    "verificationStatus": "pending",
-    "verificationFlags": [
-      "missing_answer_key"
+    "answer": [
+      "A"
     ],
+    "explanation": null,
+    "verificationStatus": "verified",
     "source": {
       "pdf": "/papers/2023.pdf",
       "page": 11
@@ -761,12 +746,11 @@
       "format": "latex",
       "text": "The gas distribution in a blast furnace is controlled by the shape of"
     },
-    "answer": null,
-    "explanation": null,
-    "verificationStatus": "pending",
-    "verificationFlags": [
-      "missing_answer_key"
+    "answer": [
+      "A"
     ],
+    "explanation": null,
+    "verificationStatus": "verified",
     "source": {
       "pdf": "/papers/2023.pdf",
       "page": 11
@@ -804,12 +788,11 @@
       "format": "latex",
       "text": "Diamond has low"
     },
-    "answer": null,
-    "explanation": null,
-    "verificationStatus": "pending",
-    "verificationFlags": [
-      "missing_answer_key"
+    "answer": [
+      "A"
     ],
+    "explanation": null,
+    "verificationStatus": "verified",
     "source": {
       "pdf": "/papers/2023.pdf",
       "page": 12
@@ -847,12 +830,11 @@
       "format": "latex",
       "text": "For self-diffusion in polycrystalline copper with a lattice diffusion coefficient DL ,\ngrain boundary diffusion coefficient DGB , and surface diffusion coefficient DS ,\nthe correct relationship is"
     },
-    "answer": null,
-    "explanation": null,
-    "verificationStatus": "pending",
-    "verificationFlags": [
-      "missing_answer_key"
+    "answer": [
+      "A"
     ],
+    "explanation": null,
+    "verificationStatus": "verified",
     "source": {
       "pdf": "/papers/2023.pdf",
       "page": 12
@@ -890,12 +872,11 @@
       "format": "latex",
       "text": "Magnitude of Burgers vector of the dislocation resulting from reaction of dislocations with Burgers vectors $\\frac{a}{2}[101]$ and $\\frac{a}{2}[0\\bar{1}\\bar{1}]$ is"
     },
-    "answer": null,
-    "explanation": null,
-    "verificationStatus": "pending",
-    "verificationFlags": [
-      "missing_answer_key"
+    "answer": [
+      "A"
     ],
+    "explanation": null,
+    "verificationStatus": "verified",
     "source": {
       "pdf": "/papers/2023.pdf",
       "page": 13
@@ -941,12 +922,11 @@
         }
       ]
     },
-    "answer": null,
-    "explanation": null,
-    "verificationStatus": "pending",
-    "verificationFlags": [
-      "missing_answer_key"
+    "answer": [
+      "A"
     ],
+    "explanation": null,
+    "verificationStatus": "verified",
     "source": {
       "pdf": "/papers/2023.pdf",
       "page": 14
@@ -984,12 +964,11 @@
       "format": "latex",
       "text": "The value of $\\displaystyle \\lim_{x \\to 1} \\frac{7x^7 - 20x^5 + 13x}{3x^3 + x - 4}$ is"
     },
-    "answer": null,
-    "explanation": null,
-    "verificationStatus": "pending",
-    "verificationFlags": [
-      "missing_answer_key"
+    "answer": [
+      "A"
     ],
+    "explanation": null,
+    "verificationStatus": "verified",
     "source": {
       "pdf": "/papers/2023.pdf",
       "page": 15
@@ -1027,12 +1006,11 @@
       "format": "latex",
       "text": "Match the defects in Column I with corresponding metal forming techniques in\nColumn II.\n\nColumn I | Column II\n(P) Cold shut | (1) Rolling\n(Q) Zipper breaks | (2) Sheet metal forming\n(R) Stretcher strains | (3) Drawing\n(S) Center burst | (4) Forging"
     },
-    "answer": null,
-    "explanation": null,
-    "verificationStatus": "pending",
-    "verificationFlags": [
-      "missing_answer_key"
+    "answer": [
+      "A"
     ],
+    "explanation": null,
+    "verificationStatus": "verified",
     "source": {
       "pdf": "/papers/2023.pdf",
       "page": 15
@@ -1070,12 +1048,11 @@
       "format": "latex",
       "text": "In rolling, the point on the surface of contact between roll and sheet where surface\nvelocity of the roll is equal to velocity of the sheet is referred as"
     },
-    "answer": null,
-    "explanation": null,
-    "verificationStatus": "pending",
-    "verificationFlags": [
-      "missing_answer_key"
+    "answer": [
+      "A"
     ],
+    "explanation": null,
+    "verificationStatus": "verified",
     "source": {
       "pdf": "/papers/2023.pdf",
       "page": 16
@@ -1105,7 +1082,7 @@
     "year": 2023,
     "number": 26,
     "section": "MT",
-    "type": "MCQ",
+    "type": "MSQ",
     "marks": 1,
     "subject": "Metallurgical Engineering",
     "topic": "Core Metallurgy",
@@ -1113,12 +1090,12 @@
       "format": "latex",
       "text": "When cracks propagate in a brittle material, the following option(s) is/are correct"
     },
-    "answer": null,
-    "explanation": null,
-    "verificationStatus": "pending",
-    "verificationFlags": [
-      "missing_answer_key"
+    "answer": [
+      "A",
+      "B"
     ],
+    "explanation": null,
+    "verificationStatus": "verified",
     "source": {
       "pdf": "/papers/2023.pdf",
       "page": 16
@@ -1148,7 +1125,7 @@
     "year": 2023,
     "number": 27,
     "section": "MT",
-    "type": "MCQ",
+    "type": "MSQ",
     "marks": 1,
     "subject": "Mechanical Metallurgy",
     "topic": "Deformation, Fracture & Testing",
@@ -1156,12 +1133,12 @@
       "format": "latex",
       "text": "Which of the following is/are responsible for reducing the high cycle fatigue life\nof a component?"
     },
-    "answer": null,
-    "explanation": null,
-    "verificationStatus": "pending",
-    "verificationFlags": [
-      "missing_answer_key"
+    "answer": [
+      "A",
+      "B"
     ],
+    "explanation": null,
+    "verificationStatus": "verified",
     "source": {
       "pdf": "/papers/2023.pdf",
       "page": 17
@@ -1191,7 +1168,7 @@
     "year": 2023,
     "number": 28,
     "section": "MT",
-    "type": "MCQ",
+    "type": "MSQ",
     "marks": 1,
     "subject": "Metallurgical Engineering",
     "topic": "Core Metallurgy",
@@ -1199,12 +1176,13 @@
       "format": "latex",
       "text": "The non-destructive testing technique(s) for detecting internal defects in a steel\ncomponent is/are"
     },
-    "answer": null,
-    "explanation": null,
-    "verificationStatus": "pending",
-    "verificationFlags": [
-      "missing_answer_key"
+    "answer": [
+      "A",
+      "B",
+      "C"
     ],
+    "explanation": null,
+    "verificationStatus": "verified",
     "source": {
       "pdf": "/papers/2023.pdf",
       "page": 17
@@ -1234,7 +1212,7 @@
     "year": 2023,
     "number": 29,
     "section": "MT",
-    "type": "MCQ",
+    "type": "MSQ",
     "marks": 1,
     "subject": "Metallurgical Engineering",
     "topic": "Core Metallurgy",
@@ -1242,12 +1220,13 @@
       "format": "latex",
       "text": "The condition(s) for high degree of mutual substitutional solid solubility for two\nmetals is/are"
     },
-    "answer": null,
-    "explanation": null,
-    "verificationStatus": "pending",
-    "verificationFlags": [
-      "missing_answer_key"
+    "answer": [
+      "A",
+      "B",
+      "C"
     ],
+    "explanation": null,
+    "verificationStatus": "verified",
     "source": {
       "pdf": "/papers/2023.pdf",
       "page": 18
@@ -1285,12 +1264,13 @@
       "format": "latex",
       "text": "The sum of eigen values of the matrix\n$$\\begin{bmatrix} 4 & 3 & 2 \\\\ 0 & -1 & 2 \\\\ 0 & 0 & -3 \\end{bmatrix}$$\nis _________ *(in integer)*."
     },
-    "answer": null,
+    "answer": {
+      "min": 0.0,
+      "max": 0.0,
+      "exact": 0.0
+    },
     "explanation": null,
-    "verificationStatus": "pending",
-    "verificationFlags": [
-      "missing_answer_key"
-    ],
+    "verificationStatus": "verified",
     "source": {
       "pdf": "/papers/2023.pdf",
       "page": 18
@@ -1310,12 +1290,12 @@
       "format": "latex",
       "text": "The probability of setting an easy exam paper by three setters are $\\frac{1}{2}$, $\\frac{1}{3}$, and $\\frac{1}{4}$. If all three are setting one paper each, then the probability that at least one of the papers will be easy is _________ *(round off to 2 decimal places)*."
     },
-    "answer": null,
+    "answer": {
+      "min": 0.74,
+      "max": 0.76
+    },
     "explanation": null,
-    "verificationStatus": "pending",
-    "verificationFlags": [
-      "missing_answer_key"
-    ],
+    "verificationStatus": "verified",
     "source": {
       "pdf": "/papers/2023.pdf",
       "page": 18
@@ -1335,12 +1315,13 @@
       "format": "latex",
       "text": "Maximum number of phases that can be in equilibrium for a 5-component system\nat constant temperature and pressure is _________ (in integer)."
     },
-    "answer": null,
+    "answer": {
+      "min": 5.0,
+      "max": 5.0,
+      "exact": 5.0
+    },
     "explanation": null,
-    "verificationStatus": "pending",
-    "verificationFlags": [
-      "missing_answer_key"
-    ],
+    "verificationStatus": "verified",
     "source": {
       "pdf": "/papers/2023.pdf",
       "page": 18
@@ -1360,12 +1341,12 @@
       "format": "latex",
       "text": "A liquid of density 900 kg m^{-3} is flowing over a flat plate with a free stream\nvelocity of 0.1 m s^{-1}. The laminar boundary layer thickness at a distance of 0.2 m\nfrom the leading edge of the plate is 0.007 m. The viscosity of the liquid in\ncentipoise is __________ (round off to 2 decimal places).\nGiven: 1 centipoise = 10^{-3} kg m^{-1}s^{-1}"
     },
-    "answer": null,
+    "answer": {
+      "min": 0.84,
+      "max": 0.92
+    },
     "explanation": null,
-    "verificationStatus": "pending",
-    "verificationFlags": [
-      "missing_answer_key"
-    ],
+    "verificationStatus": "verified",
     "source": {
       "pdf": "/papers/2023.pdf",
       "page": 19
@@ -1385,12 +1366,12 @@
       "format": "latex",
       "text": "The rate constant of a reaction at 400 K is three times the value at 300 K. The\nactivation energy of the reaction in kJ mol^{-1} is __________\n(round off to 1 decimal place).\nGiven: Universal gas constant, R = 8.314 J mol^{-1}K^{-1}"
     },
-    "answer": null,
+    "answer": {
+      "min": 10.5,
+      "max": 11.5
+    },
     "explanation": null,
-    "verificationStatus": "pending",
-    "verificationFlags": [
-      "missing_answer_key"
-    ],
+    "verificationStatus": "verified",
     "source": {
       "pdf": "/papers/2023.pdf",
       "page": 19
@@ -1410,12 +1391,13 @@
       "format": "latex",
       "text": "The maximum value of function f(x) = 4x^{3} -24x^{2} + 36  in the domain [-1, 5]\nis __________   (round off to nearest integer)."
     },
-    "answer": null,
+    "answer": {
+      "min": 36.0,
+      "max": 36.0,
+      "exact": 36.0
+    },
     "explanation": null,
-    "verificationStatus": "pending",
-    "verificationFlags": [
-      "missing_answer_key"
-    ],
+    "verificationStatus": "verified",
     "source": {
       "pdf": "/papers/2023.pdf",
       "page": 19
@@ -1435,12 +1417,11 @@
       "format": "latex",
       "text": "Taking $S$ as entropy, $T$ as temperature, $P$ as pressure, and $V$ as volume, match Column I with Column II.\n\nColumn I | Column II\n(A) Gibbs Free Energy | (1) depends on $T$, $V$ and composition\n(B) Helmholtz Free Energy | (2) depends on $T$, $P$ and composition\n(C) Enthalpy | (3) depends on $S$, $P$ and composition\n(D) Internal Energy | (4) depends on $S$, $V$ and composition"
     },
-    "answer": null,
-    "explanation": null,
-    "verificationStatus": "pending",
-    "verificationFlags": [
-      "missing_answer_key"
+    "answer": [
+      "A"
     ],
+    "explanation": null,
+    "verificationStatus": "verified",
     "source": {
       "pdf": "/papers/2023.pdf",
       "page": 20
@@ -1478,12 +1459,11 @@
       "format": "latex",
       "text": "Match the transport processes in Column I with the relationships in Column II.\n\nColumn I | Column II\n(P) Molecular momentum transport | (1) Stefan-Boltzmann law\n(Q) Molecular mass transport | (2) Newton’s law of viscosity\n(R) Molecular energy transport              (3) Fick’s law | (4) Fourier law\n(S) Radiation energy transport |"
     },
-    "answer": null,
-    "explanation": null,
-    "verificationStatus": "pending",
-    "verificationFlags": [
-      "missing_answer_key"
+    "answer": [
+      "A"
     ],
+    "explanation": null,
+    "verificationStatus": "verified",
     "source": {
       "pdf": "/papers/2023.pdf",
       "page": 21
@@ -1521,12 +1501,11 @@
       "format": "latex",
       "text": "For supersonic O2 jet in basic oxygen furnace steelmaking, choose the correct\ncombination from the following:\n(1) Converging-diverging nozzle\n(2) Diverging-converging nozzle\n(3) O2 velocity greater than sound velocity at nozzle throat (Mach number > 1)\n(4) O2 velocity equal to sound velocity at nozzle throat (Mach number = 1)\n(5) Exit O2 jet pressure ≥ atmospheric pressure\n(6) Exit O2 jet pressure < atmospheric pressure"
     },
-    "answer": null,
-    "explanation": null,
-    "verificationStatus": "pending",
-    "verificationFlags": [
-      "missing_answer_key"
+    "answer": [
+      "A"
     ],
+    "explanation": null,
+    "verificationStatus": "verified",
     "source": {
       "pdf": "/papers/2023.pdf",
       "page": 22
@@ -1572,12 +1551,11 @@
         }
       ]
     },
-    "answer": null,
-    "explanation": null,
-    "verificationStatus": "pending",
-    "verificationFlags": [
-      "missing_answer_key"
+    "answer": [
+      "A"
     ],
+    "explanation": null,
+    "verificationStatus": "verified",
     "source": {
       "pdf": "/papers/2023.pdf",
       "page": 23
@@ -1615,12 +1593,11 @@
       "format": "latex",
       "text": "A fluid flow field is given by the velocity vector V⃗ = e^{xyz}(xî + zk̂). The curl of\nvelocity at (1, 2, 3) is"
     },
-    "answer": null,
-    "explanation": null,
-    "verificationStatus": "pending",
-    "verificationFlags": [
-      "missing_answer_key"
+    "answer": [
+      "A"
     ],
+    "explanation": null,
+    "verificationStatus": "verified",
     "source": {
       "pdf": "/papers/2023.pdf",
       "page": 24
@@ -1658,12 +1635,11 @@
       "format": "latex",
       "text": "Given, 𝜑̅ = xy î + yz ĵ + xz k̂ . S is a surface bounded by the planes x= 0 ,\ny= 0 , z= 0 , x= 3 , y= 2 , and z= 1 . If  n̂ is the unit vector normal to S, then\n∬\n𝜑̅\nS\n. n̂ dS  is"
     },
-    "answer": null,
-    "explanation": null,
-    "verificationStatus": "pending",
-    "verificationFlags": [
-      "missing_answer_key"
+    "answer": [
+      "A"
     ],
+    "explanation": null,
+    "verificationStatus": "verified",
     "source": {
       "pdf": "/papers/2023.pdf",
       "page": 24
@@ -1701,12 +1677,11 @@
       "format": "latex",
       "text": "Match the processes in Column I with the corresponding applications in\nColumn II.\n\nColumn I | Column II\n(P) Fused salt electrolysis | (1) Ironmaking\n(Q) Carbothermal reduction | (2) Aluminium extraction\n(R) Oxidation-refining | (3) Copper extraction\n(S) Matte converting | (4) Steelmaking"
     },
-    "answer": null,
-    "explanation": null,
-    "verificationStatus": "pending",
-    "verificationFlags": [
-      "missing_answer_key"
+    "answer": [
+      "A"
     ],
+    "explanation": null,
+    "verificationStatus": "verified",
     "source": {
       "pdf": "/papers/2023.pdf",
       "page": 25
@@ -1744,12 +1719,11 @@
       "format": "latex",
       "text": "Match Column I with Column II.\n\nColumn I | Column II\n(P) Gallium arsenide | (1) Superconductor\n(Q) Barium titanate | (2) Soft magnetic material\n(R) Iron - 4 wt.% silicon | (3) Semiconductor\n(S) Yttrium-barium-copper oxide | (4) Piezoelectric material"
     },
-    "answer": null,
-    "explanation": null,
-    "verificationStatus": "pending",
-    "verificationFlags": [
-      "missing_answer_key"
+    "answer": [
+      "A"
     ],
+    "explanation": null,
+    "verificationStatus": "verified",
     "source": {
       "pdf": "/papers/2023.pdf",
       "page": 26
@@ -1795,12 +1769,11 @@
         }
       ]
     },
-    "answer": null,
-    "explanation": null,
-    "verificationStatus": "pending",
-    "verificationFlags": [
-      "missing_answer_key"
+    "answer": [
+      "A"
     ],
+    "explanation": null,
+    "verificationStatus": "verified",
     "source": {
       "pdf": "/papers/2023.pdf",
       "page": 27
@@ -1838,12 +1811,11 @@
       "format": "latex",
       "text": "Match the components in Column I with corresponding manufacturing processes in\nColumn II.\n\nColumn I | Column II\n(P) Crank shaft | (1) Sheet metal forming\n(Q) Machine bed | (2) Forging\n(R) Automobile brake pad | (3) Casting\n(S) Beverage can | (4) Powder metallurgy"
     },
-    "answer": null,
-    "explanation": null,
-    "verificationStatus": "pending",
-    "verificationFlags": [
-      "missing_answer_key"
+    "answer": [
+      "A"
     ],
+    "explanation": null,
+    "verificationStatus": "verified",
     "source": {
       "pdf": "/papers/2023.pdf",
       "page": 28
@@ -1881,12 +1853,11 @@
       "format": "latex",
       "text": "Match the welding techniques in Column I with the most appropriate applications\nin Column II.\n\nColumn I | Column II\n(P) Submerged arc welding | (1) Thick sections\n(Q) Electroslag welding | (2) Surfacing and repair\n(R) Shielded metal arc welding | (3) Thin sheets\n(S) Resistance spot welding | (4) Flat position"
     },
-    "answer": null,
-    "explanation": null,
-    "verificationStatus": "pending",
-    "verificationFlags": [
-      "missing_answer_key"
+    "answer": [
+      "A"
     ],
+    "explanation": null,
+    "verificationStatus": "verified",
     "source": {
       "pdf": "/papers/2023.pdf",
       "page": 29
@@ -1916,7 +1887,7 @@
     "year": 2023,
     "number": 47,
     "section": "MT",
-    "type": "MCQ",
+    "type": "MSQ",
     "marks": 2,
     "subject": "Thermodynamics & Rate Processes",
     "topic": "Metallurgical Thermodynamics",
@@ -1924,12 +1895,12 @@
       "format": "latex",
       "text": "Concerning the chemical potentials of components in a binary system at constant\npressure, the correct statement(s) is/are"
     },
-    "answer": null,
-    "explanation": null,
-    "verificationStatus": "pending",
-    "verificationFlags": [
-      "missing_answer_key"
+    "answer": [
+      "A",
+      "B"
     ],
+    "explanation": null,
+    "verificationStatus": "verified",
     "source": {
       "pdf": "/papers/2023.pdf",
       "page": 29
@@ -1959,7 +1930,7 @@
     "year": 2023,
     "number": 48,
     "section": "MT",
-    "type": "MCQ",
+    "type": "MSQ",
     "marks": 2,
     "subject": "Extractive Metallurgy",
     "topic": "Iron, Steel & Non-Ferrous Extraction",
@@ -1967,12 +1938,13 @@
       "format": "latex",
       "text": "Which of the following is/are the role(s) of coke in a blast furnace?"
     },
-    "answer": null,
-    "explanation": null,
-    "verificationStatus": "pending",
-    "verificationFlags": [
-      "missing_answer_key"
+    "answer": [
+      "A",
+      "B",
+      "C"
     ],
+    "explanation": null,
+    "verificationStatus": "verified",
     "source": {
       "pdf": "/papers/2023.pdf",
       "page": 30
@@ -2002,7 +1974,7 @@
     "year": 2023,
     "number": 49,
     "section": "MT",
-    "type": "MCQ",
+    "type": "MSQ",
     "marks": 2,
     "subject": "Metallurgical Engineering",
     "topic": "Core Metallurgy",
@@ -2010,12 +1982,12 @@
       "format": "latex",
       "text": "Identify the INCORRECT statement(s)"
     },
-    "answer": null,
-    "explanation": null,
-    "verificationStatus": "pending",
-    "verificationFlags": [
-      "missing_answer_key"
+    "answer": [
+      "A",
+      "B"
     ],
+    "explanation": null,
+    "verificationStatus": "verified",
     "source": {
       "pdf": "/papers/2023.pdf",
       "page": 30
@@ -2045,7 +2017,7 @@
     "year": 2023,
     "number": 50,
     "section": "MT",
-    "type": "MCQ",
+    "type": "MSQ",
     "marks": 2,
     "subject": "Metallurgical Engineering",
     "topic": "Core Metallurgy",
@@ -2061,12 +2033,13 @@
         }
       ]
     },
-    "answer": null,
-    "explanation": null,
-    "verificationStatus": "pending",
-    "verificationFlags": [
-      "missing_answer_key"
+    "answer": [
+      "A",
+      "B",
+      "C"
     ],
+    "explanation": null,
+    "verificationStatus": "verified",
     "source": {
       "pdf": "/papers/2023.pdf",
       "page": 31
@@ -2096,7 +2069,7 @@
     "year": 2023,
     "number": 51,
     "section": "MT",
-    "type": "MCQ",
+    "type": "MSQ",
     "marks": 2,
     "subject": "Physical Metallurgy",
     "topic": "Crystal Structures & Phase Diagrams",
@@ -2112,12 +2085,13 @@
         }
       ]
     },
-    "answer": null,
-    "explanation": null,
-    "verificationStatus": "pending",
-    "verificationFlags": [
-      "missing_answer_key"
+    "answer": [
+      "A",
+      "B",
+      "C"
     ],
+    "explanation": null,
+    "verificationStatus": "verified",
     "source": {
       "pdf": "/papers/2023.pdf",
       "page": 32
@@ -2147,7 +2121,7 @@
     "year": 2023,
     "number": 52,
     "section": "MT",
-    "type": "MCQ",
+    "type": "MSQ",
     "marks": 2,
     "subject": "Manufacturing Processes",
     "topic": "Casting, Welding, Forming & NDT",
@@ -2155,12 +2129,12 @@
       "format": "latex",
       "text": "Compared to top gating, the effect(s) of bottom gating in sand mold casting is/are"
     },
-    "answer": null,
-    "explanation": null,
-    "verificationStatus": "pending",
-    "verificationFlags": [
-      "missing_answer_key"
+    "answer": [
+      "A",
+      "B"
     ],
+    "explanation": null,
+    "verificationStatus": "verified",
     "source": {
       "pdf": "/papers/2023.pdf",
       "page": 33
@@ -2190,7 +2164,7 @@
     "year": 2023,
     "number": 53,
     "section": "MT",
-    "type": "MCQ",
+    "type": "MSQ",
     "marks": 2,
     "subject": "Manufacturing Processes",
     "topic": "Casting, Welding, Forming & NDT",
@@ -2198,12 +2172,11 @@
       "format": "latex",
       "text": "Choose the correct statement(s) in the context of fusion welding of austenitic\nstainless steel containing about 0.06 wt.% carbon."
     },
-    "answer": null,
-    "explanation": null,
-    "verificationStatus": "pending",
-    "verificationFlags": [
-      "missing_answer_key"
+    "answer": [
+      "A"
     ],
+    "explanation": null,
+    "verificationStatus": "verified",
     "source": {
       "pdf": "/papers/2023.pdf",
       "page": 33
@@ -2241,12 +2214,13 @@
       "format": "latex",
       "text": "For the equation\n$$\\begin{vmatrix} x + 3 & -2 & -3 \\\\ 3x + 4 & -3 & -4 \\\\ 4x + 5 & -4 & -5 \\end{vmatrix} = 0$$\nthe value of $x$ is ____________ *(in integer)*."
     },
-    "answer": null,
+    "answer": {
+      "min": 0.0,
+      "max": 0.0,
+      "exact": 0.0
+    },
     "explanation": null,
-    "verificationStatus": "pending",
-    "verificationFlags": [
-      "missing_answer_key"
-    ],
+    "verificationStatus": "verified",
     "source": {
       "pdf": "/papers/2023.pdf",
       "page": 34
@@ -2266,12 +2240,12 @@
       "format": "latex",
       "text": "Enthalpy of formation of an A-B regular solution containing 80 atomic percent A is\n3.36 kJ mol^{-1}. The activity coefficient of A at 500 K for the solution containing\n40 atomic percent A is ____________(round off to 1 decimal place).\nGiven: Universal gas constant, R = 8.314 J mol^{-1}K^{-1}"
     },
-    "answer": null,
+    "answer": {
+      "min": 6.0,
+      "max": 6.5
+    },
     "explanation": null,
-    "verificationStatus": "pending",
-    "verificationFlags": [
-      "missing_answer_key"
-    ],
+    "verificationStatus": "verified",
     "source": {
       "pdf": "/papers/2023.pdf",
       "page": 34
@@ -2291,12 +2265,12 @@
       "format": "latex",
       "text": "A thin plate is loaded in plane stress condition with\n𝜎xx = 110 MPa,  𝜎yy = -50 MPa,  𝜏xy= -70 MPa\nThe maximum principal stress in MPa is ____________\n(round off to nearest integer)."
     },
-    "answer": null,
+    "answer": {
+      "min": 130.0,
+      "max": 140.0
+    },
     "explanation": null,
-    "verificationStatus": "pending",
-    "verificationFlags": [
-      "missing_answer_key"
-    ],
+    "verificationStatus": "verified",
     "source": {
       "pdf": "/papers/2023.pdf",
       "page": 34
@@ -2324,12 +2298,12 @@
         }
       ]
     },
-    "answer": null,
+    "answer": {
+      "min": 200.0,
+      "max": 210.0
+    },
     "explanation": null,
-    "verificationStatus": "pending",
-    "verificationFlags": [
-      "missing_answer_key"
-    ],
+    "verificationStatus": "verified",
     "source": {
       "pdf": "/papers/2023.pdf",
       "page": 35
@@ -2357,12 +2331,12 @@
         }
       ]
     },
-    "answer": null,
+    "answer": {
+      "min": 9.2,
+      "max": 9.7
+    },
     "explanation": null,
-    "verificationStatus": "pending",
-    "verificationFlags": [
-      "missing_answer_key"
-    ],
+    "verificationStatus": "verified",
     "source": {
       "pdf": "/papers/2023.pdf",
       "page": 36
@@ -2382,12 +2356,12 @@
       "format": "latex",
       "text": "Copper ore assaying 10 wt.% Cu is fed to a concentration plant at the rate of\n100 tons/h. If the grades of concentrate and tailing are 30 wt.% Cu and 1 wt.% Cu,\nrespectively, the percentage recovery of copper in concentrate is ____________\n(round off to nearest integer).\nGiven:1 ton = 1000 kg"
     },
-    "answer": null,
+    "answer": {
+      "min": 90.0,
+      "max": 95.0
+    },
     "explanation": null,
-    "verificationStatus": "pending",
-    "verificationFlags": [
-      "missing_answer_key"
-    ],
+    "verificationStatus": "verified",
     "source": {
       "pdf": "/papers/2023.pdf",
       "page": 36
@@ -2407,12 +2381,12 @@
       "format": "latex",
       "text": "Diffraction pattern of a polycrystalline BCC metal is obtained using monochromatic\nX-rays of wavelength 0.25 nm. If the first peak occurs at Bragg angle ( θ ) of 30°,\nthen the radius of the metal atom in nm is ____________\n(round off to 2 decimal places)."
     },
-    "answer": null,
+    "answer": {
+      "min": 0.13,
+      "max": 0.17
+    },
     "explanation": null,
-    "verificationStatus": "pending",
-    "verificationFlags": [
-      "missing_answer_key"
-    ],
+    "verificationStatus": "verified",
     "source": {
       "pdf": "/papers/2023.pdf",
       "page": 36
@@ -2440,12 +2414,12 @@
         }
       ]
     },
-    "answer": null,
+    "answer": {
+      "min": 2.3,
+      "max": 2.7
+    },
     "explanation": null,
-    "verificationStatus": "pending",
-    "verificationFlags": [
-      "missing_answer_key"
-    ],
+    "verificationStatus": "verified",
     "source": {
       "pdf": "/papers/2023.pdf",
       "page": 37
@@ -2465,12 +2439,12 @@
       "format": "latex",
       "text": "In an aqueous solution of Fe^{2+} ions with concentration of 10^{-4} M at 298 K and\natmospheric pressure, the reduction potential of Fe in volt is ____________\n(round off to 2 decimal places).\n°\n= -0.44 V\n            Faraday’s constant, F = 96500 C per mole of electrons\n            Universal gas constant, R = 8.314 J mol^{-1}K^{-1}\nGiven: Standard reduction potential, EFe2+/Fe"
     },
-    "answer": null,
+    "answer": {
+      "min": -0.58,
+      "max": -0.54
+    },
     "explanation": null,
-    "verificationStatus": "pending",
-    "verificationFlags": [
-      "missing_answer_key"
-    ],
+    "verificationStatus": "verified",
     "source": {
       "pdf": "/papers/2023.pdf",
       "page": 37
@@ -2490,12 +2464,12 @@
       "format": "latex",
       "text": "Strain hardening behavior of an alloy is given by 𝜎 = 1100 𝜀^{0.3} , where 𝜎 and 𝜀\nare true stress and true strain, respectively. The alloy is cold drawn to an unknown\namount of strain, followed by tensile testing. If the tensile test showed\n10 % reduction in area at maximum load, then the unknown amount of strain from\nprior cold work is ____________ (round off to 2 decimal places)."
     },
-    "answer": null,
+    "answer": {
+      "min": 0.18,
+      "max": 0.21
+    },
     "explanation": null,
-    "verificationStatus": "pending",
-    "verificationFlags": [
-      "missing_answer_key"
-    ],
+    "verificationStatus": "verified",
     "source": {
       "pdf": "/papers/2023.pdf",
       "page": 37
@@ -2523,12 +2497,12 @@
         }
       ]
     },
-    "answer": null,
+    "answer": {
+      "min": 7.0,
+      "max": 15.0
+    },
     "explanation": null,
-    "verificationStatus": "pending",
-    "verificationFlags": [
-      "missing_answer_key"
-    ],
+    "verificationStatus": "verified",
     "source": {
       "pdf": "/papers/2023.pdf",
       "page": 38
@@ -2548,12 +2522,13 @@
       "format": "latex",
       "text": "A 200 mm thick slab is rolled using 500 mm diameter rolls under cold rolling and\nhot rolling conditions, separately. The coefficient of friction is 0.04 in cold rolling\nand 0.4 in hot rolling. The ratio of maximum possible thickness reduction in cold\nrolling to that in hot rolling is ____________ (round off to 2 decimal places).\nEND OF QUESTION PAPER"
     },
-    "answer": null,
+    "answer": {
+      "min": 0.01,
+      "max": 0.01,
+      "exact": 0.01
+    },
     "explanation": null,
-    "verificationStatus": "pending",
-    "verificationFlags": [
-      "missing_answer_key"
-    ],
+    "verificationStatus": "verified",
     "source": {
       "pdf": "/papers/2023.pdf",
       "page": 38

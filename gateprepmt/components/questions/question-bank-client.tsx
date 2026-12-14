@@ -104,6 +104,21 @@ export function QuestionBankClient({ questions }: QuestionBankClientProps) {
 
   const urlSubject = searchParams.get("subject");
   const urlQuery = searchParams.get("q") ?? "";
+  const urlProgressParam = searchParams.get("progress");
+  const validProgressModes = new Set<QuestionFilterState["progress"]>([
+    "all",
+    "unattempted",
+    "attempted",
+    "correct",
+    "incorrect",
+    "bookmarked",
+  ]);
+  const initialUrlProgress: QuestionFilterState["progress"] =
+    urlProgressParam &&
+    validProgressModes.has(urlProgressParam as QuestionFilterState["progress"])
+      ? (urlProgressParam as QuestionFilterState["progress"])
+      : "all";
+
   const validSubjects = useMemo(
     () => new Set(questions.map((q) => q.subject)),
     [questions]
@@ -116,6 +131,7 @@ export function QuestionBankClient({ questions }: QuestionBankClientProps) {
   const [filters, setFilters] = useState<QuestionFilterState>(() => ({
     ...INITIAL_FILTERS,
     search: urlQuery,
+    progress: initialUrlProgress,
   }));
   const [visibleCount, setVisibleCount] = useState(PAGE_SIZE);
 
@@ -300,40 +316,86 @@ export function QuestionBankClient({ questions }: QuestionBankClientProps) {
             </div>
           </div>
 
-          {overall.attemptedCount > 0 && (
-            <AlertDialog>
-              <AlertDialogTrigger asChild>
-                <Button
-                  type="button"
-                  variant="outline"
-                  size="sm"
-                  className="self-start sm:self-auto text-xs text-muted-foreground"
-                >
-                  <Trash2 className="h-3.5 w-3.5" />
-                  Reset All Progress
-                </Button>
-              </AlertDialogTrigger>
-              <AlertDialogContent>
-                <AlertDialogHeader>
-                  <AlertDialogTitle>Reset all practice progress?</AlertDialogTitle>
-                  <AlertDialogDescription>
-                    This clears your saved question progress across all subjects.
-                  </AlertDialogDescription>
-                </AlertDialogHeader>
-                <AlertDialogFooter>
-                  <AlertDialogCancel>Cancel</AlertDialogCancel>
-                  <AlertDialogAction
-                    onClick={() => {
-                      clearAllProgress();
-                      toast("All question progress reset");
-                    }}
+          <div className="flex flex-wrap items-center gap-2 self-start sm:self-auto">
+            {overall.incorrectCount > 0 && (
+              <Button
+                type="button"
+                variant="outline"
+                size="sm"
+                className="text-xs border-red-500/30 text-red-600 hover:bg-red-500/10 dark:text-red-400"
+                onClick={() => {
+                  setFilters({ ...INITIAL_FILTERS, progress: "incorrect" });
+                  setVisibleCount(PAGE_SIZE);
+                  router.push("/questions?subject=all&progress=incorrect");
+                }}
+              >
+                Mistake Notebook ({overall.incorrectCount})
+              </Button>
+            )}
+            {bookmarks.size > 0 && (
+              <Button
+                type="button"
+                variant="outline"
+                size="sm"
+                className="text-xs border-amber-500/30 text-amber-600 hover:bg-amber-500/10 dark:text-amber-400"
+                onClick={() => {
+                  setFilters({ ...INITIAL_FILTERS, progress: "bookmarked" });
+                  setVisibleCount(PAGE_SIZE);
+                  router.push("/questions?subject=all&progress=bookmarked");
+                }}
+              >
+                <Bookmark className="h-3.5 w-3.5" />
+                Bookmarked ({bookmarks.size})
+              </Button>
+            )}
+            <Button
+              type="button"
+              variant="outline"
+              size="sm"
+              className="text-xs"
+              onClick={() => {
+                setFilters({ ...INITIAL_FILTERS, progress: "unattempted" });
+                setVisibleCount(PAGE_SIZE);
+                router.push("/questions?subject=all&progress=unattempted");
+              }}
+            >
+              Practice Unattempted
+            </Button>
+            {overall.attemptedCount > 0 && (
+              <AlertDialog>
+                <AlertDialogTrigger asChild>
+                  <Button
+                    type="button"
+                    variant="outline"
+                    size="sm"
+                    className="text-xs text-muted-foreground"
                   >
-                    Reset All
-                  </AlertDialogAction>
-                </AlertDialogFooter>
-              </AlertDialogContent>
-            </AlertDialog>
-          )}
+                    <Trash2 className="h-3.5 w-3.5" />
+                    Reset All Progress
+                  </Button>
+                </AlertDialogTrigger>
+                <AlertDialogContent>
+                  <AlertDialogHeader>
+                    <AlertDialogTitle>Reset all practice progress?</AlertDialogTitle>
+                    <AlertDialogDescription>
+                      This clears your saved question progress across all subjects.
+                    </AlertDialogDescription>
+                  </AlertDialogHeader>
+                  <AlertDialogFooter>
+                    <AlertDialogCancel>Cancel</AlertDialogCancel>
+                    <AlertDialogAction
+                      onClick={() => {
+                        clearAllProgress();
+                        toast("All question progress reset");
+                      }}
+                    >
+                      Reset All
+                    </AlertDialogAction>
+                  </AlertDialogFooter>
+                </AlertDialogContent>
+              </AlertDialog>
+            )}
+          </div>
         </div>
 
         <SubjectSelector
@@ -497,11 +559,28 @@ export function QuestionBankClient({ questions }: QuestionBankClientProps) {
         onChange={handleFiltersChange}
         onClear={() => {
           handleFiltersChange(INITIAL_FILTERS);
-          if (urlQuery) {
+          if (urlQuery || urlProgressParam) {
             router.replace(`/questions?subject=${encodeURIComponent(selectedSubject)}`);
           }
         }}
       />
+
+      {filters.progress === "incorrect" && (
+        <div className="flex flex-wrap items-center justify-between gap-2 rounded-lg border border-red-500/25 bg-red-500/5 px-4 py-2.5 text-xs text-foreground">
+          <span>
+            <strong>Mistake Notebook Mode:</strong> Showing questions you answered incorrectly in CBT papers or practice mode. Re-solving a question correctly moves it out of this list.
+          </span>
+          <Button
+            type="button"
+            variant="ghost"
+            size="sm"
+            className="h-7 text-xs"
+            onClick={() => handleFiltersChange({ ...filters, progress: "all" })}
+          >
+            Show All Questions
+          </Button>
+        </div>
+      )}
 
       {(filters.year !== "all" ||
         filters.topic !== "all" ||

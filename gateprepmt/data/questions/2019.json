@@ -13,12 +13,11 @@
       "format": "latex",
       "text": "The fishermen, _______ the flood victims owed their lives, were rewarded by the\ngovernment."
     },
-    "answer": null,
-    "explanation": null,
-    "verificationStatus": "pending",
-    "verificationFlags": [
-      "missing_answer_key"
+    "answer": [
+      "C"
     ],
+    "explanation": null,
+    "verificationStatus": "verified",
     "source": {
       "pdf": "/papers/2019.pdf",
       "page": 1
@@ -56,12 +55,11 @@
       "format": "latex",
       "text": "Some students were not involved in the strike.\nIf the above statement is true, which of the following conclusions is/are logically\nnecessary?\n1. Some who were involved in the strike were students.\n2. No student was involved in the strike.\n3. At least one student was involved in the strike.\n4. Some who were not involved in the strike were students."
     },
-    "answer": null,
-    "explanation": null,
-    "verificationStatus": "pending",
-    "verificationFlags": [
-      "missing_answer_key"
+    "answer": [
+      "C"
     ],
+    "explanation": null,
+    "verificationStatus": "verified",
     "source": {
       "pdf": "/papers/2019.pdf",
       "page": 1
@@ -99,12 +97,11 @@
       "format": "latex",
       "text": "The radius as well as the height of a circular cone increases by 10%. The percentage\nincrease in its volume is ______."
     },
-    "answer": null,
-    "explanation": null,
-    "verificationStatus": "pending",
-    "verificationFlags": [
-      "missing_answer_key"
+    "answer": [
+      "C"
     ],
+    "explanation": null,
+    "verificationStatus": "verified",
     "source": {
       "pdf": "/papers/2019.pdf",
       "page": 1
@@ -150,12 +147,11 @@
         }
       ]
     },
-    "answer": null,
-    "explanation": null,
-    "verificationStatus": "pending",
-    "verificationFlags": [
-      "missing_answer_key"
+    "answer": [
+      "C"
     ],
+    "explanation": null,
+    "verificationStatus": "verified",
     "source": {
       "pdf": "/papers/2019.pdf",
       "page": 1
@@ -193,12 +189,11 @@
       "format": "latex",
       "text": "Until Iran came along, India had never been ________________ in kabaddi."
     },
-    "answer": null,
-    "explanation": null,
-    "verificationStatus": "pending",
-    "verificationFlags": [
-      "missing_answer_key"
+    "answer": [
+      "A"
     ],
+    "explanation": null,
+    "verificationStatus": "verified",
     "source": {
       "pdf": "/papers/2019.pdf",
       "page": 1
@@ -236,12 +231,11 @@
       "format": "latex",
       "text": "Since the last one year, after a 125 basis point reduction in repo rate by the Reserve Bank\nof India, banking institutions have been making a demand to reduce interest rates on small\nsaving schemes. Finally, the government announced yesterday a reduction in interest rates\non small saving schemes to bring them on par with fixed deposit interest rates.\nWhich one of the following statements can be inferred from the given passage?"
     },
-    "answer": null,
-    "explanation": null,
-    "verificationStatus": "pending",
-    "verificationFlags": [
-      "missing_answer_key"
+    "answer": [
+      "C"
     ],
+    "explanation": null,
+    "verificationStatus": "verified",
     "source": {
       "pdf": "/papers/2019.pdf",
       "page": 2
@@ -279,12 +273,11 @@
       "format": "latex",
       "text": "In a country of 1400 million population, 70% own mobile phones. Among the mobile\nphone owners, only 294 million access the Internet. Among these Internet users, only half\nbuy goods from e-commerce portals. What is the percentage of these buyers in the country?"
     },
-    "answer": null,
-    "explanation": null,
-    "verificationStatus": "pending",
-    "verificationFlags": [
-      "missing_answer_key"
+    "answer": [
+      "A"
     ],
+    "explanation": null,
+    "verificationStatus": "verified",
     "source": {
       "pdf": "/papers/2019.pdf",
       "page": 2
@@ -322,12 +315,11 @@
       "format": "latex",
       "text": "The nomenclature of Hindustani music has changed over the centuries. Since the medieval\nperiod dhrupad styles were identified as baanis. Terms like gayaki and baaj were used to\nrefer to vocal and instrumental styles, respectively. With the institutionalization of music\neducation the term gharana became acceptable. Gharana originally referred to hereditary\nmusicians from a particular lineage, including disciples and grand disciples.\nWhich one of the following pairings is NOT correct?"
     },
-    "answer": null,
-    "explanation": null,
-    "verificationStatus": "pending",
-    "verificationFlags": [
-      "missing_answer_key"
+    "answer": [
+      "C"
     ],
+    "explanation": null,
+    "verificationStatus": "verified",
     "source": {
       "pdf": "/papers/2019.pdf",
       "page": 2
@@ -365,12 +357,11 @@
       "format": "latex",
       "text": "Two trains started at 7AM from the same point. The first train travelled north at a speed of\n80km/h and the second train travelled south at a speed of 100 km/h. The time at which they\nwere 540 km apart is ______ AM."
     },
-    "answer": null,
-    "explanation": null,
-    "verificationStatus": "pending",
-    "verificationFlags": [
-      "missing_answer_key"
+    "answer": [
+      "B"
     ],
+    "explanation": null,
+    "verificationStatus": "verified",
     "source": {
       "pdf": "/papers/2019.pdf",
       "page": 2
@@ -408,12 +399,11 @@
       "format": "latex",
       "text": "“I read somewhere that in ancient times the prestige of a kingdom depended upon the\nnumber of taxes that it was able to levy on its people. It was very much like the prestige of\na head-hunter in his own community.”\nBased on the paragraph above, the prestige of a head-hunter depended upon ___________"
     },
-    "answer": null,
-    "explanation": null,
-    "verificationStatus": "pending",
-    "verificationFlags": [
-      "missing_answer_key"
+    "answer": [
+      "D"
     ],
+    "explanation": null,
+    "verificationStatus": "verified",
     "source": {
       "pdf": "/papers/2019.pdf",
       "page": 3
@@ -459,12 +449,11 @@
         }
       ]
     },
-    "answer": null,
-    "explanation": null,
-    "verificationStatus": "pending",
-    "verificationFlags": [
-      "missing_answer_key"
+    "answer": [
+      "A"
     ],
+    "explanation": null,
+    "verificationStatus": "verified",
     "source": {
       "pdf": "/papers/2019.pdf",
       "page": 4
@@ -528,12 +517,11 @@
         }
       ]
     },
-    "answer": null,
-    "explanation": null,
-    "verificationStatus": "pending",
-    "verificationFlags": [
-      "missing_answer_key"
+    "answer": [
+      "D"
     ],
+    "explanation": null,
+    "verificationStatus": "verified",
     "source": {
       "pdf": "/papers/2019.pdf",
       "page": 4
@@ -579,12 +567,11 @@
         }
       ]
     },
-    "answer": null,
-    "explanation": null,
-    "verificationStatus": "pending",
-    "verificationFlags": [
-      "missing_answer_key"
+    "answer": [
+      "C"
     ],
+    "explanation": null,
+    "verificationStatus": "verified",
     "source": {
       "pdf": "/papers/2019.pdf",
       "page": 4
@@ -622,12 +609,11 @@
       "format": "latex",
       "text": "The directional derivative of 𝜙= x^{2} + y along the unit vector û =\n5 (3î + 4ĵ)^{at}\n(1,1) is _____________."
     },
-    "answer": null,
-    "explanation": null,
-    "verificationStatus": "pending",
-    "verificationFlags": [
-      "missing_answer_key"
+    "answer": [
+      "B"
     ],
+    "explanation": null,
+    "verificationStatus": "verified",
     "source": {
       "pdf": "/papers/2019.pdf",
       "page": 5
@@ -665,12 +651,11 @@
       "format": "latex",
       "text": "Liquid steel is kept in a graphite crucible for sufficiently long time such that equilibrium is\nestablished.  Activity of carbon (with respect to graphite as the standard state) in the liquid\nis ___________."
     },
-    "answer": null,
-    "explanation": null,
-    "verificationStatus": "pending",
-    "verificationFlags": [
-      "missing_answer_key"
+    "answer": [
+      "C"
     ],
+    "explanation": null,
+    "verificationStatus": "verified",
     "source": {
       "pdf": "/papers/2019.pdf",
       "page": 5
@@ -716,12 +701,11 @@
         }
       ]
     },
-    "answer": null,
-    "explanation": null,
-    "verificationStatus": "pending",
-    "verificationFlags": [
-      "missing_answer_key"
+    "answer": [
+      "B"
     ],
+    "explanation": null,
+    "verificationStatus": "verified",
     "source": {
       "pdf": "/papers/2019.pdf",
       "page": 5
@@ -759,12 +743,11 @@
       "format": "latex",
       "text": "Terminal rise velocity of a spherical shaped solid in a liquid obeys the following\nfunctional relationship:\n( ,\n, , )\nU\nf d W μρ\n=\nWhere, U is the terminal rise velocity, d is the diameter of the solid, W is the\napparent weight of the solid, µ is the viscosity of liquid and ρ is the density of\nliquid.\nAccording to Buckingham Π theorem, the number of independent dimensionless variables\nneeded to describe the phenomenon is _______________."
     },
-    "answer": null,
-    "explanation": null,
-    "verificationStatus": "pending",
-    "verificationFlags": [
-      "missing_answer_key"
+    "answer": [
+      "B"
     ],
+    "explanation": null,
+    "verificationStatus": "verified",
     "source": {
       "pdf": "/papers/2019.pdf",
       "page": 6
@@ -810,12 +793,11 @@
         }
       ]
     },
-    "answer": null,
-    "explanation": null,
-    "verificationStatus": "pending",
-    "verificationFlags": [
-      "missing_answer_key"
+    "answer": [
+      "B"
     ],
+    "explanation": null,
+    "verificationStatus": "verified",
     "source": {
       "pdf": "/papers/2019.pdf",
       "page": 6
@@ -853,12 +835,11 @@
       "format": "latex",
       "text": "The correct sequence of steelmaking operations is ______________.\n[BOF: Basic Oxygen Furnace; LF: Ladle Furnace;  VD: Vacuum Degassing; CC:\nContinuous Casting]."
     },
-    "answer": null,
-    "explanation": null,
-    "verificationStatus": "pending",
-    "verificationFlags": [
-      "missing_answer_key"
+    "answer": [
+      "A"
     ],
+    "explanation": null,
+    "verificationStatus": "verified",
     "source": {
       "pdf": "/papers/2019.pdf",
       "page": 7
@@ -896,12 +877,11 @@
       "format": "latex",
       "text": "The common ore of titanium is ______________."
     },
-    "answer": null,
-    "explanation": null,
-    "verificationStatus": "pending",
-    "verificationFlags": [
-      "missing_answer_key"
+    "answer": [
+      "D"
     ],
+    "explanation": null,
+    "verificationStatus": "verified",
     "source": {
       "pdf": "/papers/2019.pdf",
       "page": 7
@@ -931,13 +911,13 @@
     "year": 2019,
     "number": 21,
     "section": "MT",
-    "type": "NAT",
+    "type": "MCQ",
     "marks": 1,
     "subject": "Metallurgical Engineering",
     "topic": "Core Metallurgy",
     "content": {
       "format": "latex",
-      "text": "Coarse suspended particles are to be separated from a flowing gas in a dust catcher. All\nfactors remaining same, maximum gas-solid separation is expected from the dust catcher\n_____________ shown below.\nGATE 2019                                                                                                                                                                                     Metallurgical Engineering",
+      "text": "Coarse suspended particles are to be separated from a flowing gas in a dust catcher. All\nfactors remaining same, maximum gas-solid separation is expected from the dust catcher\n_____________ shown below.",
       "images": [
         {
           "src": "/questions/2019/images/q21_fig.png",
@@ -947,16 +927,33 @@
         }
       ]
     },
-    "answer": null,
-    "explanation": null,
-    "verificationStatus": "pending",
-    "verificationFlags": [
-      "missing_answer_key"
+    "answer": [
+      "A"
     ],
+    "explanation": null,
+    "verificationStatus": "verified",
     "source": {
       "pdf": "/papers/2019.pdf",
       "page": 7
-    }
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": "Diagram (A)"
+      },
+      {
+        "id": "B",
+        "text": "Diagram (B)"
+      },
+      {
+        "id": "C",
+        "text": "Diagram (C)"
+      },
+      {
+        "id": "D",
+        "text": "Diagram (D)"
+      }
+    ]
   },
   {
     "id": "MT-2019-Q22",
@@ -980,12 +977,11 @@
         }
       ]
     },
-    "answer": null,
-    "explanation": null,
-    "verificationStatus": "pending",
-    "verificationFlags": [
-      "missing_answer_key"
+    "answer": [
+      "C"
     ],
+    "explanation": null,
+    "verificationStatus": "verified",
     "source": {
       "pdf": "/papers/2019.pdf",
       "page": 8
@@ -1023,12 +1019,11 @@
       "format": "latex",
       "text": "The fastest diffusing element in iron at 1100 °C is ____________."
     },
-    "answer": null,
-    "explanation": null,
-    "verificationStatus": "pending",
-    "verificationFlags": [
-      "missing_answer_key"
+    "answer": [
+      "D"
     ],
+    "explanation": null,
+    "verificationStatus": "verified",
     "source": {
       "pdf": "/papers/2019.pdf",
       "page": 8
@@ -1066,12 +1061,11 @@
       "format": "latex",
       "text": "Hydrogen bonds are stronger than _______________."
     },
-    "answer": null,
-    "explanation": null,
-    "verificationStatus": "pending",
-    "verificationFlags": [
-      "missing_answer_key"
+    "answer": [
+      "C"
     ],
+    "explanation": null,
+    "verificationStatus": "verified",
     "source": {
       "pdf": "/papers/2019.pdf",
       "page": 8
@@ -1109,12 +1103,11 @@
       "format": "latex",
       "text": "The carbide that is primarily responsible for intergranular corrosion in austenitic stainless\nsteel is __________________."
     },
-    "answer": null,
-    "explanation": null,
-    "verificationStatus": "pending",
-    "verificationFlags": [
-      "missing_answer_key"
+    "answer": [
+      "A"
     ],
+    "explanation": null,
+    "verificationStatus": "verified",
     "source": {
       "pdf": "/papers/2019.pdf",
       "page": 8
@@ -1152,12 +1145,11 @@
       "format": "latex",
       "text": "During low strain rate (≤ 0.1 per second) deformation of a metal at room temperature, the\none that deforms by twinning mode is _______________."
     },
-    "answer": null,
-    "explanation": null,
-    "verificationStatus": "pending",
-    "verificationFlags": [
-      "missing_answer_key"
+    "answer": [
+      "B"
     ],
+    "explanation": null,
+    "verificationStatus": "verified",
     "source": {
       "pdf": "/papers/2019.pdf",
       "page": 8
@@ -1195,12 +1187,11 @@
       "format": "latex",
       "text": "In a tensile creep test of a metal, Nabarro-Herring mechanism is favored over Coble\nmechanism for ___________________."
     },
-    "answer": null,
-    "explanation": null,
-    "verificationStatus": "pending",
-    "verificationFlags": [
-      "missing_answer_key"
+    "answer": [
+      "C"
     ],
+    "explanation": null,
+    "verificationStatus": "verified",
     "source": {
       "pdf": "/papers/2019.pdf",
       "page": 9
@@ -1238,12 +1229,11 @@
       "format": "latex",
       "text": "Beach marks are commonly observed on the fractured surfaces of metals after a ________."
     },
-    "answer": null,
-    "explanation": null,
-    "verificationStatus": "pending",
-    "verificationFlags": [
-      "missing_answer_key"
+    "answer": [
+      "B"
     ],
+    "explanation": null,
+    "verificationStatus": "verified",
     "source": {
       "pdf": "/papers/2019.pdf",
       "page": 9
@@ -1307,12 +1297,11 @@
         }
       ]
     },
-    "answer": null,
-    "explanation": null,
-    "verificationStatus": "pending",
-    "verificationFlags": [
-      "missing_answer_key"
+    "answer": [
+      "C"
     ],
+    "explanation": null,
+    "verificationStatus": "verified",
     "source": {
       "pdf": "/papers/2019.pdf",
       "page": 9
@@ -1350,12 +1339,11 @@
       "format": "latex",
       "text": "Two blocks of the same metal are to be welded. The configuration that will undergo the\nleast distortion after welding is _______________."
     },
-    "answer": null,
-    "explanation": null,
-    "verificationStatus": "pending",
-    "verificationFlags": [
-      "missing_answer_key"
+    "answer": [
+      "D"
     ],
+    "explanation": null,
+    "verificationStatus": "verified",
     "source": {
       "pdf": "/papers/2019.pdf",
       "page": 10
@@ -1393,12 +1381,11 @@
       "format": "latex",
       "text": "The most suitable non-destructive testing method for detecting small internal flaws in a\ndense bulk material is ______________."
     },
-    "answer": null,
-    "explanation": null,
-    "verificationStatus": "pending",
-    "verificationFlags": [
-      "missing_answer_key"
+    "answer": [
+      "B"
     ],
+    "explanation": null,
+    "verificationStatus": "verified",
     "source": {
       "pdf": "/papers/2019.pdf",
       "page": 10
@@ -1436,12 +1423,11 @@
       "format": "latex",
       "text": "Alligatoring is a defect commonly observed in _________________."
     },
-    "answer": null,
-    "explanation": null,
-    "verificationStatus": "pending",
-    "verificationFlags": [
-      "missing_answer_key"
+    "answer": [
+      "D"
     ],
+    "explanation": null,
+    "verificationStatus": "verified",
     "source": {
       "pdf": "/papers/2019.pdf",
       "page": 10
@@ -1479,12 +1465,12 @@
       "format": "latex",
       "text": "The standard deviation (rounded off to one decimal place) of the following set of five\nnumbers  is _________.\n6,  8,  8,  9,  9"
     },
-    "answer": null,
+    "answer": {
+      "min": 1.0,
+      "max": 1.4
+    },
     "explanation": null,
-    "verificationStatus": "pending",
-    "verificationFlags": [
-      "missing_answer_key"
-    ],
+    "verificationStatus": "verified",
     "source": {
       "pdf": "/papers/2019.pdf",
       "page": 11
@@ -1504,12 +1490,12 @@
       "format": "latex",
       "text": "A FCC crystal with a lattice parameter of 0.3615 nm is used to measure the wavelength of\nmonochromatic X-rays. The Bragg angle (θ) for the reflection from (111) planes is 21.68°.\nThe wavelength of X-rays (in nm, rounded off to three decimal places) is\n______________."
     },
-    "answer": null,
+    "answer": {
+      "min": 0.153,
+      "max": 0.155
+    },
     "explanation": null,
-    "verificationStatus": "pending",
-    "verificationFlags": [
-      "missing_answer_key"
-    ],
+    "verificationStatus": "verified",
     "source": {
       "pdf": "/papers/2019.pdf",
       "page": 11
@@ -1529,12 +1515,12 @@
       "format": "latex",
       "text": "A plate of width 100 cm and thickness 5 cm is rolled to a thickness of 3 cm. If the entry\nvelocity is 10 cm. s^{-1}, the exit velocity of the plate (in cm. s^{-1}, rounded off to one decimal\nplace) is __________.\nAssume no change in the width of the plate.\nGATE 2019                                                                                                                                                                                     Metallurgical Engineering"
     },
-    "answer": null,
+    "answer": {
+      "min": 16.0,
+      "max": 17.4
+    },
     "explanation": null,
-    "verificationStatus": "pending",
-    "verificationFlags": [
-      "missing_answer_key"
-    ],
+    "verificationStatus": "verified",
     "source": {
       "pdf": "/papers/2019.pdf",
       "page": 11
@@ -1554,12 +1540,11 @@
       "format": "latex",
       "text": "Match the reactors / refining sites in Column I with the corresponding refining processes\nin Column II.\n\nColumn I: Reactors / refining sites | Column II: Refining processes\n(P) Blast furnace runner | (1) De-carburization\n(Q) AOD | (2) External De-sulfurization\n(R) Torpedo car | (3) De-phosphorization\n(S) BOF | (4) External De-siliconization"
     },
-    "answer": null,
-    "explanation": null,
-    "verificationStatus": "pending",
-    "verificationFlags": [
-      "missing_answer_key"
+    "answer": [
+      "A"
     ],
+    "explanation": null,
+    "verificationStatus": "verified",
     "source": {
       "pdf": "/papers/2019.pdf",
       "page": 12
@@ -1597,12 +1582,11 @@
       "format": "latex",
       "text": "Match the injection metallurgy techniques in Column I with the corresponding objectives\nin Column II.\n\nColumn I: Injection metallurgy techniques | Column II: Objectives\n(P) Aluminium wire feeding | (1) Inclusion modification\n(Q) Calcium treatment | (2) Mixing of liquid steel\n(R) Argon rinsing | (3) De-sulphurization\n(S) Lime powder injection | (4) Deoxidation"
     },
-    "answer": null,
-    "explanation": null,
-    "verificationStatus": "pending",
-    "verificationFlags": [
-      "missing_answer_key"
+    "answer": [
+      "D"
     ],
+    "explanation": null,
+    "verificationStatus": "verified",
     "source": {
       "pdf": "/papers/2019.pdf",
       "page": 12
@@ -1640,12 +1624,11 @@
       "format": "latex",
       "text": "The table *(see options below)* providing correct information about crystal structure, coordination number and packing fraction is ______________.\n\n[Note: FCC: Face centered cubic; BCC: Body centered cubic; DC: Diamond cubic. CN: Coordination number; PF: Packing fraction]"
     },
-    "answer": null,
-    "explanation": null,
-    "verificationStatus": "pending",
-    "verificationFlags": [
-      "missing_answer_key"
+    "answer": [
+      "A"
     ],
+    "explanation": null,
+    "verificationStatus": "verified",
     "source": {
       "pdf": "/papers/2019.pdf",
       "page": 13
@@ -1683,12 +1666,11 @@
       "format": "latex",
       "text": "Match the phase transformation in Column I with the corresponding reaction in\nColumn II.\n[Note: α, β, γ are solid phases; L, L1, L2 are liquid phases.]\n\nColumn I: Phase transformation | Column II: Reaction\n(P) Peritectic | (1) γ → α + β\n(Q) Monotectic | (2) L1 + L2  → α\n(R) Eutectoid | (3) L1 → L2 + α\n(S) Syntectic | (4) L + α → β"
     },
-    "answer": null,
-    "explanation": null,
-    "verificationStatus": "pending",
-    "verificationFlags": [
-      "missing_answer_key"
+    "answer": [
+      "A"
     ],
+    "explanation": null,
+    "verificationStatus": "verified",
     "source": {
       "pdf": "/papers/2019.pdf",
       "page": 14
@@ -1726,12 +1708,11 @@
       "format": "latex",
       "text": "In a typical scanning electron microscope (SEM) image, information about topography and\natomic contrast are obtained from ________________."
     },
-    "answer": null,
-    "explanation": null,
-    "verificationStatus": "pending",
-    "verificationFlags": [
-      "missing_answer_key"
+    "answer": [
+      "C"
     ],
+    "explanation": null,
+    "verificationStatus": "verified",
     "source": {
       "pdf": "/papers/2019.pdf",
       "page": 14
@@ -1769,12 +1750,11 @@
       "format": "latex",
       "text": "Match the ceramics in Column I with corresponding application in Column II.\n\nColumn I: Ceramics | Column II: Application\n(P) Mullite | (1) Cutting tools\n(Q) Spinel ferrites | (2) Refractories\n(R) Tungsten carbide | (3) Piezoelectric\n(S) Barium titanate | (4) Soft magnet"
     },
-    "answer": null,
-    "explanation": null,
-    "verificationStatus": "pending",
-    "verificationFlags": [
-      "missing_answer_key"
+    "answer": [
+      "D"
     ],
+    "explanation": null,
+    "verificationStatus": "verified",
     "source": {
       "pdf": "/papers/2019.pdf",
       "page": 15
@@ -1812,12 +1792,11 @@
       "format": "latex",
       "text": "An aluminium single crystal is loaded in tension along $[1\\bar{1}0]$ axis. Among the following slip systems, the one that will be activated first is ___________________."
     },
-    "answer": null,
-    "explanation": null,
-    "verificationStatus": "pending",
-    "verificationFlags": [
-      "missing_answer_key"
+    "answer": [
+      "A"
     ],
+    "explanation": null,
+    "verificationStatus": "verified",
     "source": {
       "pdf": "/papers/2019.pdf",
       "page": 15
@@ -1847,13 +1826,13 @@
     "year": 2019,
     "number": 43,
     "section": "MT",
-    "type": "NAT",
+    "type": "MCQ",
     "marks": 2,
     "subject": "Mechanical Metallurgy",
     "topic": "Deformation, Fracture & Testing",
     "content": {
       "format": "latex",
-      "text": "The correct Mohr’s circle construction for the stress state given below is ______________.\nGATE 2019                                                                                                                                                                                     Metallurgical Engineering",
+      "text": "The correct Mohr’s circle construction for the stress state given below is ______________.",
       "images": [
         {
           "src": "/questions/2019/images/q43_fig1.png",
@@ -1869,16 +1848,33 @@
         }
       ]
     },
-    "answer": null,
-    "explanation": null,
-    "verificationStatus": "pending",
-    "verificationFlags": [
-      "missing_answer_key"
+    "answer": [
+      "B"
     ],
+    "explanation": null,
+    "verificationStatus": "verified",
     "source": {
       "pdf": "/papers/2019.pdf",
       "page": 16
-    }
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": "Diagram (A)"
+      },
+      {
+        "id": "B",
+        "text": "Diagram (B)"
+      },
+      {
+        "id": "C",
+        "text": "Diagram (C)"
+      },
+      {
+        "id": "D",
+        "text": "Diagram (D)"
+      }
+    ]
   },
   {
     "id": "MT-2019-Q44",
@@ -1894,12 +1890,11 @@
       "format": "latex",
       "text": "Match the automobile components in Column I with the corresponding manufacturing\nprocesses in Column II.\n\nColumn I: Automobile components | Column II: Manufacturing process\n(P) Engine block | (1) Forging\n(Q) Brake pad | (2) Sheet metal forming\n(R) Connecting rod | (3) Casting\n(S) Door panel | (4) Powder metallurgy"
     },
-    "answer": null,
-    "explanation": null,
-    "verificationStatus": "pending",
-    "verificationFlags": [
-      "missing_answer_key"
+    "answer": [
+      "B"
     ],
+    "explanation": null,
+    "verificationStatus": "verified",
     "source": {
       "pdf": "/papers/2019.pdf",
       "page": 17
@@ -1945,12 +1940,11 @@
         }
       ]
     },
-    "answer": null,
-    "explanation": null,
-    "verificationStatus": "pending",
-    "verificationFlags": [
-      "missing_answer_key"
+    "answer": [
+      "D"
     ],
+    "explanation": null,
+    "verificationStatus": "verified",
     "source": {
       "pdf": "/papers/2019.pdf",
       "page": 17
@@ -1996,12 +1990,12 @@
         }
       ]
     },
-    "answer": null,
+    "answer": {
+      "min": 2.9,
+      "max": 3.1
+    },
     "explanation": null,
-    "verificationStatus": "pending",
-    "verificationFlags": [
-      "missing_answer_key"
-    ],
+    "verificationStatus": "verified",
     "source": {
       "pdf": "/papers/2019.pdf",
       "page": 17
@@ -2021,12 +2015,12 @@
       "format": "latex",
       "text": "The probability of solving a problem by Student A is (1/3), and the probability of solving\nthe same problem by Student B is (2/5). The probability (rounded off to two decimal\nplaces) that at least one of the students solves the problem is  _______________."
     },
-    "answer": null,
+    "answer": {
+      "min": 0.59,
+      "max": 0.61
+    },
     "explanation": null,
-    "verificationStatus": "pending",
-    "verificationFlags": [
-      "missing_answer_key"
-    ],
+    "verificationStatus": "verified",
     "source": {
       "pdf": "/papers/2019.pdf",
       "page": 18
@@ -2054,12 +2048,12 @@
         }
       ]
     },
-    "answer": null,
+    "answer": {
+      "min": 17.0,
+      "max": 19.0
+    },
     "explanation": null,
-    "verificationStatus": "pending",
-    "verificationFlags": [
-      "missing_answer_key"
-    ],
+    "verificationStatus": "verified",
     "source": {
       "pdf": "/papers/2019.pdf",
       "page": 18
@@ -2079,12 +2073,12 @@
       "format": "latex",
       "text": "The estimated value of the cube root of 37 (rounded off to two decimal places) obtained\nfrom the Newton-Raphson method after two iterations (x2) is ________________.\n[Start with an initial guess value of x0 = 1].\nGATE 2019                                                                                                                                                                                     Metallurgical Engineering"
     },
-    "answer": null,
+    "answer": {
+      "min": 8.5,
+      "max": 9.0
+    },
     "explanation": null,
-    "verificationStatus": "pending",
-    "verificationFlags": [
-      "missing_answer_key"
-    ],
+    "verificationStatus": "verified",
     "source": {
       "pdf": "/papers/2019.pdf",
       "page": 18
@@ -2104,12 +2098,12 @@
       "format": "latex",
       "text": "The partial pressure of zinc (in torr, rounded off to two decimal places) in equilibrium with\nliquid lead containing 0.03 mole % zinc at 900 K is ____________.\n° ) at 900 K is 0.027 atm. Henry’s law coefficient\nGiven:  Vapour pressure of pure zinc (pZn\n° ) for zinc at infinite dilute solution in lead on Raoultian scale is 8.55.\n(𝛾Zn\n1 torr= 1.316 × 10^{-3} atm."
     },
-    "answer": null,
+    "answer": {
+      "min": 0.04,
+      "max": 0.06
+    },
     "explanation": null,
-    "verificationStatus": "pending",
-    "verificationFlags": [
-      "missing_answer_key"
-    ],
+    "verificationStatus": "verified",
     "source": {
       "pdf": "/papers/2019.pdf",
       "page": 19
@@ -2129,12 +2123,12 @@
       "format": "latex",
       "text": "Steady state radial heat conduction through a hollow, infinitely long zirconia cylinder is governed by the following ordinary differential equation:\n\n$$\\frac{1}{r}\\frac{d}{dr}\\left(r\\,k\\frac{dT}{dr}\\right) = 0$$\n\nWhere, $T$ is the temperature and $r$ is the radial distance. The inner surface of the hollow cylinder is maintained at $1473\\text{ K}$ and the outer surface at $973\\text{ K}$. The rate of heat loss per unit length through the outer surface of the hollow cylinder (in $\\text{W}\\cdot\\text{m}^{-1}$, rounded off to the nearest integer) is _______________.\n\n**Given:** Inner radius of cylinder $= 0.05\\text{ m}$; outer radius of cylinder $= 0.07\\text{ m}$ and thermal conductivity of zirconia ($k$) $= 2\\text{ W}\\cdot\\text{m}^{-1}\\cdot\\text{K}^{-1}$."
     },
-    "answer": null,
+    "answer": {
+      "min": 18660.0,
+      "max": 18690.0
+    },
     "explanation": null,
-    "verificationStatus": "pending",
-    "verificationFlags": [
-      "missing_answer_key"
-    ],
+    "verificationStatus": "verified",
     "source": {
       "pdf": "/papers/2019.pdf",
       "page": 19
@@ -2154,12 +2148,12 @@
       "format": "latex",
       "text": "A 50 mm (diameter) sphere of solid nickel is oxidized in a gas mixture containing 60%\nargon and 40% oxygen by volume. The rate of oxidation of nickel is controlled by the rate\nof transport of oxygen through the concentration boundary layer. The rate of oxidation (in\nmoles of nickel per minute (mol/min), rounded off to two decimal places)\nis_______________.\nGiven: Total pressure = 1atm.; Temperature = 1173 K; Concentration of oxygen at the\nsurface of the solid = 0; Boundary layer mass transfer coefficient = 0.03 m. s^{-1}; Universal\ngas constant, R= 8.205 × 10^{-5} m^{3}. atm. K^{-1}. mol^{-1} . Assume ideal gas behavior."
     },
-    "answer": null,
+    "answer": {
+      "min": 0.11,
+      "max": 0.13
+    },
     "explanation": null,
-    "verificationStatus": "pending",
-    "verificationFlags": [
-      "missing_answer_key"
-    ],
+    "verificationStatus": "verified",
     "source": {
       "pdf": "/papers/2019.pdf",
       "page": 20
@@ -2187,12 +2181,12 @@
         }
       ]
     },
-    "answer": null,
+    "answer": {
+      "min": 0.039,
+      "max": 0.042
+    },
     "explanation": null,
-    "verificationStatus": "pending",
-    "verificationFlags": [
-      "missing_answer_key"
-    ],
+    "verificationStatus": "verified",
     "source": {
       "pdf": "/papers/2019.pdf",
       "page": 20
@@ -2212,12 +2206,12 @@
       "format": "latex",
       "text": "Pressure drop in the granular zone of a blast furnace is 300 mm of water per meter of the\nbed height. The bed permeability is 0.8 m^{4}. N^{-1}. s^{-1}.  The volumetric flow rate of gas per\nunit area through the bed [in (m^{3}. s^{-1}). m^{-2}, rounded off to the nearest integer]\nis   ________________.\nAssume Darcy’s law is applicable and g = 9.8 m. s^{-2}. Density of water = 1000 kg. m^{-3}.\nGATE 2019                                                                                                                                                                                     Metallurgical Engineering"
     },
-    "answer": null,
+    "answer": {
+      "min": 2347.0,
+      "max": 2357.0
+    },
     "explanation": null,
-    "verificationStatus": "pending",
-    "verificationFlags": [
-      "missing_answer_key"
-    ],
+    "verificationStatus": "verified",
     "source": {
       "pdf": "/papers/2019.pdf",
       "page": 20
@@ -2237,12 +2231,12 @@
       "format": "latex",
       "text": "A blast furnace charged with hematite containing 90 wt.% Fe2O3 produces liquid iron with\n3.6 wt.% carbon.  Coke containing 90 wt.% carbon is charged at a rate of 500 kg per Metric\nton of liquid iron produced.  The blast furnace top gas contains (by volume), 22% CO,\n18% CO2, and balance nitrogen. The volume of the blast furnace top gas [in m^{3} (NTP),\nrounded off to the nearest integer] is ________________.\nGiven: Assume ideal gas behavior, and molar volume of the gas at NTP is 22.4 liter."
     },
-    "answer": null,
+    "answer": {
+      "min": 1927.0,
+      "max": 1937.0
+    },
     "explanation": null,
-    "verificationStatus": "pending",
-    "verificationFlags": [
-      "missing_answer_key"
-    ],
+    "verificationStatus": "verified",
     "source": {
       "pdf": "/papers/2019.pdf",
       "page": 21
@@ -2262,12 +2256,12 @@
       "format": "latex",
       "text": "100 Metric tons of copper concentrate containing 21 wt.% Cu is to be processed in\n6 months with 25 working days per month and 8 working hours per day. The concentrate is\nleached by sulphuric acid and electrolyzed in 10 cells arranged in series. The minimum\ncurrent rating (Ampere per month per cell, rounded off to the nearest integer)\nis________________.\nGiven: Faraday constant = 96500 Coulomb per gram equivalent.\nAtomic weight of copper is 63."
     },
-    "answer": null,
+    "answer": {
+      "min": 1485.0,
+      "max": 1495.0
+    },
     "explanation": null,
-    "verificationStatus": "pending",
-    "verificationFlags": [
-      "missing_answer_key"
-    ],
+    "verificationStatus": "verified",
     "source": {
       "pdf": "/papers/2019.pdf",
       "page": 21
@@ -2295,12 +2289,12 @@
         }
       ]
     },
-    "answer": null,
+    "answer": {
+      "min": 0.4,
+      "max": 5.1
+    },
     "explanation": null,
-    "verificationStatus": "pending",
-    "verificationFlags": [
-      "missing_answer_key"
-    ],
+    "verificationStatus": "verified",
     "source": {
       "pdf": "/papers/2019.pdf",
       "page": 21
@@ -2320,12 +2314,12 @@
       "format": "latex",
       "text": "The critical radius (in nm, rounded off to one decimal place) of nickel nucleus during\nsolidification at 1673 K is ________________.\nGiven: Enthalpy of fusion of nickel = 2.65 × 10^{9} J. m^{-3};\nLiquid-solid interfacial energy = 0.5 J. m^{-2}, and\nEquilibrium melting temperature of nickel = 1728 K."
     },
-    "answer": null,
+    "answer": {
+      "min": 11.0,
+      "max": 12.5
+    },
     "explanation": null,
-    "verificationStatus": "pending",
-    "verificationFlags": [
-      "missing_answer_key"
-    ],
+    "verificationStatus": "verified",
     "source": {
       "pdf": "/papers/2019.pdf",
       "page": 22
@@ -2353,12 +2347,12 @@
         }
       ]
     },
-    "answer": null,
+    "answer": {
+      "min": 155.0,
+      "max": 165.0
+    },
     "explanation": null,
-    "verificationStatus": "pending",
-    "verificationFlags": [
-      "missing_answer_key"
-    ],
+    "verificationStatus": "verified",
     "source": {
       "pdf": "/papers/2019.pdf",
       "page": 22
@@ -2386,12 +2380,12 @@
         }
       ]
     },
-    "answer": null,
+    "answer": {
+      "min": 330.0,
+      "max": 335.0
+    },
     "explanation": null,
-    "verificationStatus": "pending",
-    "verificationFlags": [
-      "missing_answer_key"
-    ],
+    "verificationStatus": "verified",
     "source": {
       "pdf": "/papers/2019.pdf",
       "page": 23
@@ -2419,12 +2413,12 @@
         }
       ]
     },
-    "answer": null,
+    "answer": {
+      "min": 1160.0,
+      "max": 1260.0
+    },
     "explanation": null,
-    "verificationStatus": "pending",
-    "verificationFlags": [
-      "missing_answer_key"
-    ],
+    "verificationStatus": "verified",
     "source": {
       "pdf": "/papers/2019.pdf",
       "page": 23
@@ -2452,12 +2446,12 @@
         }
       ]
     },
-    "answer": null,
+    "answer": {
+      "min": 130.0,
+      "max": 134.0
+    },
     "explanation": null,
-    "verificationStatus": "pending",
-    "verificationFlags": [
-      "missing_answer_key"
-    ],
+    "verificationStatus": "verified",
     "source": {
       "pdf": "/papers/2019.pdf",
       "page": 23
@@ -2477,12 +2471,12 @@
       "format": "latex",
       "text": "If the solid-solid interfacial energy (𝛾SS) is 0.87 J. m^{-2} and solid-liquid interfacial energy\n(𝛾SL) is 0.5 J. m^{-2}, the dihedral angle (𝜙, in degree, rounded off to one decimal place)\nduring sintering is ________________."
     },
-    "answer": null,
+    "answer": {
+      "min": 58.0,
+      "max": 60.2
+    },
     "explanation": null,
-    "verificationStatus": "pending",
-    "verificationFlags": [
-      "missing_answer_key"
-    ],
+    "verificationStatus": "verified",
     "source": {
       "pdf": "/papers/2019.pdf",
       "page": 24
@@ -2502,12 +2496,12 @@
       "format": "latex",
       "text": "The maximum possible reduction (in mm, rounded off to one decimal place) of a 100 mm\nthick slab during rolling is _________.\nGiven: The coefficient of friction between roll and the slab is 0.2, and the roll diameter is\n200 mm."
     },
-    "answer": null,
+    "answer": {
+      "min": 3.6,
+      "max": 4.2
+    },
     "explanation": null,
-    "verificationStatus": "pending",
-    "verificationFlags": [
-      "missing_answer_key"
-    ],
+    "verificationStatus": "verified",
     "source": {
       "pdf": "/papers/2019.pdf",
       "page": 24
@@ -2527,12 +2521,12 @@
       "format": "latex",
       "text": "An arc welding is performed at 400 Amperes, 20 V at a traverse speed of 5 mm. s^{-1}. If the\nheat transfer efficiency is 0.6, the energy input per unit length (in J. mm^{-1}, rounded off to\nthe nearest integer) during the process is ______________________."
     },
-    "answer": null,
+    "answer": {
+      "min": 955.0,
+      "max": 965.0
+    },
     "explanation": null,
-    "verificationStatus": "pending",
-    "verificationFlags": [
-      "missing_answer_key"
-    ],
+    "verificationStatus": "verified",
     "source": {
       "pdf": "/papers/2019.pdf",
       "page": 24

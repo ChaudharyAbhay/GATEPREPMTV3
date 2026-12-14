@@ -8,7 +8,10 @@ import {
   XCircle,
   MinusCircle,
   HelpCircle,
+  Clock,
+  ArrowUpDown,
 } from "lucide-react";
+import { formatDurationCompact } from "@/components/results/result-analytics";
 import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
 import { Badge } from "@/components/ui/badge";
 import { Button } from "@/components/ui/button";
@@ -65,17 +68,29 @@ function formatOfficialAnswer(ev: QuestionEvaluation): string {
 
 export function AnswerReview({ evaluations }: AnswerReviewProps) {
   const [filter, setFilter] = useState<ReviewFilter>("all");
+  const [sortSlowest, setSortSlowest] = useState(false);
   const [selectedIdx, setSelectedIdx] = useState(0);
 
+  const hasTimedQuestions = useMemo(
+    () => evaluations.some((e) => typeof e.timeSpentSeconds === "number"),
+    [evaluations]
+  );
+
   const filtered = useMemo(() => {
-    if (filter === "all") return evaluations;
-    if (filter === "correct") {
-      return evaluations.filter(
-        (e) => e.status === "correct" || e.status === "partial"
-      );
-    }
-    return evaluations.filter((e) => e.status === filter);
-  }, [evaluations, filter]);
+    const base =
+      filter === "all"
+        ? evaluations
+        : filter === "correct"
+          ? evaluations.filter(
+              (e) => e.status === "correct" || e.status === "partial"
+            )
+          : evaluations.filter((e) => e.status === filter);
+
+    if (!sortSlowest || !hasTimedQuestions) return base;
+    return [...base].sort(
+      (a, b) => (b.timeSpentSeconds ?? 0) - (a.timeSpentSeconds ?? 0)
+    );
+  }, [evaluations, filter, sortSlowest, hasTimedQuestions]);
 
   const safeIdx = Math.min(selectedIdx, Math.max(0, filtered.length - 1));
   const current = filtered[safeIdx];
@@ -149,6 +164,20 @@ export function AnswerReview({ evaluations }: AnswerReviewProps) {
                 {label}
               </Button>
             ))}
+            {hasTimedQuestions && (
+              <Button
+                type="button"
+                size="sm"
+                variant={sortSlowest ? "secondary" : "outline"}
+                onClick={() => {
+                  setSortSlowest((prev) => !prev);
+                  setSelectedIdx(0);
+                }}
+              >
+                <ArrowUpDown className="h-3.5 w-3.5" />
+                {sortSlowest ? "Slowest First" : "Sort by Time"}
+              </Button>
+            )}
           </div>
         </div>
 
@@ -200,6 +229,12 @@ export function AnswerReview({ evaluations }: AnswerReviewProps) {
                 <Badge variant="outline">{current.question.type}</Badge>
                 <Badge variant="outline">{current.question.subject}</Badge>
                 {statusBadge(current.status)}
+                {typeof current.timeSpentSeconds === "number" && (
+                  <Badge variant="secondary" className="gap-1 font-mono">
+                    <Clock className="h-3 w-3" />
+                    {formatDurationCompact(current.timeSpentSeconds)}
+                  </Badge>
+                )}
               </div>
 
               <div className="font-mono text-sm font-semibold">

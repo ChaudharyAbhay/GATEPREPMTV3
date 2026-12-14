@@ -1323,7 +1323,7 @@
     "answer": [
       "C"
     ],
-    "explanation": "For a Gaussian (normal) distribution, approximately $68.3\\%$ of observations lie within $\\mu \\pm 1\\sigma$, $95.4\\%$ ($\u0007pprox 95\\%$) lie within $\\mu \\pm 2\\sigma$, and $99.7\\%$ lie within $\\mu \\pm 3\\sigma$.",
+    "explanation": "For a Gaussian (normal) distribution, approximately $68.3\\%$ of observations lie within $\\mu \\pm 1\\sigma$, $95.4\\%$ ($\\approx 95\\%$) lie within $\\mu \\pm 2\\sigma$, and $99.7\\%$ lie within $\\mu \\pm 3\\sigma$.",
     "verificationStatus": "verified",
     "verificationFlags": [
       "not_official_key"

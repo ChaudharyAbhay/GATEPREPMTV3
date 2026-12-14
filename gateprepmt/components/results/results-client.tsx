@@ -4,6 +4,7 @@ import React, { useEffect, useState } from "react";
 import Link from "next/link";
 import { AlertCircle, ArrowLeft } from "lucide-react";
 import { ResultSummary } from "@/components/results/result-summary";
+import { ResultAnalytics } from "@/components/results/result-analytics";
 import { AnswerReview } from "@/components/results/answer-review";
 import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
 import { Button } from "@/components/ui/button";
@@ -12,6 +13,7 @@ import {
   loadEvaluatedResult,
   saveEvaluatedResult,
 } from "@/lib/exam-storage";
+import { syncExamResultToProgress } from "@/lib/progress-store";
 import type { ExamResultSummary } from "@/types/exam";
 
 interface ResultsClientProps {
@@ -29,6 +31,7 @@ export function ResultsClient({ attemptId }: ResultsClientProps) {
     async function loadOrEvaluate() {
       const cached = loadEvaluatedResult(attemptId);
       if (cached) {
+        syncExamResultToProgress(cached);
         if (active) {
           setResult(cached);
           setLoading(false);
@@ -58,6 +61,7 @@ export function ResultsClient({ attemptId }: ResultsClientProps) {
         }
         const computed = (await res.json()) as ExamResultSummary;
         saveEvaluatedResult(computed);
+        syncExamResultToProgress(computed);
         if (active) {
           setResult(computed);
           setLoading(false);
@@ -109,6 +113,7 @@ export function ResultsClient({ attemptId }: ResultsClientProps) {
   return (
     <div className="space-y-6">
       <ResultSummary result={result} />
+      <ResultAnalytics result={result} />
       <AnswerReview evaluations={result.evaluations} />
     </div>
   );

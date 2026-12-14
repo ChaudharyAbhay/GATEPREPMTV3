@@ -4,7 +4,7 @@
     "paperId": "GATE-MT-2012",
     "year": 2012,
     "number": 1,
-    "section": "GA",
+    "section": "MT",
     "type": "MCQ",
     "marks": 1,
     "subject": "General Aptitude",
@@ -13,12 +13,11 @@
       "format": "latex",
       "text": "A is a 2 × 2 matrix with det A = 2. The det (2A) is"
     },
-    "answer": null,
-    "explanation": null,
-    "verificationStatus": "pending",
-    "verificationFlags": [
-      "missing_answer_key"
+    "answer": [
+      "B"
     ],
+    "explanation": null,
+    "verificationStatus": "verified",
     "source": {
       "pdf": "/papers/2012.pdf",
       "page": 2
@@ -47,7 +46,7 @@
     "paperId": "GATE-MT-2012",
     "year": 2012,
     "number": 2,
-    "section": "GA",
+    "section": "MT",
     "type": "MCQ",
     "marks": 1,
     "subject": "General Aptitude",
@@ -64,12 +63,11 @@
         }
       ]
     },
-    "answer": null,
-    "explanation": null,
-    "verificationStatus": "pending",
-    "verificationFlags": [
-      "missing_answer_key"
+    "answer": [
+      "A"
     ],
+    "explanation": null,
+    "verificationStatus": "verified",
     "source": {
       "pdf": "/papers/2012.pdf",
       "page": 2
@@ -98,7 +96,7 @@
     "paperId": "GATE-MT-2012",
     "year": 2012,
     "number": 3,
-    "section": "GA",
+    "section": "MT",
     "type": "MCQ",
     "marks": 1,
     "subject": "General Aptitude",
@@ -107,12 +105,11 @@
       "format": "latex",
       "text": "In a production facility, iron rods are made with a mean diameter of 6 cm and standard deviation of\n0.02 cm. If a large number of rods are tested, the approximate percentage of rods whose sizes fall in\nthe range of 5.98 cm to 6.02 cm is"
     },
-    "answer": null,
-    "explanation": null,
-    "verificationStatus": "pending",
-    "verificationFlags": [
-      "missing_answer_key"
+    "answer": [
+      "A"
     ],
+    "explanation": null,
+    "verificationStatus": "verified",
     "source": {
       "pdf": "/papers/2012.pdf",
       "page": 2
@@ -141,7 +138,7 @@
     "paperId": "GATE-MT-2012",
     "year": 2012,
     "number": 4,
-    "section": "GA",
+    "section": "MT",
     "type": "MCQ",
     "marks": 1,
     "subject": "General Aptitude",
@@ -150,12 +147,11 @@
       "format": "latex",
       "text": "Which one of the following methods is NOT used for numerical integration?"
     },
-    "answer": null,
-    "explanation": null,
-    "verificationStatus": "pending",
-    "verificationFlags": [
-      "missing_answer_key"
+    "answer": [
+      "D"
     ],
+    "explanation": null,
+    "verificationStatus": "verified",
     "source": {
       "pdf": "/papers/2012.pdf",
       "page": 2
@@ -184,7 +180,7 @@
     "paperId": "GATE-MT-2012",
     "year": 2012,
     "number": 5,
-    "section": "GA",
+    "section": "MT",
     "type": "MCQ",
     "marks": 1,
     "subject": "General Aptitude",
@@ -201,12 +197,11 @@
         }
       ]
     },
-    "answer": null,
-    "explanation": null,
-    "verificationStatus": "pending",
-    "verificationFlags": [
-      "missing_answer_key"
+    "answer": [
+      "C"
     ],
+    "explanation": null,
+    "verificationStatus": "verified",
     "source": {
       "pdf": "/papers/2012.pdf",
       "page": 2
@@ -235,7 +230,7 @@
     "paperId": "GATE-MT-2012",
     "year": 2012,
     "number": 6,
-    "section": "GA",
+    "section": "MT",
     "type": "MCQ",
     "marks": 1,
     "subject": "General Aptitude",
@@ -244,12 +239,11 @@
       "format": "latex",
       "text": "When a zinc metal rod is immersed in dilute hydrochloric acid, it results in"
     },
-    "answer": null,
-    "explanation": null,
-    "verificationStatus": "pending",
-    "verificationFlags": [
-      "missing_answer_key"
+    "answer": [
+      "A"
     ],
+    "explanation": null,
+    "verificationStatus": "verified",
     "source": {
       "pdf": "/papers/2012.pdf",
       "page": 2
@@ -278,7 +272,7 @@
     "paperId": "GATE-MT-2012",
     "year": 2012,
     "number": 7,
-    "section": "GA",
+    "section": "MT",
     "type": "MCQ",
     "marks": 1,
     "subject": "General Aptitude",
@@ -287,12 +281,11 @@
       "format": "latex",
       "text": "A fluid is flowing with a velocity of 0.5 m/s on a plate moving with a velocity of 0.01 m/s in the\nsame direction. The velocity at the interface of the fluid and plate is"
     },
-    "answer": null,
-    "explanation": null,
-    "verificationStatus": "pending",
-    "verificationFlags": [
-      "missing_answer_key"
+    "answer": [
+      "B"
     ],
+    "explanation": null,
+    "verificationStatus": "verified",
     "source": {
       "pdf": "/papers/2012.pdf",
       "page": 2
@@ -321,7 +314,7 @@
     "paperId": "GATE-MT-2012",
     "year": 2012,
     "number": 8,
-    "section": "GA",
+    "section": "MT",
     "type": "MCQ",
     "marks": 1,
     "subject": "General Aptitude",
@@ -330,12 +323,11 @@
       "format": "latex",
       "text": "Hot metal at 1700 K is poured in a sand mould that is open at the top. Heat loss from the liquid\nmetal takes place by"
     },
-    "answer": null,
-    "explanation": null,
-    "verificationStatus": "pending",
-    "verificationFlags": [
-      "missing_answer_key"
+    "answer": [
+      "D"
     ],
+    "explanation": null,
+    "verificationStatus": "verified",
     "source": {
       "pdf": "/papers/2012.pdf",
       "page": 2
@@ -364,7 +356,7 @@
     "paperId": "GATE-MT-2012",
     "year": 2012,
     "number": 9,
-    "section": "GA",
+    "section": "MT",
     "type": "MCQ",
     "marks": 1,
     "subject": "General Aptitude",
@@ -373,12 +365,11 @@
       "format": "latex",
       "text": "Which one of the following is an equilibrium defect?"
     },
-    "answer": null,
-    "explanation": null,
-    "verificationStatus": "pending",
-    "verificationFlags": [
-      "missing_answer_key"
+    "answer": [
+      "A"
     ],
+    "explanation": null,
+    "verificationStatus": "verified",
     "source": {
       "pdf": "/papers/2012.pdf",
       "page": 2
@@ -416,12 +407,11 @@
       "format": "latex",
       "text": "Floatation beneficiation is based on the principle of"
     },
-    "answer": null,
-    "explanation": null,
-    "verificationStatus": "pending",
-    "verificationFlags": [
-      "missing_answer_key"
+    "answer": [
+      "A"
     ],
+    "explanation": null,
+    "verificationStatus": "verified",
     "source": {
       "pdf": "/papers/2012.pdf",
       "page": 3
@@ -459,12 +449,11 @@
       "format": "latex",
       "text": "Copper can be reduced from acidic copper sulphate solution by"
     },
-    "answer": null,
-    "explanation": null,
-    "verificationStatus": "pending",
-    "verificationFlags": [
-      "missing_answer_key"
+    "answer": [
+      "B"
     ],
+    "explanation": null,
+    "verificationStatus": "verified",
     "source": {
       "pdf": "/papers/2012.pdf",
       "page": 3
@@ -502,12 +491,11 @@
       "format": "latex",
       "text": "Which one is NOT an agglomeration process?"
     },
-    "answer": null,
-    "explanation": null,
-    "verificationStatus": "pending",
-    "verificationFlags": [
-      "missing_answer_key"
+    "answer": [
+      "C"
     ],
+    "explanation": null,
+    "verificationStatus": "verified",
     "source": {
       "pdf": "/papers/2012.pdf",
       "page": 3
@@ -545,12 +533,11 @@
       "format": "latex",
       "text": "During LD blow in steelmaking the impurity that gets removed first is"
     },
-    "answer": null,
-    "explanation": null,
-    "verificationStatus": "pending",
-    "verificationFlags": [
-      "missing_answer_key"
+    "answer": [
+      "D"
     ],
+    "explanation": null,
+    "verificationStatus": "verified",
     "source": {
       "pdf": "/papers/2012.pdf",
       "page": 3
@@ -588,12 +575,11 @@
       "format": "latex",
       "text": "During the solidification of a pure metal, it was found that dendrites are formed. Assuming that the\nliquid-solid interface is at the melting temperature, the temperature from the interface into the\nliquid"
     },
-    "answer": null,
-    "explanation": null,
-    "verificationStatus": "pending",
-    "verificationFlags": [
-      "missing_answer_key"
+    "answer": [
+      "A"
     ],
+    "explanation": null,
+    "verificationStatus": "verified",
     "source": {
       "pdf": "/papers/2012.pdf",
       "page": 3
@@ -631,12 +617,11 @@
       "format": "latex",
       "text": "A peak in the X-ray diffraction pattern is observed at 2θ = 78°, corresponding to {311} planes of an\nfcc metal, when the incident beam has a wavelength of 0.154 nm.  The lattice parameter of the\nmetal is approximately"
     },
-    "answer": null,
-    "explanation": null,
-    "verificationStatus": "pending",
-    "verificationFlags": [
-      "missing_answer_key"
+    "answer": [
+      "B"
     ],
+    "explanation": null,
+    "verificationStatus": "verified",
     "source": {
       "pdf": "/papers/2012.pdf",
       "page": 3
@@ -674,12 +659,11 @@
       "format": "latex",
       "text": "If d is the inter-planar spacing of the planes {h k l}, the inter-planar spacing of the planes\n{nh nk nl}, n being an integer, is"
     },
-    "answer": null,
-    "explanation": null,
-    "verificationStatus": "pending",
-    "verificationFlags": [
-      "missing_answer_key"
+    "answer": [
+      "B"
     ],
+    "explanation": null,
+    "verificationStatus": "verified",
     "source": {
       "pdf": "/papers/2012.pdf",
       "page": 3
@@ -717,12 +701,11 @@
       "format": "latex",
       "text": "As temperature increases, the electrical resistivities of pure metals (ρm) and intrinsic\nsemiconductors (ρs) vary as follows"
     },
-    "answer": null,
-    "explanation": null,
-    "verificationStatus": "pending",
-    "verificationFlags": [
-      "missing_answer_key"
+    "answer": [
+      "C"
     ],
+    "explanation": null,
+    "verificationStatus": "verified",
     "source": {
       "pdf": "/papers/2012.pdf",
       "page": 3
@@ -760,12 +743,11 @@
       "format": "latex",
       "text": "At equilibrium spacing in a crystalline solid, which of the following is true for net inter-atomic\nforce (F) and potential energy (U)"
     },
-    "answer": null,
-    "explanation": null,
-    "verificationStatus": "pending",
-    "verificationFlags": [
-      "missing_answer_key"
+    "answer": [
+      "B"
     ],
+    "explanation": null,
+    "verificationStatus": "verified",
     "source": {
       "pdf": "/papers/2012.pdf",
       "page": 3
@@ -803,12 +785,11 @@
       "format": "latex",
       "text": "The property of a material that CANNOT be significantly changed by heat treatment is"
     },
-    "answer": null,
-    "explanation": null,
-    "verificationStatus": "pending",
-    "verificationFlags": [
-      "missing_answer_key"
+    "answer": [
+      "D"
     ],
+    "explanation": null,
+    "verificationStatus": "verified",
     "source": {
       "pdf": "/papers/2012.pdf",
       "page": 3
@@ -854,12 +835,11 @@
         }
       ]
     },
-    "answer": null,
-    "explanation": null,
-    "verificationStatus": "pending",
-    "verificationFlags": [
-      "missing_answer_key"
+    "answer": [
+      "A"
     ],
+    "explanation": null,
+    "verificationStatus": "verified",
     "source": {
       "pdf": "/papers/2012.pdf",
       "page": 4
@@ -905,12 +885,11 @@
         }
       ]
     },
-    "answer": null,
-    "explanation": null,
-    "verificationStatus": "pending",
-    "verificationFlags": [
-      "missing_answer_key"
+    "answer": [
+      "C"
     ],
+    "explanation": null,
+    "verificationStatus": "verified",
     "source": {
       "pdf": "/papers/2012.pdf",
       "page": 4
@@ -948,12 +927,11 @@
       "format": "latex",
       "text": "Which of the following is NOT a fusion welding process?"
     },
-    "answer": null,
-    "explanation": null,
-    "verificationStatus": "pending",
-    "verificationFlags": [
-      "missing_answer_key"
+    "answer": [
+      "D"
     ],
+    "explanation": null,
+    "verificationStatus": "verified",
     "source": {
       "pdf": "/papers/2012.pdf",
       "page": 4
@@ -992,10 +970,10 @@
       "text": "Tungsten filament used in electric bulb is processed by"
     },
     "answer": null,
-    "explanation": null,
-    "verificationStatus": "pending",
+    "explanation": "Official GATE 2012 Final Answer Key declared this question **MTA (Marks to All)**.",
+    "verificationStatus": "flagged",
     "verificationFlags": [
-      "missing_answer_key"
+      "marks_to_all_official"
     ],
     "source": {
       "pdf": "/papers/2012.pdf",
@@ -1034,12 +1012,11 @@
       "format": "latex",
       "text": "The riser is designed such that the melt in the riser solidifies"
     },
-    "answer": null,
-    "explanation": null,
-    "verificationStatus": "pending",
-    "verificationFlags": [
-      "missing_answer_key"
+    "answer": [
+      "C"
     ],
+    "explanation": null,
+    "verificationStatus": "verified",
     "source": {
       "pdf": "/papers/2012.pdf",
       "page": 4
@@ -1077,12 +1054,11 @@
       "format": "latex",
       "text": "Radiography technique of detecting defects is based on the principle of"
     },
-    "answer": null,
-    "explanation": null,
-    "verificationStatus": "pending",
-    "verificationFlags": [
-      "missing_answer_key"
+    "answer": [
+      "D"
     ],
+    "explanation": null,
+    "verificationStatus": "verified",
     "source": {
       "pdf": "/papers/2012.pdf",
       "page": 4
@@ -1120,12 +1096,11 @@
       "format": "latex",
       "text": "At x = 0.5, the polynomial x^{2}(1-x)^{2} has"
     },
-    "answer": null,
-    "explanation": null,
-    "verificationStatus": "pending",
-    "verificationFlags": [
-      "missing_answer_key"
+    "answer": [
+      "D"
     ],
+    "explanation": null,
+    "verificationStatus": "verified",
     "source": {
       "pdf": "/papers/2012.pdf",
       "page": 4
@@ -1163,12 +1138,11 @@
       "format": "latex",
       "text": "Given that $\\vec{v}$ is a vector field and $f$ is a scalar field, match the equations in **Group I** with their physical meaning in **Group II**\n\nGroup I | Group II\n(P) $\\operatorname{div}(\\vec{v}) = 0$ | (1) Irrotational\n(Q) $\\operatorname{curl}(\\operatorname{grad}(f)) = 0$ | (2) Incompressible\n(R) $\\operatorname{div}(\\operatorname{grad}(f)) = 0$ | (3) Potential\n(S) $\\vec{v} = \\operatorname{grad}(f)$ | (4) Laplace equation"
     },
-    "answer": null,
-    "explanation": null,
-    "verificationStatus": "pending",
-    "verificationFlags": [
-      "missing_answer_key"
+    "answer": [
+      "B"
     ],
+    "explanation": null,
+    "verificationStatus": "verified",
     "source": {
       "pdf": "/papers/2012.pdf",
       "page": 5
@@ -1214,12 +1188,11 @@
         }
       ]
     },
-    "answer": null,
-    "explanation": null,
-    "verificationStatus": "pending",
-    "verificationFlags": [
-      "missing_answer_key"
+    "answer": [
+      "A"
     ],
+    "explanation": null,
+    "verificationStatus": "verified",
     "source": {
       "pdf": "/papers/2012.pdf",
       "page": 5
@@ -1265,12 +1238,11 @@
         }
       ]
     },
-    "answer": null,
-    "explanation": null,
-    "verificationStatus": "pending",
-    "verificationFlags": [
-      "missing_answer_key"
+    "answer": [
+      "B"
     ],
+    "explanation": null,
+    "verificationStatus": "verified",
     "source": {
       "pdf": "/papers/2012.pdf",
       "page": 5
@@ -1316,12 +1288,11 @@
         }
       ]
     },
-    "answer": null,
-    "explanation": null,
-    "verificationStatus": "pending",
-    "verificationFlags": [
-      "missing_answer_key"
+    "answer": [
+      "A"
     ],
+    "explanation": null,
+    "verificationStatus": "verified",
     "source": {
       "pdf": "/papers/2012.pdf",
       "page": 5
@@ -1359,12 +1330,11 @@
       "format": "latex",
       "text": "Match the principles given in Group I with corresponding corrosion terminology in Group II\n\nGroup I | Group II\n(P) Electrode polarization | (1) Dezincification\n(Q) Passivity | (2) Intergranular attack\n(R) Selective leaching | (3) Over voltage\n(S) Grain boundary precipitation | (4) Surface oxide film"
     },
-    "answer": null,
-    "explanation": null,
-    "verificationStatus": "pending",
-    "verificationFlags": [
-      "missing_answer_key"
+    "answer": [
+      "A"
     ],
+    "explanation": null,
+    "verificationStatus": "verified",
     "source": {
       "pdf": "/papers/2012.pdf",
       "page": 6
@@ -1402,12 +1372,11 @@
       "format": "latex",
       "text": "Identify the correct combination of the following statements\nP. Hydrogen electrode is a standard used to measure redox potentials\nQ. Activation polarization refers to electrochemical processes controlled by reaction sequence at\nmetal-solution interface\nR. Potential-pH diagrams can be used to predict corrosion rates of metals\nS. Cathodic protection can use sacrificial anodes such as magnesium"
     },
-    "answer": null,
-    "explanation": null,
-    "verificationStatus": "pending",
-    "verificationFlags": [
-      "missing_answer_key"
+    "answer": [
+      "C"
     ],
+    "explanation": null,
+    "verificationStatus": "verified",
     "source": {
       "pdf": "/papers/2012.pdf",
       "page": 6
@@ -1445,12 +1414,11 @@
       "format": "latex",
       "text": "Consider a reaction with activation energy of 8.314 kJ/mol that takes place at 300 K. If the reaction\nrate is to be tripled, the temperature of the reaction should be"
     },
-    "answer": null,
-    "explanation": null,
-    "verificationStatus": "pending",
-    "verificationFlags": [
-      "missing_answer_key"
+    "answer": [
+      "B"
     ],
+    "explanation": null,
+    "verificationStatus": "verified",
     "source": {
       "pdf": "/papers/2012.pdf",
       "page": 6
@@ -1488,12 +1456,11 @@
       "format": "latex",
       "text": "Match the processes in Group I with the objectives in Group II\n\nGroup I | Group II\n(P) Vacuum Arc Degassing (VAD) | (1) Primary iron making\n(Q) LD | (2) Secondary steel making\n(R) COREX | (3) Direct smelting\n(S) Blast Furnace | (4) Primary steel making"
     },
-    "answer": null,
-    "explanation": null,
-    "verificationStatus": "pending",
-    "verificationFlags": [
-      "missing_answer_key"
+    "answer": [
+      "D"
     ],
+    "explanation": null,
+    "verificationStatus": "verified",
     "source": {
       "pdf": "/papers/2012.pdf",
       "page": 6
@@ -1531,12 +1498,11 @@
       "format": "latex",
       "text": "The reduction of FeO with CO gas in co-current flow is given by the following equation:\nFeO + CO = Fe + CO2       ΔG^{o} = 8120 J at 1173 K\nThe ratio of pCO/pCO2 for this reaction at 1173 K is"
     },
-    "answer": null,
-    "explanation": null,
-    "verificationStatus": "pending",
-    "verificationFlags": [
-      "missing_answer_key"
+    "answer": [
+      "D"
     ],
+    "explanation": null,
+    "verificationStatus": "verified",
     "source": {
       "pdf": "/papers/2012.pdf",
       "page": 6
@@ -1582,12 +1548,11 @@
         }
       ]
     },
-    "answer": null,
-    "explanation": null,
-    "verificationStatus": "pending",
-    "verificationFlags": [
-      "missing_answer_key"
+    "answer": [
+      "B"
     ],
+    "explanation": null,
+    "verificationStatus": "verified",
     "source": {
       "pdf": "/papers/2012.pdf",
       "page": 6
@@ -1626,10 +1591,10 @@
       "text": "Match the processes given in Group I with the corresponding metals in Group II\n\nGroup I | Group II\n(P) Matte smelting | (1) Lead\n(Q) Cyanide leaching | (2) Copper\n(R) Carbothermic reduction | (3) Gold\n(S) Fused salt electrolysis | (4) Aluminium"
     },
     "answer": null,
-    "explanation": null,
-    "verificationStatus": "pending",
+    "explanation": "Official GATE 2012 Final Answer Key declared this question **MTA (Marks to All)**.",
+    "verificationStatus": "flagged",
     "verificationFlags": [
-      "missing_answer_key"
+      "marks_to_all_official"
     ],
     "source": {
       "pdf": "/papers/2012.pdf",
@@ -1668,12 +1633,11 @@
       "format": "latex",
       "text": "Identify the correct combination of the following statements\nP. Bessemer converter can be used in copper smelting\nQ. The Mond process for nickel involves reaction of metal with H2 gas\nR. Roasted ZnS concentrates can be smelted in a blast furnace\nS. Magnesium metal can be produced by electrolysis of sea water"
     },
-    "answer": null,
-    "explanation": null,
-    "verificationStatus": "pending",
-    "verificationFlags": [
-      "missing_answer_key"
+    "answer": [
+      "A"
     ],
+    "explanation": null,
+    "verificationStatus": "verified",
     "source": {
       "pdf": "/papers/2012.pdf",
       "page": 7
@@ -1711,12 +1675,11 @@
       "format": "latex",
       "text": "Match the phases of steel in Group I with the crystal structures in Group II\n\nGroup I | Group II\n(P) Martensite | (1) bcc\n(Q) Cementite | (2) fcc\n(R) Austenite | (3) bct\n(S) Ferrite | (4) Orthorhombic"
     },
-    "answer": null,
-    "explanation": null,
-    "verificationStatus": "pending",
-    "verificationFlags": [
-      "missing_answer_key"
+    "answer": [
+      "C"
     ],
+    "explanation": null,
+    "verificationStatus": "verified",
     "source": {
       "pdf": "/papers/2012.pdf",
       "page": 7
@@ -1754,12 +1717,11 @@
       "format": "latex",
       "text": "Arrange the following in terms of increasing severity of quench\nP.  Oil quenching\nQ. Water quenching\nR. Water quenching with agitation\nS.  Brine quenching"
     },
-    "answer": null,
-    "explanation": null,
-    "verificationStatus": "pending",
-    "verificationFlags": [
-      "missing_answer_key"
+    "answer": [
+      "A"
     ],
+    "explanation": null,
+    "verificationStatus": "verified",
     "source": {
       "pdf": "/papers/2012.pdf",
       "page": 7
@@ -1797,12 +1759,11 @@
       "format": "latex",
       "text": "Regarding recrystallization, which one of the following statements is NOT correct?"
     },
-    "answer": null,
-    "explanation": null,
-    "verificationStatus": "pending",
-    "verificationFlags": [
-      "missing_answer_key"
+    "answer": [
+      "D"
     ],
+    "explanation": null,
+    "verificationStatus": "verified",
     "source": {
       "pdf": "/papers/2012.pdf",
       "page": 7
@@ -1848,12 +1809,11 @@
         }
       ]
     },
-    "answer": null,
-    "explanation": null,
-    "verificationStatus": "pending",
-    "verificationFlags": [
-      "missing_answer_key"
+    "answer": [
+      "A"
     ],
+    "explanation": null,
+    "verificationStatus": "verified",
     "source": {
       "pdf": "/papers/2012.pdf",
       "page": 8
@@ -1891,12 +1851,11 @@
       "format": "latex",
       "text": "Match the phenomena listed in Group I with the possible mechanisms in Group II\n\nGroup I | Group II\n(P) Fatigue | (1) Grain boundary sliding\n(Q) Creep | (2) Slip band extrusion and intrusion\n(R) Strain hardening | (3) Cottrell atmosphere\n(S) Yield point phenomenon | (4) Dislocation interaction"
     },
-    "answer": null,
-    "explanation": null,
-    "verificationStatus": "pending",
-    "verificationFlags": [
-      "missing_answer_key"
+    "answer": [
+      "C"
     ],
+    "explanation": null,
+    "verificationStatus": "verified",
     "source": {
       "pdf": "/papers/2012.pdf",
       "page": 8
@@ -1934,12 +1893,11 @@
       "format": "latex",
       "text": "Fracture stress for a brittle material having a crack length of 1 µm is 200 MPa. Fracture stress for\nthe same material having a crack length of 4 µm is"
     },
-    "answer": null,
-    "explanation": null,
-    "verificationStatus": "pending",
-    "verificationFlags": [
-      "missing_answer_key"
+    "answer": [
+      "C"
     ],
+    "explanation": null,
+    "verificationStatus": "verified",
     "source": {
       "pdf": "/papers/2012.pdf",
       "page": 8
@@ -1977,12 +1935,11 @@
       "format": "latex",
       "text": "The flow stress (σ) of an alloy varies with strain rate ()\nε&\nas σ= 100 ()^{1.0}\nε&\nMPa.  When the alloy\nis hot extruded from 10 cm diameter to 5 cm diameter at a speed of 2 cm/s, the flow stress is"
     },
-    "answer": null,
-    "explanation": null,
-    "verificationStatus": "pending",
-    "verificationFlags": [
-      "missing_answer_key"
+    "answer": [
+      "B"
     ],
+    "explanation": null,
+    "verificationStatus": "verified",
     "source": {
       "pdf": "/papers/2012.pdf",
       "page": 8
@@ -2020,12 +1977,11 @@
       "format": "latex",
       "text": "Determine the correctness or otherwise of the following Assertion (a) and Reason (r).\nAssertion : During rolling, front tension and (or) back tension are (is) employed to decrease rolling\nload.\nReason : Roll pressure decreases due to lowering of flow stress as a result of front tension/back\ntension."
     },
-    "answer": null,
-    "explanation": null,
-    "verificationStatus": "pending",
-    "verificationFlags": [
-      "missing_answer_key"
+    "answer": [
+      "C"
     ],
+    "explanation": null,
+    "verificationStatus": "verified",
     "source": {
       "pdf": "/papers/2012.pdf",
       "page": 8
@@ -2063,12 +2019,11 @@
       "format": "latex",
       "text": "Match the defects listed in Group I with the processes listed in Group II\n\nGroup I | Group II\n(P) Cold shut | (1) Rolling\n(Q) Earing | (2) Forging\n(R) Alligatoring | (3) Deep drawing\n(S) Shrinkage porosity | (4) Fusion welding"
     },
-    "answer": null,
-    "explanation": null,
-    "verificationStatus": "pending",
-    "verificationFlags": [
-      "missing_answer_key"
+    "answer": [
+      "C"
     ],
+    "explanation": null,
+    "verificationStatus": "verified",
     "source": {
       "pdf": "/papers/2012.pdf",
       "page": 9
@@ -2106,12 +2061,11 @@
       "format": "latex",
       "text": "The force exerted on the steel ball is"
     },
-    "answer": null,
-    "explanation": null,
-    "verificationStatus": "pending",
-    "verificationFlags": [
-      "missing_answer_key"
+    "answer": [
+      "A"
     ],
+    "explanation": null,
+    "verificationStatus": "verified",
     "source": {
       "pdf": "/papers/2012.pdf",
       "page": 9
@@ -2157,12 +2111,11 @@
         }
       ]
     },
-    "answer": null,
-    "explanation": null,
-    "verificationStatus": "pending",
-    "verificationFlags": [
-      "missing_answer_key"
+    "answer": [
+      "B"
     ],
+    "explanation": null,
+    "verificationStatus": "verified",
     "source": {
       "pdf": "/papers/2012.pdf",
       "page": 9
@@ -2200,12 +2153,11 @@
       "format": "latex",
       "text": "Stress ratio is"
     },
-    "answer": null,
-    "explanation": null,
-    "verificationStatus": "pending",
-    "verificationFlags": [
-      "missing_answer_key"
+    "answer": [
+      "C"
     ],
+    "explanation": null,
+    "verificationStatus": "verified",
     "source": {
       "pdf": "/papers/2012.pdf",
       "page": 9
@@ -2243,12 +2195,11 @@
       "format": "latex",
       "text": "Amplitude ratio is"
     },
-    "answer": null,
-    "explanation": null,
-    "verificationStatus": "pending",
-    "verificationFlags": [
-      "missing_answer_key"
+    "answer": [
+      "D"
     ],
+    "explanation": null,
+    "verificationStatus": "verified",
     "source": {
       "pdf": "/papers/2012.pdf",
       "page": 9
@@ -2286,12 +2237,11 @@
       "format": "latex",
       "text": "Grain size of the material is approximately"
     },
-    "answer": null,
-    "explanation": null,
-    "verificationStatus": "pending",
-    "verificationFlags": [
-      "missing_answer_key"
+    "answer": [
+      "A"
     ],
+    "explanation": null,
+    "verificationStatus": "verified",
     "source": {
       "pdf": "/papers/2012.pdf",
       "page": 10
@@ -2329,12 +2279,11 @@
       "format": "latex",
       "text": "Yield strength of the material is approximately"
     },
-    "answer": null,
-    "explanation": null,
-    "verificationStatus": "pending",
-    "verificationFlags": [
-      "missing_answer_key"
+    "answer": [
+      "B"
     ],
+    "explanation": null,
+    "verificationStatus": "verified",
     "source": {
       "pdf": "/papers/2012.pdf",
       "page": 10
@@ -2372,12 +2321,11 @@
       "format": "latex",
       "text": "Flow stress after 50% reduction in area of the annealed rod on cold rolling is approximately"
     },
-    "answer": null,
-    "explanation": null,
-    "verificationStatus": "pending",
-    "verificationFlags": [
-      "missing_answer_key"
+    "answer": [
+      "B"
     ],
+    "explanation": null,
+    "verificationStatus": "verified",
     "source": {
       "pdf": "/papers/2012.pdf",
       "page": 10
@@ -2416,10 +2364,10 @@
       "text": "If a wire of 5 mm diameter is drawn from the above cold rolled rod of 10 mm diameter, the drawing\nstress, neglecting the effect of friction and redundant work, is approximately"
     },
     "answer": null,
-    "explanation": null,
-    "verificationStatus": "pending",
+    "explanation": "Official GATE 2012 Final Answer Key declared this question **MTA (Marks to All)**.",
+    "verificationStatus": "flagged",
     "verificationFlags": [
-      "missing_answer_key"
+      "marks_to_all_official"
     ],
     "source": {
       "pdf": "/papers/2012.pdf",
@@ -2449,10 +2397,10 @@
     "paperId": "GATE-MT-2012",
     "year": 2012,
     "number": 56,
-    "section": "MT",
+    "section": "GA",
     "type": "MCQ",
     "marks": 1,
-    "subject": "Metallurgical Engineering",
+    "subject": "General Aptitude",
     "topic": "Core Metallurgy",
     "content": {
       "format": "latex",
@@ -2466,12 +2414,11 @@
         }
       ]
     },
-    "answer": null,
-    "explanation": null,
-    "verificationStatus": "pending",
-    "verificationFlags": [
-      "missing_answer_key"
+    "answer": [
+      "B"
     ],
+    "explanation": null,
+    "verificationStatus": "verified",
     "source": {
       "pdf": "/papers/2012.pdf",
       "page": 11
@@ -2500,10 +2447,10 @@
     "paperId": "GATE-MT-2012",
     "year": 2012,
     "number": 57,
-    "section": "MT",
+    "section": "GA",
     "type": "MCQ",
     "marks": 1,
-    "subject": "Metallurgical Engineering",
+    "subject": "General Aptitude",
     "topic": "Core Metallurgy",
     "content": {
       "format": "latex",
@@ -2517,12 +2464,11 @@
         }
       ]
     },
-    "answer": null,
-    "explanation": null,
-    "verificationStatus": "pending",
-    "verificationFlags": [
-      "missing_answer_key"
+    "answer": [
+      "D"
     ],
+    "explanation": null,
+    "verificationStatus": "verified",
     "source": {
       "pdf": "/papers/2012.pdf",
       "page": 11
@@ -2551,10 +2497,10 @@
     "paperId": "GATE-MT-2012",
     "year": 2012,
     "number": 58,
-    "section": "MT",
+    "section": "GA",
     "type": "MCQ",
     "marks": 1,
-    "subject": "Metallurgical Engineering",
+    "subject": "General Aptitude",
     "topic": "Core Metallurgy",
     "content": {
       "format": "latex",
@@ -2568,12 +2514,11 @@
         }
       ]
     },
-    "answer": null,
-    "explanation": null,
-    "verificationStatus": "pending",
-    "verificationFlags": [
-      "missing_answer_key"
+    "answer": [
+      "A"
     ],
+    "explanation": null,
+    "verificationStatus": "verified",
     "source": {
       "pdf": "/papers/2012.pdf",
       "page": 11
@@ -2602,21 +2547,20 @@
     "paperId": "GATE-MT-2012",
     "year": 2012,
     "number": 59,
-    "section": "MT",
+    "section": "GA",
     "type": "MCQ",
     "marks": 1,
-    "subject": "Metallurgical Engineering",
+    "subject": "General Aptitude",
     "topic": "Core Metallurgy",
     "content": {
       "format": "latex",
       "text": "If (1.001)^{1259} = 3.52 and (1.001)^{2062} = 7.85, then (1.001)^{3321} ="
     },
-    "answer": null,
-    "explanation": null,
-    "verificationStatus": "pending",
-    "verificationFlags": [
-      "missing_answer_key"
+    "answer": [
+      "D"
     ],
+    "explanation": null,
+    "verificationStatus": "verified",
     "source": {
       "pdf": "/papers/2012.pdf",
       "page": 11
@@ -2645,10 +2589,10 @@
     "paperId": "GATE-MT-2012",
     "year": 2012,
     "number": 60,
-    "section": "MT",
+    "section": "GA",
     "type": "MCQ",
     "marks": 1,
-    "subject": "Metallurgical Engineering",
+    "subject": "General Aptitude",
     "topic": "Core Metallurgy",
     "content": {
       "format": "latex",
@@ -2662,12 +2606,11 @@
         }
       ]
     },
-    "answer": null,
-    "explanation": null,
-    "verificationStatus": "pending",
-    "verificationFlags": [
-      "missing_answer_key"
+    "answer": [
+      "B"
     ],
+    "explanation": null,
+    "verificationStatus": "verified",
     "source": {
       "pdf": "/papers/2012.pdf",
       "page": 11
@@ -2696,10 +2639,10 @@
     "paperId": "GATE-MT-2012",
     "year": 2012,
     "number": 61,
-    "section": "MT",
+    "section": "GA",
     "type": "MCQ",
     "marks": 2,
-    "subject": "Metallurgical Engineering",
+    "subject": "General Aptitude",
     "topic": "Core Metallurgy",
     "content": {
       "format": "latex",
@@ -2713,12 +2656,11 @@
         }
       ]
     },
-    "answer": null,
-    "explanation": null,
-    "verificationStatus": "pending",
-    "verificationFlags": [
-      "missing_answer_key"
+    "answer": [
+      "D"
     ],
+    "explanation": null,
+    "verificationStatus": "verified",
     "source": {
       "pdf": "/papers/2012.pdf",
       "page": 11
@@ -2747,21 +2689,20 @@
     "paperId": "GATE-MT-2012",
     "year": 2012,
     "number": 62,
-    "section": "MT",
+    "section": "GA",
     "type": "MCQ",
     "marks": 2,
-    "subject": "Metallurgical Engineering",
+    "subject": "General Aptitude",
     "topic": "Core Metallurgy",
     "content": {
       "format": "latex",
       "text": "There are eight bags of rice looking alike, seven of which have equal weight and one is slightly\nheavier. The weighing balance is of unlimited capacity. Using this balance, the minimum number\nof weighings required to identify the heavier bag is"
     },
-    "answer": null,
-    "explanation": null,
-    "verificationStatus": "pending",
-    "verificationFlags": [
-      "missing_answer_key"
+    "answer": [
+      "A"
     ],
+    "explanation": null,
+    "verificationStatus": "verified",
     "source": {
       "pdf": "/papers/2012.pdf",
       "page": 12
@@ -2790,21 +2731,20 @@
     "paperId": "GATE-MT-2012",
     "year": 2012,
     "number": 63,
-    "section": "MT",
+    "section": "GA",
     "type": "MCQ",
     "marks": 2,
-    "subject": "Metallurgical Engineering",
+    "subject": "General Aptitude",
     "topic": "Core Metallurgy",
     "content": {
       "format": "latex",
       "text": "Raju has 14 currency notes in his pocket consisting of only Rs. 20 notes and Rs. 10 notes. The total\nmoney value of the notes is Rs. 230. The number of  Rs. 10 notes that Raju has is"
     },
-    "answer": null,
-    "explanation": null,
-    "verificationStatus": "pending",
-    "verificationFlags": [
-      "missing_answer_key"
+    "answer": [
+      "A"
     ],
+    "explanation": null,
+    "verificationStatus": "verified",
     "source": {
       "pdf": "/papers/2012.pdf",
       "page": 12
@@ -2833,21 +2773,20 @@
     "paperId": "GATE-MT-2012",
     "year": 2012,
     "number": 64,
-    "section": "MT",
+    "section": "GA",
     "type": "MCQ",
     "marks": 2,
-    "subject": "Metallurgical Engineering",
+    "subject": "General Aptitude",
     "topic": "Core Metallurgy",
     "content": {
       "format": "latex",
       "text": "One of the legacies of the Roman legions was discipline. In the legions, military law prevailed\nand discipline was brutal. Discipline on the battlefield kept units obedient, intact and fighting,\neven when the odds and conditions were against them.\nWhich one of the following statements best sums up the meaning of the above passage?"
     },
-    "answer": null,
-    "explanation": null,
-    "verificationStatus": "pending",
-    "verificationFlags": [
-      "missing_answer_key"
+    "answer": [
+      "A"
     ],
+    "explanation": null,
+    "verificationStatus": "verified",
     "source": {
       "pdf": "/papers/2012.pdf",
       "page": 12
@@ -2876,21 +2815,20 @@
     "paperId": "GATE-MT-2012",
     "year": 2012,
     "number": 65,
-    "section": "MT",
+    "section": "GA",
     "type": "MCQ",
     "marks": 2,
-    "subject": "Engineering Mathematics",
+    "subject": "General Aptitude",
     "topic": "Linear Algebra, Calculus & Numerical Methods",
     "content": {
       "format": "latex",
       "text": "A and B are friends. They decide to meet between 1 PM and 2 PM on a given day. There is a\ncondition that whoever arrives first will not wait for the other for more than 15 minutes. The\nprobability that they will meet on that day is"
     },
-    "answer": null,
-    "explanation": null,
-    "verificationStatus": "pending",
-    "verificationFlags": [
-      "missing_answer_key"
+    "answer": [
+      "C"
     ],
+    "explanation": null,
+    "verificationStatus": "verified",
     "source": {
       "pdf": "/papers/2012.pdf",
       "page": 12

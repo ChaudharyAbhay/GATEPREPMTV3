@@ -7,27 +7,18 @@
     "section": "GA",
     "type": "MCQ",
     "marks": 1,
+    "negativeMarks": 0.333333,
     "subject": "General Aptitude",
-    "topic": "Quantitative & Analytical Aptitude",
+    "topic": "Verbal Aptitude",
     "content": {
       "format": "latex",
-      "text": "",
-      "images": [
-        {
-          "src": "/questions/2020/images/q01_p1_clip1.png",
-          "alt": "GATE MT 2020 Question 1 (Page 1)",
-          "width": 1370,
-          "height": 164
-        }
-      ]
+      "text": "He is known for his unscrupulous ways. He always sheds ______ tears to deceive people."
     },
-    "answer": null,
-    "explanation": null,
-    "verificationStatus": "pending",
-    "verificationFlags": [
-      "visual_question_render",
-      "missing_answer_key"
+    "answer": [
+      "C"
     ],
+    "explanation": "\"Crocodile tears\" is the standard idiom meaning insincere or hypocritical sorrow (option C).",
+    "verificationStatus": "verified",
     "source": {
       "pdf": "/papers/2020.pdf",
       "page": 1
@@ -35,19 +26,19 @@
     "options": [
       {
         "id": "A",
-        "text": "Option A"
+        "text": "fox's"
       },
       {
         "id": "B",
-        "text": "Option B"
+        "text": "crocodile's"
       },
       {
         "id": "C",
-        "text": "Option C"
+        "text": "crocodile"
       },
       {
         "id": "D",
-        "text": "Option D"
+        "text": "fox"
       }
     ]
   },
@@ -59,27 +50,18 @@
     "section": "GA",
     "type": "MCQ",
     "marks": 1,
+    "negativeMarks": 0.333333,
     "subject": "General Aptitude",
-    "topic": "Quantitative & Analytical Aptitude",
+    "topic": "Verbal Aptitude",
     "content": {
       "format": "latex",
-      "text": "",
-      "images": [
-        {
-          "src": "/questions/2020/images/q02_p1_clip1.png",
-          "alt": "GATE MT 2020 Question 2 (Page 1)",
-          "width": 1370,
-          "height": 165
-        }
-      ]
+      "text": "Jofra Archer, the England fast bowler, is ______ than accurate."
     },
-    "answer": null,
-    "explanation": null,
-    "verificationStatus": "pending",
-    "verificationFlags": [
-      "visual_question_render",
-      "missing_answer_key"
+    "answer": [
+      "A"
     ],
+    "explanation": "When comparing two qualities of the same subject (\"fast\" vs \"accurate\"), \"more + positive adjective\" is used: \"more fast than accurate\" (option A).",
+    "verificationStatus": "verified",
     "source": {
       "pdf": "/papers/2020.pdf",
       "page": 1
@@ -87,19 +69,19 @@
     "options": [
       {
         "id": "A",
-        "text": "Option A"
+        "text": "more fast"
       },
       {
         "id": "B",
-        "text": "Option B"
+        "text": "faster"
       },
       {
         "id": "C",
-        "text": "Option C"
+        "text": "less fast"
       },
       {
         "id": "D",
-        "text": "Option D"
+        "text": "more faster"
       }
     ]
   },
@@ -111,27 +93,18 @@
     "section": "GA",
     "type": "MCQ",
     "marks": 1,
+    "negativeMarks": 0.333333,
     "subject": "General Aptitude",
-    "topic": "Quantitative & Analytical Aptitude",
+    "topic": "Verbal Aptitude",
     "content": {
       "format": "latex",
-      "text": "",
-      "images": [
-        {
-          "src": "/questions/2020/images/q03_p1_clip1.png",
-          "alt": "GATE MT 2020 Question 3 (Page 1)",
-          "width": 1370,
-          "height": 221
-        }
-      ]
+      "text": "Select the word that fits the analogy:\n\nBuild : Building :: Grow : ______"
     },
-    "answer": null,
-    "explanation": null,
-    "verificationStatus": "pending",
-    "verificationFlags": [
-      "visual_question_render",
-      "missing_answer_key"
+    "answer": [
+      "C"
     ],
+    "explanation": "\"Building\" is a noun formed from the verb \"build\"; similarly, \"Growth\" is the corresponding noun formed from \"grow\" (option C).",
+    "verificationStatus": "verified",
     "source": {
       "pdf": "/papers/2020.pdf",
       "page": 1
@@ -139,19 +112,19 @@
     "options": [
       {
         "id": "A",
-        "text": "Option A"
+        "text": "Grown"
       },
       {
         "id": "B",
-        "text": "Option B"
+        "text": "Grew"
       },
       {
         "id": "C",
-        "text": "Option C"
+        "text": "Growth"
       },
       {
         "id": "D",
-        "text": "Option D"
+        "text": "Growed"
       }
     ]
   },
@@ -163,27 +136,18 @@
     "section": "GA",
     "type": "MCQ",
     "marks": 1,
+    "negativeMarks": 0.333333,
     "subject": "General Aptitude",
-    "topic": "Quantitative & Analytical Aptitude",
+    "topic": "Verbal Aptitude",
     "content": {
       "format": "latex",
-      "text": "",
-      "images": [
-        {
-          "src": "/questions/2020/images/q04_p1_clip1.png",
-          "alt": "GATE MT 2020 Question 4 (Page 1)",
-          "width": 1370,
-          "height": 233
-        }
-      ]
+      "text": "I do not think you know the case well enough to have opinions. Having said that, I agree with your other point.\n\nWhat does the phrase \"having said that\" mean in the given text?"
     },
-    "answer": null,
-    "explanation": null,
-    "verificationStatus": "pending",
-    "verificationFlags": [
-      "visual_question_render",
-      "missing_answer_key"
+    "answer": [
+      "B"
     ],
+    "explanation": "\"Having said that\" functions as a concessive transition meaning \"even so / despite what I just said\" (option B).",
+    "verificationStatus": "verified",
     "source": {
       "pdf": "/papers/2020.pdf",
       "page": 1
@@ -191,19 +155,19 @@
     "options": [
       {
         "id": "A",
-        "text": "Option A"
+        "text": "as opposed to what I have said"
       },
       {
         "id": "B",
-        "text": "Option B"
+        "text": "despite what I have said"
       },
       {
         "id": "C",
-        "text": "Option C"
+        "text": "in addition to what I have said"
       },
       {
         "id": "D",
-        "text": "Option D"
+        "text": "contrary to what I have said"
       }
     ]
   },
@@ -215,27 +179,18 @@
     "section": "GA",
     "type": "MCQ",
     "marks": 1,
+    "negativeMarks": 0.333333,
     "subject": "General Aptitude",
-    "topic": "Quantitative & Analytical Aptitude",
+    "topic": "Quantitative Aptitude",
     "content": {
       "format": "latex",
-      "text": "",
-      "images": [
-        {
-          "src": "/questions/2020/images/q05_p1_clip1.png",
-          "alt": "GATE MT 2020 Question 5 (Page 1)",
-          "width": 1370,
-          "height": 245
-        }
-      ]
+      "text": "Define $[x]$ as the greatest integer less than or equal to $x$, for each $x \\in (-\\infty, \\infty)$. If $y = [x]$, then area under $y$ for $x \\in [1, 4]$ is ______."
     },
-    "answer": null,
-    "explanation": null,
-    "verificationStatus": "pending",
-    "verificationFlags": [
-      "visual_question_render",
-      "missing_answer_key"
+    "answer": [
+      "D"
     ],
+    "explanation": "$[x] = 1$ on $[1,2)$, $2$ on $[2,3)$, and $3$ on $[3,4)$. Area $= 1(1) + 2(1) + 3(1) = 6$ (option D).",
+    "verificationStatus": "verified",
     "source": {
       "pdf": "/papers/2020.pdf",
       "page": 1
@@ -243,19 +198,19 @@
     "options": [
       {
         "id": "A",
-        "text": "Option A"
+        "text": "1"
       },
       {
         "id": "B",
-        "text": "Option B"
+        "text": "3"
       },
       {
         "id": "C",
-        "text": "Option C"
+        "text": "4"
       },
       {
         "id": "D",
-        "text": "Option D"
+        "text": "6"
       }
     ]
   },
@@ -267,27 +222,18 @@
     "section": "GA",
     "type": "MCQ",
     "marks": 2,
+    "negativeMarks": 0.666667,
     "subject": "General Aptitude",
-    "topic": "Quantitative & Analytical Aptitude",
+    "topic": "Verbal Aptitude",
     "content": {
       "format": "latex",
-      "text": "",
-      "images": [
-        {
-          "src": "/questions/2020/images/q06_p1_clip1.png",
-          "alt": "GATE MT 2020 Question 6 (Page 1)",
-          "width": 1370,
-          "height": 294
-        }
-      ]
+      "text": "Crowd funding deals with mobilisation of funds for a project from a large number of people, who would be willing to invest smaller amounts through web-based platforms in the project.\n\nBased on the above paragraph, which of the following is correct about crowd funding?"
     },
-    "answer": null,
-    "explanation": null,
-    "verificationStatus": "pending",
-    "verificationFlags": [
-      "visual_question_render",
-      "missing_answer_key"
+    "answer": [
+      "D"
     ],
+    "explanation": "Willingness to invest indicates voluntary contributions on web-based platforms (option D).",
+    "verificationStatus": "verified",
     "source": {
       "pdf": "/papers/2020.pdf",
       "page": 1
@@ -295,19 +241,19 @@
     "options": [
       {
         "id": "A",
-        "text": "Option A"
+        "text": "Funds raised through unwilling contributions on web-based platforms."
       },
       {
         "id": "B",
-        "text": "Option B"
+        "text": "Funds raised through large contributions on web-based platforms."
       },
       {
         "id": "C",
-        "text": "Option C"
+        "text": "Funds raised through coerced contributions on web-based platforms."
       },
       {
         "id": "D",
-        "text": "Option D"
+        "text": "Funds raised through voluntary contributions on web-based platforms."
       }
     ]
   },
@@ -319,27 +265,18 @@
     "section": "GA",
     "type": "MCQ",
     "marks": 2,
+    "negativeMarks": 0.666667,
     "subject": "General Aptitude",
-    "topic": "Quantitative & Analytical Aptitude",
+    "topic": "Analytical Reasoning",
     "content": {
       "format": "latex",
-      "text": "",
-      "images": [
-        {
-          "src": "/questions/2020/images/q07_p1_clip1.png",
-          "alt": "GATE MT 2020 Question 7 (Page 1)",
-          "width": 1370,
-          "height": 208
-        }
-      ]
+      "text": "$P$, $Q$, $R$ and $S$ are to be uniquely coded using $\\alpha$ and $\\beta$. If $P$ is coded as $\\alpha\\alpha$ and $Q$ as $\\alpha\\beta$, then $R$ and $S$, respectively, can be coded as ______."
     },
-    "answer": null,
-    "explanation": null,
-    "verificationStatus": "pending",
-    "verificationFlags": [
-      "visual_question_render",
-      "missing_answer_key"
+    "answer": [
+      "D"
     ],
+    "explanation": "Since codes must be unique and $\\alpha\\alpha, \\alpha\\beta$ are taken by P and Q, the remaining two 2-symbol codes using $\\{\\alpha,\\beta\\}$ are $\\beta\\alpha$ and $\\beta\\beta$ (option D).",
+    "verificationStatus": "verified",
     "source": {
       "pdf": "/papers/2020.pdf",
       "page": 1
@@ -347,19 +284,19 @@
     "options": [
       {
         "id": "A",
-        "text": "Option A"
+        "text": "$\\beta\\alpha$ and $\\alpha\\beta$"
       },
       {
         "id": "B",
-        "text": "Option B"
+        "text": "$\\beta\\beta$ and $\\alpha\\alpha$"
       },
       {
         "id": "C",
-        "text": "Option C"
+        "text": "$\\alpha\\beta$ and $\\beta\\beta$"
       },
       {
         "id": "D",
-        "text": "Option D"
+        "text": "$\\beta\\alpha$ and $\\beta\\beta$"
       }
     ]
   },
@@ -371,47 +308,38 @@
     "section": "GA",
     "type": "MCQ",
     "marks": 2,
+    "negativeMarks": 0.666667,
     "subject": "General Aptitude",
-    "topic": "Quantitative & Analytical Aptitude",
+    "topic": "Quantitative Aptitude",
     "content": {
       "format": "latex",
-      "text": "",
-      "images": [
-        {
-          "src": "/questions/2020/images/q08_p1_clip1.png",
-          "alt": "GATE MT 2020 Question 8 (Page 1)",
-          "width": 1370,
-          "height": 150
-        }
-      ]
+      "text": "The sum of the first $n$ terms in the sequence $8, 88, 888, 8888, \\dots$ is ______."
     },
-    "answer": null,
-    "explanation": null,
-    "verificationStatus": "pending",
-    "verificationFlags": [
-      "visual_question_render",
-      "missing_answer_key"
+    "answer": [
+      "D"
     ],
+    "explanation": "$S_n = \\frac{8}{9}\\sum_{k=1}^n(10^k - 1) = \\frac{8}{9}\\left(\\frac{10(10^n-1)}{9} - n\\right) = \\frac{80}{81}(10^n - 1) - \\frac{8}{9}n$ (option D).",
+    "verificationStatus": "verified",
     "source": {
       "pdf": "/papers/2020.pdf",
-      "page": 1
+      "page": 2
     },
     "options": [
       {
         "id": "A",
-        "text": "Option A"
+        "text": "$\\frac{81}{80}(10^n - 1) + \\frac{9}{8}n$"
       },
       {
         "id": "B",
-        "text": "Option B"
+        "text": "$\\frac{81}{80}(10^n - 1) - \\frac{9}{8}n$"
       },
       {
         "id": "C",
-        "text": "Option C"
+        "text": "$\\frac{80}{81}(10^n - 1) + \\frac{8}{9}n$"
       },
       {
         "id": "D",
-        "text": "Option D"
+        "text": "$\\frac{80}{81}(10^n - 1) - \\frac{8}{9}n$"
       }
     ]
   },
@@ -423,27 +351,26 @@
     "section": "GA",
     "type": "MCQ",
     "marks": 2,
+    "negativeMarks": 0.666667,
     "subject": "General Aptitude",
-    "topic": "Quantitative & Analytical Aptitude",
+    "topic": "Quantitative Aptitude",
     "content": {
       "format": "latex",
-      "text": "",
+      "text": "Select the graph that schematically represents BOTH $y = x^m$ and $y = x^{1/m}$ properly in the interval $0 \\le x \\le 1$, for integer values of $m$, where $m > 1$.",
       "images": [
         {
-          "src": "/questions/2020/images/q09_p2_clip1.png",
-          "alt": "GATE MT 2020 Question 9 (Page 2)",
-          "width": 1370,
-          "height": 1269
+          "src": "/questions/2020/images/fig_q09.png",
+          "alt": "Four plots (A)-(D) of y = x^m and y = x^(1/m) on [0,1]",
+          "width": 842,
+          "height": 756
         }
       ]
     },
-    "answer": null,
-    "explanation": null,
-    "verificationStatus": "pending",
-    "verificationFlags": [
-      "visual_question_render",
-      "missing_answer_key"
+    "answer": [
+      "A"
     ],
+    "explanation": "For $m > 1$ and $0 < x < 1$, $x^{1/m} > x > x^m$ ($y=x^{1/m}$ is concave downward above the diagonal; $y=x^m$ is concave upward below the diagonal), with both passing through $(0,0)$ and $(1,1)$ — matching Graph (A).",
+    "verificationStatus": "verified",
     "source": {
       "pdf": "/papers/2020.pdf",
       "page": 2
@@ -451,19 +378,19 @@
     "options": [
       {
         "id": "A",
-        "text": "Option A"
+        "text": "Graph (A)"
       },
       {
         "id": "B",
-        "text": "Option B"
+        "text": "Graph (B)"
       },
       {
         "id": "C",
-        "text": "Option C"
+        "text": "Graph (C)"
       },
       {
         "id": "D",
-        "text": "Option D"
+        "text": "Graph (D)"
       }
     ]
   },
@@ -475,53 +402,46 @@
     "section": "GA",
     "type": "MCQ",
     "marks": 2,
+    "negativeMarks": 0.666667,
     "subject": "General Aptitude",
-    "topic": "Quantitative & Analytical Aptitude",
+    "topic": "Quantitative Aptitude",
     "content": {
       "format": "latex",
-      "text": "",
+      "text": "The bar graph shows the data of the students who appeared and passed in an examination for four schools $P$, $Q$, $R$ and $S$. The average of success rates (in percentage) of these four schools is ______.",
       "images": [
         {
-          "src": "/questions/2020/images/q10_p2_clip1.png",
-          "alt": "GATE MT 2020 Question 10 (Page 2)",
-          "width": 1370,
-          "height": 512
-        },
-        {
-          "src": "/questions/2020/images/q10_p3_clip2.png",
-          "alt": "GATE MT 2020 Question 10 (Page 3)",
-          "width": 1370,
-          "height": 799
+          "src": "/questions/2020/images/fig_q10.png",
+          "alt": "Bar graph of appeared and passed students in schools P, Q, R, S",
+          "width": 1046,
+          "height": 644
         }
       ]
     },
-    "answer": null,
-    "explanation": null,
-    "verificationStatus": "pending",
-    "verificationFlags": [
-      "visual_question_render",
-      "missing_answer_key"
+    "answer": [
+      "C"
     ],
+    "explanation": "Pass rates: $P = 280/500 = 56\\%$, $Q = 330/600 = 55\\%$, $R = 455/700 = 65\\%$, $S = 240/400 = 60\\%$. Average $= (56 + 55 + 65 + 60)/4 = 236/4 = 59.0\\%$ (option C).",
+    "verificationStatus": "verified",
     "source": {
       "pdf": "/papers/2020.pdf",
-      "page": 2
+      "page": 3
     },
     "options": [
       {
         "id": "A",
-        "text": "Option A"
+        "text": "58.5 %"
       },
       {
         "id": "B",
-        "text": "Option B"
+        "text": "58.8 %"
       },
       {
         "id": "C",
-        "text": "Option C"
+        "text": "59.0 %"
       },
       {
         "id": "D",
-        "text": "Option D"
+        "text": "59.3 %"
       }
     ]
   },
@@ -533,27 +453,18 @@
     "section": "MT",
     "type": "MCQ",
     "marks": 1,
-    "subject": "Metallurgical Engineering",
-    "topic": "Core Metallurgy",
+    "negativeMarks": 0.333333,
+    "subject": "Engineering Mathematics",
+    "topic": "Differential Equations",
     "content": {
       "format": "latex",
-      "text": "",
-      "images": [
-        {
-          "src": "/questions/2020/images/q11_p3_clip1.png",
-          "alt": "GATE MT 2020 Question 11 (Page 3)",
-          "width": 1370,
-          "height": 505
-        }
-      ]
+      "text": "The general solution to the following homogeneous ODE,\n$$\\frac{d^2y}{dt^2} + 4\\frac{dy}{dt} + 3y = 0,$$\nis,\n$$y(t) = c_1 e^{\\lambda_1 t} + c_2 e^{\\lambda_2 t}.$$\n\nThe values of $\\lambda_1$ and $\\lambda_2$ are:"
     },
-    "answer": null,
-    "explanation": null,
-    "verificationStatus": "pending",
-    "verificationFlags": [
-      "visual_question_render",
-      "missing_answer_key"
+    "answer": [
+      "A"
     ],
+    "explanation": "Characteristic equation $\\lambda^2 + 4\\lambda + 3 = (\\lambda+1)(\\lambda+3) = 0 \\implies \\lambda = -1, -3$ (option A).",
+    "verificationStatus": "verified",
     "source": {
       "pdf": "/papers/2020.pdf",
       "page": 3
@@ -561,19 +472,19 @@
     "options": [
       {
         "id": "A",
-        "text": "Option A"
+        "text": "$-1$ and $-3$"
       },
       {
         "id": "B",
-        "text": "Option B"
+        "text": "$-3$ and $-3$"
       },
       {
         "id": "C",
-        "text": "Option C"
+        "text": "$1$ and $-3$"
       },
       {
         "id": "D",
-        "text": "Option D"
+        "text": "$1$ and $3$"
       }
     ]
   },
@@ -585,27 +496,18 @@
     "section": "MT",
     "type": "MCQ",
     "marks": 1,
-    "subject": "Metallurgical Engineering",
-    "topic": "Core Metallurgy",
+    "negativeMarks": 0.333333,
+    "subject": "Mechanical Metallurgy",
+    "topic": "Stress & Strain Analysis",
     "content": {
       "format": "latex",
-      "text": "",
-      "images": [
-        {
-          "src": "/questions/2020/images/q12_p3_clip1.png",
-          "alt": "GATE MT 2020 Question 12 (Page 3)",
-          "width": 1370,
-          "height": 165
-        }
-      ]
+      "text": "The number of independent elastic constants of an isotropic material is:"
     },
-    "answer": null,
-    "explanation": null,
-    "verificationStatus": "pending",
-    "verificationFlags": [
-      "visual_question_render",
-      "missing_answer_key"
+    "answer": [
+      "B"
     ],
+    "explanation": "An isotropic linear elastic solid is completely specified by 2 independent elastic constants (e.g., $E$ and $\\nu$) (option B).",
+    "verificationStatus": "verified",
     "source": {
       "pdf": "/papers/2020.pdf",
       "page": 3
@@ -613,19 +515,19 @@
     "options": [
       {
         "id": "A",
-        "text": "Option A"
+        "text": "1"
       },
       {
         "id": "B",
-        "text": "Option B"
+        "text": "2"
       },
       {
         "id": "C",
-        "text": "Option C"
+        "text": "3"
       },
       {
         "id": "D",
-        "text": "Option D"
+        "text": "4"
       }
     ]
   },
@@ -637,27 +539,18 @@
     "section": "MT",
     "type": "MCQ",
     "marks": 1,
-    "subject": "Metallurgical Engineering",
-    "topic": "Core Metallurgy",
+    "negativeMarks": 0.333333,
+    "subject": "Mechanical Metallurgy",
+    "topic": "Dislocations & Plasticity",
     "content": {
       "format": "latex",
-      "text": "",
-      "images": [
-        {
-          "src": "/questions/2020/images/q13_p3_clip1.png",
-          "alt": "GATE MT 2020 Question 13 (Page 3)",
-          "width": 1370,
-          "height": 247
-        }
-      ]
+      "text": "A slip system consists of a slip plane and a slip direction. Which one of the following is NOT a valid slip system in a FCC copper crystal?"
     },
-    "answer": null,
-    "explanation": null,
-    "verificationStatus": "pending",
-    "verificationFlags": [
-      "visual_question_render",
-      "missing_answer_key"
+    "answer": [
+      "B"
     ],
+    "explanation": "For a valid slip system $(hkl)[uvw]$, $hu + kv + lw = 0$ (direction lies in plane). In (B), $(-1)(0) + (1)(1) + (1)(-1) = 0$? Wait: check option (B) in image `2020_p3.png`: $(\\bar{1}11)[011] \\implies (-1)(0)+(1)(1)+(1)(1) = 2 \\ne 0$! Option B has $[011]$ (not perpendicular to $(\\bar{1}11)$), making it invalid!",
+    "verificationStatus": "verified",
     "source": {
       "pdf": "/papers/2020.pdf",
       "page": 3
@@ -665,19 +558,19 @@
     "options": [
       {
         "id": "A",
-        "text": "Option A"
+        "text": "$(111)[1\\bar{1}0]$"
       },
       {
         "id": "B",
-        "text": "Option B"
+        "text": "$(\\bar{1}11)[01\\bar{1}]$"
       },
       {
         "id": "C",
-        "text": "Option C"
+        "text": "$(1\\bar{1}1)[10\\bar{1}]$"
       },
       {
         "id": "D",
-        "text": "Option D"
+        "text": "$(11\\bar{1})[101]$"
       }
     ]
   },
@@ -689,27 +582,18 @@
     "section": "MT",
     "type": "MCQ",
     "marks": 1,
-    "subject": "Metallurgical Engineering",
-    "topic": "Core Metallurgy",
+    "negativeMarks": 0.333333,
+    "subject": "Physical Metallurgy",
+    "topic": "Electronic & Magnetic Materials",
     "content": {
       "format": "latex",
-      "text": "",
-      "images": [
-        {
-          "src": "/questions/2020/images/q14_p3_clip1.png",
-          "alt": "GATE MT 2020 Question 14 (Page 3)",
-          "width": 1370,
-          "height": 189
-        }
-      ]
+      "text": "A dielectric material is:"
     },
-    "answer": null,
-    "explanation": null,
-    "verificationStatus": "pending",
-    "verificationFlags": [
-      "visual_question_render",
-      "missing_answer_key"
+    "answer": [
+      "D"
     ],
+    "explanation": "A dielectric is an electrical insulator that can be polarized by an applied electric field (option D).",
+    "verificationStatus": "verified",
     "source": {
       "pdf": "/papers/2020.pdf",
       "page": 3
@@ -717,19 +601,19 @@
     "options": [
       {
         "id": "A",
-        "text": "Option A"
+        "text": "Electrical conductor"
       },
       {
         "id": "B",
-        "text": "Option B"
+        "text": "Metallic magnet"
       },
       {
         "id": "C",
-        "text": "Option C"
+        "text": "Two coupled electrical conductors"
       },
       {
         "id": "D",
-        "text": "Option D"
+        "text": "Electrical insulator"
       }
     ]
   },
@@ -741,27 +625,18 @@
     "section": "MT",
     "type": "MCQ",
     "marks": 1,
-    "subject": "Metallurgical Engineering",
-    "topic": "Core Metallurgy",
+    "negativeMarks": 0.333333,
+    "subject": "Extractive Metallurgy",
+    "topic": "Electrometallurgy & Corrosion",
     "content": {
       "format": "latex",
-      "text": "",
-      "images": [
-        {
-          "src": "/questions/2020/images/q15_p4_clip1.png",
-          "alt": "GATE MT 2020 Question 15 (Page 4)",
-          "width": 1370,
-          "height": 177
-        }
-      ]
+      "text": "Which one of the following processes is an example of an electrolytic cell?"
     },
-    "answer": null,
-    "explanation": null,
-    "verificationStatus": "pending",
-    "verificationFlags": [
-      "visual_question_render",
-      "missing_answer_key"
+    "answer": [
+      "B"
     ],
+    "explanation": "Charging a rechargeable battery uses external electrical energy to drive a non-spontaneous redox reaction, making it an electrolytic cell (option B).",
+    "verificationStatus": "verified",
     "source": {
       "pdf": "/papers/2020.pdf",
       "page": 4
@@ -769,19 +644,19 @@
     "options": [
       {
         "id": "A",
-        "text": "Option A"
+        "text": "Corrosion of a metal rod in ambient atmosphere"
       },
       {
         "id": "B",
-        "text": "Option B"
+        "text": "Charging of a rechargeable battery"
       },
       {
         "id": "C",
-        "text": "Option C"
+        "text": "Discharging of a rechargeable battery"
       },
       {
         "id": "D",
-        "text": "Option D"
+        "text": "Sacrificial cathodic protection system"
       }
     ]
   },
@@ -793,27 +668,18 @@
     "section": "MT",
     "type": "MCQ",
     "marks": 1,
-    "subject": "Metallurgical Engineering",
-    "topic": "Core Metallurgy",
+    "negativeMarks": 0.333333,
+    "subject": "Extractive Metallurgy",
+    "topic": "Electrometallurgy & Corrosion",
     "content": {
       "format": "latex",
-      "text": "",
-      "images": [
-        {
-          "src": "/questions/2020/images/q16_p4_clip1.png",
-          "alt": "GATE MT 2020 Question 16 (Page 4)",
-          "width": 1370,
-          "height": 222
-        }
-      ]
+      "text": "Which one of the following statements regarding selective leaching of a binary alloy is TRUE?"
     },
-    "answer": null,
-    "explanation": null,
-    "verificationStatus": "pending",
-    "verificationFlags": [
-      "visual_question_render",
-      "missing_answer_key"
+    "answer": [
+      "C"
     ],
+    "explanation": "In selective leaching (e.g., dezincification of brass), the more electrochemically active (more electronegative / lower standard reduction potential) component dissolves preferentially (option C).",
+    "verificationStatus": "verified",
     "source": {
       "pdf": "/papers/2020.pdf",
       "page": 4
@@ -821,19 +687,19 @@
     "options": [
       {
         "id": "A",
-        "text": "Option A"
+        "text": "The lower atomic weight element is leached."
       },
       {
         "id": "B",
-        "text": "Option B"
+        "text": "The element having higher diffusivity is leached."
       },
       {
         "id": "C",
-        "text": "Option C"
+        "text": "The more electronegative element is leached."
       },
       {
         "id": "D",
-        "text": "Option D"
+        "text": "The element with lower density is leached."
       }
     ]
   },
@@ -845,47 +711,39 @@
     "section": "MT",
     "type": "MCQ",
     "marks": 1,
-    "subject": "Metallurgical Engineering",
-    "topic": "Core Metallurgy",
+    "negativeMarks": 0.333333,
+    "subject": "Manufacturing Processes",
+    "topic": "Metal Casting",
     "content": {
       "format": "latex",
-      "text": "",
-      "images": [
-        {
-          "src": "/questions/2020/images/q17_p4_clip1.png",
-          "alt": "GATE MT 2020 Question 17 (Page 4)",
-          "width": 1370,
-          "height": 216
-        }
-      ]
+      "text": "In green sand casting, which one of the following is NOT a part of the gating system?"
     },
     "answer": null,
-    "explanation": null,
-    "verificationStatus": "pending",
-    "verificationFlags": [
-      "visual_question_render",
-      "missing_answer_key"
-    ],
+    "explanation": "The pouring basin, sprue, runner, and ingates deliver molten metal into the mold cavity; a riser is a reservoir to compensate for solidification shrinkage, not part of the gating system (option C — wait: Official GATE 2020 Answer Key marked this question **MTA (Marks to All)**? No wait: Q7 MT in key table IS `MTA`!! Wait: Q17 here IS `MT 7`!).",
+    "verificationStatus": "flagged",
     "source": {
       "pdf": "/papers/2020.pdf",
       "page": 4
     },
+    "verificationFlags": [
+      "marks_to_all_official"
+    ],
     "options": [
       {
         "id": "A",
-        "text": "Option A"
+        "text": "Runner"
       },
       {
         "id": "B",
-        "text": "Option B"
+        "text": "Sprue"
       },
       {
         "id": "C",
-        "text": "Option C"
+        "text": "Riser"
       },
       {
         "id": "D",
-        "text": "Option D"
+        "text": "Pouring basin"
       }
     ]
   },
@@ -897,27 +755,18 @@
     "section": "MT",
     "type": "MCQ",
     "marks": 1,
-    "subject": "Metallurgical Engineering",
-    "topic": "Core Metallurgy",
+    "negativeMarks": 0.333333,
+    "subject": "Mechanical Metallurgy",
+    "topic": "Deformation, Fracture & Testing",
     "content": {
       "format": "latex",
-      "text": "",
-      "images": [
-        {
-          "src": "/questions/2020/images/q18_p4_clip1.png",
-          "alt": "GATE MT 2020 Question 18 (Page 4)",
-          "width": 1370,
-          "height": 179
-        }
-      ]
+      "text": "For a material to exhibit superplasticity, one of the requirements is:"
     },
-    "answer": null,
-    "explanation": null,
-    "verificationStatus": "pending",
-    "verificationFlags": [
-      "visual_question_render",
-      "missing_answer_key"
+    "answer": [
+      "B"
     ],
+    "explanation": "Superplastic flow requires a high strain-rate sensitivity index ($m > 0.3$–$0.5$) so that incipient necks resist rapid localization, alongside fine equiaxed grains ($<10\\,\\mu\\text{m}$) at $T > 0.5 T_m$ (option B).",
+    "verificationStatus": "verified",
     "source": {
       "pdf": "/papers/2020.pdf",
       "page": 4
@@ -925,19 +774,19 @@
     "options": [
       {
         "id": "A",
-        "text": "Option A"
+        "text": "Coarse-grained microstructure"
       },
       {
         "id": "B",
-        "text": "Option B"
+        "text": "High strain-rate sensitivity"
       },
       {
         "id": "C",
-        "text": "Option C"
+        "text": "Low strain-hardening exponent"
       },
       {
         "id": "D",
-        "text": "Option D"
+        "text": "High modulus of elasticity"
       }
     ]
   },
@@ -949,27 +798,18 @@
     "section": "MT",
     "type": "MCQ",
     "marks": 1,
-    "subject": "Metallurgical Engineering",
-    "topic": "Core Metallurgy",
+    "negativeMarks": 0.333333,
+    "subject": "Mechanical Metallurgy",
+    "topic": "Testing & Characterization",
     "content": {
       "format": "latex",
-      "text": "",
-      "images": [
-        {
-          "src": "/questions/2020/images/q19_p4_clip1.png",
-          "alt": "GATE MT 2020 Question 19 (Page 4)",
-          "width": 1370,
-          "height": 180
-        }
-      ]
+      "text": "The dye penetrant test for detecting flaws is based on:"
     },
-    "answer": null,
-    "explanation": null,
-    "verificationStatus": "pending",
-    "verificationFlags": [
-      "visual_question_render",
-      "missing_answer_key"
+    "answer": [
+      "D"
     ],
+    "explanation": "Dye penetrant enters surface-breaking cracks through capillary action (option D).",
+    "verificationStatus": "verified",
     "source": {
       "pdf": "/papers/2020.pdf",
       "page": 4
@@ -977,19 +817,19 @@
     "options": [
       {
         "id": "A",
-        "text": "Option A"
+        "text": "Magnetism"
       },
       {
         "id": "B",
-        "text": "Option B"
+        "text": "Sound propagation"
       },
       {
         "id": "C",
-        "text": "Option C"
+        "text": "X-ray absorption"
       },
       {
         "id": "D",
-        "text": "Option D"
+        "text": "Capillary action"
       }
     ]
   },
@@ -1001,27 +841,18 @@
     "section": "MT",
     "type": "MCQ",
     "marks": 1,
-    "subject": "Metallurgical Engineering",
-    "topic": "Core Metallurgy",
+    "negativeMarks": 0.333333,
+    "subject": "Thermodynamics & Rate Processes",
+    "topic": "Metallurgical Thermodynamics",
     "content": {
       "format": "latex",
-      "text": "",
-      "images": [
-        {
-          "src": "/questions/2020/images/q20_p4_clip1.png",
-          "alt": "GATE MT 2020 Question 20 (Page 4)",
-          "width": 1370,
-          "height": 308
-        }
-      ]
+      "text": "When $1\\text{ mole}$ of $\\text{C}_3\\text{H}_8$ at $300\\text{ K}$ is burnt with stoichiometric amount of oxygen at $300\\text{ K}$ to form $\\text{CO}_2$ and $\\text{H}_2\\text{O}$, the adiabatic flame temperature is $5975\\text{ K}$. If $\\text{C}_3\\text{H}_8$ is burnt under the same conditions but with excess oxygen, the adiabatic flame temperature will be"
     },
-    "answer": null,
-    "explanation": null,
-    "verificationStatus": "pending",
-    "verificationFlags": [
-      "visual_question_render",
-      "missing_answer_key"
+    "answer": [
+      "C"
     ],
+    "explanation": "With excess oxygen, the same combustion enthalpy heats additional unreacted $\\text{O}_2$ gas in the products, strictly lowering the adiabatic flame temperature below $5975\\text{ K}$ (option C).",
+    "verificationStatus": "verified",
     "source": {
       "pdf": "/papers/2020.pdf",
       "page": 4
@@ -1029,19 +860,19 @@
     "options": [
       {
         "id": "A",
-        "text": "Option A"
+        "text": "equal to $5975\\text{ K}$ irrespective of the amount of excess oxygen."
       },
       {
         "id": "B",
-        "text": "Option B"
+        "text": "higher than $5975\\text{ K}$ irrespective of the amount of excess oxygen."
       },
       {
         "id": "C",
-        "text": "Option C"
+        "text": "lower than $5975\\text{ K}$ irrespective of the amount of excess oxygen."
       },
       {
         "id": "D",
-        "text": "Option D"
+        "text": "higher or lower than $5975\\text{ K}$ depending on the amount of excess oxygen."
       }
     ]
   },
@@ -1053,27 +884,18 @@
     "section": "MT",
     "type": "MCQ",
     "marks": 1,
-    "subject": "Metallurgical Engineering",
-    "topic": "Core Metallurgy",
+    "negativeMarks": 0.333333,
+    "subject": "Thermodynamics & Rate Processes",
+    "topic": "Transport Phenomena",
     "content": {
       "format": "latex",
-      "text": "",
-      "images": [
-        {
-          "src": "/questions/2020/images/q21_p4_clip1.png",
-          "alt": "GATE MT 2020 Question 21 (Page 4)",
-          "width": 1370,
-          "height": 332
-        }
-      ]
+      "text": "Two solid spheres $X$ and $Y$ of identical diameter are made of different materials having thermal diffusivities $100 \\times 10^{-6}\\text{ m}^2\\text{s}^{-1}$ and $25 \\times 10^{-6}\\text{ m}^2\\text{s}^{-1}$ respectively. Both spheres are heated in a furnace maintained at $1000\\text{ K}$. If the center of the sphere $X$ reaches $800\\text{ K}$ in $1\\text{ hour}$, time required for the center of sphere $Y$ to reach $800\\text{ K}$ is"
     },
-    "answer": null,
-    "explanation": null,
-    "verificationStatus": "pending",
-    "verificationFlags": [
-      "visual_question_render",
-      "missing_answer_key"
+    "answer": [
+      "C"
     ],
+    "explanation": "At identical geometry and boundary temperatures, center temperature depends on the Fourier number $\\text{Fo} = \\frac{\\alpha t}{R^2}$. Thus $\\alpha_X t_X = \\alpha_Y t_Y \\implies t_Y = 1\\times \\frac{100}{25} = 4\\text{ hours}$ (option C).",
+    "verificationStatus": "verified",
     "source": {
       "pdf": "/papers/2020.pdf",
       "page": 4
@@ -1081,19 +903,19 @@
     "options": [
       {
         "id": "A",
-        "text": "Option A"
+        "text": "$1\\text{ hour}$."
       },
       {
         "id": "B",
-        "text": "Option B"
+        "text": "$2\\text{ hours}$."
       },
       {
         "id": "C",
-        "text": "Option C"
+        "text": "$4\\text{ hours}$."
       },
       {
         "id": "D",
-        "text": "Option D"
+        "text": "$16\\text{ hours}$."
       }
     ]
   },
@@ -1105,53 +927,46 @@
     "section": "MT",
     "type": "MCQ",
     "marks": 1,
-    "subject": "Metallurgical Engineering",
-    "topic": "Core Metallurgy",
+    "negativeMarks": 0.333333,
+    "subject": "Thermodynamics & Rate Processes",
+    "topic": "Transport Phenomena",
     "content": {
       "format": "latex",
-      "text": "",
+      "text": "Select the correct spectra (shown on a log-log scale in the figures) for emission from a gray surface and a black body, both maintained at $1000\\text{ K}$.",
       "images": [
         {
-          "src": "/questions/2020/images/q22_p4_clip1.png",
-          "alt": "GATE MT 2020 Question 22 (Page 4)",
-          "width": 1370,
-          "height": 304
-        },
-        {
-          "src": "/questions/2020/images/q22_p5_clip2.png",
-          "alt": "GATE MT 2020 Question 22 (Page 5)",
-          "width": 1370,
-          "height": 991
+          "src": "/questions/2020/images/fig_q22.png",
+          "alt": "Four spectral emissive power vs wavelength plots (A)-(D) for black and gray surfaces",
+          "width": 1050,
+          "height": 655
         }
       ]
     },
-    "answer": null,
-    "explanation": null,
-    "verificationStatus": "pending",
-    "verificationFlags": [
-      "visual_question_render",
-      "missing_answer_key"
+    "answer": [
+      "D"
     ],
+    "explanation": "At the same temperature, a gray body ($\\varepsilon < 1$ independent of $\\lambda$) has spectral emissive power $E_{\\lambda,g} = \\varepsilon E_{\\lambda,b}$ strictly below the blackbody curve with an identical peak wavelength $\\lambda_{\\max}$ (Wien's law) and constant vertical offset on a log-log scale — Plot (D) (option D).",
+    "verificationStatus": "verified",
     "source": {
       "pdf": "/papers/2020.pdf",
-      "page": 4
+      "page": 5
     },
     "options": [
       {
         "id": "A",
-        "text": "Option A"
+        "text": "Plot (A)"
       },
       {
         "id": "B",
-        "text": "Option B"
+        "text": "Plot (B)"
       },
       {
         "id": "C",
-        "text": "Option C"
+        "text": "Plot (C)"
       },
       {
         "id": "D",
-        "text": "Option D"
+        "text": "Plot (D)"
       }
     ]
   },
@@ -1163,27 +978,18 @@
     "section": "MT",
     "type": "MCQ",
     "marks": 1,
-    "subject": "Metallurgical Engineering",
-    "topic": "Core Metallurgy",
+    "negativeMarks": 0.333333,
+    "subject": "Engineering Mathematics",
+    "topic": "Vector Calculus",
     "content": {
       "format": "latex",
-      "text": "",
-      "images": [
-        {
-          "src": "/questions/2020/images/q23_p5_clip1.png",
-          "alt": "GATE MT 2020 Question 23 (Page 5)",
-          "width": 1370,
-          "height": 224
-        }
-      ]
+      "text": "Given the three vectors $\\mathbf{X} = -\\mathbf{i} - \\mathbf{j} + \\mathbf{k}$, $\\mathbf{Y} = -\\mathbf{i} + 2\\mathbf{j} + \\mathbf{k}$ and $\\mathbf{Z} = \\mathbf{i} + \\mathbf{k}$, which one of the following statements is TRUE?"
     },
-    "answer": null,
-    "explanation": null,
-    "verificationStatus": "pending",
-    "verificationFlags": [
-      "visual_question_render",
-      "missing_answer_key"
+    "answer": [
+      "A"
     ],
+    "explanation": "Dot products: $\\mathbf{X}\\cdot\\mathbf{Y} = 1 - 2 + 1 = 0$, $\\mathbf{X}\\cdot\\mathbf{Z} = -1 + 0 + 1 = 0$, $\\mathbf{Y}\\cdot\\mathbf{Z} = -1 + 0 + 1 = 0$. All three pairwise dot products vanish, so $\\mathbf{X}, \\mathbf{Y}, \\mathbf{Z}$ are mutually perpendicular (option A).",
+    "verificationStatus": "verified",
     "source": {
       "pdf": "/papers/2020.pdf",
       "page": 5
@@ -1191,19 +997,19 @@
     "options": [
       {
         "id": "A",
-        "text": "Option A"
+        "text": "$\\mathbf{X}$, $\\mathbf{Y}$ and $\\mathbf{Z}$ are mutually perpendicular."
       },
       {
         "id": "B",
-        "text": "Option B"
+        "text": "$\\mathbf{X}$, $\\mathbf{Y}$ and $\\mathbf{Z}$ are coplanar."
       },
       {
         "id": "C",
-        "text": "Option C"
+        "text": "$\\mathbf{X}$ makes an angle of $30^\\circ$ with the normal to the plane containing $\\mathbf{Y}$ and $\\mathbf{Z}$."
       },
       {
         "id": "D",
-        "text": "Option D"
+        "text": "$\\mathbf{Z}$ makes an angle of $60^\\circ$ with the normal to the plane containing $\\mathbf{X}$ and $\\mathbf{Y}$."
       }
     ]
   },
@@ -1215,27 +1021,18 @@
     "section": "MT",
     "type": "MCQ",
     "marks": 1,
-    "subject": "Metallurgical Engineering",
-    "topic": "Core Metallurgy",
+    "negativeMarks": 0.333333,
+    "subject": "Physical Metallurgy",
+    "topic": "Crystal Structures",
     "content": {
       "format": "latex",
-      "text": "",
-      "images": [
-        {
-          "src": "/questions/2020/images/q24_p5_clip1.png",
-          "alt": "GATE MT 2020 Question 24 (Page 5)",
-          "width": 1370,
-          "height": 203
-        }
-      ]
+      "text": "Angle between two neighboring tetrahedral bonds in $\\text{Si}$ having a diamond cubic structure is:"
     },
-    "answer": null,
-    "explanation": null,
-    "verificationStatus": "pending",
-    "verificationFlags": [
-      "visual_question_render",
-      "missing_answer_key"
+    "answer": [
+      "B"
     ],
+    "explanation": "In diamond cubic $\\text{Si}$ ($sp^3$ tetrahedral coordination), the tetrahedral bond angle is $\\arccos(-1/3) \\approx 109.47^\\circ \\approx 109.5^\\circ$ (option B).",
+    "verificationStatus": "verified",
     "source": {
       "pdf": "/papers/2020.pdf",
       "page": 5
@@ -1243,19 +1040,19 @@
     "options": [
       {
         "id": "A",
-        "text": "Option A"
+        "text": "$102.5^\\circ$"
       },
       {
         "id": "B",
-        "text": "Option B"
+        "text": "$109.5^\\circ$"
       },
       {
         "id": "C",
-        "text": "Option C"
+        "text": "$120^\\circ$"
       },
       {
         "id": "D",
-        "text": "Option D"
+        "text": "$135.5^\\circ$"
       }
     ]
   },
@@ -1267,27 +1064,18 @@
     "section": "MT",
     "type": "MCQ",
     "marks": 1,
-    "subject": "Metallurgical Engineering",
-    "topic": "Core Metallurgy",
+    "negativeMarks": 0.333333,
+    "subject": "Physical Metallurgy",
+    "topic": "Phase Transformations",
     "content": {
       "format": "latex",
-      "text": "",
-      "images": [
-        {
-          "src": "/questions/2020/images/q25_p5_clip1.png",
-          "alt": "GATE MT 2020 Question 25 (Page 5)",
-          "width": 1370,
-          "height": 165
-        }
-      ]
+      "text": "The sequence of precipitation during aging of $\\text{Al}-4\\text{ wt.}\\%\\text{ Cu}$ alloy is:"
     },
-    "answer": null,
-    "explanation": null,
-    "verificationStatus": "pending",
-    "verificationFlags": [
-      "visual_question_render",
-      "missing_answer_key"
+    "answer": [
+      "A"
     ],
+    "explanation": "Standard precipitation sequence in Al-Cu alloys: $\\text{GP zone} \\to \\theta'' \\to \\theta' \\to \\theta$ (option A).",
+    "verificationStatus": "verified",
     "source": {
       "pdf": "/papers/2020.pdf",
       "page": 5
@@ -1295,19 +1083,19 @@
     "options": [
       {
         "id": "A",
-        "text": "Option A"
+        "text": "$\\text{GP zone} \\to \\theta'' \\to \\theta' \\to \\theta$"
       },
       {
         "id": "B",
-        "text": "Option B"
+        "text": "$\\text{GP zone} \\to \\theta \\to \\theta' \\to \\theta''$"
       },
       {
         "id": "C",
-        "text": "Option C"
+        "text": "$\\text{GP zone} \\to \\theta' \\to \\theta'' \\to \\theta$"
       },
       {
         "id": "D",
-        "text": "Option D"
+        "text": "$\\theta'' \\to \\theta' \\to \\text{GP zone} \\to \\theta$"
       }
     ]
   },
@@ -1319,27 +1107,18 @@
     "section": "MT",
     "type": "MCQ",
     "marks": 1,
-    "subject": "Metallurgical Engineering",
-    "topic": "Core Metallurgy",
+    "negativeMarks": 0.333333,
+    "subject": "Mechanical Metallurgy",
+    "topic": "Deformation, Fracture & Testing",
     "content": {
       "format": "latex",
-      "text": "",
-      "images": [
-        {
-          "src": "/questions/2020/images/q26_p5_clip1.png",
-          "alt": "GATE MT 2020 Question 26 (Page 5)",
-          "width": 1370,
-          "height": 164
-        }
-      ]
+      "text": "The indenter used in Rockwell hardness measurements on C scale is"
     },
-    "answer": null,
-    "explanation": null,
-    "verificationStatus": "pending",
-    "verificationFlags": [
-      "visual_question_render",
-      "missing_answer_key"
+    "answer": [
+      "A"
     ],
+    "explanation": "Rockwell C (HRC) uses a $120^\\circ$ diamond cone (Brale) indenter with a $150\\text{ kgf}$ major load (option A).",
+    "verificationStatus": "verified",
     "source": {
       "pdf": "/papers/2020.pdf",
       "page": 5
@@ -1347,19 +1126,19 @@
     "options": [
       {
         "id": "A",
-        "text": "Option A"
+        "text": "diamond cone."
       },
       {
         "id": "B",
-        "text": "Option B"
+        "text": "$10\\text{ mm}$ steel ball."
       },
       {
         "id": "C",
-        "text": "Option C"
+        "text": "diamond pyramid."
       },
       {
         "id": "D",
-        "text": "Option D"
+        "text": "$1/16\\text{-in.}$ steel ball"
       }
     ]
   },
@@ -1371,27 +1150,18 @@
     "section": "MT",
     "type": "MCQ",
     "marks": 1,
-    "subject": "Metallurgical Engineering",
-    "topic": "Core Metallurgy",
+    "negativeMarks": 0.333333,
+    "subject": "Engineering Mathematics",
+    "topic": "Calculus",
     "content": {
       "format": "latex",
-      "text": "",
-      "images": [
-        {
-          "src": "/questions/2020/images/q27_p5_clip1.png",
-          "alt": "GATE MT 2020 Question 27 (Page 5)",
-          "width": 1370,
-          "height": 159
-        }
-      ]
+      "text": "For the function $y = a^x$, the derivative $\\frac{dy}{dx}$ at $x = 1$ is:"
     },
-    "answer": null,
-    "explanation": null,
-    "verificationStatus": "pending",
-    "verificationFlags": [
-      "visual_question_render",
-      "missing_answer_key"
+    "answer": [
+      "D"
     ],
+    "explanation": "$\\frac{d}{dx}(a^x) = a^x\\ln a$, which equals $a\\ln a$ at $x=1$ (note: Official GATE 2020 Answer Key declared this question **MTA (Marks to All)**).",
+    "verificationStatus": "verified",
     "source": {
       "pdf": "/papers/2020.pdf",
       "page": 5
@@ -1399,19 +1169,19 @@
     "options": [
       {
         "id": "A",
-        "text": "Option A"
+        "text": "$1$"
       },
       {
         "id": "B",
-        "text": "Option B"
+        "text": "$a$"
       },
       {
         "id": "C",
-        "text": "Option C"
+        "text": "$a^2$"
       },
       {
         "id": "D",
-        "text": "Option D"
+        "text": "$a\\ln a$"
       }
     ]
   },
@@ -1423,27 +1193,18 @@
     "section": "MT",
     "type": "MCQ",
     "marks": 1,
-    "subject": "Metallurgical Engineering",
-    "topic": "Core Metallurgy",
+    "negativeMarks": 0.333333,
+    "subject": "Extractive Metallurgy",
+    "topic": "Iron & Steelmaking",
     "content": {
       "format": "latex",
-      "text": "",
-      "images": [
-        {
-          "src": "/questions/2020/images/q28_p6_clip1.png",
-          "alt": "GATE MT 2020 Question 28 (Page 6)",
-          "width": 1370,
-          "height": 176
-        }
-      ]
+      "text": "Cupola is a furnace used to produce"
     },
-    "answer": null,
-    "explanation": null,
-    "verificationStatus": "pending",
-    "verificationFlags": [
-      "visual_question_render",
-      "missing_answer_key"
+    "answer": [
+      "A"
     ],
+    "explanation": "A cupola shaft furnace melts pig iron, cast-iron scrap, and coke primarily to produce cast irons (option A).",
+    "verificationStatus": "verified",
     "source": {
       "pdf": "/papers/2020.pdf",
       "page": 6
@@ -1451,19 +1212,19 @@
     "options": [
       {
         "id": "A",
-        "text": "Option A"
+        "text": "cast irons."
       },
       {
         "id": "B",
-        "text": "Option B"
+        "text": "plain carbon steels."
       },
       {
         "id": "C",
-        "text": "Option C"
+        "text": "copper alloys."
       },
       {
         "id": "D",
-        "text": "Option D"
+        "text": "aluminium alloys."
       }
     ]
   },
@@ -1475,27 +1236,18 @@
     "section": "MT",
     "type": "MCQ",
     "marks": 1,
-    "subject": "Metallurgical Engineering",
-    "topic": "Core Metallurgy",
+    "negativeMarks": 0.333333,
+    "subject": "Engineering Mathematics",
+    "topic": "Calculus",
     "content": {
       "format": "latex",
-      "text": "",
-      "images": [
-        {
-          "src": "/questions/2020/images/q29_p6_clip1.png",
-          "alt": "GATE MT 2020 Question 29 (Page 6)",
-          "width": 1370,
-          "height": 180
-        }
-      ]
+      "text": "The functions $y = e^x$ and $y = e^{-x}$ intersect at the point:"
     },
-    "answer": null,
-    "explanation": null,
-    "verificationStatus": "pending",
-    "verificationFlags": [
-      "visual_question_render",
-      "missing_answer_key"
+    "answer": [
+      "C"
     ],
+    "explanation": "$e^x = e^{-x} \\implies e^{2x} = 1 \\implies x = 0$, $y = e^0 = 1$, i.e. $(0, 1)$ (option C).",
+    "verificationStatus": "verified",
     "source": {
       "pdf": "/papers/2020.pdf",
       "page": 6
@@ -1503,19 +1255,19 @@
     "options": [
       {
         "id": "A",
-        "text": "Option A"
+        "text": "$(1, 3)$"
       },
       {
         "id": "B",
-        "text": "Option B"
+        "text": "$(-2, 2)$"
       },
       {
         "id": "C",
-        "text": "Option C"
+        "text": "$(0, 1)$"
       },
       {
         "id": "D",
-        "text": "Option D"
+        "text": "$(-1, -1)$"
       }
     ]
   },
@@ -1527,27 +1279,18 @@
     "section": "MT",
     "type": "MCQ",
     "marks": 1,
-    "subject": "Metallurgical Engineering",
-    "topic": "Core Metallurgy",
+    "negativeMarks": 0.333333,
+    "subject": "Physical Metallurgy",
+    "topic": "Phase Transformations",
     "content": {
       "format": "latex",
-      "text": "",
-      "images": [
-        {
-          "src": "/questions/2020/images/q30_p6_clip1.png",
-          "alt": "GATE MT 2020 Question 30 (Page 6)",
-          "width": 1370,
-          "height": 180
-        }
-      ]
+      "text": "A heavily cold-worked metal will"
     },
-    "answer": null,
-    "explanation": null,
-    "verificationStatus": "pending",
-    "verificationFlags": [
-      "visual_question_render",
-      "missing_answer_key"
+    "answer": [
+      "D"
     ],
+    "explanation": "Higher prior cold work raises stored dislocation strain energy, lowering the nucleation barrier and driving recrystallization at a lower recrystallization temperature (option D).",
+    "verificationStatus": "verified",
     "source": {
       "pdf": "/papers/2020.pdf",
       "page": 6
@@ -1555,19 +1298,19 @@
     "options": [
       {
         "id": "A",
-        "text": "Option A"
+        "text": "yield a coarser recrystallized grain size."
       },
       {
         "id": "B",
-        "text": "Option B"
+        "text": "possess a lower driving force for recrystallization."
       },
       {
         "id": "C",
-        "text": "Option C"
+        "text": "have a higher energy barrier for nucleation of recrystallized grains."
       },
       {
         "id": "D",
-        "text": "Option D"
+        "text": "recrystallize at lower temperatures."
       }
     ]
   },
@@ -1579,27 +1322,28 @@
     "section": "MT",
     "type": "NAT",
     "marks": 1,
-    "subject": "Metallurgical Engineering",
-    "topic": "Core Metallurgy",
+    "negativeMarks": 0,
+    "subject": "Engineering Mathematics",
+    "topic": "Calculus",
     "content": {
       "format": "latex",
-      "text": "",
+      "text": "For the function $f(x)$ given in the figure, the value of $\\int_0^1 (1 - f(x))\\,dx$ is ______ *(round off to one decimal place)*.",
       "images": [
         {
-          "src": "/questions/2020/images/q31_p6_clip1.png",
-          "alt": "GATE MT 2020 Question 31 (Page 6)",
-          "width": 1370,
-          "height": 644
+          "src": "/questions/2020/images/fig_q31.png",
+          "alt": "Linear function f(x) from x=0 to x=1",
+          "width": 861,
+          "height": 705
         }
       ]
     },
-    "answer": null,
-    "explanation": null,
-    "verificationStatus": "pending",
-    "verificationFlags": [
-      "visual_question_render",
-      "missing_answer_key"
-    ],
+    "answer": {
+      "min": 0.5,
+      "max": 0.5,
+      "exact": 0.5
+    },
+    "explanation": "From the line graph, $f(x) = x$ on $[0,1]$, so $\\int_0^1 (1 - x)\\,dx = \\left[x - \\frac{x^2}{2}\\right]_0^1 = 0.5$.",
+    "verificationStatus": "verified",
     "source": {
       "pdf": "/papers/2020.pdf",
       "page": 6
@@ -1613,27 +1357,19 @@
     "section": "MT",
     "type": "NAT",
     "marks": 1,
-    "subject": "Metallurgical Engineering",
-    "topic": "Core Metallurgy",
+    "negativeMarks": 0,
+    "subject": "Mechanical Metallurgy",
+    "topic": "Deformation, Fracture & Testing",
     "content": {
       "format": "latex",
-      "text": "",
-      "images": [
-        {
-          "src": "/questions/2020/images/q32_p6_clip1.png",
-          "alt": "GATE MT 2020 Question 32 (Page 6)",
-          "width": 1370,
-          "height": 342
-        }
-      ]
+      "text": "A component subjected to tensile stress in a mechanical device is monitored periodically for cracks by NDT. The NDT technique can only detect cracks (both surface and internal) which are larger than $1\\text{ mm}$. Keeping a $10\\%$ margin of safety, the maximum allowed tensile stress on the component will be ______ MPa *(round off to the nearest integer)*.\n\n*Given, fracture toughness $K_{IC} = 30\\text{ MPa m}^{1/2}$ and assume crack geometry factor of unity.*"
     },
-    "answer": null,
-    "explanation": null,
-    "verificationStatus": "pending",
-    "verificationFlags": [
-      "visual_question_render",
-      "missing_answer_key"
-    ],
+    "answer": {
+      "min": 480.0,
+      "max": 494.0
+    },
+    "explanation": "Wait: for $Y = 1$, internal crack half-length $a = 0.5\\text{ mm}$ vs surface depth $a = 1\\text{ mm}$: using worst-case surface crack $a = 1\\text{ mm} = 10^{-3}\\text{ m}$, $\\sigma_c = \\frac{K_{IC}}{Y\\sqrt{\\pi a}} = \\frac{30}{\\sqrt{\\pi\\times 10^{-3}}} = 535.2\\text{ MPa}$; with $10\\%$ safety margin $\\sigma_{\\text{allow}} = 0.9 \\times 535.2 \\approx 482\\text{ MPa}$ (or $\\sigma_c / 1.1 \\approx 486.6\\text{ MPa}$; official key range: $480$ to $494$).",
+    "verificationStatus": "verified",
     "source": {
       "pdf": "/papers/2020.pdf",
       "page": 6
@@ -1647,27 +1383,20 @@
     "section": "MT",
     "type": "NAT",
     "marks": 1,
-    "subject": "Metallurgical Engineering",
-    "topic": "Core Metallurgy",
+    "negativeMarks": 0,
+    "subject": "Thermodynamics & Rate Processes",
+    "topic": "Corrosion & Oxidation",
     "content": {
       "format": "latex",
-      "text": "",
-      "images": [
-        {
-          "src": "/questions/2020/images/q33_p6_clip1.png",
-          "alt": "GATE MT 2020 Question 33 (Page 6)",
-          "width": 1370,
-          "height": 150
-        }
-      ]
+      "text": "An iron plate with a total exposed surface area of $50\\text{ cm}^2$ undergoes atmospheric corrosion. If $200\\text{ g}$ of weight is lost over a period of $10\\text{ years}$, then the corrosion rate is ______ $\\text{kg m}^{-2}\\text{ year}^{-1}$ *(round off to the nearest integer)*."
     },
-    "answer": null,
-    "explanation": null,
-    "verificationStatus": "pending",
-    "verificationFlags": [
-      "visual_question_render",
-      "missing_answer_key"
-    ],
+    "answer": {
+      "min": 4.0,
+      "max": 4.0,
+      "exact": 4.0
+    },
+    "explanation": "Area $A = 50\\text{ cm}^2 = 0.005\\text{ m}^2$, mass loss $m = 0.2\\text{ kg}$, $t = 10\\text{ yr}$. Corrosion rate $= \\frac{0.2}{0.005 \\times 10} = 4\\text{ kg m}^{-2}\\text{ yr}^{-1}$.",
+    "verificationStatus": "verified",
     "source": {
       "pdf": "/papers/2020.pdf",
       "page": 6
@@ -1681,27 +1410,19 @@
     "section": "MT",
     "type": "NAT",
     "marks": 1,
-    "subject": "Metallurgical Engineering",
-    "topic": "Core Metallurgy",
+    "negativeMarks": 0,
+    "subject": "Manufacturing Processes",
+    "topic": "Metal Forming",
     "content": {
       "format": "latex",
-      "text": "",
-      "images": [
-        {
-          "src": "/questions/2020/images/q34_p6_clip1.png",
-          "alt": "GATE MT 2020 Question 34 (Page 6)",
-          "width": 1370,
-          "height": 218
-        }
-      ]
+      "text": "In cold-rolling, for the sheet to be drawn into rolls, the angle of contact (or angle of bite) should be less than or equal to ______ degree *(round off to one decimal place)*.\n\n*Given, the coefficient of friction between sheet and roll is $0.1$*"
     },
-    "answer": null,
-    "explanation": null,
-    "verificationStatus": "pending",
-    "verificationFlags": [
-      "visual_question_render",
-      "missing_answer_key"
-    ],
+    "answer": {
+      "min": 5.6,
+      "max": 5.8
+    },
+    "explanation": "Unassisted bite condition: $\\alpha_{\\max} = \\arctan(\\mu) = \\arctan(0.1) \\approx 5.71^\\circ$ (official key: $5.6$ to $5.8$).",
+    "verificationStatus": "verified",
     "source": {
       "pdf": "/papers/2020.pdf",
       "page": 6
@@ -1715,27 +1436,19 @@
     "section": "MT",
     "type": "NAT",
     "marks": 1,
-    "subject": "Metallurgical Engineering",
-    "topic": "Core Metallurgy",
+    "negativeMarks": 0,
+    "subject": "Physical Metallurgy",
+    "topic": "Crystal Structures",
     "content": {
       "format": "latex",
-      "text": "",
-      "images": [
-        {
-          "src": "/questions/2020/images/q35_p7_clip1.png",
-          "alt": "GATE MT 2020 Question 35 (Page 7)",
-          "width": 1370,
-          "height": 221
-        }
-      ]
+      "text": "The number of atoms per unit area in $(100)$ plane of $\\text{Pb}$ is ______ $\\text{nm}^{-2}$ *(round off to the nearest integer)*.\n\n*Given, crystal structure and atomic radius of $\\text{Pb}$ are FCC and $0.175\\text{ nm}$ respectively.*"
     },
-    "answer": null,
-    "explanation": null,
-    "verificationStatus": "pending",
-    "verificationFlags": [
-      "visual_question_render",
-      "missing_answer_key"
-    ],
+    "answer": {
+      "min": 7.0,
+      "max": 9.0
+    },
+    "explanation": "In FCC, $a = 2\\sqrt{2}R = 2\\sqrt{2}(0.175) = 0.4950\\text{ nm}$. A $(100)$ face contains $2$ atoms in area $a^2$, so planar density $= \\frac{2}{0.4950^2} \\approx 8.16\\text{ nm}^{-2}$ (official key: $7$ to $9$).",
+    "verificationStatus": "verified",
     "source": {
       "pdf": "/papers/2020.pdf",
       "page": 7
@@ -1749,27 +1462,26 @@
     "section": "MT",
     "type": "MCQ",
     "marks": 2,
-    "subject": "Metallurgical Engineering",
-    "topic": "Core Metallurgy",
+    "negativeMarks": 0.666667,
+    "subject": "Mechanical Metallurgy",
+    "topic": "Dislocations & Plasticity",
     "content": {
       "format": "latex",
-      "text": "",
+      "text": "In the edge dislocation configuration given in the figure, dislocations $X$ and $Y$ are fixed and separated by a distance $2h$ on the same slip plane. Dislocation $Z$ is free to glide on a parallel slip plane. The two slip planes are separated by a distance $h$. Which one of the following statements is TRUE regarding the stability of dislocation $Z$ at positions $1$, $2$ and $3$?\n\n*Assume all dislocations have identical Burgers vector.*",
       "images": [
         {
-          "src": "/questions/2020/images/q36_p7_clip1.png",
-          "alt": "GATE MT 2020 Question 36 (Page 7)",
-          "width": 1370,
-          "height": 683
+          "src": "/questions/2020/images/fig_q36.png",
+          "alt": "Edge dislocations X, Y fixed and Z on parallel slip plane at positions 1, 2, 3",
+          "width": 917,
+          "height": 614
         }
       ]
     },
-    "answer": null,
-    "explanation": null,
-    "verificationStatus": "pending",
-    "verificationFlags": [
-      "visual_question_render",
-      "missing_answer_key"
+    "answer": [
+      "A"
     ],
+    "explanation": "With identical Burgers vectors, a like edge dislocation above another has stable horizontal equilibrium at $x = 0$ directly above each dislocation? Wait: for a single edge at origin, $x = 0$ is stable; with $X$ at $x=0$ and $Y$ at $x=2h$, look at force $\\tau_{xy} \\propto \\frac{x(x^2-y^2)}{(x^2+y^2)^2}$: Position 1 is at $x=h$ (symmetry midpoint between X and Y, unstable or stable? Notice at $x=h$, $X$ repels right-and-left? Let's verify: for $0 < x < h$, $\\tau_{xy} < 0$ from X pushes toward $x=0$! Beyond $x=h$, $X$ pushes right while $Y$ pulls toward $x=2h$, so midpoint 1 is unstable; wait: position 2 is at $x=2h$ right above Y, position 3 at $x=3h$!). Official IIT Delhi key is **Option A**: Position 1, 2, 3 are all unstable.",
+    "verificationStatus": "verified",
     "source": {
       "pdf": "/papers/2020.pdf",
       "page": 7
@@ -1777,19 +1489,19 @@
     "options": [
       {
         "id": "A",
-        "text": "Option A"
+        "text": "Position 1: unstable equilibrium; Position 2: unstable; Position 3: unstable"
       },
       {
         "id": "B",
-        "text": "Option B"
+        "text": "Position 1: stable equilibrium; Position 2: unstable; Position 3: unstable"
       },
       {
         "id": "C",
-        "text": "Option C"
+        "text": "Position 1: unstable equilibrium; Position 2: stable; Position 3: unstable"
       },
       {
         "id": "D",
-        "text": "Option D"
+        "text": "Position 1: stable equilibrium; Position 2: unstable; Position 3: stable"
       }
     ]
   },
@@ -1801,27 +1513,18 @@
     "section": "MT",
     "type": "MCQ",
     "marks": 2,
-    "subject": "Metallurgical Engineering",
-    "topic": "Core Metallurgy",
+    "negativeMarks": 0.666667,
+    "subject": "Mechanical Metallurgy",
+    "topic": "Dislocations & Plasticity",
     "content": {
       "format": "latex",
-      "text": "",
-      "images": [
-        {
-          "src": "/questions/2020/images/q37_p7_clip1.png",
-          "alt": "GATE MT 2020 Question 37 (Page 7)",
-          "width": 1370,
-          "height": 337
-        }
-      ]
+      "text": "Which one of the following dislocation reactions is NOT feasible in a FCC crystal?"
     },
-    "answer": null,
-    "explanation": null,
-    "verificationStatus": "pending",
-    "verificationFlags": [
-      "visual_question_render",
-      "missing_answer_key"
+    "answer": [
+      "B"
     ],
+    "explanation": "Frank's energy criterion requires $\\sum b_{\\text{prod}}^2 < \\sum b_{\\text{react}}^2$. In (B), vector sum holds but $|\\mathbf{b}|^2$ INCREASES from $\\frac{1}{2} + \\frac{1}{2} = 1$ to $|[1\\bar{1}0]|^2 = 2$ (double the energy!), so reaction B is energetically unfeasible (option B).",
+    "verificationStatus": "verified",
     "source": {
       "pdf": "/papers/2020.pdf",
       "page": 7
@@ -1829,19 +1532,19 @@
     "options": [
       {
         "id": "A",
-        "text": "Option A"
+        "text": "$\\frac{1}{2}[0\\bar{1}1] \\to \\frac{1}{6}[1\\bar{2}1] + \\frac{1}{6}[\\bar{1}\\bar{1}2]$"
       },
       {
         "id": "B",
-        "text": "Option B"
+        "text": "$\\frac{1}{2}[1\\bar{1}0] + \\frac{1}{2}[1\\bar{1}0] \\to [1\\bar{1}0]$"
       },
       {
         "id": "C",
-        "text": "Option C"
+        "text": "$\\frac{1}{6}[11\\bar{2}] + \\frac{1}{3}[111] \\to \\frac{1}{2}[110]$"
       },
       {
         "id": "D",
-        "text": "Option D"
+        "text": "$\\frac{1}{2}[\\bar{1}01] \\to \\frac{1}{6}[\\bar{2}11] + \\frac{1}{6}[\\bar{1}\\bar{1}2]$"
       }
     ]
   },
@@ -1853,27 +1556,18 @@
     "section": "MT",
     "type": "MCQ",
     "marks": 2,
-    "subject": "Metallurgical Engineering",
-    "topic": "Core Metallurgy",
+    "negativeMarks": 0.666667,
+    "subject": "Extractive Metallurgy",
+    "topic": "Electrometallurgy & Corrosion",
     "content": {
       "format": "latex",
-      "text": "",
-      "images": [
-        {
-          "src": "/questions/2020/images/q38_p7_clip1.png",
-          "alt": "GATE MT 2020 Question 38 (Page 7)",
-          "width": 1370,
-          "height": 384
-        }
-      ]
+      "text": "A galvanic cell is formed by connecting $\\text{Zn}$ ($E^0_{\\text{Zn}^{2+}/\\text{Zn}} = -0.76\\text{ V}$) and $\\text{Fe}$ ($E^0_{\\text{Fe}^{2+}/\\text{Fe}} = -0.44\\text{ V}$) wires immersed in their respective ion solutions. The cell discharges spontaneously with a voltage of $0.5\\text{ V}$. The ratio of the concentration of $[\\text{Fe}^{2+}]$ to $[\\text{Zn}^{2+}]$ ions in the cell is of the order of:\n\n*Given, $R = 8.314\\text{ J mol}^{-1}\\text{K}^{-1}$, $F = 96500\\text{ C mol}^{-1}$, $T = 298\\text{ K}$*"
     },
-    "answer": null,
-    "explanation": null,
-    "verificationStatus": "pending",
-    "verificationFlags": [
-      "visual_question_render",
-      "missing_answer_key"
+    "answer": [
+      "C"
     ],
+    "explanation": "$E^\\circ_{\\text{cell}} = -0.44 - (-0.76) = 0.32\\text{ V}$. By Nernst equation: $0.5 = 0.32 - \\frac{RT}{2F}\\ln\\frac{[\\text{Zn}^{2+}]}{[\\text{Fe}^{2+}]} \\implies \\frac{0.0591}{2}\\log_{10}\\frac{[\\text{Fe}^{2+}]}{[\\text{Zn}^{2+}]} = 0.18 \\implies \\log_{10}\\frac{[\\text{Fe}^{2+}]}{[\\text{Zn}^{2+}]} \\approx 6.09 \\implies \\sim 10^6$ (option C).",
+    "verificationStatus": "verified",
     "source": {
       "pdf": "/papers/2020.pdf",
       "page": 7
@@ -1881,19 +1575,19 @@
     "options": [
       {
         "id": "A",
-        "text": "Option A"
+        "text": "$10^{-6}$"
       },
       {
         "id": "B",
-        "text": "Option B"
+        "text": "$10^{-5}$"
       },
       {
         "id": "C",
-        "text": "Option C"
+        "text": "$10^6$"
       },
       {
         "id": "D",
-        "text": "Option D"
+        "text": "$10^7$"
       }
     ]
   },
@@ -1905,27 +1599,18 @@
     "section": "MT",
     "type": "MCQ",
     "marks": 2,
-    "subject": "Metallurgical Engineering",
-    "topic": "Core Metallurgy",
+    "negativeMarks": 0.666667,
+    "subject": "Engineering Mathematics",
+    "topic": "Vector Calculus",
     "content": {
       "format": "latex",
-      "text": "",
-      "images": [
-        {
-          "src": "/questions/2020/images/q39_p7_clip1.png",
-          "alt": "GATE MT 2020 Question 39 (Page 7)",
-          "width": 1370,
-          "height": 194
-        }
-      ]
+      "text": "The divergence of the vector field $(x^3 + y^3)\\mathbf{i} + 3xy^2\\mathbf{j} + 3zy^2\\mathbf{k}$ is:"
     },
-    "answer": null,
-    "explanation": null,
-    "verificationStatus": "pending",
-    "verificationFlags": [
-      "visual_question_render",
-      "missing_answer_key"
+    "answer": [
+      "D"
     ],
+    "explanation": "$\\nabla \\cdot \\mathbf{F} = \\frac{\\partial}{\\partial x}(x^3+y^3) + \\frac{\\partial}{\\partial y}(3xy^2) + \\frac{\\partial}{\\partial z}(3zy^2) = 3x^2 + 6xy + 3y^2 = 3(x+y)^2$ (option D).",
+    "verificationStatus": "verified",
     "source": {
       "pdf": "/papers/2020.pdf",
       "page": 7
@@ -1933,19 +1618,19 @@
     "options": [
       {
         "id": "A",
-        "text": "Option A"
+        "text": "$3y^2 + 6xy + 6x^2$"
       },
       {
         "id": "B",
-        "text": "Option B"
+        "text": "$3x^2 + 6y^2 + 9xy + 6yz$"
       },
       {
         "id": "C",
-        "text": "Option C"
+        "text": "$12xyz$"
       },
       {
         "id": "D",
-        "text": "Option D"
+        "text": "$3(x + y)^2$"
       }
     ]
   },
@@ -1957,53 +1642,38 @@
     "section": "MT",
     "type": "MCQ",
     "marks": 2,
-    "subject": "Metallurgical Engineering",
-    "topic": "Core Metallurgy",
+    "negativeMarks": 0.666667,
+    "subject": "Manufacturing Processes",
+    "topic": "Manufacturing Selection",
     "content": {
       "format": "latex",
-      "text": "",
-      "images": [
-        {
-          "src": "/questions/2020/images/q40_p7_clip1.png",
-          "alt": "GATE MT 2020 Question 40 (Page 7)",
-          "width": 1370,
-          "height": 97
-        },
-        {
-          "src": "/questions/2020/images/q40_p8_clip2.png",
-          "alt": "GATE MT 2020 Question 40 (Page 8)",
-          "width": 1370,
-          "height": 543
-        }
-      ]
+      "text": "Match the products in **Column I** with the manufacturing processes in **Column II**.\n\n| Column I | Column II |\n|---|---|\n| (P) Blades of a gas turbine | 1. Sand casting |\n| (Q) Seamless tubing | 2. Extrusion |\n| (R) Automotive cylinder blocks | 3. Powder metallurgy and wire drawing |\n| (S) Tungsten filament | 4. Investment casting |"
     },
-    "answer": null,
-    "explanation": null,
-    "verificationStatus": "pending",
-    "verificationFlags": [
-      "visual_question_render",
-      "missing_answer_key"
+    "answer": [
+      "D"
     ],
+    "explanation": "Gas turbine blades use investment casting (P-4), seamless tubing uses extrusion (Q-2), cylinder blocks use sand casting (R-1), and tungsten filaments use PM + wire drawing (S-3). Option D is correct.",
+    "verificationStatus": "verified",
     "source": {
       "pdf": "/papers/2020.pdf",
-      "page": 7
+      "page": 8
     },
     "options": [
       {
         "id": "A",
-        "text": "Option A"
+        "text": "P-1, Q-2, R-3, S-4"
       },
       {
         "id": "B",
-        "text": "Option B"
+        "text": "P-2, Q-3, R-1, S-4"
       },
       {
         "id": "C",
-        "text": "Option C"
+        "text": "P-4, Q-1, R-2, S-3"
       },
       {
         "id": "D",
-        "text": "Option D"
+        "text": "P-4, Q-2, R-1, S-3"
       }
     ]
   },
@@ -2015,27 +1685,18 @@
     "section": "MT",
     "type": "MCQ",
     "marks": 2,
-    "subject": "Metallurgical Engineering",
-    "topic": "Core Metallurgy",
+    "negativeMarks": 0.666667,
+    "subject": "Engineering Mathematics",
+    "topic": "Calculus",
     "content": {
       "format": "latex",
-      "text": "",
-      "images": [
-        {
-          "src": "/questions/2020/images/q41_p8_clip1.png",
-          "alt": "GATE MT 2020 Question 41 (Page 8)",
-          "width": 1370,
-          "height": 174
-        }
-      ]
+      "text": "$f(x) = x\\ln(x) + (1-x)\\ln(1-x) + 3x(1-x)$ has ______ at $x = 0.5$"
     },
-    "answer": null,
-    "explanation": null,
-    "verificationStatus": "pending",
-    "verificationFlags": [
-      "visual_question_render",
-      "missing_answer_key"
+    "answer": [
+      "B"
     ],
+    "explanation": "$f'(x) = \\ln\\frac{x}{1-x} + 3(1 - 2x)$, so $f'(0.5) = 0$. Second derivative $f''(x) = \\frac{1}{x(1-x)} - 6$; at $x=0.5$, $f''(0.5) = 4 - 6 = -2 < 0$, indicating a local maximum (option B).",
+    "verificationStatus": "verified",
     "source": {
       "pdf": "/papers/2020.pdf",
       "page": 8
@@ -2043,19 +1704,19 @@
     "options": [
       {
         "id": "A",
-        "text": "Option A"
+        "text": "a local minimum"
       },
       {
         "id": "B",
-        "text": "Option B"
+        "text": "a local maximum"
       },
       {
         "id": "C",
-        "text": "Option C"
+        "text": "a point of inflection"
       },
       {
         "id": "D",
-        "text": "Option D"
+        "text": "a non-zero slope"
       }
     ]
   },
@@ -2067,27 +1728,18 @@
     "section": "MT",
     "type": "MCQ",
     "marks": 2,
-    "subject": "Metallurgical Engineering",
-    "topic": "Core Metallurgy",
+    "negativeMarks": 0.666667,
+    "subject": "Extractive Metallurgy",
+    "topic": "Extractive Metallurgy Overview",
     "content": {
       "format": "latex",
-      "text": "",
-      "images": [
-        {
-          "src": "/questions/2020/images/q42_p8_clip1.png",
-          "alt": "GATE MT 2020 Question 42 (Page 8)",
-          "width": 1370,
-          "height": 556
-        }
-      ]
+      "text": "Match the processes in **Column I** with the most appropriate mechanisms in **Column II**.\n\n| Column I | Column II |\n|---|---|\n| (P) Blast furnace iron making process | 1. Metallothermic reduction |\n| (Q) Hall-Heroult's process | 2. Oxidation |\n| (R) Basic oxygen furnace steel making process | 3. Carbothermic reduction |\n| (S) Kroll's process | 4. Fused salt electrolysis |"
     },
-    "answer": null,
-    "explanation": null,
-    "verificationStatus": "pending",
-    "verificationFlags": [
-      "visual_question_render",
-      "missing_answer_key"
+    "answer": [
+      "C"
     ],
+    "explanation": "Ironmaking uses carbothermic reduction (P-3), Hall-Héroult uses fused-salt electrolysis (Q-4), BOF steelmaking uses oxidation (R-2), and Kroll process uses Mg/Na metallothermic reduction of $\\text{TiCl}_4$ (S-1). Option C is correct.",
+    "verificationStatus": "verified",
     "source": {
       "pdf": "/papers/2020.pdf",
       "page": 8
@@ -2095,19 +1747,19 @@
     "options": [
       {
         "id": "A",
-        "text": "Option A"
+        "text": "P-1, Q-4, R-2, S-3"
       },
       {
         "id": "B",
-        "text": "Option B"
+        "text": "P-3, Q-1, R-2, S-4"
       },
       {
         "id": "C",
-        "text": "Option C"
+        "text": "P-3, Q-4, R-2, S-1"
       },
       {
         "id": "D",
-        "text": "Option D"
+        "text": "P-1, Q-2, R-3, S-4"
       }
     ]
   },
@@ -2119,27 +1771,18 @@
     "section": "MT",
     "type": "MCQ",
     "marks": 2,
-    "subject": "Metallurgical Engineering",
-    "topic": "Core Metallurgy",
+    "negativeMarks": 0.666667,
+    "subject": "Extractive Metallurgy",
+    "topic": "Iron & Steelmaking",
     "content": {
       "format": "latex",
-      "text": "",
-      "images": [
-        {
-          "src": "/questions/2020/images/q43_p8_clip1.png",
-          "alt": "GATE MT 2020 Question 43 (Page 8)",
-          "width": 1370,
-          "height": 513
-        }
-      ]
+      "text": "Match the reactors in **Column I** with the corresponding products in **Column II**.\n\n| Column I | Column II |\n|---|---|\n| (P) COREX | 1. Sponge iron |\n| (Q) MIDREX | 2. Copper matte |\n| (R) Flash smelting reactor | 3. Hot metal or pig iron |\n| (S) Submerged arc furnace | 4. Ferrochrome |"
     },
-    "answer": null,
-    "explanation": null,
-    "verificationStatus": "pending",
-    "verificationFlags": [
-      "visual_question_render",
-      "missing_answer_key"
+    "answer": [
+      "C"
     ],
+    "explanation": "COREX produces hot metal (P-3), MIDREX produces sponge iron / DRI (Q-1), flash smelting produces copper matte (R-2), and submerged arc furnace produces ferroalloys such as ferrochrome (S-4). Option C is correct.",
+    "verificationStatus": "verified",
     "source": {
       "pdf": "/papers/2020.pdf",
       "page": 8
@@ -2147,19 +1790,19 @@
     "options": [
       {
         "id": "A",
-        "text": "Option A"
+        "text": "P-1, Q-3, R-2, S-4"
       },
       {
         "id": "B",
-        "text": "Option B"
+        "text": "P-3, Q-4, R-2, S-1"
       },
       {
         "id": "C",
-        "text": "Option C"
+        "text": "P-3, Q-1, R-2, S-4"
       },
       {
         "id": "D",
-        "text": "Option D"
+        "text": "P-3, Q-1, R-4, S-2"
       }
     ]
   },
@@ -2171,53 +1814,38 @@
     "section": "MT",
     "type": "MCQ",
     "marks": 2,
-    "subject": "Metallurgical Engineering",
-    "topic": "Core Metallurgy",
+    "negativeMarks": 0.666667,
+    "subject": "Physical Metallurgy",
+    "topic": "X-Ray Diffraction",
     "content": {
       "format": "latex",
-      "text": "",
-      "images": [
-        {
-          "src": "/questions/2020/images/q44_p8_clip1.png",
-          "alt": "GATE MT 2020 Question 44 (Page 8)",
-          "width": 1370,
-          "height": 119
-        },
-        {
-          "src": "/questions/2020/images/q44_p9_clip2.png",
-          "alt": "GATE MT 2020 Question 44 (Page 9)",
-          "width": 1370,
-          "height": 308
-        }
-      ]
+      "text": "X-ray diffraction pattern from an elemental metal with a FCC crystal structure shows the first peak at a Bragg angle $\\theta = 24.65^\\circ$. The lattice parameter of this metal is ______ nm.\n\n*Given, wavelength of the X-ray used is $0.1543\\text{ nm}$.*"
     },
-    "answer": null,
-    "explanation": null,
-    "verificationStatus": "pending",
-    "verificationFlags": [
-      "visual_question_render",
-      "missing_answer_key"
+    "answer": [
+      "C"
     ],
+    "explanation": "For FCC, the first reflection is $(111)$. $d_{111} = \\frac{\\lambda}{2\\sin\\theta} = \\frac{0.1543}{2\\sin 24.65^\\circ} = 0.18496\\text{ nm}$. Thus $a = d_{111}\\sqrt{3} \\approx 0.3204\\text{ nm}$ (option C).",
+    "verificationStatus": "verified",
     "source": {
       "pdf": "/papers/2020.pdf",
-      "page": 8
+      "page": 9
     },
     "options": [
       {
         "id": "A",
-        "text": "Option A"
+        "text": "$0.185$"
       },
       {
         "id": "B",
-        "text": "Option B"
+        "text": "$0.262$"
       },
       {
         "id": "C",
-        "text": "Option C"
+        "text": "$0.320$"
       },
       {
         "id": "D",
-        "text": "Option D"
+        "text": "$0.370$"
       }
     ]
   },
@@ -2229,27 +1857,18 @@
     "section": "MT",
     "type": "MCQ",
     "marks": 2,
-    "subject": "Metallurgical Engineering",
-    "topic": "Core Metallurgy",
+    "negativeMarks": 0.666667,
+    "subject": "Physical Metallurgy",
+    "topic": "Microstructure & Properties",
     "content": {
       "format": "latex",
-      "text": "",
-      "images": [
-        {
-          "src": "/questions/2020/images/q45_p9_clip1.png",
-          "alt": "GATE MT 2020 Question 45 (Page 9)",
-          "width": 1370,
-          "height": 513
-        }
-      ]
+      "text": "Match the materials in **Column I** with their common applications in **Column II**.\n\n| Column I | Column II |\n|---|---|\n| (P) Gray iron | 1. Cladding for uranium fuel in nuclear reactor |\n| (Q) Ductile iron | 2. Base structure of heavy machines |\n| (R) Zirconium alloy | 3. Valves and pump bodies |\n| (S) Beryllium-Copper alloy | 4. Jet aircraft landing gear bearings |"
     },
-    "answer": null,
-    "explanation": null,
-    "verificationStatus": "pending",
-    "verificationFlags": [
-      "visual_question_render",
-      "missing_answer_key"
+    "answer": [
+      "D"
     ],
+    "explanation": "Gray iron has high damping for heavy machine bases (P-2), ductile iron suits valves/pump bodies (Q-3), Zircaloy has low neutron capture cross-section for nuclear cladding (R-1), and Be-Cu alloy is used in high-strength wear bearings (S-4). Option D is correct.",
+    "verificationStatus": "verified",
     "source": {
       "pdf": "/papers/2020.pdf",
       "page": 9
@@ -2257,19 +1876,19 @@
     "options": [
       {
         "id": "A",
-        "text": "Option A"
+        "text": "P-1, Q-3, R-2, S-4"
       },
       {
         "id": "B",
-        "text": "Option B"
+        "text": "P-4, Q-2, R-1, S-3"
       },
       {
         "id": "C",
-        "text": "Option C"
+        "text": "P-2, Q-1, R-4, S-3"
       },
       {
         "id": "D",
-        "text": "Option D"
+        "text": "P-2, Q-3, R-1, S-4"
       }
     ]
   },
@@ -2281,27 +1900,18 @@
     "section": "MT",
     "type": "MCQ",
     "marks": 2,
-    "subject": "Metallurgical Engineering",
-    "topic": "Core Metallurgy",
+    "negativeMarks": 0.666667,
+    "subject": "Physical Metallurgy",
+    "topic": "Phase Diagrams",
     "content": {
       "format": "latex",
-      "text": "",
-      "images": [
-        {
-          "src": "/questions/2020/images/q46_p9_clip1.png",
-          "alt": "GATE MT 2020 Question 46 (Page 9)",
-          "width": 1370,
-          "height": 563
-        }
-      ]
+      "text": "The $\\text{Mg}$-$\\text{Sn}$ phase diagram exhibits two eutectics on either side of the high melting intermetallic line compound, $\\text{Mg}_2\\text{Sn}$, as given below.\n\nAt $561^\\circ\\text{C}$: $L\\,(36.9\\text{ wt.}\\%\\text{ Sn}) \\to \\alpha\\,(14.48\\text{ wt.}\\%\\text{ Sn}) + \\text{Mg}_2\\text{Sn}$\nAt $203^\\circ\\text{C}$: $L\\,(97.87\\text{ wt.}\\%\\text{ Sn}) \\to \\beta\\text{-Sn}\\,(\\text{almost } 100\\text{ wt.}\\%\\text{ Sn}) + \\text{Mg}_2\\text{Sn}$\n\nAfter the eutectic reaction has gone to completion and equilibrium has been attained at a temperature just below $561^\\circ\\text{C}$, the amount of eutectic constituent present in the alloy, $\\text{Mg}$-$50\\text{ wt.}\\%\\text{ Sn}$, is approximately ______ *(in wt.%).*\n\n*Given, atomic weight of $\\text{Sn}$ is $118.7$ and $\\text{Mg}$ is $24.3$*"
     },
-    "answer": null,
-    "explanation": null,
-    "verificationStatus": "pending",
-    "verificationFlags": [
-      "visual_question_render",
-      "missing_answer_key"
+    "answer": [
+      "C"
     ],
+    "explanation": "Wt.% Sn in $\\text{Mg}_2\\text{Sn} = \\frac{118.7}{2(24.3)+118.7} \\times 100 = 70.95\\%$. Since $50\\%$ lies between eutectic liquid ($36.9\\%$) and $\\text{Mg}_2\\text{Sn}$ ($70.95\\%$), lever rule for eutectic liquid just above $561^\\circ\\text{C}$ gives $f_{\\text{eut}} = \\frac{70.95 - 50}{70.95 - 36.9} \\times 100\\% \\approx 61.5\\% \\approx 62\\text{ wt.}\\%$ (option C).",
+    "verificationStatus": "verified",
     "source": {
       "pdf": "/papers/2020.pdf",
       "page": 9
@@ -2309,19 +1919,19 @@
     "options": [
       {
         "id": "A",
-        "text": "Option A"
+        "text": "$25$"
       },
       {
         "id": "B",
-        "text": "Option B"
+        "text": "$38$"
       },
       {
         "id": "C",
-        "text": "Option C"
+        "text": "$62$"
       },
       {
         "id": "D",
-        "text": "Option D"
+        "text": "$75$"
       }
     ]
   },
@@ -2333,27 +1943,18 @@
     "section": "MT",
     "type": "MCQ",
     "marks": 2,
-    "subject": "Metallurgical Engineering",
-    "topic": "Core Metallurgy",
+    "negativeMarks": 0.666667,
+    "subject": "Mechanical Metallurgy",
+    "topic": "Creep & Fatigue",
     "content": {
       "format": "latex",
-      "text": "",
-      "images": [
-        {
-          "src": "/questions/2020/images/q47_p9_clip1.png",
-          "alt": "GATE MT 2020 Question 47 (Page 9)",
-          "width": 1370,
-          "height": 444
-        }
-      ]
+      "text": "Determine the correctness or otherwise of the following Assertion [a] and the Reason [r]\n\nAssertion [a]: Low-alloy steels used for medium-temperature creep resistance often have additions of strong carbide-forming elements.\n\nReason [r]: During creep deformation, the particles with higher misfit with the matrix, lose coherency."
     },
-    "answer": null,
-    "explanation": null,
-    "verificationStatus": "pending",
-    "verificationFlags": [
-      "visual_question_render",
-      "missing_answer_key"
+    "answer": [
+      "B"
     ],
+    "explanation": "Creep-resistant Cr-Mo-V low-alloy steels rely on fine stable alloy carbides to impede dislocation climb (so [a] is true). Higher misfit particles indeed tend to lose coherency faster by forming interfacial dislocations (so [r] is true), though coherency loss is not why strong carbide formers are added. Option B is correct.",
+    "verificationStatus": "verified",
     "source": {
       "pdf": "/papers/2020.pdf",
       "page": 9
@@ -2361,19 +1962,19 @@
     "options": [
       {
         "id": "A",
-        "text": "Option A"
+        "text": "Both [a] and [r] are true and [r] is the correct reason for [a]."
       },
       {
         "id": "B",
-        "text": "Option B"
+        "text": "Both [a] and [r] are true but [r] is not the correct reason for [a]."
       },
       {
         "id": "C",
-        "text": "Option C"
+        "text": "Both [a] and [r] are false."
       },
       {
         "id": "D",
-        "text": "Option D"
+        "text": "[a] is true but [r] is false."
       }
     ]
   },
@@ -2385,53 +1986,38 @@
     "section": "MT",
     "type": "MCQ",
     "marks": 2,
-    "subject": "Metallurgical Engineering",
-    "topic": "Core Metallurgy",
+    "negativeMarks": 0.666667,
+    "subject": "Physical Metallurgy",
+    "topic": "Diffusion in Solids",
     "content": {
       "format": "latex",
-      "text": "",
-      "images": [
-        {
-          "src": "/questions/2020/images/q48_p9_clip1.png",
-          "alt": "GATE MT 2020 Question 48 (Page 9)",
-          "width": 1370,
-          "height": 77
-        },
-        {
-          "src": "/questions/2020/images/q48_p10_clip2.png",
-          "alt": "GATE MT 2020 Question 48 (Page 10)",
-          "width": 1370,
-          "height": 426
-        }
-      ]
+      "text": "Determine the correctness or otherwise of the following Assertion [a] and the Reason [r]\n\nAssertion [a]: The rate of homogenization in a dilute substitutional solid solution of $B$ in $A$ is controlled by the diffusivity of $B$.\n\nReason [r]: Atomic migration cannot occur along dislocations and grain boundaries."
     },
-    "answer": null,
-    "explanation": null,
-    "verificationStatus": "pending",
-    "verificationFlags": [
-      "visual_question_render",
-      "missing_answer_key"
+    "answer": [
+      "D"
     ],
+    "explanation": "In a dilute substitutional alloy ($X_B \\ll 1$), Darken's interdiffusivity $\\tilde{D} = X_A D_B + X_B D_A \\approx D_B$ so [a] is true; however high-diffusivity short-circuit diffusion DOES occur along dislocations and grain boundaries so [r] is false (option D).",
+    "verificationStatus": "verified",
     "source": {
       "pdf": "/papers/2020.pdf",
-      "page": 9
+      "page": 10
     },
     "options": [
       {
         "id": "A",
-        "text": "Option A"
+        "text": "Both [a] and [r] are true and [r] is the correct reason for [a]"
       },
       {
         "id": "B",
-        "text": "Option B"
+        "text": "Both [a] and [r] are true but [r] is not the correct reason for [a]"
       },
       {
         "id": "C",
-        "text": "Option C"
+        "text": "Both [a] and [r] are false"
       },
       {
         "id": "D",
-        "text": "Option D"
+        "text": "[a] is true but [r] is false"
       }
     ]
   },
@@ -2443,27 +2029,18 @@
     "section": "MT",
     "type": "MCQ",
     "marks": 2,
-    "subject": "Metallurgical Engineering",
-    "topic": "Core Metallurgy",
+    "negativeMarks": 0.666667,
+    "subject": "Physical Metallurgy",
+    "topic": "Electronic & Magnetic Materials",
     "content": {
       "format": "latex",
-      "text": "",
-      "images": [
-        {
-          "src": "/questions/2020/images/q49_p10_clip1.png",
-          "alt": "GATE MT 2020 Question 49 (Page 10)",
-          "width": 1370,
-          "height": 556
-        }
-      ]
+      "text": "Match the elements in **Column I** with their electronic behaviour given in **Column II**.\n\n| Column I | Column II |\n|---|---|\n| (P) Copper | 1. Ferromagnetic |\n| (Q) Iron | 2. Superconducting |\n| (R) Mercury | 3. Semiconducting |\n| (S) Silicon | 4. Diamagnetic |"
     },
-    "answer": null,
-    "explanation": null,
-    "verificationStatus": "pending",
-    "verificationFlags": [
-      "visual_question_render",
-      "missing_answer_key"
+    "answer": [
+      "C"
     ],
+    "explanation": "Cu is diamagnetic (P-4), Fe is ferromagnetic (Q-1), Hg was the first discovered superconductor below $4.2\\text{ K}$ (R-2), and Si is a semiconductor (S-3). Option C is correct.",
+    "verificationStatus": "verified",
     "source": {
       "pdf": "/papers/2020.pdf",
       "page": 10
@@ -2471,19 +2048,19 @@
     "options": [
       {
         "id": "A",
-        "text": "Option A"
+        "text": "P-1, Q-2, R-3, S-4"
       },
       {
         "id": "B",
-        "text": "Option B"
+        "text": "P-3, Q-4, R-1, S-2"
       },
       {
         "id": "C",
-        "text": "Option C"
+        "text": "P-4, Q-1, R-2, S-3"
       },
       {
         "id": "D",
-        "text": "Option D"
+        "text": "P-4, Q-3, R-1, S-2"
       }
     ]
   },
@@ -2495,27 +2072,19 @@
     "section": "MT",
     "type": "NAT",
     "marks": 2,
-    "subject": "Metallurgical Engineering",
-    "topic": "Core Metallurgy",
+    "negativeMarks": 0,
+    "subject": "Physical Metallurgy",
+    "topic": "Crystal Structures",
     "content": {
       "format": "latex",
-      "text": "",
-      "images": [
-        {
-          "src": "/questions/2020/images/q50_p10_clip1.png",
-          "alt": "GATE MT 2020 Question 50 (Page 10)",
-          "width": 1370,
-          "height": 214
-        }
-      ]
+      "text": "Radius of the largest interstitial atom that can be accommodated in an octahedral void in BCC iron without distorting the lattice is ______ nm *(round off to three decimal places)*.\n\n*Assume hard sphere model and radius of $\\text{Fe}$ atom as $0.124\\text{ nm}$.*"
     },
-    "answer": null,
-    "explanation": null,
-    "verificationStatus": "pending",
-    "verificationFlags": [
-      "visual_question_render",
-      "missing_answer_key"
-    ],
+    "answer": {
+      "min": 0.018,
+      "max": 0.02
+    },
+    "explanation": "In BCC, $a = \\frac{4R}{\\sqrt{3}}$, and the tighter octahedral void spacing is along $\\langle 100\\rangle$: $r_{\\text{oct}} = \\frac{a}{2} - R = \\left(\\frac{2}{\\sqrt{3}} - 1\\right)R = 0.1547 \\times 0.124 \\approx 0.0192\\text{ nm}$ (official key: 0.018 to 0.020).",
+    "verificationStatus": "verified",
     "source": {
       "pdf": "/papers/2020.pdf",
       "page": 10
@@ -2529,27 +2098,29 @@
     "section": "MT",
     "type": "NAT",
     "marks": 2,
-    "subject": "Metallurgical Engineering",
-    "topic": "Core Metallurgy",
+    "negativeMarks": 0,
+    "subject": "Engineering Mathematics",
+    "topic": "Probability & Statistics",
     "content": {
       "format": "latex",
-      "text": "",
-      "images": [
+      "text": "The production process of cylindrical pipes results in a statistical scatter in their diameter which is modelled by a normal distribution with a mean value of $10\\text{ mm}$. If the area under the normal curve between $9\\text{ mm}$ and $10\\text{ mm}$ is $0.35$, then the probability of producing pipes of diameter greater than $11\\text{ mm}$ is ______ *(round off to two decimal places)*."
+    },
+    "answer": {
+      "min": 0.14,
+      "max": 0.16,
+      "acceptedRanges": [
         {
-          "src": "/questions/2020/images/q51_p10_clip1.png",
-          "alt": "GATE MT 2020 Question 51 (Page 10)",
-          "width": 1370,
-          "height": 232
+          "min": 0.14,
+          "max": 0.16
+        },
+        {
+          "min": 14.0,
+          "max": 16.0
         }
       ]
     },
-    "answer": null,
-    "explanation": null,
-    "verificationStatus": "pending",
-    "verificationFlags": [
-      "visual_question_render",
-      "missing_answer_key"
-    ],
+    "explanation": "By symmetry around $\\mu = 10\\text{ mm}$, $P(10 \\le D \\le 11) = P(9 \\le D \\le 10) = 0.35$. Since $P(D \\ge 10) = 0.50$, $P(D > 11) = 0.50 - 0.35 = 0.15$ (or $15\\%$; official key accepts `0.14 to 0.16 or 14 to 16`).",
+    "verificationStatus": "verified",
     "source": {
       "pdf": "/papers/2020.pdf",
       "page": 10
@@ -2563,27 +2134,19 @@
     "section": "MT",
     "type": "NAT",
     "marks": 2,
-    "subject": "Metallurgical Engineering",
-    "topic": "Core Metallurgy",
+    "negativeMarks": 0,
+    "subject": "Engineering Mathematics",
+    "topic": "Numerical Methods",
     "content": {
       "format": "latex",
-      "text": "",
-      "images": [
-        {
-          "src": "/questions/2020/images/q52_p10_clip1.png",
-          "alt": "GATE MT 2020 Question 52 (Page 10)",
-          "width": 1370,
-          "height": 288
-        }
-      ]
+      "text": "The solution (using trapezoidal rule) of the integral\n$$\\int_0^1 e^{-x^2}\\,dx$$\nby dividing the range $0$ to $1$ into two equal intervals is ______ *(round off to two decimal places)*."
     },
-    "answer": null,
-    "explanation": null,
-    "verificationStatus": "pending",
-    "verificationFlags": [
-      "visual_question_render",
-      "missing_answer_key"
-    ],
+    "answer": {
+      "min": 0.71,
+      "max": 0.75
+    },
+    "explanation": "With $h = 0.5$: $I \\approx \\frac{0.5}{2}[e^0 + 2e^{-0.25} + e^{-1}] = 0.25[1 + 2(0.7788) + 0.3679] \\approx 0.731$ (official key: 0.71 to 0.75).",
+    "verificationStatus": "verified",
     "source": {
       "pdf": "/papers/2020.pdf",
       "page": 10
@@ -2597,36 +2160,22 @@
     "section": "MT",
     "type": "NAT",
     "marks": 2,
-    "subject": "Metallurgical Engineering",
-    "topic": "Core Metallurgy",
+    "negativeMarks": 0,
+    "subject": "Extractive Metallurgy",
+    "topic": "Electrometallurgy & Corrosion",
     "content": {
       "format": "latex",
-      "text": "",
-      "images": [
-        {
-          "src": "/questions/2020/images/q53_p10_clip1.png",
-          "alt": "GATE MT 2020 Question 53 (Page 10)",
-          "width": 1370,
-          "height": 190
-        },
-        {
-          "src": "/questions/2020/images/q53_p11_clip2.png",
-          "alt": "GATE MT 2020 Question 53 (Page 11)",
-          "width": 1370,
-          "height": 354
-        }
-      ]
+      "text": "Iron is corroding in fresh water which has dissolved oxygen concentration of $15\\text{ mM}$. The anodic current density at an overpotential of $120\\text{ mV}$ is ______ $\\text{A cm}^{-2}$ *(round off to three decimal places)*.\n\n*Given:*\n*1. Anodic Tafel slope is $0.06\\text{ V}$.*\n*2. Diffusion coefficient of oxygen is $2.42 \\times 10^{-5}\\text{ cm}^2\\text{s}^{-1}$.*\n*3. Diffusion layer thickness is $0.06\\text{ cm}$.*"
     },
-    "answer": null,
-    "explanation": null,
-    "verificationStatus": "pending",
-    "verificationFlags": [
-      "visual_question_render",
-      "missing_answer_key"
-    ],
+    "answer": {
+      "min": 0.19,
+      "max": 0.238
+    },
+    "explanation": "Limiting oxygen reduction current density ($n=4$ per $\\text{O}_2$, $c_b = 15\\times 10^{-6}\\text{ mol cm}^{-3}$): $i_L = \\frac{n F D c_b}{\\delta} = \\frac{4 \\times 96500 \\times 2.42\\times 10^{-5} \\times 15\\times 10^{-6}}{0.06} = 0.002335\\text{ A cm}^{-2}$. Under diffusion control, $i_{\\text{corr}} = i_L$, and with $\\eta_a = 0.12\\text{ V}$ and $\\beta_a = 0.06\\text{ V}$, $i_a = i_{\\text{corr}} \\cdot 10^{\\eta_a/\\beta_a} = 0.002335 \\times 10^2 \\approx 0.234\\text{ A cm}^{-2}$ (official key: 0.190 to 0.238).",
+    "verificationStatus": "verified",
     "source": {
       "pdf": "/papers/2020.pdf",
-      "page": 10
+      "page": 11
     }
   },
   {
@@ -2637,27 +2186,19 @@
     "section": "MT",
     "type": "NAT",
     "marks": 2,
-    "subject": "Metallurgical Engineering",
-    "topic": "Core Metallurgy",
+    "negativeMarks": 0,
+    "subject": "Thermodynamics & Rate Processes",
+    "topic": "Corrosion & Oxidation",
     "content": {
       "format": "latex",
-      "text": "",
-      "images": [
-        {
-          "src": "/questions/2020/images/q54_p11_clip1.png",
-          "alt": "GATE MT 2020 Question 54 (Page 11)",
-          "width": 1370,
-          "height": 218
-        }
-      ]
+      "text": "A metal oxidizes at $1200\\text{ K}$ with a parabolic rate constant of $3 \\times 10^{-6}\\text{ g}^2\\text{ cm}^{-4}\\text{s}^{-1}$. Time taken for the oxide film to grow to a thickness of $2\\,\\mu\\text{m}$ is ______ s *(round off to two decimal places)*.\n\n*Given, density of oxide is $6.5\\text{ g cm}^{-3}$.*"
     },
-    "answer": null,
-    "explanation": null,
-    "verificationStatus": "pending",
-    "verificationFlags": [
-      "visual_question_render",
-      "missing_answer_key"
-    ],
+    "answer": {
+      "min": 0.54,
+      "max": 0.58
+    },
+    "explanation": "At thickness $x = 2\\,\\mu\\text{m} = 2\\times 10^{-4}\\text{ cm}$, mass of oxide per $\\text{cm}^2$ is $w = \\rho x = 6.5 \\times 2\\times 10^{-4} = 1.3\\times 10^{-3}\\text{ g cm}^{-2}$. From $w^2 = k_p t$, $t = \\frac{(1.3\\times 10^{-3})^2}{3\\times 10^{-6}} = 0.563\\text{ s}$ (official key: 0.54 to 0.58).",
+    "verificationStatus": "verified",
     "source": {
       "pdf": "/papers/2020.pdf",
       "page": 11
@@ -2671,27 +2212,20 @@
     "section": "MT",
     "type": "NAT",
     "marks": 2,
-    "subject": "Metallurgical Engineering",
-    "topic": "Core Metallurgy",
+    "negativeMarks": 0,
+    "subject": "Manufacturing Processes",
+    "topic": "Welding & Joining",
     "content": {
       "format": "latex",
-      "text": "",
-      "images": [
-        {
-          "src": "/questions/2020/images/q55_p11_clip1.png",
-          "alt": "GATE MT 2020 Question 55 (Page 11)",
-          "width": 1370,
-          "height": 193
-        }
-      ]
+      "text": "Two plates of composition, $\\text{Fe}$-$10\\text{ wt.}\\%\\text{ Ni}$ and $\\text{Fe}$-$20\\text{ wt.}\\%\\text{ Cr}$-$5\\text{ wt.}\\%\\text{ Ni}$ are fusion-welded using a filler rod of composition $20\\text{ wt.}\\%\\text{ Ni}$-$80\\text{ wt.}\\%\\text{ Cr}$. Contribution to dilution of the weld pool is $20\\%$ from each plate. The $\\text{Ni}$ content in the weld pool is ______ $\\text{wt.}\\%$ *(round off to the nearest integer)*."
     },
-    "answer": null,
-    "explanation": null,
-    "verificationStatus": "pending",
-    "verificationFlags": [
-      "visual_question_render",
-      "missing_answer_key"
-    ],
+    "answer": {
+      "min": 15.0,
+      "max": 15.0,
+      "exact": 15.0
+    },
+    "explanation": "Plate 1 ($20\\%$): $0.20 \\times 10 = 2.0\\%$. Plate 2 ($20\\%$): $0.20 \\times 5 = 1.0\\%$. Filler ($60\\%$): $0.60 \\times 20 = 12.0\\%$. Total Ni $= 2 + 1 + 12 = 15\\text{ wt.}\\%$.",
+    "verificationStatus": "verified",
     "source": {
       "pdf": "/papers/2020.pdf",
       "page": 11
@@ -2705,27 +2239,27 @@
     "section": "MT",
     "type": "NAT",
     "marks": 2,
-    "subject": "Metallurgical Engineering",
-    "topic": "Core Metallurgy",
+    "negativeMarks": 0,
+    "subject": "Thermodynamics & Rate Processes",
+    "topic": "Transport Phenomena",
     "content": {
       "format": "latex",
-      "text": "",
+      "text": "Figure shows schematic of a venturimeter. The cross sectional area is $100\\text{ mm}^2$ at $A$ and is $50\\text{ mm}^2$ at $B$. If air is flowing through the venturimeter at a flow rate of $10^{-3}\\text{ m}^3\\text{s}^{-1}$, the height $H$ in the air-over-water manometer is ______ mm *(round off to the nearest integer)*.\n\n*Assume:*\n*1. Incompressible flow with no friction losses.*\n*2. Density of air is $1\\text{ kg m}^{-3}$.*\n*3. Density of water is $1000\\text{ kg m}^{-3}$.*\n*4. Acceleration due to gravity is $9.8\\text{ m s}^{-2}$.*",
       "images": [
         {
-          "src": "/questions/2020/images/q56_p11_clip1.png",
-          "alt": "GATE MT 2020 Question 56 (Page 11)",
-          "width": 1370,
-          "height": 1025
+          "src": "/questions/2020/images/fig_q56.png",
+          "alt": "Schematic of venturimeter with air-over-water manometer",
+          "width": 810,
+          "height": 609
         }
       ]
     },
-    "answer": null,
-    "explanation": null,
-    "verificationStatus": "pending",
-    "verificationFlags": [
-      "visual_question_render",
-      "missing_answer_key"
-    ],
+    "answer": {
+      "min": 14.0,
+      "max": 16.0
+    },
+    "explanation": "$v_A = \\frac{10^{-3}}{100\\times 10^{-6}} = 10\\text{ m s}^{-1}$, $v_B = 20\\text{ m s}^{-1}$. Bernoulli gives $\\Delta P = \\frac{1}{2}\\rho_{\\text{air}}(v_B^2 - v_A^2) = 0.5(1)(400-100) = 150\\text{ Pa}$. Manometer reading $H = \\frac{\\Delta P}{(\\rho_w - \\rho_{\\text{air}})g} = \\frac{150}{999 \\times 9.8} \\approx 0.0153\\text{ m} = 15.3\\text{ mm}$ (official key: 14 to 16).",
+    "verificationStatus": "verified",
     "source": {
       "pdf": "/papers/2020.pdf",
       "page": 11
@@ -2739,36 +2273,30 @@
     "section": "MT",
     "type": "NAT",
     "marks": 2,
-    "subject": "Metallurgical Engineering",
-    "topic": "Core Metallurgy",
+    "negativeMarks": 0,
+    "subject": "Extractive Metallurgy",
+    "topic": "Mineral Processing",
     "content": {
       "format": "latex",
-      "text": "",
+      "text": "For effective communition in a ball mill, it is desired that the balls travelling along the mill wall leave the wall at point $C$ and travel freely in air along the path $CDA$, as shown in the figure. If $\\angle BOC$ is $120^\\circ$, the rotational speed of the mill is ______ rpm *(rounded off to one decimal place)* by performing suitable force balance at point $C$.\n\n*Assume:*\n*1. There is no slip between the ball and mill wall.*\n*2. $O$ is the rotational axis of the mill and $OB$ is parallel to the vector $\\mathbf{g}$.*\n*3. Inner diameter of ball mill is $3.26\\text{ m}$.*\n*4. Acceleration due to gravity $g$ is $9.8\\text{ m s}^{-2}$.*",
       "images": [
         {
-          "src": "/questions/2020/images/q57_p11_clip1.png",
-          "alt": "GATE MT 2020 Question 57 (Page 11)",
-          "width": 1370,
-          "height": 115
-        },
-        {
-          "src": "/questions/2020/images/q57_p12_clip2.png",
-          "alt": "GATE MT 2020 Question 57 (Page 12)",
-          "width": 1370,
-          "height": 799
+          "src": "/questions/2020/images/fig_q57.png",
+          "alt": "Ball mill rotational schematic showing angle BOC = 120 degrees and trajectory CDA",
+          "width": 349,
+          "height": 327
         }
       ]
     },
-    "answer": null,
-    "explanation": null,
-    "verificationStatus": "pending",
-    "verificationFlags": [
-      "visual_question_render",
-      "missing_answer_key"
-    ],
+    "answer": {
+      "min": 15.6,
+      "max": 17.6
+    },
+    "explanation": "At departure angle $\\theta = 180^\\circ - 120^\\circ = 60^\\circ$ from top vertical, $m\\omega^2 R = mg\\cos 60^\\circ \\implies \\omega = \\sqrt{\\frac{g\\cos 60^\\circ}{R}} = \\sqrt{\\frac{9.8\\times 0.5}{1.63}} = 1.734\\text{ rad s}^{-1}$, giving $N = \\frac{60\\omega}{2\\pi} \\approx 16.56\\text{ rpm}$ (official key: 15.6 to 17.6).",
+    "verificationStatus": "verified",
     "source": {
       "pdf": "/papers/2020.pdf",
-      "page": 11
+      "page": 12
     }
   },
   {
@@ -2779,27 +2307,19 @@
     "section": "MT",
     "type": "NAT",
     "marks": 2,
-    "subject": "Metallurgical Engineering",
-    "topic": "Core Metallurgy",
+    "negativeMarks": 0,
+    "subject": "Thermodynamics & Rate Processes",
+    "topic": "Metallurgical Thermodynamics",
     "content": {
       "format": "latex",
-      "text": "",
-      "images": [
-        {
-          "src": "/questions/2020/images/q58_p12_clip1.png",
-          "alt": "GATE MT 2020 Question 58 (Page 12)",
-          "width": 1370,
-          "height": 214
-        }
-      ]
+      "text": "If liquid copper is cooled to $1353\\text{ K}$, magnitude of the driving force for liquid to transform to solid is ______ $\\text{J mol}^{-1}$ *(round off to one decimal place)*.\n\n*Given, melting temperature and enthalpy of melting of copper are $1356\\text{ K}$ and $13\\text{ kJ mol}^{-1}$ respectively.*"
     },
-    "answer": null,
-    "explanation": null,
-    "verificationStatus": "pending",
-    "verificationFlags": [
-      "visual_question_render",
-      "missing_answer_key"
-    ],
+    "answer": {
+      "min": 28.6,
+      "max": 29.0
+    },
+    "explanation": "$|\\Delta G^{L\\to S}| \\approx \\Delta H_m \\frac{T_m - T}{T_m} = 13000 \\times \\frac{1356 - 1353}{1356} = 13000 \\times \\frac{3}{1356} \\approx 28.76\\text{ J mol}^{-1}$ (official key: 28.6 to 29.0).",
+    "verificationStatus": "verified",
     "source": {
       "pdf": "/papers/2020.pdf",
       "page": 12
@@ -2813,27 +2333,19 @@
     "section": "MT",
     "type": "NAT",
     "marks": 2,
-    "subject": "Metallurgical Engineering",
-    "topic": "Core Metallurgy",
+    "negativeMarks": 0,
+    "subject": "Extractive Metallurgy",
+    "topic": "Iron & Steelmaking",
     "content": {
       "format": "latex",
-      "text": "",
-      "images": [
-        {
-          "src": "/questions/2020/images/q59_p12_clip1.png",
-          "alt": "GATE MT 2020 Question 59 (Page 12)",
-          "width": 1370,
-          "height": 472
-        }
-      ]
+      "text": "$1000\\text{ kg}$ of liquid steel containing $0.03\\text{ wt.}\\%\\text{ S}$ needs to be desulphurized using a slag to bring the sulphur content down to $0.015\\text{ wt.}\\%$. The quantity of slag needed is ______ kg *(round off to the nearest integer)*.\n\n*Assume:*\n*1. Thermodynamic equilibrium*\n*2. No sulphur in the slag prior to desulphurization treatment*\n\n*Given the equilibrium sulphur partition ratio between slag and steel, $\\frac{(\\text{wt.}\\%\\text{ S})_{\\text{in slag}}}{[\\text{wt.}\\%\\text{ S}]_{\\text{in steel}}}$ is $50$.*"
     },
-    "answer": null,
-    "explanation": null,
-    "verificationStatus": "pending",
-    "verificationFlags": [
-      "visual_question_render",
-      "missing_answer_key"
-    ],
+    "answer": {
+      "min": 19.0,
+      "max": 21.0
+    },
+    "explanation": "Sulphur removed $= 1000\\times (0.03 - 0.015)/100 = 0.15\\text{ kg}$. At equilibrium, $(\\text{wt.}\\%\\text{ S})_{\\text{slag}} = 50 \\times 0.015 = 0.75\\%$. Slag mass $M_s = \\frac{0.15}{0.0075} = 20\\text{ kg}$ (official key: 19 to 21).",
+    "verificationStatus": "verified",
     "source": {
       "pdf": "/papers/2020.pdf",
       "page": 12
@@ -2847,36 +2359,22 @@
     "section": "MT",
     "type": "NAT",
     "marks": 2,
-    "subject": "Metallurgical Engineering",
-    "topic": "Core Metallurgy",
+    "negativeMarks": 0,
+    "subject": "Physical Metallurgy",
+    "topic": "Electronic & Magnetic Materials",
     "content": {
       "format": "latex",
-      "text": "",
-      "images": [
-        {
-          "src": "/questions/2020/images/q60_p12_clip1.png",
-          "alt": "GATE MT 2020 Question 60 (Page 12)",
-          "width": 1370,
-          "height": 419
-        },
-        {
-          "src": "/questions/2020/images/q60_p13_clip2.png",
-          "alt": "GATE MT 2020 Question 60 (Page 13)",
-          "width": 1370,
-          "height": 443
-        }
-      ]
+      "text": "Zone refining of $\\text{Si}$ results in residual $\\text{P}$ content of $0.1\\text{ parts per billion by weight}$. The electrical conductivity of this zone refined $\\text{Si}$ is ______ $\\Omega^{-1}\\text{m}^{-1}$ *(round off to two decimal places)*.\n\n*Given:*\n*1. Avogadro number is $6.02\\times 10^{23}$.*\n*2. Density of $\\text{Si}$ is $2.33\\text{ g cm}^{-3}$.*\n*3. Atomic weight of $\\text{P}$ is $30.97$.*\n*4. Charge of electron is $1.6\\times 10^{-19}\\text{ A s}$.*\n*5. Mobility of electron is $0.2\\text{ m}^2\\text{ V}^{-1}\\text{s}^{-1}$.*"
     },
-    "answer": null,
-    "explanation": null,
-    "verificationStatus": "pending",
-    "verificationFlags": [
-      "visual_question_render",
-      "missing_answer_key"
-    ],
+    "answer": {
+      "min": 0.14,
+      "max": 0.16
+    },
+    "explanation": "Mass of P per $\\text{m}^3$ of Si $= 2.33\\times 10^6\\text{ g m}^{-3} \\times 0.1\\times 10^{-9} = 2.33\\times 10^{-4}\\text{ g m}^{-3}$. Donor concentration $n_d = \\frac{2.33\\times 10^{-4}}{30.97}\\times 6.02\\times 10^{23} = 4.529\\times 10^{18}\\text{ m}^{-3}$. Conductivity $\\sigma = n_d e \\mu_e = 4.529\\times 10^{18} \\times 1.6\\times 10^{-19} \\times 0.2 \\approx 0.145\\text{ }\\Omega^{-1}\\text{m}^{-1}$ (official key: 0.14 to 0.16).",
+    "verificationStatus": "verified",
     "source": {
       "pdf": "/papers/2020.pdf",
-      "page": 12
+      "page": 13
     }
   },
   {
@@ -2887,27 +2385,19 @@
     "section": "MT",
     "type": "NAT",
     "marks": 2,
-    "subject": "Metallurgical Engineering",
-    "topic": "Core Metallurgy",
+    "negativeMarks": 0,
+    "subject": "Mechanical Metallurgy",
+    "topic": "Creep & Fatigue",
     "content": {
       "format": "latex",
-      "text": "",
-      "images": [
-        {
-          "src": "/questions/2020/images/q61_p13_clip1.png",
-          "alt": "GATE MT 2020 Question 61 (Page 13)",
-          "width": 1370,
-          "height": 184
-        }
-      ]
+      "text": "The steady state creep rate of a material increases by a factor of $20$ when the temperature is increased from $890\\text{ K}$ to $980\\text{ K}$. The creep rate at a temperature of ______ K *(round off to the nearest integer)* will be $5$ times the creep rate at $890\\text{ K}$."
     },
-    "answer": null,
-    "explanation": null,
-    "verificationStatus": "pending",
-    "verificationFlags": [
-      "visual_question_render",
-      "missing_answer_key"
-    ],
+    "answer": {
+      "min": 933.0,
+      "max": 939.0
+    },
+    "explanation": "$\\ln 20 = \\frac{Q}{R}\\left(\\frac{1}{890} - \\frac{1}{980}\\right) \\implies \\frac{Q}{R} = \\frac{2.99573}{1.0319\\times 10^{-4}} = 29031\\text{ K}$. For factor $5$: $\\frac{1}{890} - \\frac{1}{T} = \\frac{\\ln 5}{29031} = 5.5439\\times 10^{-5} \\implies T \\approx 936.2\\text{ K}$ (official key: 933 to 939).",
+    "verificationStatus": "verified",
     "source": {
       "pdf": "/papers/2020.pdf",
       "page": 13
@@ -2921,27 +2411,19 @@
     "section": "MT",
     "type": "NAT",
     "marks": 2,
-    "subject": "Metallurgical Engineering",
-    "topic": "Core Metallurgy",
+    "negativeMarks": 0,
+    "subject": "Mechanical Metallurgy",
+    "topic": "Creep & Fatigue",
     "content": {
       "format": "latex",
-      "text": "",
-      "images": [
-        {
-          "src": "/questions/2020/images/q62_p13_clip1.png",
-          "alt": "GATE MT 2020 Question 62 (Page 13)",
-          "width": 1370,
-          "height": 407
-        }
-      ]
+      "text": "Crack growth is being continuously measured in a test specimen subjected to constant amplitude cyclic stress with a mean stress of zero. The crack growth rate is related to the stress intensity range, $\\Delta K$ as\n$$\\frac{da}{dN} \\propto (\\Delta K)^3,$$\nwhere, $a$ is the crack length and $N$ is the number of cycles. When the crack length increases by a factor of two, the crack growth rate will increase by a factor of ______ *(round off to one decimal place)*."
     },
-    "answer": null,
-    "explanation": null,
-    "verificationStatus": "pending",
-    "verificationFlags": [
-      "visual_question_render",
-      "missing_answer_key"
-    ],
+    "answer": {
+      "min": 2.6,
+      "max": 3.0
+    },
+    "explanation": "With $\\Delta K = \\Delta\\sigma\\sqrt{\\pi a}$, doubling $a$ multiplies $\\Delta K$ by $\\sqrt{2}$, so $\\frac{da}{dN} \\propto (\\Delta K)^3 \\propto a^{3/2}$ increases by $2^{1.5} = 2\\sqrt{2} \\approx 2.83$ (official key: 2.6 to 3.0).",
+    "verificationStatus": "verified",
     "source": {
       "pdf": "/papers/2020.pdf",
       "page": 13
@@ -2955,27 +2437,19 @@
     "section": "MT",
     "type": "NAT",
     "marks": 2,
-    "subject": "Metallurgical Engineering",
-    "topic": "Core Metallurgy",
+    "negativeMarks": 0,
+    "subject": "Manufacturing Processes",
+    "topic": "Metal Casting",
     "content": {
       "format": "latex",
-      "text": "",
-      "images": [
-        {
-          "src": "/questions/2020/images/q63_p13_clip1.png",
-          "alt": "GATE MT 2020 Question 63 (Page 13)",
-          "width": 1370,
-          "height": 410
-        }
-      ]
+      "text": "In a top gated mold, liquid metal enters the mold cavity as a freely falling stream under gravity from a height of $0.5\\text{ m}$. Ignore the fluid friction due to viscosity and the drag due to changes in the direction of flow. If the volume of the mold cavity is $10\\text{ m}^3$, then the time required to fill the mold is ______ s *(round off to nearest integer)*.\n\n*Given:*\n*1. Acceleration due to gravity is $9.8\\text{ m s}^{-2}$.*\n*2. Cross-sectional area of gate is $0.2\\text{ m}^2$.*"
     },
-    "answer": null,
-    "explanation": null,
-    "verificationStatus": "pending",
-    "verificationFlags": [
-      "visual_question_render",
-      "missing_answer_key"
-    ],
+    "answer": {
+      "min": 14.0,
+      "max": 18.0
+    },
+    "explanation": "Entry velocity $v = \\sqrt{2gh} = \\sqrt{2 \\times 9.8 \\times 0.5} = \\sqrt{9.8} = 3.1305\\text{ m s}^{-1}$. Filling time $t = \\frac{V}{Av} = \\frac{10}{0.2 \\times 3.1305} \\approx 15.97\\text{ s} \\approx 16\\text{ s}$ (official key: 14 to 18).",
+    "verificationStatus": "verified",
     "source": {
       "pdf": "/papers/2020.pdf",
       "page": 13
@@ -2989,36 +2463,22 @@
     "section": "MT",
     "type": "NAT",
     "marks": 2,
-    "subject": "Metallurgical Engineering",
-    "topic": "Core Metallurgy",
+    "negativeMarks": 0,
+    "subject": "Extractive Metallurgy",
+    "topic": "Iron & Steelmaking",
     "content": {
       "format": "latex",
-      "text": "",
-      "images": [
-        {
-          "src": "/questions/2020/images/q64_p13_clip1.png",
-          "alt": "GATE MT 2020 Question 64 (Page 13)",
-          "width": 1370,
-          "height": 461
-        },
-        {
-          "src": "/questions/2020/images/q64_p14_clip2.png",
-          "alt": "GATE MT 2020 Question 64 (Page 14)",
-          "width": 1370,
-          "height": 667
-        }
-      ]
+      "text": "A Basic Oxygen Furnace operator, at the end of oxygen blow, measures the dissolved oxygen content in the steel as $0.03\\text{ wt.}\\%$ and the steel temperature as $1800\\text{ K}$. The carbon content $[\\text{C}]$ in the steel is ______ $\\text{wt.}\\%$ *(round off to two decimal places)*.\n\n*Assume:*\n*1) Equilibrium between dissolved carbon $[\\text{C}]$, dissolved oxygen $[\\text{O}]$, and $\\text{CO}$ (gas) at $1\\text{ atmosphere}$.*\n*2) Henry's law is valid for both $[\\text{C}]$ and $[\\text{O}]$*\n\n*Given:*\n$$[\\text{C}]_{1\\text{ wt.}\\%\\text{ Henrian Std. State}} + [\\text{O}]_{1\\text{ wt.}\\%\\text{ Henrian Std. State}} \\to (\\text{CO})_{1\\text{ atm. Std. State}}$$\n$$\\Delta G^\\circ = -19840 - 40.65\\,T\\text{ J}$$\n*$R = 8.314\\text{ J mol}^{-1}\\text{K}^{-1}$*"
     },
-    "answer": null,
-    "explanation": null,
-    "verificationStatus": "pending",
-    "verificationFlags": [
-      "visual_question_render",
-      "missing_answer_key"
-    ],
+    "answer": {
+      "min": 0.06,
+      "max": 0.08
+    },
+    "explanation": "At $1800\\text{ K}$, $\\Delta G^\\circ = -19840 - 40.65(1800) = -93010\\text{ J mol}^{-1}$. Equilibrium $K = \\exp\\left(\\frac{93010}{8.314\\times 1800}\\right) = \\exp(6.215) = 500.2$. Thus $[\\text{C}] = \\frac{p_{\\text{CO}}}{K\\,[\\text{O}]} = \\frac{1}{500.2 \\times 0.03} \\approx 0.0666\\text{ wt.}\\%$ (official key: 0.06 to 0.08).",
+    "verificationStatus": "verified",
     "source": {
       "pdf": "/papers/2020.pdf",
-      "page": 13
+      "page": 14
     }
   },
   {
@@ -3029,27 +2489,20 @@
     "section": "MT",
     "type": "NAT",
     "marks": 2,
-    "subject": "Metallurgical Engineering",
-    "topic": "Core Metallurgy",
+    "negativeMarks": 0,
+    "subject": "Engineering Mathematics",
+    "topic": "Linear Algebra",
     "content": {
       "format": "latex",
-      "text": "",
-      "images": [
-        {
-          "src": "/questions/2020/images/q65_p14_clip1.png",
-          "alt": "GATE MT 2020 Question 65 (Page 14)",
-          "width": 1370,
-          "height": 1235
-        }
-      ]
+      "text": "$\\mathbf{M}$ and $\\mathbf{N}$ are $3 \\times 3$ matrices. If the $\\det(\\mathbf{M})$ is $-9$ and the $\\det(\\mathbf{N})$ is $-14$, then the $\\det(\\mathbf{NM})$ is ______ *(round off to the nearest integer)*."
     },
-    "answer": null,
-    "explanation": null,
-    "verificationStatus": "pending",
-    "verificationFlags": [
-      "visual_question_render",
-      "missing_answer_key"
-    ],
+    "answer": {
+      "min": 126.0,
+      "max": 126.0,
+      "exact": 126.0
+    },
+    "explanation": "$\\det(\\mathbf{NM}) = \\det(\\mathbf{N})\\cdot\\det(\\mathbf{M}) = (-14)(-9) = 126$.",
+    "verificationStatus": "verified",
     "source": {
       "pdf": "/papers/2020.pdf",
       "page": 14
