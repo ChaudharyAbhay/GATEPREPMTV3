@@ -5,9 +5,12 @@ import Link from "next/link";
 import { ArrowRight, CheckCircle2, Layers } from "lucide-react";
 import { Card, CardContent } from "@/components/ui/card";
 import { Progress } from "@/components/ui/progress";
+import { ProgressRing } from "@/components/ui/progress-ring";
 import { Badge } from "@/components/ui/badge";
 import { Button } from "@/components/ui/button";
 import { useQuestionProgress } from "@/lib/progress-store";
+import { getSubjectStyle } from "@/lib/subject-theme";
+import { cn } from "@/lib/utils";
 
 export interface QuestionIndexItem {
   id: string;
@@ -127,63 +130,75 @@ export function HomeProgressOverview({
         </Button>
       </div>
 
-      <Card>
-        <CardContent className="pt-5 space-y-4">
-          <div className="flex flex-wrap items-center justify-between gap-3">
-            <div className="flex flex-wrap items-center gap-2.5 text-sm">
-              <span className="inline-flex items-center gap-1.5 font-medium text-foreground">
-                <Layers className="h-4 w-4 text-primary" />
-                Overall Completion
-              </span>
-              <Badge variant="secondary" className="font-mono">
-                {summary.attempted} / {summary.total} PYQs
-              </Badge>
-              {summary.accuracy !== null && (
-                <Badge variant="success" className="font-mono gap-1">
-                  <CheckCircle2 className="h-3 w-3" />
-                  {summary.accuracy}% Accuracy
-                </Badge>
-              )}
-            </div>
-            <span className="font-mono text-sm font-semibold text-foreground">
-              {summary.pct}%
-            </span>
-          </div>
-
-          <Progress value={summary.pct} className="h-2" />
-
-          <div className="grid grid-cols-1 gap-3 pt-2 sm:grid-cols-2 lg:grid-cols-4">
-            {summary.subjects.map((sub) => (
-              <Link
-                key={sub.name}
-                href={`/questions?subject=${encodeURIComponent(sub.name)}`}
-                className="group rounded-lg border border-border bg-background p-3.5 transition-colors hover:border-primary/60 hover:bg-accent/20"
-              >
-                <div className="flex items-start justify-between gap-2">
-                  <p className="text-xs font-semibold leading-snug text-foreground group-hover:text-primary transition-colors line-clamp-2">
-                    {sub.name}
-                  </p>
-                  <span className="font-mono text-xs font-semibold text-muted-foreground shrink-0">
-                    {sub.pct}%
+      <Card className="shadow-xs">
+        <CardContent className="pt-5 space-y-5">
+          <div className="flex flex-wrap items-center justify-between gap-4 border-b border-border pb-4">
+            <div className="flex items-center gap-4">
+              <ProgressRing value={summary.pct} size={58} strokeWidth={5} />
+              <div className="space-y-1">
+                <div className="flex flex-wrap items-center gap-2 text-sm">
+                  <span className="inline-flex items-center gap-1.5 font-semibold text-foreground">
+                    <Layers className="h-4 w-4 text-primary" />
+                    Overall Completion
                   </span>
-                </div>
-                <Progress value={sub.pct} className="mt-2.5 h-1.5" />
-                <div className="mt-2 flex items-center justify-between text-[11px] text-muted-foreground">
-                  <span className="font-mono">
-                    {sub.attempted}/{sub.total} done
-                  </span>
-                  {sub.correct > 0 ? (
-                    <span className="text-emerald-600 dark:text-emerald-400 font-medium">
-                      {sub.correct} solved
-                    </span>
-                  ) : (
-                    <span className="text-primary opacity-0 group-hover:opacity-100 transition-opacity">
-                      Practice →
-                    </span>
+                  <Badge variant="secondary" className="font-mono">
+                    {summary.attempted} / {summary.total} PYQs
+                  </Badge>
+                  {summary.accuracy !== null && (
+                    <Badge variant="success" className="font-mono gap-1">
+                      <CheckCircle2 className="h-3 w-3" />
+                      {summary.accuracy}% Accuracy
+                    </Badge>
                   )}
                 </div>
-              </Link>
-            ))}
+                <p className="text-xs text-muted-foreground">
+                  {summary.correct} solved · {summary.incorrect} incorrect ·{" "}
+                  {summary.total - summary.attempted} remaining
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <div className="grid grid-cols-1 gap-3 sm:grid-cols-2 lg:grid-cols-4">
+            {summary.subjects.map((sub) => {
+              const style = getSubjectStyle(sub.name);
+              return (
+                <Link
+                  key={sub.name}
+                  href={`/questions?subject=${encodeURIComponent(sub.name)}`}
+                  className="group rounded-lg border border-border bg-background p-3.5 transition-all duration-150 hover:-translate-y-0.5 hover:border-primary/60 hover:shadow-sm"
+                >
+                  <div className="flex items-start justify-between gap-2">
+                    <p className="text-xs font-semibold leading-snug text-foreground group-hover:text-primary transition-colors line-clamp-2">
+                      {sub.name}
+                    </p>
+                    <span className="font-mono text-xs font-semibold text-muted-foreground shrink-0">
+                      {sub.pct}%
+                    </span>
+                  </div>
+                  <div className="mt-2.5 h-1.5 w-full overflow-hidden rounded-full bg-secondary">
+                    <div
+                      className={cn("h-full transition-all duration-300", style.barClass)}
+                      style={{ width: `${sub.pct}%` }}
+                    />
+                  </div>
+                  <div className="mt-2 flex items-center justify-between text-[11px] text-muted-foreground">
+                    <span className="font-mono">
+                      {sub.attempted}/{sub.total} done
+                    </span>
+                    {sub.correct > 0 ? (
+                      <span className="text-emerald-600 dark:text-emerald-400 font-medium">
+                        {sub.correct} solved
+                      </span>
+                    ) : (
+                      <span className="text-primary opacity-0 group-hover:opacity-100 transition-opacity">
+                        Practice →
+                      </span>
+                    )}
+                  </div>
+                </Link>
+              );
+            })}
           </div>
         </CardContent>
       </Card>

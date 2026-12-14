@@ -1,11 +1,21 @@
 "use client";
 
 import React, { useMemo, useState } from "react";
+import Link from "next/link";
 import { useSearchParams, useRouter } from "next/navigation";
-import { ArrowLeft, Trash2 } from "lucide-react";
+import { ArrowLeft, Bookmark, Trash2 } from "lucide-react";
+import { toast } from "sonner";
 import { Button } from "@/components/ui/button";
 import { Badge } from "@/components/ui/badge";
 import { Progress } from "@/components/ui/progress";
+import { ProgressRing } from "@/components/ui/progress-ring";
+import {
+  Breadcrumb,
+  BreadcrumbItem,
+  BreadcrumbList,
+  BreadcrumbPage,
+  BreadcrumbSeparator,
+} from "@/components/ui/breadcrumb";
 import {
   AlertDialog,
   AlertDialogAction,
@@ -32,6 +42,7 @@ import {
   computeOverallProgress,
   useQuestionProgress,
 } from "@/lib/progress-store";
+import { useBookmarks } from "@/lib/bookmarks-store";
 import type { Question } from "@/types/exam";
 
 interface QuestionBankClientProps {
@@ -84,12 +95,14 @@ export function QuestionBankClient({ questions }: QuestionBankClientProps) {
   const searchParams = useSearchParams();
   const router = useRouter();
   const progress = useQuestionProgress();
+  const bookmarks = useBookmarks();
   const overall = useMemo(
     () => computeOverallProgress(questions, progress),
     [questions, progress]
   );
 
   const urlSubject = searchParams.get("subject");
+  const urlQuery = searchParams.get("q") ?? "";
   const validSubjects = useMemo(
     () => new Set(questions.map((q) => q.subject)),
     [questions]
@@ -99,7 +112,10 @@ export function QuestionBankClient({ questions }: QuestionBankClientProps) {
       ? urlSubject
       : null;
 
-  const [filters, setFilters] = useState<QuestionFilterState>(INITIAL_FILTERS);
+  const [filters, setFilters] = useState<QuestionFilterState>(() => ({
+    ...INITIAL_FILTERS,
+    search: urlQuery,
+  }));
   const [visibleCount, setVisibleCount] = useState(PAGE_SIZE);
 
   const subjectSummaries = useMemo<SubjectSummary[]>(() => {
@@ -162,8 +178,11 @@ export function QuestionBankClient({ questions }: QuestionBankClientProps) {
     [subjectQuestions]
   );
 
+  const effectiveSearch =
+    filters.search !== "" ? filters.search : urlQuery;
+
   const filtered = useMemo(() => {
-    const query = filters.search.trim().toLowerCase();
+    const query = effectiveSearch.trim().toLowerCase();
 
     const matched = subjectQuestions.filter((q) => {
       if (filters.year !== "all" && q.year !== Number(filters.year)) {
@@ -181,16 +200,13 @@ export function QuestionBankClient({ questions }: QuestionBankClientProps) {
       const rec = progress[q.id];
       if (filters.progress === "unattempted" && rec) return false;
       if (filters.progress === "attempted" && !rec) return false;
-      if (
-        filters.progress === "correct" &&
-        rec?.outcome !== "correct"
-      ) {
+      if (filters.progress === "correct" && rec?.outcome !== "correct") {
         return false;
       }
-      if (
-        filters.progress === "incorrect" &&
-        rec?.outcome !== "incorrect"
-      ) {
+      if (filters.progress === "incorrect" && rec?.outcome !== "incorrect") {
+        return false;
+      }
+      if (filters.progress === "bookmarked" && !bookmarks.has(q.id)) {
         return false;
       }
       if (query) {
@@ -225,7 +241,7 @@ export function QuestionBankClient({ questions }: QuestionBankClientProps) {
           return b.year !== a.year ? b.year - a.year : a.number - b.number;
       }
     });
-  }, [subjectQuestions, filters, progress]);
+  }, [subjectQuestions, filters, effectiveSearch, progress, bookmarks]);
 
   const handleSelectSubject = (subjectId: string) => {
     setFilters(INITIAL_FILTERS);
@@ -246,69 +262,77 @@ export function QuestionBankClient({ questions }: QuestionBankClientProps) {
 
   if (selectedSubject === null) {
     return (
-      <div className="space-y-5">
-        <div className="rounded-lg border border-border bg-card p-4 space-y-2.5">
-          <div className="flex flex-wrap items-center justify-between gap-2 text-sm">
-            <span className="font-medium text-foreground">
-              Overall Question Bank Progress
-            </span>
-            <span className="font-mono text-xs font-semibold text-foreground">
-              {overall.attemptedCount} / {overall.totalQuestions} attempted (
-              {overall.completionPercentage}%)
-            </span>
-          </div>
-          <Progress value={overall.completionPercentage} />
-          <div className="flex flex-wrap items-center justify-between gap-2 text-xs text-muted-foreground">
-            <div className="flex flex-wrap gap-3">
-              <span>
-                Solved:{" "}
-                <strong className="font-mono text-emerald-600 dark:text-emerald-400">
-                  {overall.correctCount}
-                </strong>
-              </span>
-              <span>
-                Incorrect:{" "}
-                <strong className="font-mono text-red-600 dark:text-red-400">
-                  {overall.incorrectCount}
-                </strong>
-              </span>
-              {overall.accuracyPercentage !== null && (
+      <div className="space-y-6">
+        <div className="flex flex-col gap-4 rounded-xl border border-border bg-card p-5 shadow-xs sm:flex-row sm:items-center sm:justify-between">
+          <div className="flex items-center gap-4">
+            <ProgressRing value={overall.completionPercentage} size={64} />
+            <div className="space-y-1">
+              <p className="text-sm font-semibold text-foreground">
+                Overall Question Bank Progress
+              </p>
+              <p className="font-mono text-xs text-muted-foreground">
+                {overall.attemptedCount} / {overall.totalQuestions} PYQs attempted
+                {overall.accuracyPercentage !== null &&
+                  ` · ${overall.accuracyPercentage}% accuracy`}
+              </p>
+              <div className="flex flex-wrap items-center gap-3 text-xs text-muted-foreground">
                 <span>
-                  Accuracy:{" "}
-                  <strong className="font-mono text-foreground">
-                    {overall.accuracyPercentage}%
+                  Solved:{" "}
+                  <strong className="font-mono text-emerald-600 dark:text-emerald-400">
+                    {overall.correctCount}
                   </strong>
                 </span>
-              )}
+                <span>
+                  Incorrect:{" "}
+                  <strong className="font-mono text-red-600 dark:text-red-400">
+                    {overall.incorrectCount}
+                  </strong>
+                </span>
+                <span className="inline-flex items-center gap-1">
+                  <Bookmark className="h-3 w-3 text-amber-500" />
+                  Bookmarked:{" "}
+                  <strong className="font-mono text-foreground">
+                    {bookmarks.size}
+                  </strong>
+                </span>
+              </div>
             </div>
-            {overall.attemptedCount > 0 && (
-              <AlertDialog>
-                <AlertDialogTrigger asChild>
-                  <button
-                    type="button"
-                    className="inline-flex items-center gap-1 text-xs text-muted-foreground hover:text-destructive cursor-pointer"
-                  >
-                    <Trash2 className="h-3 w-3" />
-                    Reset All Progress
-                  </button>
-                </AlertDialogTrigger>
-                <AlertDialogContent>
-                  <AlertDialogHeader>
-                    <AlertDialogTitle>Reset all practice progress?</AlertDialogTitle>
-                    <AlertDialogDescription>
-                      This clears your locally saved question progress across all subjects.
-                    </AlertDialogDescription>
-                  </AlertDialogHeader>
-                  <AlertDialogFooter>
-                    <AlertDialogCancel>Cancel</AlertDialogCancel>
-                    <AlertDialogAction onClick={() => clearAllProgress()}>
-                      Reset All
-                    </AlertDialogAction>
-                  </AlertDialogFooter>
-                </AlertDialogContent>
-              </AlertDialog>
-            )}
           </div>
+
+          {overall.attemptedCount > 0 && (
+            <AlertDialog>
+              <AlertDialogTrigger asChild>
+                <Button
+                  type="button"
+                  variant="outline"
+                  size="sm"
+                  className="self-start sm:self-auto text-xs text-muted-foreground"
+                >
+                  <Trash2 className="h-3.5 w-3.5" />
+                  Reset All Progress
+                </Button>
+              </AlertDialogTrigger>
+              <AlertDialogContent>
+                <AlertDialogHeader>
+                  <AlertDialogTitle>Reset all practice progress?</AlertDialogTitle>
+                  <AlertDialogDescription>
+                    This clears your saved question progress across all subjects.
+                  </AlertDialogDescription>
+                </AlertDialogHeader>
+                <AlertDialogFooter>
+                  <AlertDialogCancel>Cancel</AlertDialogCancel>
+                  <AlertDialogAction
+                    onClick={() => {
+                      clearAllProgress();
+                      toast("All question progress reset");
+                    }}
+                  >
+                    Reset All
+                  </AlertDialogAction>
+                </AlertDialogFooter>
+              </AlertDialogContent>
+            </AlertDialog>
+          )}
         </div>
 
         <SubjectSelector
@@ -347,8 +371,32 @@ export function QuestionBankClient({ questions }: QuestionBankClientProps) {
   const hasMore = visibleCount < filtered.length;
 
   return (
-    <div className="space-y-6">
-      <div className="rounded-lg border border-border bg-card p-4 space-y-3">
+    <div className="space-y-5">
+      <Breadcrumb>
+        <BreadcrumbList>
+          <BreadcrumbItem>
+            <Link href="/" className="hover:text-foreground transition-colors">
+              Home
+            </Link>
+          </BreadcrumbItem>
+          <BreadcrumbSeparator />
+          <BreadcrumbItem>
+            <button
+              type="button"
+              onClick={handleBackToSubjects}
+              className="hover:text-foreground transition-colors cursor-pointer"
+            >
+              Previous Year Questions
+            </button>
+          </BreadcrumbItem>
+          <BreadcrumbSeparator />
+          <BreadcrumbItem>
+            <BreadcrumbPage>{activeSubjectLabel}</BreadcrumbPage>
+          </BreadcrumbItem>
+        </BreadcrumbList>
+      </Breadcrumb>
+
+      <div className="rounded-xl border border-border bg-card p-4 shadow-xs space-y-3">
         <div className="flex flex-wrap items-center justify-between gap-3">
           <div className="flex flex-wrap items-center gap-3">
             <Button
@@ -360,7 +408,7 @@ export function QuestionBankClient({ questions }: QuestionBankClientProps) {
               <ArrowLeft className="h-4 w-4" />
               All Subjects
             </Button>
-            <div className="flex items-center gap-2">
+            <div className="flex items-center gap-2.5">
               <h2 className="text-base font-semibold text-foreground sm:text-lg">
                 {activeSubjectLabel}
               </h2>
@@ -373,7 +421,12 @@ export function QuestionBankClient({ questions }: QuestionBankClientProps) {
           {activeStats.attempted > 0 && (
             <AlertDialog>
               <AlertDialogTrigger asChild>
-                <Button type="button" variant="ghost" size="sm" className="text-xs text-muted-foreground">
+                <Button
+                  type="button"
+                  variant="ghost"
+                  size="sm"
+                  className="text-xs text-muted-foreground"
+                >
                   <Trash2 className="h-3.5 w-3.5" />
                   Reset Subject Progress
                 </Button>
@@ -390,14 +443,17 @@ export function QuestionBankClient({ questions }: QuestionBankClientProps) {
                 <AlertDialogFooter>
                   <AlertDialogCancel>Cancel</AlertDialogCancel>
                   <AlertDialogAction
-                    onClick={() =>
-                      selectedSubject === "all"
-                        ? clearAllProgress()
-                        : clearSubjectProgress(
-                            selectedSubject,
-                            subjectQuestions.map((q) => q.id)
-                          )
-                    }
+                    onClick={() => {
+                      if (selectedSubject === "all") {
+                        clearAllProgress();
+                      } else {
+                        clearSubjectProgress(
+                          selectedSubject,
+                          subjectQuestions.map((q) => q.id)
+                        );
+                      }
+                      toast(`Progress reset for ${activeSubjectLabel}`);
+                    }}
                   >
                     Reset Progress
                   </AlertDialogAction>
@@ -434,11 +490,16 @@ export function QuestionBankClient({ questions }: QuestionBankClientProps) {
       </div>
 
       <QuestionFilters
-        filters={filters}
+        filters={{ ...filters, search: effectiveSearch }}
         years={years}
         topics={topics}
         onChange={handleFiltersChange}
-        onClear={() => handleFiltersChange(INITIAL_FILTERS)}
+        onClear={() => {
+          handleFiltersChange(INITIAL_FILTERS);
+          if (urlQuery) {
+            router.replace(`/questions?subject=${encodeURIComponent(selectedSubject)}`);
+          }
+        }}
       />
 
       <div className="flex items-center justify-between text-xs text-muted-foreground">
@@ -480,6 +541,7 @@ export function QuestionBankClient({ questions }: QuestionBankClientProps) {
               key={q.id}
               question={q}
               progressRecord={progress[q.id]}
+              bookmarked={bookmarks.has(q.id)}
             />
           ))}
         </div>

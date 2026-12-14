@@ -2,6 +2,7 @@
 
 import React, { useState } from "react";
 import {
+  Bookmark,
   Check,
   CheckCircle2,
   Eye,
@@ -10,6 +11,7 @@ import {
   RotateCcw,
   XCircle,
 } from "lucide-react";
+import { toast } from "sonner";
 import { Card, CardContent, CardHeader } from "@/components/ui/card";
 import { Badge } from "@/components/ui/badge";
 import { Button } from "@/components/ui/button";
@@ -30,6 +32,9 @@ import {
   clearQuestionProgress,
   recordQuestionProgress,
 } from "@/lib/progress-store";
+import { toggleBookmark } from "@/lib/bookmarks-store";
+import { getSubjectStyle } from "@/lib/subject-theme";
+import { cn } from "@/lib/utils";
 import type {
   NatAnswerRange,
   PaperMarkingScheme,
@@ -41,6 +46,7 @@ import type { QuestionProgressRecord } from "@/types/progress";
 interface QuestionCardProps {
   question: Question;
   progressRecord?: QuestionProgressRecord;
+  bookmarked?: boolean;
 }
 
 const DEFAULT_SCHEME: PaperMarkingScheme = {
@@ -62,11 +68,16 @@ function formatAnswerLabel(question: Question): string {
   return r.min === r.max ? String(r.min) : `${r.min} to ${r.max}`;
 }
 
-export function QuestionCard({ question, progressRecord }: QuestionCardProps) {
+export function QuestionCard({
+  question,
+  progressRecord,
+  bookmarked = false,
+}: QuestionCardProps) {
   const [response, setResponse] = useState<UserResponseValue | undefined>(
     undefined
   );
   const [revealed, setRevealed] = useState(false);
+  const subjectStyle = getSubjectStyle(question.subject);
 
   const hasAnswerInput = isResponseProvided(question.type, response);
   const evaluation =
@@ -92,8 +103,19 @@ export function QuestionCard({ question, progressRecord }: QuestionCardProps) {
   const handleToggleDone = () => {
     if (progressRecord) {
       clearQuestionProgress(question.id);
+      toast("Removed question from completed progress");
     } else {
       recordQuestionProgress(question, "completed", response);
+      toast.success(`${question.id} marked as done`);
+    }
+  };
+
+  const handleToggleBookmark = () => {
+    const saved = toggleBookmark(question.id);
+    if (saved) {
+      toast.success(`${question.id} bookmarked for revision`);
+    } else {
+      toast(`${question.id} removed from bookmarks`);
     }
   };
 
@@ -145,10 +167,28 @@ export function QuestionCard({ question, progressRecord }: QuestionCardProps) {
           </div>
 
           <div className="flex flex-wrap items-center gap-1.5 text-xs">
-            <Badge variant="secondary">{question.subject}</Badge>
+            <Badge className={cn("border", subjectStyle.badgeClass)}>
+              {question.subject}
+            </Badge>
             <Badge variant="outline" className="text-muted-foreground">
               {question.topic}
             </Badge>
+            <button
+              type="button"
+              onClick={handleToggleBookmark}
+              aria-label={bookmarked ? "Remove bookmark" : "Bookmark question"}
+              title={bookmarked ? "Bookmarked for revision" : "Bookmark for revision"}
+              className={cn(
+                "ml-1 inline-flex h-7 w-7 items-center justify-center rounded-md border transition-colors cursor-pointer",
+                bookmarked
+                  ? "border-amber-300 bg-amber-50 text-amber-600 dark:border-amber-800/70 dark:bg-amber-950/50 dark:text-amber-400"
+                  : "border-transparent text-muted-foreground hover:border-border hover:bg-muted hover:text-foreground"
+              )}
+            >
+              <Bookmark
+                className={cn("h-3.5 w-3.5", bookmarked && "fill-current")}
+              />
+            </button>
           </div>
         </div>
       </CardHeader>

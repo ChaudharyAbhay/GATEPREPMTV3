@@ -48,14 +48,18 @@ export default function HomePage() {
   return (
     <main className="mx-auto w-full max-w-6xl flex-1 px-4 py-8 sm:px-6 sm:py-12 space-y-10">
       {/* Hero Section */}
-      <section className="rounded-xl border border-border bg-card p-6 sm:p-8 shadow-xs">
-        <div className="flex flex-col gap-6 lg:flex-row lg:items-center lg:justify-between">
+      <section className="relative overflow-hidden rounded-xl border border-border bg-card p-6 sm:p-8 shadow-xs">
+        <div className="bg-engineering-grid pointer-events-none absolute inset-0 opacity-45" />
+        <div className="relative flex flex-col gap-6 lg:flex-row lg:items-center lg:justify-between">
           <div className="max-w-2xl space-y-3">
             <div className="flex flex-wrap items-center gap-2">
               <Badge variant="info" className="font-medium">
                 GATE Metallurgical Engineering (MT)
               </Badge>
-              <Badge variant="outline" className="font-mono text-xs">
+              <Badge
+                variant="outline"
+                className="border-amber-300/70 bg-amber-50/70 font-mono text-xs text-amber-800 dark:border-amber-700/60 dark:bg-amber-950/40 dark:text-amber-300"
+              >
                 {stats.yearRange}
               </Badge>
             </div>
@@ -115,7 +119,7 @@ export default function HomePage() {
         aria-label="Primary study modes"
         className="grid gap-6 md:grid-cols-3"
       >
-        <Card className="flex flex-col justify-between transition-shadow hover:shadow-sm">
+        <Card className="flex flex-col justify-between transition-all duration-150 hover:-translate-y-0.5 hover:border-primary/40 hover:shadow-md">
           <CardHeader className="space-y-3">
             <div className="flex items-center justify-between">
               <div className="flex h-10 w-10 items-center justify-center rounded-lg border border-border bg-accent text-accent-foreground">
@@ -182,7 +186,7 @@ export default function HomePage() {
           </CardFooter>
         </Card>
 
-        <Card className="flex flex-col justify-between transition-shadow hover:shadow-sm">
+        <Card className="flex flex-col justify-between transition-all duration-150 hover:-translate-y-0.5 hover:border-primary/40 hover:shadow-md">
           <CardHeader className="space-y-3">
             <div className="flex items-center justify-between">
               <div className="flex h-10 w-10 items-center justify-center rounded-lg border border-border bg-accent text-accent-foreground">
@@ -224,7 +228,7 @@ export default function HomePage() {
           </CardFooter>
         </Card>
 
-        <Card className="flex flex-col justify-between transition-shadow hover:shadow-sm">
+        <Card className="flex flex-col justify-between transition-all duration-150 hover:-translate-y-0.5 hover:border-primary/40 hover:shadow-md">
           <CardHeader className="space-y-3">
             <div className="flex items-center justify-between">
               <div className="flex h-10 w-10 items-center justify-center rounded-lg border border-border bg-accent text-accent-foreground">

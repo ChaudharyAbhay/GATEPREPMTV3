@@ -1,10 +1,24 @@
 "use client";
 
 import React, { useEffect, useState } from "react";
-import { Maximize2, Minimize2, LayoutGrid, ShieldAlert } from "lucide-react";
+import {
+  Calculator,
+  Keyboard,
+  LayoutGrid,
+  Maximize2,
+  Minimize2,
+  ShieldAlert,
+} from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { Badge } from "@/components/ui/badge";
+import {
+  Tooltip,
+  TooltipContent,
+  TooltipTrigger,
+} from "@/components/ui/tooltip";
 import { ExamTimer } from "@/components/cbt/exam-timer";
+
+export type ExamFontSize = "sm" | "base" | "lg";
 
 interface ExamHeaderProps {
   year: number;
@@ -13,6 +27,9 @@ interface ExamHeaderProps {
   endAt: number;
   submitted: boolean;
   isSampleFixture?: boolean;
+  fontSize: ExamFontSize;
+  onChangeFontSize: (next: ExamFontSize) => void;
+  onOpenCalculator: () => void;
   onTimeout: () => void;
   onToggleMobilePalette: () => void;
 }
@@ -24,6 +41,9 @@ export function ExamHeader({
   endAt,
   submitted,
   isSampleFixture,
+  fontSize,
+  onChangeFontSize,
+  onOpenCalculator,
   onTimeout,
   onToggleMobilePalette,
 }: ExamHeaderProps) {
@@ -51,31 +71,85 @@ export function ExamHeader({
 
   return (
     <header className="sticky top-0 z-30 border-b border-border bg-card shadow-xs">
-      <div className="mx-auto flex h-14 max-w-[1600px] items-center justify-between gap-3 px-3 sm:px-5">
+      <div className="mx-auto flex h-14 max-w-[1600px] items-center justify-between gap-2 px-3 sm:px-5">
         <div className="flex items-center gap-2.5 min-w-0">
-          <div className="flex flex-col min-w-0">
-            <div className="flex items-center gap-2">
-              <span className="truncate text-sm font-semibold text-foreground sm:text-base">
-                GATE MT Examination
-              </span>
-              <Badge variant="outline" className="font-mono shrink-0">
-                {year}
+          <div className="flex items-center gap-2 min-w-0">
+            <span className="truncate text-sm font-semibold text-foreground sm:text-base">
+              GATE MT Examination
+            </span>
+            <Badge variant="outline" className="font-mono shrink-0">
+              {year}
+            </Badge>
+            {isSampleFixture && (
+              <Badge variant="warning" className="hidden md:inline-flex gap-1">
+                <ShieldAlert className="h-3 w-3" />
+                Sample Fixture
               </Badge>
-              {isSampleFixture && (
-                <Badge variant="warning" className="hidden md:inline-flex gap-1">
-                  <ShieldAlert className="h-3 w-3" />
-                  Sample Fixture
-                </Badge>
-              )}
-            </div>
+            )}
           </div>
         </div>
 
-        <div className="flex items-center gap-2 sm:gap-3">
+        <div className="flex items-center gap-1.5 sm:gap-2">
+          <div className="hidden md:flex items-center rounded-md border border-border bg-muted/40 p-0.5 text-xs">
+            {(
+              [
+                ["sm", "A-"],
+                ["base", "A"],
+                ["lg", "A+"],
+              ] as const
+            ).map(([key, label]) => (
+              <button
+                key={key}
+                type="button"
+                onClick={() => onChangeFontSize(key)}
+                className={`rounded px-2 py-1 font-medium transition-colors cursor-pointer ${
+                  fontSize === key
+                    ? "bg-card text-foreground shadow-xs"
+                    : "text-muted-foreground hover:text-foreground"
+                }`}
+                aria-label={`Set question text size ${label}`}
+              >
+                {label}
+              </button>
+            ))}
+          </div>
+
+          <Button
+            type="button"
+            variant="outline"
+            size="sm"
+            onClick={onOpenCalculator}
+            title="Open Scientific Calculator"
+            aria-label="Open Scientific Calculator"
+          >
+            <Calculator className="h-4 w-4" />
+            <span className="hidden xl:inline">Calculator</span>
+          </Button>
+
+          <Tooltip>
+            <TooltipTrigger asChild>
+              <Button
+                type="button"
+                variant="ghost"
+                size="icon"
+                className="hidden lg:inline-flex"
+                aria-label="Keyboard shortcuts"
+              >
+                <Keyboard className="h-4 w-4" />
+              </Button>
+            </TooltipTrigger>
+            <TooltipContent side="bottom" className="max-w-xs p-2.5 text-xs">
+              <p className="font-semibold mb-1">Keyboard Shortcuts</p>
+              <p>Next / Save &amp; Next: N or →</p>
+              <p>Previous: P or ←</p>
+              <p>Mark for Review &amp; Next: M</p>
+            </TooltipContent>
+          </Tooltip>
+
           <div className="hidden sm:flex items-center gap-1.5 rounded-md border border-border bg-muted/50 px-2.5 py-1 text-xs font-medium text-muted-foreground">
-            <span>Question</span>
+            <span>Q</span>
             <span className="font-mono font-semibold text-foreground">
-              {currentQuestionNumber} / {totalQuestions}
+              {currentQuestionNumber}/{totalQuestions}
             </span>
           </div>
 

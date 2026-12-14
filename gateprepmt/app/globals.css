@@ -3,7 +3,58 @@
 
 @custom-variant dark (&:where(.dark, .dark *));
 
+/* Default: Forge & Steel Academic Theme */
 :root {
+  --background: #fafaf9;
+  --foreground: #0f172a;
+  --card: #ffffff;
+  --card-foreground: #0f172a;
+  --popover: #ffffff;
+  --popover-foreground: #0f172a;
+  --primary: #1d4ed8;
+  --primary-foreground: #ffffff;
+  --secondary: #f4f4f5;
+  --secondary-foreground: #18181b;
+  --muted: #f4f3f1;
+  --muted-foreground: #64748b;
+  --accent: #eff6ff;
+  --accent-foreground: #1e3a8a;
+  --copper: #d97706;
+  --copper-foreground: #ffffff;
+  --destructive: #dc2626;
+  --destructive-foreground: #ffffff;
+  --border: #e5e4e0;
+  --input: #d6d3cd;
+  --ring: #2563eb;
+  --radius: 0.5rem;
+}
+
+.dark {
+  --background: #0b0e14;
+  --foreground: #f1f5f9;
+  --card: #121722;
+  --card-foreground: #f1f5f9;
+  --popover: #141a26;
+  --popover-foreground: #f1f5f9;
+  --primary: #3b82f6;
+  --primary-foreground: #ffffff;
+  --secondary: #1b2232;
+  --secondary-foreground: #f1f5f9;
+  --muted: #171d2b;
+  --muted-foreground: #94a3b8;
+  --accent: #1a2438;
+  --accent-foreground: #93c5fd;
+  --copper: #f59e0b;
+  --copper-foreground: #0b0e14;
+  --destructive: #ef4444;
+  --destructive-foreground: #ffffff;
+  --border: #1f293d;
+  --input: #2c384f;
+  --ring: #3b82f6;
+}
+
+/* Classic Slate Theme (Restorable Anytime) */
+:root.theme-classic {
   --background: #f8fafc;
   --foreground: #0f172a;
   --card: #ffffff;
@@ -18,15 +69,13 @@
   --muted-foreground: #64748b;
   --accent: #eff6ff;
   --accent-foreground: #1e3a8a;
-  --destructive: #dc2626;
-  --destructive-foreground: #ffffff;
+  --copper: #1d4ed8;
+  --copper-foreground: #ffffff;
   --border: #e2e8f0;
   --input: #cbd5e1;
-  --ring: #2563eb;
-  --radius: 0.5rem;
 }
 
-.dark {
+.dark.theme-classic {
   --background: #090d16;
   --foreground: #f1f5f9;
   --card: #111827;
@@ -41,11 +90,10 @@
   --muted-foreground: #94a3b8;
   --accent: #1e293b;
   --accent-foreground: #93c5fd;
-  --destructive: #ef4444;
-  --destructive-foreground: #ffffff;
+  --copper: #3b82f6;
+  --copper-foreground: #ffffff;
   --border: #1e293b;
   --input: #334155;
-  --ring: #3b82f6;
 }
 
 @theme inline {
@@ -63,6 +111,8 @@
   --color-muted-foreground: var(--muted-foreground);
   --color-accent: var(--accent);
   --color-accent-foreground: var(--accent-foreground);
+  --color-copper: var(--copper);
+  --color-copper-foreground: var(--copper-foreground);
   --color-destructive: var(--destructive);
   --color-destructive-foreground: var(--destructive-foreground);
   --color-border: var(--border);
@@ -87,6 +137,18 @@
     -webkit-font-smoothing: antialiased;
     -moz-osx-font-smoothing: grayscale;
   }
+}
+
+.bg-engineering-grid {
+  background-image: radial-gradient(
+    color-mix(in srgb, var(--foreground) 10%, transparent) 1px,
+    transparent 1px
+  );
+  background-size: 20px 20px;
+}
+
+.theme-classic .bg-engineering-grid {
+  background-image: none;
 }
 
 .katex-display {

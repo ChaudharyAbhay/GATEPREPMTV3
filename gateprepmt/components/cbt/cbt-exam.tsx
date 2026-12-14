@@ -2,13 +2,18 @@
 
 import React, { useCallback, useEffect, useMemo, useRef, useState } from "react";
 import { useRouter } from "next/navigation";
-import { X } from "lucide-react";
-import { ExamHeader } from "@/components/cbt/exam-header";
+import { ExamHeader, type ExamFontSize } from "@/components/cbt/exam-header";
 import { QuestionDisplay } from "@/components/cbt/question-display";
 import { QuestionPalette } from "@/components/cbt/question-palette";
 import { ExamControls } from "@/components/cbt/exam-controls";
 import { SubmitDialog } from "@/components/cbt/submit-dialog";
-import { Button } from "@/components/ui/button";
+import { ScientificCalculator } from "@/components/cbt/scientific-calculator";
+import {
+  Sheet,
+  SheetContent,
+  SheetHeader,
+  SheetTitle,
+} from "@/components/ui/sheet";
 import {
   createFreshAttempt,
   loadActiveAttempt,
@@ -93,6 +98,8 @@ function CBTExamSession({ paper }: CBTExamProps) {
   const [submitOpen, setSubmitOpen] = useState(false);
   const [submitting, setSubmitting] = useState(false);
   const [mobilePaletteOpen, setMobilePaletteOpen] = useState(false);
+  const [calcOpen, setCalcOpen] = useState(false);
+  const [fontSize, setFontSize] = useState<ExamFontSize>("base");
   const submittingRef = useRef(false);
 
   const finalizeAndRedirect = useCallback(
@@ -326,6 +333,47 @@ function CBTExamSession({ paper }: CBTExamProps) {
     }
   }, [attempt, finalizeAndRedirect]);
 
+  useEffect(() => {
+    if (attempt.submitted || submitting || submitOpen || calcOpen) return;
+
+    const handleKeyDown = (e: KeyboardEvent) => {
+      const target = e.target as HTMLElement | null;
+      if (
+        target &&
+        (target.tagName === "INPUT" ||
+          target.tagName === "TEXTAREA" ||
+          target.isContentEditable)
+      ) {
+        return;
+      }
+
+      if (e.key === "ArrowRight" || e.key === "n" || e.key === "N") {
+        e.preventDefault();
+        handleSaveAndNext();
+      } else if (e.key === "ArrowLeft" || e.key === "p" || e.key === "P") {
+        e.preventDefault();
+        if (attempt.currentQuestionIndex > 0) {
+          navigateToIndex(attempt.currentQuestionIndex - 1);
+        }
+      } else if (e.key === "m" || e.key === "M") {
+        e.preventDefault();
+        handleMarkForReviewAndNext();
+      }
+    };
+
+    window.addEventListener("keydown", handleKeyDown);
+    return () => window.removeEventListener("keydown", handleKeyDown);
+  }, [
+    attempt.submitted,
+    attempt.currentQuestionIndex,
+    submitting,
+    submitOpen,
+    calcOpen,
+    handleSaveAndNext,
+    handleMarkForReviewAndNext,
+    navigateToIndex,
+  ]);
+
   const summaryCounts = useMemo(() => {
     let answered = 0;
     let unanswered = 0;
@@ -365,6 +413,9 @@ function CBTExamSession({ paper }: CBTExamProps) {
         endAt={attempt.endAt}
         submitted={attempt.submitted || submitting}
         isSampleFixture={paper.isSampleFixture}
+        fontSize={fontSize}
+        onChangeFontSize={setFontSize}
+        onOpenCalculator={() => setCalcOpen(true)}
         onTimeout={handleTimeout}
         onToggleMobilePalette={() => setMobilePaletteOpen(true)}
       />
@@ -380,6 +431,7 @@ function CBTExamSession({ paper }: CBTExamProps) {
                 question={currentQuestion}
                 markingScheme={paper.markingScheme}
                 response={attempt.answers[currentQuestion.id]}
+                fontSize={fontSize}
                 disabled={attempt.submitted || submitting}
                 onChangeResponse={handleResponseChange}
               />
@@ -413,31 +465,23 @@ function CBTExamSession({ paper }: CBTExamProps) {
         </aside>
       </div>
 
-      {mobilePaletteOpen && (
-        <div className="fixed inset-0 z-50 flex justify-end bg-black/50 lg:hidden">
-          <div className="flex h-full w-80 max-w-[85vw] flex-col border-l border-border bg-card p-4 shadow-xl">
-            <div className="mb-2 flex items-center justify-end">
-              <Button
-                type="button"
-                variant="ghost"
-                size="icon"
-                onClick={() => setMobilePaletteOpen(false)}
-                aria-label="Close palette"
-              >
-                <X className="h-4 w-4" />
-              </Button>
-            </div>
-            <div className="flex-1 overflow-hidden">
-              <QuestionPalette
-                questions={paper.questions}
-                currentIndex={attempt.currentQuestionIndex}
-                statuses={attempt.statuses}
-                onSelectQuestion={navigateToIndex}
-              />
-            </div>
+      <Sheet open={mobilePaletteOpen} onOpenChange={setMobilePaletteOpen}>
+        <SheetContent side="right" className="w-80 p-4">
+          <SheetHeader className="sr-only">
+            <SheetTitle>Question Palette</SheetTitle>
+          </SheetHeader>
+          <div className="flex-1 overflow-hidden pt-4">
+            <QuestionPalette
+              questions={paper.questions}
+              currentIndex={attempt.currentQuestionIndex}
+              statuses={attempt.statuses}
+              onSelectQuestion={navigateToIndex}
+            />
           </div>
-        </div>
-      )}
+        </SheetContent>
+      </Sheet>
+
+      <ScientificCalculator open={calcOpen} onOpenChange={setCalcOpen} />
 
       <SubmitDialog
         open={submitOpen}

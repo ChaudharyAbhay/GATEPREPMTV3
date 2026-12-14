@@ -18,7 +18,13 @@ export interface QuestionFilterState {
   topic: string;
   marks: string;
   type: string;
-  progress: "all" | "unattempted" | "attempted" | "correct" | "incorrect";
+  progress:
+    | "all"
+    | "unattempted"
+    | "attempted"
+    | "correct"
+    | "incorrect"
+    | "bookmarked";
   sort: "year_desc" | "year_asc" | "marks_asc" | "marks_desc";
 }
 
@@ -163,6 +169,7 @@ export function QuestionFilters({
             <SelectItem value="attempted">Attempted / Done</SelectItem>
             <SelectItem value="correct">Solved Correctly</SelectItem>
             <SelectItem value="incorrect">Incorrect</SelectItem>
+            <SelectItem value="bookmarked">Bookmarked</SelectItem>
           </SelectContent>
         </Select>
       </div>

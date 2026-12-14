@@ -21,6 +21,13 @@ import {
 import { Badge } from "@/components/ui/badge";
 import { Separator } from "@/components/ui/separator";
 import { PdfViewerButton } from "@/components/papers/pdf-viewer-button";
+import {
+  Breadcrumb,
+  BreadcrumbItem,
+  BreadcrumbList,
+  BreadcrumbPage,
+  BreadcrumbSeparator,
+} from "@/components/ui/breadcrumb";
 
 export function generateStaticParams() {
   return getPaperCatalog().map((p) => ({ year: String(p.year) }));
@@ -49,8 +56,28 @@ export default async function PaperDetailPage(
 
   return (
     <main className="mx-auto w-full max-w-4xl flex-1 px-4 py-8 sm:px-6">
-      <div className="mb-6">
-        <Button asChild variant="ghost" size="sm" className="-ml-2">
+      <div className="mb-5 flex flex-wrap items-center justify-between gap-2">
+        <Breadcrumb>
+          <BreadcrumbList>
+            <BreadcrumbItem>
+              <Link href="/" className="hover:text-foreground transition-colors">
+                Home
+              </Link>
+            </BreadcrumbItem>
+            <BreadcrumbSeparator />
+            <BreadcrumbItem>
+              <Link href="/papers" className="hover:text-foreground transition-colors">
+                Previous Year Papers
+              </Link>
+            </BreadcrumbItem>
+            <BreadcrumbSeparator />
+            <BreadcrumbItem>
+              <BreadcrumbPage>GATE MT {paper.year}</BreadcrumbPage>
+            </BreadcrumbItem>
+          </BreadcrumbList>
+        </Breadcrumb>
+
+        <Button asChild variant="ghost" size="sm">
           <Link href="/papers">
             <ArrowLeft className="h-4 w-4" />
             Back to Papers

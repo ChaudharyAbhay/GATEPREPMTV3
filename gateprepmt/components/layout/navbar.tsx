@@ -3,7 +3,18 @@
 import React, { useEffect, useState, useSyncExternalStore } from "react";
 import Link from "next/link";
 import { usePathname, useRouter } from "next/navigation";
-import { Atom, LogIn, LogOut, Menu, Moon, Sun, User, X } from "lucide-react";
+import {
+  Atom,
+  Check,
+  LogIn,
+  LogOut,
+  Menu,
+  Moon,
+  Palette,
+  Search,
+  Sun,
+  User,
+} from "lucide-react";
 import { Button } from "@/components/ui/button";
 import {
   DropdownMenu,
@@ -11,6 +22,15 @@ import {
   DropdownMenuItem,
   DropdownMenuTrigger,
 } from "@/components/ui/dropdown-menu";
+import {
+  Sheet,
+  SheetContent,
+  SheetHeader,
+  SheetTitle,
+  SheetTrigger,
+} from "@/components/ui/sheet";
+import { Separator } from "@/components/ui/separator";
+import { CommandPalette } from "@/components/layout/command-palette";
 import { useAuth } from "@/components/auth/auth-provider";
 import { cn } from "@/lib/utils";
 
@@ -21,6 +41,7 @@ const NAV_LINKS = [
 ];
 
 const THEME_EVENT = "gate-mt-theme-change";
+type ThemePalette = "forge" | "classic";
 
 function subscribeTheme(callback: () => void) {
   window.addEventListener("storage", callback);
@@ -31,8 +52,14 @@ function subscribeTheme(callback: () => void) {
   };
 }
 
-function getThemeSnapshot(): boolean {
+function getDarkSnapshot(): boolean {
   return window.localStorage.getItem("gate_mt_theme") === "dark";
+}
+
+function getPaletteSnapshot(): ThemePalette {
+  return window.localStorage.getItem("gate_mt_palette") === "classic"
+    ? "classic"
+    : "forge";
 }
 
 export function Navbar() {
@@ -40,170 +67,260 @@ export function Navbar() {
   const router = useRouter();
   const { user, profile, signOut } = useAuth();
   const [mobileOpen, setMobileOpen] = useState(false);
-  const dark = useSyncExternalStore(
+  const [cmdOpen, setCmdOpen] = useState(false);
+
+  const dark = useSyncExternalStore(subscribeTheme, getDarkSnapshot, () => false);
+  const palette = useSyncExternalStore(
     subscribeTheme,
-    getThemeSnapshot,
-    () => false
+    getPaletteSnapshot,
+    () => "forge" as ThemePalette
   );
 
   useEffect(() => {
     document.documentElement.classList.toggle("dark", dark);
-  }, [dark]);
+    document.documentElement.classList.toggle(
+      "theme-classic",
+      palette === "classic"
+    );
+  }, [dark, palette]);
 
   // Hide site navbar inside active CBT test window to preserve authentic exam focus
   if (pathname?.endsWith("/test")) {
     return null;
   }
 
-  const toggleTheme = () => {
-    const next = !dark;
-    window.localStorage.setItem("gate_mt_theme", next ? "dark" : "light");
-    document.documentElement.classList.toggle("dark", next);
+  const setDarkMode = (nextDark: boolean) => {
+    window.localStorage.setItem("gate_mt_theme", nextDark ? "dark" : "light");
+    document.documentElement.classList.toggle("dark", nextDark);
+    window.dispatchEvent(new Event(THEME_EVENT));
+  };
+
+  const setThemePalette = (nextPalette: ThemePalette) => {
+    window.localStorage.setItem("gate_mt_palette", nextPalette);
+    document.documentElement.classList.toggle(
+      "theme-classic",
+      nextPalette === "classic"
+    );
     window.dispatchEvent(new Event(THEME_EVENT));
   };
 
   const displayName =
-    profile?.full_name?.trim() ||
-    user?.email?.split("@")[0] ||
-    "Student";
+    profile?.full_name?.trim() || user?.email?.split("@")[0] || "Student";
 
   return (
-    <header className="sticky top-0 z-40 border-b border-border bg-card/95 backdrop-blur-sm">
-      <div className="mx-auto flex h-14 max-w-6xl items-center justify-between px-4 sm:px-6">
-        <div className="flex items-center gap-8">
-          <Link
-            href="/"
-            className="flex items-center gap-2.5 font-semibold tracking-tight text-foreground"
-          >
-            <span className="flex h-8 w-8 items-center justify-center rounded-md bg-primary text-primary-foreground">
-              <Atom className="h-4 w-4" />
-            </span>
-            <span className="text-base">GATE MT</span>
-          </Link>
+    <>
+      <header className="sticky top-0 z-40 border-b border-border bg-card/90 backdrop-blur-md">
+        <div className="mx-auto flex h-14 max-w-6xl items-center justify-between gap-2 px-4 sm:px-6">
+          <div className="flex items-center gap-6 lg:gap-8">
+            <Link
+              href="/"
+              className="flex items-center gap-2.5 font-semibold tracking-tight text-foreground"
+            >
+              <span className="flex h-8 w-8 items-center justify-center rounded-md bg-primary text-primary-foreground shadow-xs">
+                <Atom className="h-4 w-4" />
+              </span>
+              <span className="text-base">GATE MT</span>
+            </Link>
 
-          <nav
-            className="hidden items-center gap-1 md:flex"
-            aria-label="Main navigation"
-          >
-            {NAV_LINKS.map((item) => {
-              const active =
-                pathname === item.href || pathname?.startsWith(`${item.href}/`);
-              return (
-                <Link
-                  key={item.href}
-                  href={item.href}
-                  className={cn(
-                    "rounded-md px-3 py-1.5 text-sm font-medium transition-colors",
-                    active
-                      ? "bg-accent text-accent-foreground"
-                      : "text-muted-foreground hover:bg-muted hover:text-foreground"
-                  )}
-                >
-                  {item.label}
-                </Link>
-              );
-            })}
-          </nav>
-        </div>
+            <nav
+              className="hidden items-center gap-1 md:flex"
+              aria-label="Main navigation"
+            >
+              {NAV_LINKS.map((item) => {
+                const active =
+                  pathname === item.href ||
+                  pathname?.startsWith(`${item.href}/`);
+                return (
+                  <Link
+                    key={item.href}
+                    href={item.href}
+                    className={cn(
+                      "rounded-md px-3 py-1.5 text-sm font-medium transition-colors",
+                      active
+                        ? "bg-accent text-accent-foreground"
+                        : "text-muted-foreground hover:bg-muted hover:text-foreground"
+                    )}
+                  >
+                    {item.label}
+                  </Link>
+                );
+              })}
+            </nav>
+          </div>
 
-        <div className="flex items-center gap-2">
-          <Button
-            type="button"
-            variant="ghost"
-            size="icon"
-            onClick={toggleTheme}
-            aria-label={dark ? "Switch to light theme" : "Switch to dark theme"}
-          >
-            {dark ? <Sun className="h-4 w-4" /> : <Moon className="h-4 w-4" />}
-          </Button>
+          <div className="flex items-center gap-1.5 sm:gap-2">
+            <Button
+              type="button"
+              variant="outline"
+              size="sm"
+              onClick={() => setCmdOpen(true)}
+              className="hidden sm:inline-flex gap-2 text-muted-foreground hover:text-foreground"
+              aria-label="Quick search"
+            >
+              <Search className="h-3.5 w-3.5" />
+              <span className="text-xs">Search</span>
+              <kbd className="rounded border border-border bg-muted px-1.5 py-0.5 font-mono text-[10px] text-muted-foreground">
+                Ctrl K
+              </kbd>
+            </Button>
 
-          {user ? (
+            <Button
+              type="button"
+              variant="ghost"
+              size="icon"
+              onClick={() => setCmdOpen(true)}
+              className="sm:hidden"
+              aria-label="Quick search"
+            >
+              <Search className="h-4 w-4" />
+            </Button>
+
             <DropdownMenu>
               <DropdownMenuTrigger asChild>
-                <Button variant="outline" size="sm" className="gap-1.5">
-                  <User className="h-3.5 w-3.5" />
-                  <span className="hidden sm:inline max-w-28 truncate">
-                    {displayName}
-                  </span>
+                <Button
+                  type="button"
+                  variant="ghost"
+                  size="icon"
+                  aria-label="Appearance and theme settings"
+                  title="Appearance & Theme"
+                >
+                  <Palette className="h-4 w-4" />
                 </Button>
               </DropdownMenuTrigger>
-              <DropdownMenuContent align="end">
-                <DropdownMenuItem onClick={() => router.push("/profile")}>
-                  <User className="h-4 w-4" />
-                  Student Profile
+              <DropdownMenuContent align="end" className="w-52">
+                <div className="px-2 py-1.5 text-[11px] font-semibold uppercase tracking-wider text-muted-foreground">
+                  Color Mode
+                </div>
+                <DropdownMenuItem onClick={() => setDarkMode(false)}>
+                  <Sun className="h-4 w-4" />
+                  <span className="flex-1">Light Mode</span>
+                  {!dark && <Check className="h-3.5 w-3.5 text-primary" />}
                 </DropdownMenuItem>
-                <DropdownMenuItem
-                  onClick={async () => {
-                    await signOut();
-                    router.refresh();
-                  }}
-                >
-                  <LogOut className="h-4 w-4" />
-                  Sign Out
+                <DropdownMenuItem onClick={() => setDarkMode(true)}>
+                  <Moon className="h-4 w-4" />
+                  <span className="flex-1">Dark Mode</span>
+                  {dark && <Check className="h-3.5 w-3.5 text-primary" />}
+                </DropdownMenuItem>
+
+                <Separator className="my-1" />
+
+                <div className="px-2 py-1.5 text-[11px] font-semibold uppercase tracking-wider text-muted-foreground">
+                  Theme Style
+                </div>
+                <DropdownMenuItem onClick={() => setThemePalette("forge")}>
+                  <span className="h-3 w-3 rounded-full bg-amber-500 ring-1 ring-border" />
+                  <span className="flex-1">Forge &amp; Steel</span>
+                  {palette === "forge" && (
+                    <Check className="h-3.5 w-3.5 text-primary" />
+                  )}
+                </DropdownMenuItem>
+                <DropdownMenuItem onClick={() => setThemePalette("classic")}>
+                  <span className="h-3 w-3 rounded-full bg-blue-600 ring-1 ring-border" />
+                  <span className="flex-1">Classic Slate</span>
+                  {palette === "classic" && (
+                    <Check className="h-3.5 w-3.5 text-primary" />
+                  )}
                 </DropdownMenuItem>
               </DropdownMenuContent>
             </DropdownMenu>
-          ) : (
-            <Button asChild variant="outline" size="sm">
-              <Link href="/login">
-                <LogIn className="h-3.5 w-3.5" />
-                <span className="hidden sm:inline">Sign In</span>
-              </Link>
-            </Button>
-          )}
 
-          <Button
-            type="button"
-            variant="ghost"
-            size="icon"
-            className="md:hidden"
-            onClick={() => setMobileOpen((prev) => !prev)}
-            aria-label="Toggle navigation menu"
-          >
-            {mobileOpen ? (
-              <X className="h-4 w-4" />
+            {user ? (
+              <DropdownMenu>
+                <DropdownMenuTrigger asChild>
+                  <Button variant="outline" size="sm" className="gap-1.5">
+                    <User className="h-3.5 w-3.5" />
+                    <span className="hidden sm:inline max-w-28 truncate">
+                      {displayName}
+                    </span>
+                  </Button>
+                </DropdownMenuTrigger>
+                <DropdownMenuContent align="end">
+                  <DropdownMenuItem onClick={() => router.push("/profile")}>
+                    <User className="h-4 w-4" />
+                    Student Profile
+                  </DropdownMenuItem>
+                  <DropdownMenuItem
+                    onClick={async () => {
+                      await signOut();
+                      router.refresh();
+                    }}
+                  >
+                    <LogOut className="h-4 w-4" />
+                    Sign Out
+                  </DropdownMenuItem>
+                </DropdownMenuContent>
+              </DropdownMenu>
             ) : (
-              <Menu className="h-4 w-4" />
-            )}
-          </Button>
-        </div>
-      </div>
-
-      {mobileOpen && (
-        <nav
-          className="border-t border-border bg-card px-4 py-3 md:hidden"
-          aria-label="Mobile navigation"
-        >
-          <div className="flex flex-col gap-1">
-            {NAV_LINKS.map((item) => {
-              const active =
-                pathname === item.href || pathname?.startsWith(`${item.href}/`);
-              return (
-                <Link
-                  key={item.href}
-                  href={item.href}
-                  onClick={() => setMobileOpen(false)}
-                  className={cn(
-                    "rounded-md px-3 py-2 text-sm font-medium transition-colors",
-                    active
-                      ? "bg-accent text-accent-foreground"
-                      : "text-muted-foreground hover:bg-muted hover:text-foreground"
-                  )}
-                >
-                  {item.label}
+              <Button asChild variant="outline" size="sm">
+                <Link href="/login">
+                  <LogIn className="h-3.5 w-3.5" />
+                  <span className="hidden sm:inline">Sign In</span>
                 </Link>
-              );
-            })}
-            <Link
-              href={user ? "/profile" : "/login"}
-              onClick={() => setMobileOpen(false)}
-              className="rounded-md px-3 py-2 text-sm font-medium text-muted-foreground hover:bg-muted hover:text-foreground"
-            >
-              {user ? `Profile (${displayName})` : "Sign In"}
-            </Link>
+              </Button>
+            )}
+
+            <Sheet open={mobileOpen} onOpenChange={setMobileOpen}>
+              <SheetTrigger asChild>
+                <Button
+                  type="button"
+                  variant="ghost"
+                  size="icon"
+                  className="md:hidden"
+                  aria-label="Open navigation menu"
+                >
+                  <Menu className="h-4 w-4" />
+                </Button>
+              </SheetTrigger>
+              <SheetContent side="right" className="w-72">
+                <SheetHeader>
+                  <SheetTitle className="flex items-center gap-2">
+                    <Atom className="h-4 w-4 text-primary" />
+                    GATE MT
+                  </SheetTitle>
+                </SheetHeader>
+
+                <nav
+                  className="flex flex-col gap-1 pt-2"
+                  aria-label="Mobile navigation"
+                >
+                  {NAV_LINKS.map((item) => {
+                    const active =
+                      pathname === item.href ||
+                      pathname?.startsWith(`${item.href}/`);
+                    return (
+                      <Link
+                        key={item.href}
+                        href={item.href}
+                        onClick={() => setMobileOpen(false)}
+                        className={cn(
+                          "rounded-md px-3 py-2 text-sm font-medium transition-colors",
+                          active
+                            ? "bg-accent text-accent-foreground"
+                            : "text-muted-foreground hover:bg-muted hover:text-foreground"
+                        )}
+                      >
+                        {item.label}
+                      </Link>
+                    );
+                  })}
+
+                  <Separator className="my-2" />
+
+                  <Link
+                    href={user ? "/profile" : "/login"}
+                    onClick={() => setMobileOpen(false)}
+                    className="rounded-md px-3 py-2 text-sm font-medium text-muted-foreground hover:bg-muted hover:text-foreground"
+                  >
+                    {user ? `Profile (${displayName})` : "Sign In"}
+                  </Link>
+                </nav>
+              </SheetContent>
+            </Sheet>
           </div>
-        </nav>
-      )}
-    </header>
+        </div>
+      </header>
+
+      <CommandPalette open={cmdOpen} onOpenChange={setCmdOpen} />
+    </>
   );
 }

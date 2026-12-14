@@ -14,11 +14,13 @@ import type {
   PaperMarkingScheme,
   UserResponseValue,
 } from "@/types/exam";
+import type { ExamFontSize } from "@/components/cbt/exam-header";
 
 interface QuestionDisplayProps {
   question: ExamQuestionPayload;
   markingScheme: PaperMarkingScheme;
   response: UserResponseValue | undefined;
+  fontSize?: ExamFontSize;
   disabled?: boolean;
   onChangeResponse: (value: UserResponseValue) => void;
 }
@@ -27,6 +29,7 @@ export function QuestionDisplay({
   question,
   markingScheme,
   response,
+  fontSize = "base",
   disabled = false,
   onChangeResponse,
 }: QuestionDisplayProps) {
@@ -68,7 +71,13 @@ export function QuestionDisplay({
         {question.content.text ? (
           <MathRenderer
             text={question.content.text}
-            className="text-base leading-relaxed"
+            className={
+              fontSize === "sm"
+                ? "text-sm leading-relaxed"
+                : fontSize === "lg"
+                  ? "text-lg leading-relaxed"
+                  : "text-base leading-relaxed"
+            }
           />
         ) : !question.content.images || question.content.images.length === 0 ? (
           <div className="flex items-start gap-2 rounded-md border border-dashed border-amber-300 bg-amber-50/70 p-3 text-xs text-amber-900 dark:border-amber-800 dark:bg-amber-950/40 dark:text-amber-200">

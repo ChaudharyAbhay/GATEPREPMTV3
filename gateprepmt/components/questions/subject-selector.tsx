@@ -15,7 +15,8 @@ import {
 } from "lucide-react";
 import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
 import { Badge } from "@/components/ui/badge";
-import { Progress } from "@/components/ui/progress";
+import { getSubjectStyle } from "@/lib/subject-theme";
+import { cn } from "@/lib/utils";
 
 export interface SubjectSummary {
   id: string;
@@ -89,6 +90,7 @@ export function SubjectSelector({
       {cards.map((item) => {
         const Icon = getSubjectIcon(item.id);
         const isAll = item.id === "all";
+        const style = getSubjectStyle(item.id);
 
         return (
           <button
@@ -98,18 +100,20 @@ export function SubjectSelector({
             className="group text-left focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring rounded-lg cursor-pointer"
           >
             <Card
-              className={`flex h-full flex-col justify-between transition-all hover:border-primary/60 hover:shadow-sm ${
-                isAll ? "border-primary/40 bg-accent/25" : ""
-              }`}
+              className={cn(
+                "flex h-full flex-col justify-between transition-all duration-150 hover:-translate-y-0.5 hover:border-primary/60 hover:shadow-md",
+                isAll && "border-primary/40 bg-accent/25"
+              )}
             >
               <CardHeader className="space-y-3 pb-3">
                 <div className="flex items-center justify-between gap-2">
                   <div
-                    className={`flex h-10 w-10 items-center justify-center rounded-lg border ${
+                    className={cn(
+                      "flex h-10 w-10 items-center justify-center rounded-lg border",
                       isAll
                         ? "border-primary/30 bg-primary text-primary-foreground"
-                        : "border-border bg-accent text-accent-foreground"
-                    }`}
+                        : style.iconBoxClass
+                    )}
                   >
                     <Icon className="h-5 w-5" />
                   </div>
@@ -146,7 +150,15 @@ export function SubjectSelector({
                         {item.percentage}%
                       </span>
                     </div>
-                    <Progress value={item.percentage} className="h-1.5" />
+                    <div className="h-1.5 w-full overflow-hidden rounded-full bg-secondary">
+                      <div
+                        className={cn(
+                          "h-full transition-all duration-300",
+                          isAll ? "bg-primary" : style.barClass
+                        )}
+                        style={{ width: `${item.percentage}%` }}
+                      />
+                    </div>
                   </div>
 
                   <div className="flex items-center justify-between border-t border-border pt-3 text-xs">

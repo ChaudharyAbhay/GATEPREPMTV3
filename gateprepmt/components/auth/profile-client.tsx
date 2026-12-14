@@ -11,6 +11,7 @@ import {
   Save,
   User,
 } from "lucide-react";
+import { toast } from "sonner";
 import { Button } from "@/components/ui/button";
 import {
   Card,
@@ -29,7 +30,10 @@ import {
   SelectValue,
 } from "@/components/ui/select";
 import { Progress } from "@/components/ui/progress";
+import { ProgressRing } from "@/components/ui/progress-ring";
 import { Badge } from "@/components/ui/badge";
+import { getSubjectStyle } from "@/lib/subject-theme";
+import { cn } from "@/lib/utils";
 import { useAuth } from "@/components/auth/auth-provider";
 import { createSupabaseBrowserClient } from "@/lib/supabase/client";
 import {
@@ -117,6 +121,7 @@ export function ProfileClient({ questions }: ProfileClientProps) {
 
     if (error) {
       setStatusMsg(error.message);
+      toast.error(error.message);
       return;
     }
 
@@ -124,6 +129,7 @@ export function ProfileClient({ questions }: ProfileClientProps) {
     setDraftName(null);
     setDraftYear(null);
     setStatusMsg("Profile saved.");
+    toast.success("Student profile saved");
   };
 
   const handleSyncNow = async () => {
@@ -132,6 +138,7 @@ export function ProfileClient({ questions }: ProfileClientProps) {
     await syncProgressWithSupabase(user.id);
     setSyncing(false);
     setStatusMsg("Progress synced with Supabase.");
+    toast.success("Progress synced with cloud");
   };
 
   const handleSignOut = async () => {
@@ -233,29 +240,49 @@ export function ProfileClient({ questions }: ProfileClientProps) {
           </div>
         </CardHeader>
 
-        <CardContent className="space-y-4 pt-5">
-          <Progress value={stats.completionPercentage} className="h-2" />
+        <CardContent className="space-y-5 pt-5">
+          <div className="flex items-center gap-4">
+            <ProgressRing value={stats.completionPercentage} size={58} strokeWidth={5} />
+            <div className="flex-1 space-y-1.5">
+              <div className="flex items-center justify-between text-xs text-muted-foreground">
+                <span>Overall Completion</span>
+                <span className="font-mono font-semibold text-foreground">
+                  {stats.attemptedCount} / {stats.totalQuestions}
+                </span>
+              </div>
+              <Progress value={stats.completionPercentage} className="h-2" />
+            </div>
+          </div>
+
           <div className="grid gap-3 sm:grid-cols-2 lg:grid-cols-3">
             {Object.values(stats.bySubject)
               .sort((a, b) => a.subject.localeCompare(b.subject))
-              .map((sub) => (
-                <Link
-                  key={sub.subject}
-                  href={`/questions?subject=${encodeURIComponent(sub.subject)}`}
-                  className="rounded-lg border border-border p-3 hover:border-primary/60 transition-colors"
-                >
-                  <div className="flex items-center justify-between gap-2 text-xs font-medium">
-                    <span className="truncate">{sub.subject}</span>
-                    <span className="font-mono text-muted-foreground">
-                      {sub.percentage}%
-                    </span>
-                  </div>
-                  <Progress value={sub.percentage} className="mt-2 h-1.5" />
-                  <p className="mt-1.5 font-mono text-[11px] text-muted-foreground">
-                    {sub.attempted} / {sub.total} attempted
-                  </p>
-                </Link>
-              ))}
+              .map((sub) => {
+                const style = getSubjectStyle(sub.subject);
+                return (
+                  <Link
+                    key={sub.subject}
+                    href={`/questions?subject=${encodeURIComponent(sub.subject)}`}
+                    className="rounded-lg border border-border p-3 hover:-translate-y-0.5 hover:border-primary/60 hover:shadow-xs transition-all"
+                  >
+                    <div className="flex items-center justify-between gap-2 text-xs font-medium">
+                      <span className="truncate">{sub.subject}</span>
+                      <span className="font-mono text-muted-foreground">
+                        {sub.percentage}%
+                      </span>
+                    </div>
+                    <div className="mt-2 h-1.5 w-full overflow-hidden rounded-full bg-secondary">
+                      <div
+                        className={cn("h-full transition-all duration-300", style.barClass)}
+                        style={{ width: `${sub.percentage}%` }}
+                      />
+                    </div>
+                    <p className="mt-1.5 font-mono text-[11px] text-muted-foreground">
+                      {sub.attempted} / {sub.total} attempted
+                    </p>
+                  </Link>
+                );
+              })}
           </div>
         </CardContent>
       </Card>
