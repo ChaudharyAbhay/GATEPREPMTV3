@@ -64,6 +64,7 @@ export interface Question {
   verificationStatus: VerificationStatus;
   verificationFlags?: string[];
   source?: QuestionSource;
+  templateId?: string;
 }
 
 export interface PaperMarkingScheme {
@@ -76,6 +77,8 @@ export interface PaperMarkingScheme {
 
 export type PaperAvailability = "available" | "unavailable" | "sample";
 
+export type PaperCategory = "pyq" | "mock_full" | "mock_subject" | "mock_topic";
+
 export interface PaperMetadata {
   id: string;
   year: number;
@@ -87,6 +90,9 @@ export interface PaperMetadata {
   verifiedKeysCount?: number | null;
   pdfUrl: string | null;
   availabilityStatus: PaperAvailability;
+  category?: PaperCategory;
+  mockNumber?: number;
+  topicFocus?: string;
   isSampleFixture?: boolean;
   sampleNotice?: string;
   markingScheme: PaperMarkingScheme;

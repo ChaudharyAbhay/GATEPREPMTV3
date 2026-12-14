@@ -40,7 +40,11 @@ export function PaperGrid({ papers }: PaperGridProps) {
   const [view, setView] = useState<"grid" | "table">("grid");
   const [filter, setFilter] = useState<"all" | "cbt" | "pdf">("all");
   const activeYears = useActiveAttemptYears();
-  const submittedResults = useSubmittedResults();
+  const allSubmittedResults = useSubmittedResults();
+  const submittedResults = useMemo(
+    () => allSubmittedResults.filter((r) => !r.paper.id.startsWith("MOCK-")),
+    [allSubmittedResults]
+  );
 
   const filtered = useMemo(() => {
     const sorted = [...papers].sort((a, b) => b.year - a.year);

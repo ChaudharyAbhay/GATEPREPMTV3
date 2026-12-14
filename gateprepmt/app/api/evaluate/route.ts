@@ -1,5 +1,6 @@
 import { NextResponse } from "next/server";
 import { getPaperForEvaluation } from "@/lib/data";
+import { getMockPaperForEvaluation } from "@/lib/mocks";
 import { evaluateExamAttempt } from "@/lib/marking";
 import type { ExamAttemptState } from "@/types/exam";
 
@@ -20,10 +21,13 @@ export async function POST(request: Request) {
       );
     }
 
-    const paper = getPaperForEvaluation(attempt.year);
+    const paper =
+      typeof attempt.paperId === "string" && attempt.paperId.startsWith("MOCK-")
+        ? getMockPaperForEvaluation(attempt.paperId)
+        : getPaperForEvaluation(attempt.year);
     if (!paper || paper.questions.length === 0) {
       return NextResponse.json(
-        { error: "Paper data not found for this examination year." },
+        { error: "Paper data not found for this examination." },
         { status: 404 }
       );
     }

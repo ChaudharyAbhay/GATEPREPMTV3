@@ -17,7 +17,7 @@ import {
 } from "@/components/ui/sheet";
 import {
   createFreshAttempt,
-  loadActiveAttempt,
+  loadActiveAttemptByPaperId,
   saveActiveAttempt,
   saveEvaluatedResult,
 } from "@/lib/exam-storage";
@@ -49,7 +49,7 @@ function resolveQuestionStatus(
 }
 
 function initClientAttempt(paper: ExamPaperPayload): ExamAttemptState {
-  const existing = loadActiveAttempt(paper.year);
+  const existing = loadActiveAttemptByPaperId(paper.id, paper.year);
   if (existing && existing.paperId === paper.id) {
     const patchedStatuses = { ...existing.statuses };
     const patchedVisited = { ...existing.visited };
@@ -63,18 +63,15 @@ function initClientAttempt(paper: ExamPaperPayload): ExamAttemptState {
       statuses: patchedStatuses,
       visited: patchedVisited,
     };
-    saveActiveAttempt(restored);
     return restored;
   }
 
-  const fresh = createFreshAttempt(
+  return createFreshAttempt(
     paper.id,
     paper.year,
     paper.durationMinutes,
     paper.questions
   );
-  saveActiveAttempt(fresh);
-  return fresh;
 }
 
 export function CBTExam({ paper }: CBTExamProps) {
@@ -116,6 +113,7 @@ function CBTExamSession({ paper }: CBTExamProps) {
         submittedAt: Date.now(),
         submissionReason: reason,
       };
+      setAttempt(locked);
       saveActiveAttempt(locked);
 
       try {
@@ -136,6 +134,10 @@ function CBTExamSession({ paper }: CBTExamProps) {
     },
     [router]
   );
+
+  useEffect(() => {
+    saveActiveAttempt(attempt);
+  }, [attempt]);
 
   useEffect(() => {
     if (!attempt.submitted && attempt.endAt <= Date.now()) {
@@ -161,9 +163,7 @@ function CBTExamSession({ paper }: CBTExamProps) {
     (updater: (prev: ExamAttemptState) => ExamAttemptState) => {
       setAttempt((prev) => {
         if (prev.submitted) return prev;
-        const next = updater(prev);
-        saveActiveAttempt(next);
-        return next;
+        return updater(prev);
       });
     },
     []
@@ -411,6 +411,8 @@ function CBTExamSession({ paper }: CBTExamProps) {
     <div className="flex min-h-screen flex-col bg-background">
       <ExamHeader
         year={paper.year}
+        paperId={paper.id}
+        paperTitle={paper.title}
         currentQuestionNumber={currentQuestion.number}
         totalQuestions={paper.questions.length}
         endAt={attempt.endAt}

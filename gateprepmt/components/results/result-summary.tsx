@@ -66,7 +66,13 @@ export function ResultSummary({ result }: ResultSummaryProps) {
       }
 
       const secKey =
-        ev.question.section === "GA" || ev.question.number <= 10 ? "GA" : "MT";
+        ev.question.section === "GA"
+          ? "GA"
+          : ev.question.section === "MT"
+            ? "MT"
+            : ev.question.number <= 10
+              ? "GA"
+              : "MT";
       const sec = bySection[secKey];
       sec.total += 1;
       sec.maxMarks += ev.maxMarks;
@@ -105,18 +111,37 @@ export function ResultSummary({ result }: ResultSummaryProps) {
           </div>
 
           <div className="flex flex-wrap items-center gap-2">
-            <Button asChild variant="outline" size="sm">
-              <Link href={`/papers/${result.paper.year}/instructions`}>
-                <RotateCcw className="h-3.5 w-3.5" />
-                Retake Paper
-              </Link>
-            </Button>
-            <Button asChild variant="outline" size="sm">
-              <Link href="/papers">
-                <FileText className="h-3.5 w-3.5" />
-                All Papers
-              </Link>
-            </Button>
+            {result.paper.id.startsWith("MOCK-") ? (
+              <>
+                <Button asChild variant="outline" size="sm">
+                  <Link href={`/mock-tests/${result.paper.id}`}>
+                    <RotateCcw className="h-3.5 w-3.5" />
+                    Retake Mock
+                  </Link>
+                </Button>
+                <Button asChild variant="outline" size="sm">
+                  <Link href="/mock-tests">
+                    <FileText className="h-3.5 w-3.5" />
+                    All Mock Tests
+                  </Link>
+                </Button>
+              </>
+            ) : (
+              <>
+                <Button asChild variant="outline" size="sm">
+                  <Link href={`/papers/${result.paper.year}/instructions`}>
+                    <RotateCcw className="h-3.5 w-3.5" />
+                    Retake Paper
+                  </Link>
+                </Button>
+                <Button asChild variant="outline" size="sm">
+                  <Link href="/papers">
+                    <FileText className="h-3.5 w-3.5" />
+                    All Papers
+                  </Link>
+                </Button>
+              </>
+            )}
           </div>
         </div>
       </CardHeader>

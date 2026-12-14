@@ -1,5 +1,6 @@
 import type {
   NatAnswerRange,
+  PaperCategory,
   PaperMarkingScheme,
   PaperMetadata,
   Question,
@@ -130,6 +131,7 @@ export function validateQuestion(raw: unknown): Question | null {
           page: typeof raw.source.page === "number" ? raw.source.page : null,
         }
       : undefined,
+    ...(typeof raw.templateId === "string" ? { templateId: raw.templateId } : {}),
   };
 }
 
@@ -164,6 +166,14 @@ export function validatePaperMetadata(raw: unknown): PaperMetadata | null {
       ? raw.availabilityStatus
       : "unavailable";
 
+  const category: PaperCategory | undefined =
+    raw.category === "pyq" ||
+    raw.category === "mock_full" ||
+    raw.category === "mock_subject" ||
+    raw.category === "mock_topic"
+      ? raw.category
+      : undefined;
+
   return {
     id: raw.id,
     year: raw.year,
@@ -173,8 +183,13 @@ export function validatePaperMetadata(raw: unknown): PaperMetadata | null {
     totalQuestions:
       typeof raw.totalQuestions === "number" ? raw.totalQuestions : null,
     totalMarks: typeof raw.totalMarks === "number" ? raw.totalMarks : null,
+    verifiedKeysCount:
+      typeof raw.verifiedKeysCount === "number" ? raw.verifiedKeysCount : null,
     pdfUrl: typeof raw.pdfUrl === "string" ? raw.pdfUrl : null,
     availabilityStatus: availability,
+    ...(category ? { category } : {}),
+    ...(typeof raw.mockNumber === "number" ? { mockNumber: raw.mockNumber } : {}),
+    ...(typeof raw.topicFocus === "string" ? { topicFocus: raw.topicFocus } : {}),
     isSampleFixture:
       typeof raw.isSampleFixture === "boolean" ? raw.isSampleFixture : false,
     sampleNotice:

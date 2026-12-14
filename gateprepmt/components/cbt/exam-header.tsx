@@ -24,6 +24,8 @@ export type ExamFontSize = "sm" | "base" | "lg";
 
 interface ExamHeaderProps {
   year: number;
+  paperId?: string;
+  paperTitle?: string;
   currentQuestionNumber: number;
   totalQuestions: number;
   endAt: number;
@@ -39,6 +41,8 @@ interface ExamHeaderProps {
 
 export function ExamHeader({
   year,
+  paperId,
+  paperTitle,
   currentQuestionNumber,
   totalQuestions,
   endAt,
@@ -86,10 +90,12 @@ export function ExamHeader({
               className="h-7 w-7 shrink-0 rounded-md object-cover shadow-xs ring-1 ring-border/50"
             />
             <span className="truncate text-sm font-semibold text-foreground sm:text-base">
-              GATE MT Examination
+              {paperId?.startsWith("MOCK-") && paperTitle
+                ? paperTitle
+                : "GATE MT Examination"}
             </span>
             <Badge variant="outline" className="font-mono shrink-0">
-              {year}
+              {paperId?.startsWith("MOCK-") ? paperId : year}
             </Badge>
             {isSampleFixture && (
               <Badge variant="warning" className="hidden md:inline-flex gap-1">

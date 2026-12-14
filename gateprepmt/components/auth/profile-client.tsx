@@ -376,8 +376,11 @@ export function ProfileClient({ questions }: ProfileClientProps) {
                     href={`/results/${res.attemptId}`}
                     className="flex items-center justify-between rounded-md border border-border px-3 py-2 text-xs hover:border-primary/60 transition-colors"
                   >
-                    <span className="font-medium text-foreground">
-                      GATE MT {res.paper.year} ·{" "}
+                    <span className="truncate font-medium text-foreground">
+                      {res.paper.id.startsWith("MOCK-")
+                        ? res.paper.title
+                        : `GATE MT ${res.paper.year}`}{" "}
+                      ·{" "}
                       <span className="font-mono">
                         {formatMarks(res.marksObtained)}/{res.maxMarks}
                       </span>

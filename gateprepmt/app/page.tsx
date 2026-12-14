@@ -25,10 +25,12 @@ import {
   getPaperCatalog,
   getPlatformStats,
 } from "@/lib/data";
+import { getMockCounts } from "@/lib/mocks";
 import { HomeProgressOverview } from "@/components/home/home-progress-overview";
 
 export default function HomePage() {
   const stats = getPlatformStats();
+  const mockCounts = getMockCounts();
   const catalog = getPaperCatalog();
   const allQuestions = getAllImportedQuestions();
 
@@ -249,17 +251,34 @@ export default function HomePage() {
               <div className="flex h-10 w-10 items-center justify-center rounded-lg border border-border bg-accent text-accent-foreground">
                 <ClipboardList className="h-5 w-5" />
               </div>
-              <Badge variant="outline">Coming Soon</Badge>
+              <Badge variant="info" className="font-mono">
+                {mockCounts.total} Tests Live
+              </Badge>
             </div>
             <CardTitle className="text-xl">Mock Tests</CardTitle>
             <CardDescription className="text-sm leading-relaxed">
-              Dedicated full-length and subject-wise GATE MT mock tests in CBT format will be available here soon.
+              Practice {mockCounts.fullLength} full-length GATE MT mocks (65 Qs / 100 Marks), {mockCounts.subjectWise} subject-wise tests, and {mockCounts.topicMini} topic mini-tests.
             </CardDescription>
           </CardHeader>
 
-          <CardContent className="text-xs text-muted-foreground">
-            <div className="rounded-md border border-dashed border-border bg-muted/30 px-3 py-4 text-center">
-              Mock test series is currently empty and planned for a future update.
+          <CardContent className="space-y-3 text-xs text-muted-foreground">
+            <div className="grid grid-cols-2 gap-2.5">
+              <div className="flex items-center justify-between rounded-md bg-muted/50 px-3 py-2">
+                <span>Full-Length</span>
+                <span className="font-mono font-semibold text-foreground">
+                  {mockCounts.fullLength}
+                </span>
+              </div>
+              <div className="flex items-center justify-between rounded-md bg-muted/50 px-3 py-2">
+                <span>Subject + Topic</span>
+                <span className="font-mono font-semibold text-foreground">
+                  {mockCounts.subjectWise + mockCounts.topicMini}
+                </span>
+              </div>
+            </div>
+            <div className="flex items-center gap-1.5 rounded-md bg-muted/50 px-3 py-2">
+              <CheckCircle2 className="h-3.5 w-3.5 text-primary shrink-0" />
+              <span>100% verified answer keys &amp; step-by-step solutions</span>
             </div>
           </CardContent>
 
