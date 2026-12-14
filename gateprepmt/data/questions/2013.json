@@ -1,0 +1,2773 @@
+[
+  {
+    "id": "MT-2013-Q01",
+    "paperId": "GATE-MT-2013",
+    "year": 2013,
+    "number": 1,
+    "section": "GA",
+    "type": "MCQ",
+    "marks": 1,
+    "subject": "General Aptitude",
+    "topic": "Quantitative & Analytical Aptitude",
+    "content": {
+      "format": "latex",
+      "text": "Degree and order of the differential equation\n\n60, respectively, are\n3",
+      "images": [
+        {
+          "src": "/questions/2013/images/q01_p4_clip1.png",
+          "alt": "GATE MT 2013 Question 1 (Page 4)",
+          "width": 1411,
+          "height": 180
+        }
+      ]
+    },
+    "answer": null,
+    "explanation": null,
+    "verificationStatus": "pending",
+    "verificationFlags": [
+      "missing_answer_key"
+    ],
+    "source": {
+      "pdf": "/papers/2013.pdf",
+      "page": 4
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": "1 and 2"
+      },
+      {
+        "id": "B",
+        "text": "2 and 1"
+      },
+      {
+        "id": "C",
+        "text": "1 and 1"
+      },
+      {
+        "id": "D",
+        "text": "2 and 2"
+      }
+    ]
+  },
+  {
+    "id": "MT-2013-Q02",
+    "paperId": "GATE-MT-2013",
+    "year": 2013,
+    "number": 2,
+    "section": "GA",
+    "type": "MCQ",
+    "marks": 1,
+    "subject": "General Aptitude",
+    "topic": "Quantitative & Analytical Aptitude",
+    "content": {
+      "format": "latex",
+      "text": "As the concentration of point defects in a crystal increases, its configurational entropy"
+    },
+    "answer": null,
+    "explanation": null,
+    "verificationStatus": "pending",
+    "verificationFlags": [
+      "missing_answer_key"
+    ],
+    "source": {
+      "pdf": "/papers/2013.pdf",
+      "page": 4
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": "does not change"
+      },
+      {
+        "id": "B",
+        "text": "decreases"
+      },
+      {
+        "id": "C",
+        "text": "increases"
+      },
+      {
+        "id": "D",
+        "text": "initially increases and then decreases"
+      }
+    ]
+  },
+  {
+    "id": "MT-2013-Q03",
+    "paperId": "GATE-MT-2013",
+    "year": 2013,
+    "number": 3,
+    "section": "GA",
+    "type": "MCQ",
+    "marks": 1,
+    "subject": "General Aptitude",
+    "topic": "Quantitative & Analytical Aptitude",
+    "content": {
+      "format": "latex",
+      "text": "In a binary system A-B, εAA, εBB and εAB correspond to A-A, B-B and A-B bond energies\nrespectively. The miscibility gap will occur if"
+    },
+    "answer": null,
+    "explanation": null,
+    "verificationStatus": "pending",
+    "verificationFlags": [
+      "missing_answer_key"
+    ],
+    "source": {
+      "pdf": "/papers/2013.pdf",
+      "page": 4
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": "εAB > ½ (εAA + εBB)"
+      },
+      {
+        "id": "B",
+        "text": "εAB < ½ (εAA + εBB)"
+      },
+      {
+        "id": "C",
+        "text": "εAB = ½ (εAA + εBB)"
+      },
+      {
+        "id": "D",
+        "text": "εAB < ¼ (εAA + εBB)"
+      }
+    ]
+  },
+  {
+    "id": "MT-2013-Q04",
+    "paperId": "GATE-MT-2013",
+    "year": 2013,
+    "number": 4,
+    "section": "GA",
+    "type": "MCQ",
+    "marks": 1,
+    "subject": "General Aptitude",
+    "topic": "Quantitative & Analytical Aptitude",
+    "content": {
+      "format": "latex",
+      "text": "Critical value of the Gibbs energy of nucleation  at equilibrium temperature is"
+    },
+    "answer": null,
+    "explanation": null,
+    "verificationStatus": "pending",
+    "verificationFlags": [
+      "missing_answer_key"
+    ],
+    "source": {
+      "pdf": "/papers/2013.pdf",
+      "page": 4
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": "zero"
+      },
+      {
+        "id": "B",
+        "text": "infinite"
+      },
+      {
+        "id": "C",
+        "text": "positive"
+      },
+      {
+        "id": "D",
+        "text": "negative"
+      }
+    ]
+  },
+  {
+    "id": "MT-2013-Q05",
+    "paperId": "GATE-MT-2013",
+    "year": 2013,
+    "number": 5,
+    "section": "GA",
+    "type": "MCQ",
+    "marks": 1,
+    "subject": "General Aptitude",
+    "topic": "Quantitative & Analytical Aptitude",
+    "content": {
+      "format": "latex",
+      "text": "With respect to the matrix of Al-Cu alloys, G-P zones are"
+    },
+    "answer": null,
+    "explanation": null,
+    "verificationStatus": "pending",
+    "verificationFlags": [
+      "missing_answer_key"
+    ],
+    "source": {
+      "pdf": "/papers/2013.pdf",
+      "page": 4
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": "coherent"
+      },
+      {
+        "id": "B",
+        "text": "incoherent"
+      },
+      {
+        "id": "C",
+        "text": "semi-coherent"
+      },
+      {
+        "id": "D",
+        "text": "chemically indistinguishable"
+      }
+    ]
+  },
+  {
+    "id": "MT-2013-Q06",
+    "paperId": "GATE-MT-2013",
+    "year": 2013,
+    "number": 6,
+    "section": "GA",
+    "type": "MCQ",
+    "marks": 1,
+    "subject": "General Aptitude",
+    "topic": "Quantitative & Analytical Aptitude",
+    "content": {
+      "format": "latex",
+      "text": "Which one of the following techniques does NOT require quenching to obtain final case hardness?"
+    },
+    "answer": null,
+    "explanation": null,
+    "verificationStatus": "pending",
+    "verificationFlags": [
+      "missing_answer_key"
+    ],
+    "source": {
+      "pdf": "/papers/2013.pdf",
+      "page": 4
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": "Flame hardening"
+      },
+      {
+        "id": "B",
+        "text": "Induction hardening"
+      },
+      {
+        "id": "C",
+        "text": "Nitriding"
+      },
+      {
+        "id": "D",
+        "text": "Carburizing"
+      }
+    ]
+  },
+  {
+    "id": "MT-2013-Q07",
+    "paperId": "GATE-MT-2013",
+    "year": 2013,
+    "number": 7,
+    "section": "GA",
+    "type": "MCQ",
+    "marks": 1,
+    "subject": "General Aptitude",
+    "topic": "Quantitative & Analytical Aptitude",
+    "content": {
+      "format": "latex",
+      "text": "Which one of the following elements is an austenite stabilizer?"
+    },
+    "answer": null,
+    "explanation": null,
+    "verificationStatus": "pending",
+    "verificationFlags": [
+      "missing_answer_key"
+    ],
+    "source": {
+      "pdf": "/papers/2013.pdf",
+      "page": 4
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": "Nitrogen"
+      },
+      {
+        "id": "B",
+        "text": "Molybdenum"
+      },
+      {
+        "id": "C",
+        "text": "Vanadium"
+      },
+      {
+        "id": "D",
+        "text": "Tungsten"
+      }
+    ]
+  },
+  {
+    "id": "MT-2013-Q08",
+    "paperId": "GATE-MT-2013",
+    "year": 2013,
+    "number": 8,
+    "section": "GA",
+    "type": "MCQ",
+    "marks": 1,
+    "subject": "General Aptitude",
+    "topic": "Quantitative & Analytical Aptitude",
+    "content": {
+      "format": "latex",
+      "text": "A 0.2 wt.% plain carbon steel sheet is heated and equilibrated in the inter-critical region followed\nby instant water quenching. The microstructure of the quenched steel sheet consists of"
+    },
+    "answer": null,
+    "explanation": null,
+    "verificationStatus": "pending",
+    "verificationFlags": [
+      "missing_answer_key"
+    ],
+    "source": {
+      "pdf": "/papers/2013.pdf",
+      "page": 4
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": "fully martensite"
+      },
+      {
+        "id": "B",
+        "text": "proeutectoid ferrite + martensite"
+      },
+      {
+        "id": "C",
+        "text": "martensite + pearlite"
+      },
+      {
+        "id": "D",
+        "text": "martensite + austenite"
+      }
+    ]
+  },
+  {
+    "id": "MT-2013-Q09",
+    "paperId": "GATE-MT-2013",
+    "year": 2013,
+    "number": 9,
+    "section": "GA",
+    "type": "MCQ",
+    "marks": 1,
+    "subject": "General Aptitude",
+    "topic": "Quantitative & Analytical Aptitude",
+    "content": {
+      "format": "latex",
+      "text": "As compared to the engineering stress-engineering strain curve, the true stress-true strain curve for\na given material"
+    },
+    "answer": null,
+    "explanation": null,
+    "verificationStatus": "pending",
+    "verificationFlags": [
+      "missing_answer_key"
+    ],
+    "source": {
+      "pdf": "/papers/2013.pdf",
+      "page": 4
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": "lies above and to the left"
+      },
+      {
+        "id": "B",
+        "text": "lies below and to the right"
+      },
+      {
+        "id": "C",
+        "text": "crosses the engineering stress-engineering strain curve"
+      },
+      {
+        "id": "D",
+        "text": "is identical\n2013                                                                                                                                                                METALLURGICAL ENGINEERING  -  MT"
+      }
+    ]
+  },
+  {
+    "id": "MT-2013-Q10",
+    "paperId": "GATE-MT-2013",
+    "year": 2013,
+    "number": 10,
+    "section": "MT",
+    "type": "MCQ",
+    "marks": 1,
+    "subject": "Mechanical Metallurgy",
+    "topic": "Deformation, Fracture & Testing",
+    "content": {
+      "format": "latex",
+      "text": "Which one of the following does NOT improve fatigue life of a steel component?"
+    },
+    "answer": null,
+    "explanation": null,
+    "verificationStatus": "pending",
+    "verificationFlags": [
+      "missing_answer_key"
+    ],
+    "source": {
+      "pdf": "/papers/2013.pdf",
+      "page": 5
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": "Nitriding"
+      },
+      {
+        "id": "B",
+        "text": "Decarburization"
+      },
+      {
+        "id": "C",
+        "text": "Improving surface finish"
+      },
+      {
+        "id": "D",
+        "text": "Shot-peening"
+      }
+    ]
+  },
+  {
+    "id": "MT-2013-Q11",
+    "paperId": "GATE-MT-2013",
+    "year": 2013,
+    "number": 11,
+    "section": "MT",
+    "type": "MCQ",
+    "marks": 1,
+    "subject": "Metallurgical Engineering",
+    "topic": "Core Metallurgy",
+    "content": {
+      "format": "latex",
+      "text": "When two phases α and β in an alloy are in thermodynamic equilibrium, then",
+      "images": [
+        {
+          "src": "/questions/2013/images/q11_p5_clip1.png",
+          "alt": "GATE MT 2013 Question 11 (Page 5)",
+          "width": 1411,
+          "height": 124
+        }
+      ]
+    },
+    "answer": null,
+    "explanation": null,
+    "verificationStatus": "pending",
+    "verificationFlags": [
+      "missing_answer_key"
+    ],
+    "source": {
+      "pdf": "/papers/2013.pdf",
+      "page": 5
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": "[Equation / expression shown in attached figure]"
+      },
+      {
+        "id": "B",
+        "text": "[Equation / expression shown in attached figure]"
+      },
+      {
+        "id": "C",
+        "text": "[Equation / expression shown in attached figure]"
+      },
+      {
+        "id": "D",
+        "text": "[Equation / expression shown in attached figure]"
+      }
+    ]
+  },
+  {
+    "id": "MT-2013-Q12",
+    "paperId": "GATE-MT-2013",
+    "year": 2013,
+    "number": 12,
+    "section": "MT",
+    "type": "MCQ",
+    "marks": 1,
+    "subject": "Metallurgical Engineering",
+    "topic": "Core Metallurgy",
+    "content": {
+      "format": "latex",
+      "text": "Isothermal compressibility of a material is given by\n[Equation / expression shown in attached figure]",
+      "images": [
+        {
+          "src": "/questions/2013/images/q12_p5_clip1.png",
+          "alt": "GATE MT 2013 Question 12 (Page 5)",
+          "width": 1411,
+          "height": 243
+        }
+      ]
+    },
+    "answer": null,
+    "explanation": null,
+    "verificationStatus": "pending",
+    "verificationFlags": [
+      "missing_answer_key"
+    ],
+    "source": {
+      "pdf": "/papers/2013.pdf",
+      "page": 5
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": "1"
+      },
+      {
+        "id": "B",
+        "text": "[Equation / expression shown in attached figure]"
+      },
+      {
+        "id": "C",
+        "text": "1"
+      },
+      {
+        "id": "D",
+        "text": "1\nT\nT"
+      }
+    ]
+  },
+  {
+    "id": "MT-2013-Q13",
+    "paperId": "GATE-MT-2013",
+    "year": 2013,
+    "number": 13,
+    "section": "MT",
+    "type": "MCQ",
+    "marks": 1,
+    "subject": "Thermodynamics & Rate Processes",
+    "topic": "Metallurgical Thermodynamics",
+    "content": {
+      "format": "latex",
+      "text": "In the Ellingham diagram for oxides, C-CO line cuts the M-MO line at temperature T1 and the\nM′-M′O line at a higher temperature T2.  At a temperature greater than T1 and less than T2, carbon\ncan reduce",
+      "images": [
+        {
+          "src": "/questions/2013/images/q13_p5_clip1.png",
+          "alt": "GATE MT 2013 Question 13 (Page 5)",
+          "width": 1411,
+          "height": 197
+        }
+      ]
+    },
+    "answer": null,
+    "explanation": null,
+    "verificationStatus": "pending",
+    "verificationFlags": [
+      "missing_answer_key"
+    ],
+    "source": {
+      "pdf": "/papers/2013.pdf",
+      "page": 5
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": "MO"
+      },
+      {
+        "id": "B",
+        "text": "both MO and M′O"
+      },
+      {
+        "id": "C",
+        "text": "M′O"
+      },
+      {
+        "id": "D",
+        "text": "neither MO nor M′O"
+      }
+    ]
+  },
+  {
+    "id": "MT-2013-Q14",
+    "paperId": "GATE-MT-2013",
+    "year": 2013,
+    "number": 14,
+    "section": "MT",
+    "type": "MCQ",
+    "marks": 1,
+    "subject": "Metallurgical Engineering",
+    "topic": "Core Metallurgy",
+    "content": {
+      "format": "latex",
+      "text": "Which one of the following can give information about the corrosion rate?"
+    },
+    "answer": null,
+    "explanation": null,
+    "verificationStatus": "pending",
+    "verificationFlags": [
+      "missing_answer_key"
+    ],
+    "source": {
+      "pdf": "/papers/2013.pdf",
+      "page": 5
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": "Pourbaix diagram"
+      },
+      {
+        "id": "B",
+        "text": "Polarization technique"
+      },
+      {
+        "id": "C",
+        "text": "EMF series"
+      },
+      {
+        "id": "D",
+        "text": "Galvanic series"
+      }
+    ]
+  },
+  {
+    "id": "MT-2013-Q15",
+    "paperId": "GATE-MT-2013",
+    "year": 2013,
+    "number": 15,
+    "section": "MT",
+    "type": "MCQ",
+    "marks": 1,
+    "subject": "Extractive Metallurgy",
+    "topic": "Iron, Steel & Non-Ferrous Extraction",
+    "content": {
+      "format": "latex",
+      "text": "In a roasting process, the set of conditions that favour sulphate formation from metal sulphide\nconcentrates are\n            P. high temperature\nQ. high partial pressure of oxygen\nR. use of excess air\nS. high partial pressure of SO3"
+    },
+    "answer": null,
+    "explanation": null,
+    "verificationStatus": "pending",
+    "verificationFlags": [
+      "missing_answer_key"
+    ],
+    "source": {
+      "pdf": "/papers/2013.pdf",
+      "page": 5
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": "P, R and S"
+      },
+      {
+        "id": "B",
+        "text": "P, Q and R"
+      },
+      {
+        "id": "C",
+        "text": "Q and S"
+      },
+      {
+        "id": "D",
+        "text": "R and S"
+      }
+    ]
+  },
+  {
+    "id": "MT-2013-Q16",
+    "paperId": "GATE-MT-2013",
+    "year": 2013,
+    "number": 16,
+    "section": "MT",
+    "type": "MCQ",
+    "marks": 1,
+    "subject": "Extractive Metallurgy",
+    "topic": "Iron, Steel & Non-Ferrous Extraction",
+    "content": {
+      "format": "latex",
+      "text": "High top pressure in a blast furnace operation"
+    },
+    "answer": null,
+    "explanation": null,
+    "verificationStatus": "pending",
+    "verificationFlags": [
+      "missing_answer_key"
+    ],
+    "source": {
+      "pdf": "/papers/2013.pdf",
+      "page": 5
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": "favours the solution-loss reaction"
+      },
+      {
+        "id": "B",
+        "text": "suppresses the solution-loss reaction"
+      },
+      {
+        "id": "C",
+        "text": "decreases gas-solid contact time"
+      },
+      {
+        "id": "D",
+        "text": "increases coke rate"
+      }
+    ]
+  },
+  {
+    "id": "MT-2013-Q17",
+    "paperId": "GATE-MT-2013",
+    "year": 2013,
+    "number": 17,
+    "section": "MT",
+    "type": "MCQ",
+    "marks": 1,
+    "subject": "Extractive Metallurgy",
+    "topic": "Iron, Steel & Non-Ferrous Extraction",
+    "content": {
+      "format": "latex",
+      "text": "In L-D steelmaking, the final slag can be best described as"
+    },
+    "answer": null,
+    "explanation": null,
+    "verificationStatus": "pending",
+    "verificationFlags": [
+      "missing_answer_key"
+    ],
+    "source": {
+      "pdf": "/papers/2013.pdf",
+      "page": 5
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": "oxidizing"
+      },
+      {
+        "id": "B",
+        "text": "basic"
+      },
+      {
+        "id": "C",
+        "text": "oxidizing and basic"
+      },
+      {
+        "id": "D",
+        "text": "reducing and basic"
+      }
+    ]
+  },
+  {
+    "id": "MT-2013-Q18",
+    "paperId": "GATE-MT-2013",
+    "year": 2013,
+    "number": 18,
+    "section": "MT",
+    "type": "MCQ",
+    "marks": 1,
+    "subject": "Extractive Metallurgy",
+    "topic": "Iron, Steel & Non-Ferrous Extraction",
+    "content": {
+      "format": "latex",
+      "text": "The permeability of burden in an ironmaking blast furnace can be improved by using"
+    },
+    "answer": null,
+    "explanation": null,
+    "verificationStatus": "pending",
+    "verificationFlags": [
+      "missing_answer_key"
+    ],
+    "source": {
+      "pdf": "/papers/2013.pdf",
+      "page": 5
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": "fine charge"
+      },
+      {
+        "id": "B",
+        "text": "agglomerated charge"
+      },
+      {
+        "id": "C",
+        "text": "oxygen enriched air blast"
+      },
+      {
+        "id": "D",
+        "text": "pulverized coal injection through the tuyeres\n2013                                                                                                                                                                METALLURGICAL ENGINEERING  -  MT"
+      }
+    ]
+  },
+  {
+    "id": "MT-2013-Q19",
+    "paperId": "GATE-MT-2013",
+    "year": 2013,
+    "number": 19,
+    "section": "MT",
+    "type": "MCQ",
+    "marks": 1,
+    "subject": "Metallurgical Engineering",
+    "topic": "Core Metallurgy",
+    "content": {
+      "format": "latex",
+      "text": "For a good quality brazing, the molten filler alloy should have"
+    },
+    "answer": null,
+    "explanation": null,
+    "verificationStatus": "pending",
+    "verificationFlags": [
+      "missing_answer_key"
+    ],
+    "source": {
+      "pdf": "/papers/2013.pdf",
+      "page": 6
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": "low contact angle with the base metal"
+      },
+      {
+        "id": "B",
+        "text": "low density"
+      },
+      {
+        "id": "C",
+        "text": "high surface tension"
+      },
+      {
+        "id": "D",
+        "text": "high viscosity"
+      }
+    ]
+  },
+  {
+    "id": "MT-2013-Q20",
+    "paperId": "GATE-MT-2013",
+    "year": 2013,
+    "number": 20,
+    "section": "MT",
+    "type": "MCQ",
+    "marks": 1,
+    "subject": "Manufacturing Processes",
+    "topic": "Casting, Welding, Forming & NDT",
+    "content": {
+      "format": "latex",
+      "text": "Risers are NOT required for casting"
+    },
+    "answer": null,
+    "explanation": null,
+    "verificationStatus": "pending",
+    "verificationFlags": [
+      "missing_answer_key"
+    ],
+    "source": {
+      "pdf": "/papers/2013.pdf",
+      "page": 6
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": "stainless steel"
+      },
+      {
+        "id": "B",
+        "text": "plain carbon steel"
+      },
+      {
+        "id": "C",
+        "text": "grey cast iron"
+      },
+      {
+        "id": "D",
+        "text": "white cast iron"
+      }
+    ]
+  },
+  {
+    "id": "MT-2013-Q21",
+    "paperId": "GATE-MT-2013",
+    "year": 2013,
+    "number": 21,
+    "section": "MT",
+    "type": "NAT",
+    "marks": 1,
+    "subject": "Metallurgical Engineering",
+    "topic": "Core Metallurgy",
+    "content": {
+      "format": "latex",
+      "text": "For scalar fields φ and y, the value of ∇·(∇φ×∇y) is ______"
+    },
+    "answer": null,
+    "explanation": null,
+    "verificationStatus": "pending",
+    "verificationFlags": [
+      "missing_answer_key"
+    ],
+    "source": {
+      "pdf": "/papers/2013.pdf",
+      "page": 6
+    }
+  },
+  {
+    "id": "MT-2013-Q22",
+    "paperId": "GATE-MT-2013",
+    "year": 2013,
+    "number": 22,
+    "section": "MT",
+    "type": "NAT",
+    "marks": 1,
+    "subject": "Metallurgical Engineering",
+    "topic": "Core Metallurgy",
+    "content": {
+      "format": "latex",
+      "text": "The atomic packing fraction of diamond cubic structure is __________"
+    },
+    "answer": null,
+    "explanation": null,
+    "verificationStatus": "pending",
+    "verificationFlags": [
+      "missing_answer_key"
+    ],
+    "source": {
+      "pdf": "/papers/2013.pdf",
+      "page": 6
+    }
+  },
+  {
+    "id": "MT-2013-Q23",
+    "paperId": "GATE-MT-2013",
+    "year": 2013,
+    "number": 23,
+    "section": "MT",
+    "type": "NAT",
+    "marks": 1,
+    "subject": "Metallurgical Engineering",
+    "topic": "Core Metallurgy",
+    "content": {
+      "format": "latex",
+      "text": "The total number of possible heat transfer mode(s) is __________"
+    },
+    "answer": null,
+    "explanation": null,
+    "verificationStatus": "pending",
+    "verificationFlags": [
+      "missing_answer_key"
+    ],
+    "source": {
+      "pdf": "/papers/2013.pdf",
+      "page": 6
+    }
+  },
+  {
+    "id": "MT-2013-Q24",
+    "paperId": "GATE-MT-2013",
+    "year": 2013,
+    "number": 24,
+    "section": "MT",
+    "type": "NAT",
+    "marks": 1,
+    "subject": "Mechanical Metallurgy",
+    "topic": "Deformation, Fracture & Testing",
+    "content": {
+      "format": "latex",
+      "text": "If σ and ε are true stress and true strain, respectively, the maximum true uniform strain that can be\nimparted to a material obeying σ = 1050ε^{0.25} is _________"
+    },
+    "answer": null,
+    "explanation": null,
+    "verificationStatus": "pending",
+    "verificationFlags": [
+      "missing_answer_key"
+    ],
+    "source": {
+      "pdf": "/papers/2013.pdf",
+      "page": 6
+    }
+  },
+  {
+    "id": "MT-2013-Q25",
+    "paperId": "GATE-MT-2013",
+    "year": 2013,
+    "number": 25,
+    "section": "MT",
+    "type": "NAT",
+    "marks": 1,
+    "subject": "Manufacturing Processes",
+    "topic": "Casting, Welding, Forming & NDT",
+    "content": {
+      "format": "latex",
+      "text": "Arc welding is done using current, voltage and welding speed of 200 A, 20 V and 0.01 m/s,\nrespectively. The heat input in kJ per unit length is _________"
+    },
+    "answer": null,
+    "explanation": null,
+    "verificationStatus": "pending",
+    "verificationFlags": [
+      "missing_answer_key"
+    ],
+    "source": {
+      "pdf": "/papers/2013.pdf",
+      "page": 6
+    }
+  },
+  {
+    "id": "MT-2013-Q26",
+    "paperId": "GATE-MT-2013",
+    "year": 2013,
+    "number": 26,
+    "section": "MT",
+    "type": "MCQ",
+    "marks": 2,
+    "subject": "Metallurgical Engineering",
+    "topic": "Core Metallurgy",
+    "content": {
+      "format": "latex",
+      "text": "Which one of the following series is divergent?\n[Equation / expression shown in attached figure]",
+      "images": [
+        {
+          "src": "/questions/2013/images/q26_p6_clip1.png",
+          "alt": "GATE MT 2013 Question 26 (Page 6)",
+          "width": 1411,
+          "height": 153
+        }
+      ]
+    },
+    "answer": null,
+    "explanation": null,
+    "verificationStatus": "pending",
+    "verificationFlags": [
+      "missing_answer_key"
+    ],
+    "source": {
+      "pdf": "/papers/2013.pdf",
+      "page": 6
+    },
+    "options": [
+      {
+        "id": "B",
+        "text": "=∑"
+      },
+      {
+        "id": "C",
+        "text": "=∑"
+      },
+      {
+        "id": "D",
+        "text": "=∑"
+      },
+      {
+        "id": "A",
+        "text": "[Equation / expression shown in attached figure]"
+      }
+    ]
+  },
+  {
+    "id": "MT-2013-Q27",
+    "paperId": "GATE-MT-2013",
+    "year": 2013,
+    "number": 27,
+    "section": "MT",
+    "type": "MCQ",
+    "marks": 2,
+    "subject": "Engineering Mathematics",
+    "topic": "Linear Algebra, Calculus & Numerical Methods",
+    "content": {
+      "format": "latex",
+      "text": "Taylor series expansion of the function \n around x = 0 will be",
+      "images": [
+        {
+          "src": "/questions/2013/images/q27_p6_clip1.png",
+          "alt": "GATE MT 2013 Question 27 (Page 6)",
+          "width": 1411,
+          "height": 165
+        }
+      ]
+    },
+    "answer": null,
+    "explanation": null,
+    "verificationStatus": "pending",
+    "verificationFlags": [
+      "missing_answer_key"
+    ],
+    "source": {
+      "pdf": "/papers/2013.pdf",
+      "page": 6
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": "1 ⋯"
+      },
+      {
+        "id": "B",
+        "text": "1 ⋯\n⋯"
+      },
+      {
+        "id": "D",
+        "text": "0 ⋯"
+      },
+      {
+        "id": "C",
+        "text": "0"
+      }
+    ]
+  },
+  {
+    "id": "MT-2013-Q28",
+    "paperId": "GATE-MT-2013",
+    "year": 2013,
+    "number": 28,
+    "section": "MT",
+    "type": "MCQ",
+    "marks": 2,
+    "subject": "Engineering Mathematics",
+    "topic": "Linear Algebra, Calculus & Numerical Methods",
+    "content": {
+      "format": "latex",
+      "text": "Which one of the following attributes is NOT correct for the matrix?\n[Equation / expression shown in attached figure]\n, where θ = 60°\n[Equation / expression shown in attached figure]",
+      "images": [
+        {
+          "src": "/questions/2013/images/q28_p6_clip1.png",
+          "alt": "GATE MT 2013 Question 28 (Page 6)",
+          "width": 1411,
+          "height": 295
+        }
+      ]
+    },
+    "answer": null,
+    "explanation": null,
+    "verificationStatus": "pending",
+    "verificationFlags": [
+      "missing_answer_key"
+    ],
+    "source": {
+      "pdf": "/papers/2013.pdf",
+      "page": 6
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": "orthogonal"
+      },
+      {
+        "id": "B",
+        "text": "singular"
+      },
+      {
+        "id": "C",
+        "text": "skew-symmetric"
+      },
+      {
+        "id": "D",
+        "text": "positive-definite"
+      }
+    ]
+  },
+  {
+    "id": "MT-2013-Q29",
+    "paperId": "GATE-MT-2013",
+    "year": 2013,
+    "number": 29,
+    "section": "MT",
+    "type": "MCQ",
+    "marks": 2,
+    "subject": "Metallurgical Engineering",
+    "topic": "Core Metallurgy",
+    "content": {
+      "format": "latex",
+      "text": "A unit cell of an element has maximum linear density along the [110] direction.  The packing\ndensity of its (100) plane is"
+    },
+    "answer": null,
+    "explanation": null,
+    "verificationStatus": "pending",
+    "verificationFlags": [
+      "missing_answer_key"
+    ],
+    "source": {
+      "pdf": "/papers/2013.pdf",
+      "page": 6
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": "0.68"
+      },
+      {
+        "id": "B",
+        "text": "0.74"
+      },
+      {
+        "id": "C",
+        "text": "0.79"
+      },
+      {
+        "id": "D",
+        "text": "0.91"
+      }
+    ]
+  },
+  {
+    "id": "MT-2013-Q30",
+    "paperId": "GATE-MT-2013",
+    "year": 2013,
+    "number": 30,
+    "section": "MT",
+    "type": "MCQ",
+    "marks": 2,
+    "subject": "Physical Metallurgy",
+    "topic": "Crystal Structures & Phase Diagrams",
+    "content": {
+      "format": "latex",
+      "text": "For an FCC metal, the ratio of interplanar spacing obtained from the first two peaks of the X-ray\ndiffraction pattern is"
+    },
+    "answer": null,
+    "explanation": null,
+    "verificationStatus": "pending",
+    "verificationFlags": [
+      "missing_answer_key"
+    ],
+    "source": {
+      "pdf": "/papers/2013.pdf",
+      "page": 6
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": "1.91"
+      },
+      {
+        "id": "B",
+        "text": "1.63"
+      },
+      {
+        "id": "C",
+        "text": "1.41"
+      },
+      {
+        "id": "D",
+        "text": "1.15\n2013                                                                                                                                                                METALLURGICAL ENGINEERING  -  MT"
+      }
+    ]
+  },
+  {
+    "id": "MT-2013-Q31",
+    "paperId": "GATE-MT-2013",
+    "year": 2013,
+    "number": 31,
+    "section": "MT",
+    "type": "MCQ",
+    "marks": 2,
+    "subject": "Engineering Mathematics",
+    "topic": "Linear Algebra, Calculus & Numerical Methods",
+    "content": {
+      "format": "latex",
+      "text": "There are 150 gearwheels in a box, out of which 112 are within the required tolerance, 21 are below\nand rest are above the required tolerance.  If the selection is done without replacement, the\ncombined probability of randomly selecting a gearwheel below the tolerance and then a second one\nabove the tolerance is"
+    },
+    "answer": null,
+    "explanation": null,
+    "verificationStatus": "pending",
+    "verificationFlags": [
+      "missing_answer_key"
+    ],
+    "source": {
+      "pdf": "/papers/2013.pdf",
+      "page": 7
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": "0.016"
+      },
+      {
+        "id": "B",
+        "text": "0.032"
+      },
+      {
+        "id": "C",
+        "text": "0.492"
+      },
+      {
+        "id": "D",
+        "text": "0.984"
+      }
+    ]
+  },
+  {
+    "id": "MT-2013-Q32",
+    "paperId": "GATE-MT-2013",
+    "year": 2013,
+    "number": 32,
+    "section": "MT",
+    "type": "MCQ",
+    "marks": 2,
+    "subject": "Metallurgical Engineering",
+    "topic": "Core Metallurgy",
+    "content": {
+      "format": "latex",
+      "text": "Match the metal in Group I with its corresponding ore in Group II\nGroup I\n     Group II\n           (P)   Ni\n(1)  Monazite\n           (Q)  Th\n(2)  Cassiterite\n           (R)  Pb\n(3)  Penlandite\n           (S)  Sn\n(4)  Galena"
+    },
+    "answer": null,
+    "explanation": null,
+    "verificationStatus": "pending",
+    "verificationFlags": [
+      "missing_answer_key"
+    ],
+    "source": {
+      "pdf": "/papers/2013.pdf",
+      "page": 7
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": "P-1, Q-3, R-4, S-2"
+      },
+      {
+        "id": "B",
+        "text": "P-4, Q-2, R-3, S-1"
+      },
+      {
+        "id": "C",
+        "text": "P-3, Q-1, R-4, S-2"
+      },
+      {
+        "id": "D",
+        "text": "P-2, Q-3, R-1, S-4"
+      }
+    ]
+  },
+  {
+    "id": "MT-2013-Q33",
+    "paperId": "GATE-MT-2013",
+    "year": 2013,
+    "number": 33,
+    "section": "MT",
+    "type": "MCQ",
+    "marks": 2,
+    "subject": "Physical Metallurgy",
+    "topic": "Crystal Structures & Phase Diagrams",
+    "content": {
+      "format": "latex",
+      "text": "The yield strength of a polycrystalline metal increases from 100 MPa to 145 MPa on decreasing the\ngrain size from 64 µm to 25 µm.  The yield strength of this metal (in MPa) having a grain size of 36\nµm is"
+    },
+    "answer": null,
+    "explanation": null,
+    "verificationStatus": "pending",
+    "verificationFlags": [
+      "missing_answer_key"
+    ],
+    "source": {
+      "pdf": "/papers/2013.pdf",
+      "page": 7
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": "110"
+      },
+      {
+        "id": "B",
+        "text": "125"
+      },
+      {
+        "id": "C",
+        "text": "140"
+      },
+      {
+        "id": "D",
+        "text": "165"
+      }
+    ]
+  },
+  {
+    "id": "MT-2013-Q34",
+    "paperId": "GATE-MT-2013",
+    "year": 2013,
+    "number": 34,
+    "section": "MT",
+    "type": "MCQ",
+    "marks": 2,
+    "subject": "Mechanical Metallurgy",
+    "topic": "Deformation, Fracture & Testing",
+    "content": {
+      "format": "latex",
+      "text": "In a brittle material, the maximum internal crack length is 8 µm.  If Young’s modulus is 400 GPa\nand surface energy is 3.14 J/m^{2}, the estimated theoretical fracture strength (in MPa) is"
+    },
+    "answer": null,
+    "explanation": null,
+    "verificationStatus": "pending",
+    "verificationFlags": [
+      "missing_answer_key"
+    ],
+    "source": {
+      "pdf": "/papers/2013.pdf",
+      "page": 7
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": "375"
+      },
+      {
+        "id": "B",
+        "text": "412"
+      },
+      {
+        "id": "C",
+        "text": "327"
+      },
+      {
+        "id": "D",
+        "text": "447"
+      }
+    ]
+  },
+  {
+    "id": "MT-2013-Q35",
+    "paperId": "GATE-MT-2013",
+    "year": 2013,
+    "number": 35,
+    "section": "MT",
+    "type": "MCQ",
+    "marks": 2,
+    "subject": "Physical Metallurgy",
+    "topic": "Crystal Structures & Phase Diagrams",
+    "content": {
+      "format": "latex",
+      "text": "Saturation magnetization of an FCC metal with lattice parameter 0.2 nm is 600 kA/m. The net\nmagnetic moment per atom is given by (in Bohr magneton)"
+    },
+    "answer": null,
+    "explanation": null,
+    "verificationStatus": "pending",
+    "verificationFlags": [
+      "missing_answer_key"
+    ],
+    "source": {
+      "pdf": "/papers/2013.pdf",
+      "page": 7
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": "8.08 × 10^{57}"
+      },
+      {
+        "id": "B",
+        "text": "2.02 × 10^{57}"
+      },
+      {
+        "id": "C",
+        "text": "0.517"
+      },
+      {
+        "id": "D",
+        "text": "0.129"
+      }
+    ]
+  },
+  {
+    "id": "MT-2013-Q36",
+    "paperId": "GATE-MT-2013",
+    "year": 2013,
+    "number": 36,
+    "section": "MT",
+    "type": "MCQ",
+    "marks": 2,
+    "subject": "Extractive Metallurgy",
+    "topic": "Iron, Steel & Non-Ferrous Extraction",
+    "content": {
+      "format": "latex",
+      "text": "A 480 mm thick slab is hot-rolled using a roll of 720 mm diameter. For a coefficient of friction of\n0.5, the maximum possible reduction (in mm) is"
+    },
+    "answer": null,
+    "explanation": null,
+    "verificationStatus": "pending",
+    "verificationFlags": [
+      "missing_answer_key"
+    ],
+    "source": {
+      "pdf": "/papers/2013.pdf",
+      "page": 7
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": "90"
+      },
+      {
+        "id": "B",
+        "text": "180"
+      },
+      {
+        "id": "C",
+        "text": "240"
+      },
+      {
+        "id": "D",
+        "text": "360"
+      }
+    ]
+  },
+  {
+    "id": "MT-2013-Q37",
+    "paperId": "GATE-MT-2013",
+    "year": 2013,
+    "number": 37,
+    "section": "MT",
+    "type": "MCQ",
+    "marks": 2,
+    "subject": "Manufacturing Processes",
+    "topic": "Casting, Welding, Forming & NDT",
+    "content": {
+      "format": "latex",
+      "text": "Match the defects listed in Group I with the corresponding manufacturing process listed in\nGroup II\nGroup I\n     Group II\n(P) Orange-peel effect\n(1) Extrusion\n(Q) Chevron cracking\n(2) Deep drawing\n(R) Flash\n(3) Arc welding\n(S) Undercut\n(4) Forging"
+    },
+    "answer": null,
+    "explanation": null,
+    "verificationStatus": "pending",
+    "verificationFlags": [
+      "missing_answer_key"
+    ],
+    "source": {
+      "pdf": "/papers/2013.pdf",
+      "page": 7
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": "P-1, Q-2, R-4, S-3"
+      },
+      {
+        "id": "B",
+        "text": "P-2, Q-3, R-1, S-4"
+      },
+      {
+        "id": "C",
+        "text": "P-3, Q-4, R-2, S-1"
+      },
+      {
+        "id": "D",
+        "text": "P-2, Q-1, R-4, S-3\n2013                                                                                                                                                                METALLURGICAL ENGINEERING  -  MT"
+      }
+    ]
+  },
+  {
+    "id": "MT-2013-Q38",
+    "paperId": "GATE-MT-2013",
+    "year": 2013,
+    "number": 38,
+    "section": "MT",
+    "type": "MCQ",
+    "marks": 2,
+    "subject": "Extractive Metallurgy",
+    "topic": "Iron, Steel & Non-Ferrous Extraction",
+    "content": {
+      "format": "latex",
+      "text": "Match the powder production technique given in Group I with the corresponding shape listed in\nGroup II\nGroup I\n    Group II\n(P) Reduction                         (1) Flaky\n(Q) Gas Atomization\n             (2) Spongy\n(R) Milling\n             (3) Dendritic\n(S) Electrolysis\n             (4) Spherical"
+    },
+    "answer": null,
+    "explanation": null,
+    "verificationStatus": "pending",
+    "verificationFlags": [
+      "missing_answer_key"
+    ],
+    "source": {
+      "pdf": "/papers/2013.pdf",
+      "page": 8
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": "P-2, Q-4, R-1, S-3"
+      },
+      {
+        "id": "B",
+        "text": "P-1, Q-3, R-2, S-4"
+      },
+      {
+        "id": "C",
+        "text": "P-2, Q-3, R-4, S-1"
+      },
+      {
+        "id": "D",
+        "text": "P-3, Q-2, R-1, S-4"
+      }
+    ]
+  },
+  {
+    "id": "MT-2013-Q39",
+    "paperId": "GATE-MT-2013",
+    "year": 2013,
+    "number": 39,
+    "section": "MT",
+    "type": "MCQ",
+    "marks": 2,
+    "subject": "Manufacturing Processes",
+    "topic": "Casting, Welding, Forming & NDT",
+    "content": {
+      "format": "latex",
+      "text": "Match the suitability of non-destructive testing method in Group I for the detection of defects\nlisted in Group II\nGroup I\nGroup II\n(P) Magnetic particle inspection        (1) Surface crack in martensitic stainless steels\n(Q) X-ray radiography\n       (2) Surface crack in austenitic stainless steels\n(R) Dye penetrant test\n       (3) Hairline crack in aluminium\n(S) Ultrasonic testing\n       (4) Inclusions in steels"
+    },
+    "answer": null,
+    "explanation": null,
+    "verificationStatus": "pending",
+    "verificationFlags": [
+      "missing_answer_key"
+    ],
+    "source": {
+      "pdf": "/papers/2013.pdf",
+      "page": 8
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": "P-2, Q-4, R-3, S-1"
+      },
+      {
+        "id": "B",
+        "text": "P-4, Q-2, R-1, S-3"
+      },
+      {
+        "id": "C",
+        "text": "P-3, Q-1, R-2, S-4"
+      },
+      {
+        "id": "D",
+        "text": "P-1, Q-4, R-2, S-3"
+      }
+    ]
+  },
+  {
+    "id": "MT-2013-Q40",
+    "paperId": "GATE-MT-2013",
+    "year": 2013,
+    "number": 40,
+    "section": "MT",
+    "type": "MCQ",
+    "marks": 2,
+    "subject": "Extractive Metallurgy",
+    "topic": "Iron, Steel & Non-Ferrous Extraction",
+    "content": {
+      "format": "latex",
+      "text": "For the following electrochemical reaction Sn + 2H^{+} = Sn^{2+} + H2, if the solution has Sn^{2+}\nconcentration 10^{-2} M and pH 5 at 298 K, which of the following is true?\nGiven: standard reduction potential for Sn^{2+} + 2e^{-} → Sn is -0.136 V versus SHE;\n[Equation / expression shown in attached figure]",
+      "images": [
+        {
+          "src": "/questions/2013/images/q40_p8_clip1.png",
+          "alt": "GATE MT 2013 Question 40 (Page 8)",
+          "width": 1411,
+          "height": 216
+        }
+      ]
+    },
+    "answer": null,
+    "explanation": null,
+    "verificationStatus": "pending",
+    "verificationFlags": [
+      "missing_answer_key"
+    ],
+    "source": {
+      "pdf": "/papers/2013.pdf",
+      "page": 8
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": "Sn undergoes oxidation"
+      },
+      {
+        "id": "B",
+        "text": "H^{+} undergoes reduction"
+      },
+      {
+        "id": "C",
+        "text": "Sn^{2+} undergoes reduction"
+      },
+      {
+        "id": "D",
+        "text": "No net reaction"
+      }
+    ]
+  },
+  {
+    "id": "MT-2013-Q41",
+    "paperId": "GATE-MT-2013",
+    "year": 2013,
+    "number": 41,
+    "section": "MT",
+    "type": "MCQ",
+    "marks": 2,
+    "subject": "Extractive Metallurgy",
+    "topic": "Iron, Steel & Non-Ferrous Extraction",
+    "content": {
+      "format": "latex",
+      "text": "Match the unit operation in Group I with its corresponding principle in Group II:\nGroup I\nGroup II\n(P) Jigging\n(1) Modification of surface tension\n(Q) Tabling\n(2) Difference in density\n(R) Heavy media separation\n(3) Differential initial acceleration\n(S) Flotation\n(4) Differential lateral movement"
+    },
+    "answer": null,
+    "explanation": null,
+    "verificationStatus": "pending",
+    "verificationFlags": [
+      "missing_answer_key"
+    ],
+    "source": {
+      "pdf": "/papers/2013.pdf",
+      "page": 8
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": "P-3, Q-4, R-2, S-1"
+      },
+      {
+        "id": "B",
+        "text": "P-2, Q-3, R-1, S-4"
+      },
+      {
+        "id": "C",
+        "text": "P-4, Q-2, R-3, S-1"
+      },
+      {
+        "id": "D",
+        "text": "P-1, Q-3, R-2, S-4"
+      }
+    ]
+  },
+  {
+    "id": "MT-2013-Q42",
+    "paperId": "GATE-MT-2013",
+    "year": 2013,
+    "number": 42,
+    "section": "MT",
+    "type": "MCQ",
+    "marks": 2,
+    "subject": "Extractive Metallurgy",
+    "topic": "Iron, Steel & Non-Ferrous Extraction",
+    "content": {
+      "format": "latex",
+      "text": "Determine the correctness or otherwise of the following Assertion (a) and Reason (r).\nAssertion: For the extraction of metal values from their sulphide concentrates by\nhydrometallurgical route, leaching with oxygen under high pressure is used.\nReason:  Presence of oxygen under high pressure causes roasting of sulphides, which helps in\nleaching of the values.",
+      "images": [
+        {
+          "src": "/questions/2013/images/q42_p9_1.png",
+          "alt": "Diagram for GATE MT 2013 Question 42",
+          "width": 367,
+          "height": 273
+        }
+      ]
+    },
+    "answer": null,
+    "explanation": null,
+    "verificationStatus": "pending",
+    "verificationFlags": [
+      "missing_answer_key"
+    ],
+    "source": {
+      "pdf": "/papers/2013.pdf",
+      "page": 8
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": "a is true but r is false"
+      },
+      {
+        "id": "B",
+        "text": "a is false but r is true"
+      },
+      {
+        "id": "C",
+        "text": "both a and r are true, and r is the reason for a"
+      },
+      {
+        "id": "D",
+        "text": "both a and r are true, but r is not the reason for a\n2013                                                                                                                                                                METALLURGICAL ENGINEERING  -  MT"
+      }
+    ]
+  },
+  {
+    "id": "MT-2013-Q43",
+    "paperId": "GATE-MT-2013",
+    "year": 2013,
+    "number": 43,
+    "section": "MT",
+    "type": "NAT",
+    "marks": 2,
+    "subject": "Metallurgical Engineering",
+    "topic": "Core Metallurgy",
+    "content": {
+      "format": "latex",
+      "text": "The aperture size (in μm) of a 200 mesh sieve having a wire diameter of 53 µm is __________"
+    },
+    "answer": null,
+    "explanation": null,
+    "verificationStatus": "pending",
+    "verificationFlags": [
+      "missing_answer_key"
+    ],
+    "source": {
+      "pdf": "/papers/2013.pdf",
+      "page": 9
+    }
+  },
+  {
+    "id": "MT-2013-Q44",
+    "paperId": "GATE-MT-2013",
+    "year": 2013,
+    "number": 44,
+    "section": "MT",
+    "type": "NAT",
+    "marks": 2,
+    "subject": "Metallurgical Engineering",
+    "topic": "Core Metallurgy",
+    "content": {
+      "format": "latex",
+      "text": "From a 2 m × 1.2 m sheet, squares are cut out from each of the four corners as shown in the figure\nand then the sides are bent to form an open box. The maximum possible volume (in m^{3}) of the box\nis __________",
+      "images": [
+        {
+          "src": "/questions/2013/images/q44_p9_clip1.png",
+          "alt": "GATE MT 2013 Question 44 (Page 9)",
+          "width": 1411,
+          "height": 395
+        }
+      ]
+    },
+    "answer": null,
+    "explanation": null,
+    "verificationStatus": "pending",
+    "verificationFlags": [
+      "missing_answer_key"
+    ],
+    "source": {
+      "pdf": "/papers/2013.pdf",
+      "page": 9
+    }
+  },
+  {
+    "id": "MT-2013-Q45",
+    "paperId": "GATE-MT-2013",
+    "year": 2013,
+    "number": 45,
+    "section": "MT",
+    "type": "NAT",
+    "marks": 2,
+    "subject": "Metallurgical Engineering",
+    "topic": "Core Metallurgy",
+    "content": {
+      "format": "latex",
+      "text": "Applying the secant method, the first approximation to the root of 1 ln \n, starting\nwith function values at x = 0.3 and x = 0.4, is_______",
+      "images": [
+        {
+          "src": "/questions/2013/images/q45_p9_clip1.png",
+          "alt": "GATE MT 2013 Question 45 (Page 9)",
+          "width": 1411,
+          "height": 115
+        }
+      ]
+    },
+    "answer": null,
+    "explanation": null,
+    "verificationStatus": "pending",
+    "verificationFlags": [
+      "missing_answer_key"
+    ],
+    "source": {
+      "pdf": "/papers/2013.pdf",
+      "page": 9
+    }
+  },
+  {
+    "id": "MT-2013-Q46",
+    "paperId": "GATE-MT-2013",
+    "year": 2013,
+    "number": 46,
+    "section": "MT",
+    "type": "NAT",
+    "marks": 2,
+    "subject": "Mechanical Metallurgy",
+    "topic": "Deformation, Fracture & Testing",
+    "content": {
+      "format": "latex",
+      "text": "The critical internal crack length (in mm) in a steel having  KIc  of 45 MPa√m to support a Mode-I\nstress of 400 MPa is __________"
+    },
+    "answer": null,
+    "explanation": null,
+    "verificationStatus": "pending",
+    "verificationFlags": [
+      "missing_answer_key"
+    ],
+    "source": {
+      "pdf": "/papers/2013.pdf",
+      "page": 9
+    }
+  },
+  {
+    "id": "MT-2013-Q47",
+    "paperId": "GATE-MT-2013",
+    "year": 2013,
+    "number": 47,
+    "section": "MT",
+    "type": "NAT",
+    "marks": 2,
+    "subject": "Physical Metallurgy",
+    "topic": "Crystal Structures & Phase Diagrams",
+    "content": {
+      "format": "latex",
+      "text": "Ladle deoxidation of liquid steel is done at 1600°C by adding ferro-aluminium. By assuming\nStokes law behaviour, time (in s) required for alumina particles of 50 μm diameter to float to the\nsurface from a depth of 2 m would be__________\n[Given: density of steel = 7000 kg/m^{3}, density of alumina = 3650 kg/m^{3},\nviscosity of steel = 6×10^{-3} kg/m/s]\nCommon Data Questions\nCommon Data for Questions 48 and 49:\nA steel specimen containing 0.2 wt.% C is carburized in an atmosphere that maintains a carbon content of\n1.2 wt.% C at the surface of the specimen.\nGiven:\nFor carbon diffusion in austenite: D0=2.0×10^{-5} m^{2}/s\nActivation energy for diffusion, Q=142 kJ/mol\n[Equation / expression shown in attached figure]",
+      "images": [
+        {
+          "src": "/questions/2013/images/q47_p9_clip1.png",
+          "alt": "GATE MT 2013 Question 47 (Page 9)",
+          "width": 1411,
+          "height": 698
+        }
+      ]
+    },
+    "answer": null,
+    "explanation": null,
+    "verificationStatus": "pending",
+    "verificationFlags": [
+      "missing_answer_key"
+    ],
+    "source": {
+      "pdf": "/papers/2013.pdf",
+      "page": 9
+    }
+  },
+  {
+    "id": "MT-2013-Q48",
+    "paperId": "GATE-MT-2013",
+    "year": 2013,
+    "number": 48,
+    "section": "MT",
+    "type": "MCQ",
+    "marks": 2,
+    "subject": "Metallurgical Engineering",
+    "topic": "Core Metallurgy",
+    "content": {
+      "format": "latex",
+      "text": "What is the depth (in μm) from the surface of the specimen at which a composition of 0.4 wt.% C is\nobtained after carburizing at 870°C for 10 h?"
+    },
+    "answer": null,
+    "explanation": null,
+    "verificationStatus": "pending",
+    "verificationFlags": [
+      "missing_answer_key"
+    ],
+    "source": {
+      "pdf": "/papers/2013.pdf",
+      "page": 9
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": "15"
+      },
+      {
+        "id": "B",
+        "text": "84"
+      },
+      {
+        "id": "C",
+        "text": "113"
+      },
+      {
+        "id": "D",
+        "text": "875"
+      }
+    ]
+  },
+  {
+    "id": "MT-2013-Q49",
+    "paperId": "GATE-MT-2013",
+    "year": 2013,
+    "number": 49,
+    "section": "MT",
+    "type": "MCQ",
+    "marks": 2,
+    "subject": "Metallurgical Engineering",
+    "topic": "Core Metallurgy",
+    "content": {
+      "format": "latex",
+      "text": "How long (in h) will it take to double the depth at which 0.4 wt.% C is reached?",
+      "images": [
+        {
+          "src": "/questions/2013/images/q49_p9_clip1.png",
+          "alt": "GATE MT 2013 Question 49 (Page 9)",
+          "width": 1411,
+          "height": 203
+        },
+        {
+          "src": "/questions/2013/images/q49_p10_clip2.png",
+          "alt": "GATE MT 2013 Question 49 (Page 10)",
+          "width": 1411,
+          "height": 246
+        }
+      ]
+    },
+    "answer": null,
+    "explanation": null,
+    "verificationStatus": "pending",
+    "verificationFlags": [
+      "missing_answer_key"
+    ],
+    "source": {
+      "pdf": "/papers/2013.pdf",
+      "page": 9
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": "40"
+      },
+      {
+        "id": "B",
+        "text": "20"
+      },
+      {
+        "id": "C",
+        "text": "18"
+      },
+      {
+        "id": "D",
+        "text": "14\n2013                                                                                                                                                                METALLURGICAL ENGINEERING  -  MT\nCommon Data for Questions 50 and 51:\nIntegral enthalpy of mixing (in J/mol) of liquid (Cu, Zn) solution can be approximated by\n[Equation / expression shown in attached figure]\n= -19250xCuxZn"
+      }
+    ]
+  },
+  {
+    "id": "MT-2013-Q50",
+    "paperId": "GATE-MT-2013",
+    "year": 2013,
+    "number": 50,
+    "section": "MT",
+    "type": "MCQ",
+    "marks": 2,
+    "subject": "Thermodynamics & Rate Processes",
+    "topic": "Metallurgical Thermodynamics",
+    "content": {
+      "format": "latex",
+      "text": "The corresponding partial molar enthalpy of mixing (in J/mol) for Cu is",
+      "images": [
+        {
+          "src": "/questions/2013/images/q50_p10_clip1.png",
+          "alt": "GATE MT 2013 Question 50 (Page 10)",
+          "width": 1411,
+          "height": 213
+        }
+      ]
+    },
+    "answer": null,
+    "explanation": null,
+    "verificationStatus": "pending",
+    "verificationFlags": [
+      "missing_answer_key"
+    ],
+    "source": {
+      "pdf": "/papers/2013.pdf",
+      "page": 10
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": "19250"
+      },
+      {
+        "id": "B",
+        "text": "-19250"
+      },
+      {
+        "id": "C",
+        "text": "38500xZn-19250\n-19250"
+      },
+      {
+        "id": "D",
+        "text": "-19250"
+      }
+    ]
+  },
+  {
+    "id": "MT-2013-Q51",
+    "paperId": "GATE-MT-2013",
+    "year": 2013,
+    "number": 51,
+    "section": "MT",
+    "type": "MCQ",
+    "marks": 2,
+    "subject": "Metallurgical Engineering",
+    "topic": "Core Metallurgy",
+    "content": {
+      "format": "latex",
+      "text": "Assuming regular solution behaviour, the solution parameter (in J/mol) is",
+      "images": [
+        {
+          "src": "/questions/2013/images/q51_p10_clip1.png",
+          "alt": "GATE MT 2013 Question 51 (Page 10)",
+          "width": 1411,
+          "height": 462
+        }
+      ]
+    },
+    "answer": null,
+    "explanation": null,
+    "verificationStatus": "pending",
+    "verificationFlags": [
+      "missing_answer_key"
+    ],
+    "source": {
+      "pdf": "/papers/2013.pdf",
+      "page": 10
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": "-19250"
+      },
+      {
+        "id": "B",
+        "text": "-9625"
+      },
+      {
+        "id": "C",
+        "text": "13.75"
+      },
+      {
+        "id": "D",
+        "text": "2315.4\nLinked Answer Questions\nStatement for Linked Answer Questions 52 and 53:\nThe density and associated crystallinity for two polypropylene samples are as follows:\ndensity, g/cm^{3}\ncrystallinity, %\n[Equation / expression shown in attached figure]"
+      }
+    ]
+  },
+  {
+    "id": "MT-2013-Q52",
+    "paperId": "GATE-MT-2013",
+    "year": 2013,
+    "number": 52,
+    "section": "MT",
+    "type": "MCQ",
+    "marks": 2,
+    "subject": "Metallurgical Engineering",
+    "topic": "Core Metallurgy",
+    "content": {
+      "format": "latex",
+      "text": "Density of totally amorphous polypropylene is"
+    },
+    "answer": null,
+    "explanation": null,
+    "verificationStatus": "pending",
+    "verificationFlags": [
+      "missing_answer_key"
+    ],
+    "source": {
+      "pdf": "/papers/2013.pdf",
+      "page": 10
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": "0.64"
+      },
+      {
+        "id": "B",
+        "text": "0.74"
+      },
+      {
+        "id": "C",
+        "text": "0.84"
+      },
+      {
+        "id": "D",
+        "text": "0.94"
+      }
+    ]
+  },
+  {
+    "id": "MT-2013-Q53",
+    "paperId": "GATE-MT-2013",
+    "year": 2013,
+    "number": 53,
+    "section": "MT",
+    "type": "MCQ",
+    "marks": 2,
+    "subject": "Physical Metallurgy",
+    "topic": "Crystal Structures & Phase Diagrams",
+    "content": {
+      "format": "latex",
+      "text": "The percent crystallinity of polypropylene sample having a density of 1.3 g/cm^{3} is"
+    },
+    "answer": null,
+    "explanation": null,
+    "verificationStatus": "pending",
+    "verificationFlags": [
+      "missing_answer_key"
+    ],
+    "source": {
+      "pdf": "/papers/2013.pdf",
+      "page": 10
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": "54"
+      },
+      {
+        "id": "B",
+        "text": "64"
+      },
+      {
+        "id": "C",
+        "text": "74"
+      },
+      {
+        "id": "D",
+        "text": "84\nStatement for Linked Answer Questions 54 and 55:\nAn edge dislocation is present in α-Fe.  Atomic diameter of iron atom is 0.25 nm and its shear modulus is\n70 GPa."
+      }
+    ]
+  },
+  {
+    "id": "MT-2013-Q54",
+    "paperId": "GATE-MT-2013",
+    "year": 2013,
+    "number": 54,
+    "section": "MT",
+    "type": "MCQ",
+    "marks": 2,
+    "subject": "Physical Metallurgy",
+    "topic": "Crystal Structures & Phase Diagrams",
+    "content": {
+      "format": "latex",
+      "text": "Modulus of the Burgers vector (in nm) is"
+    },
+    "answer": null,
+    "explanation": null,
+    "verificationStatus": "pending",
+    "verificationFlags": [
+      "missing_answer_key"
+    ],
+    "source": {
+      "pdf": "/papers/2013.pdf",
+      "page": 10
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": "0.125"
+      },
+      {
+        "id": "B",
+        "text": "0.25"
+      },
+      {
+        "id": "C",
+        "text": "0.50"
+      },
+      {
+        "id": "D",
+        "text": "0.625"
+      }
+    ]
+  },
+  {
+    "id": "MT-2013-Q55",
+    "paperId": "GATE-MT-2013",
+    "year": 2013,
+    "number": 55,
+    "section": "MT",
+    "type": "MCQ",
+    "marks": 2,
+    "subject": "Physical Metallurgy",
+    "topic": "Crystal Structures & Phase Diagrams",
+    "content": {
+      "format": "latex",
+      "text": "Energy (in J/m) of the dislocation is"
+    },
+    "answer": null,
+    "explanation": null,
+    "verificationStatus": "pending",
+    "verificationFlags": [
+      "missing_answer_key"
+    ],
+    "source": {
+      "pdf": "/papers/2013.pdf",
+      "page": 10
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": "0.5 × 10^{-9}"
+      },
+      {
+        "id": "B",
+        "text": "1.1 × 10^{-9}"
+      },
+      {
+        "id": "C",
+        "text": "2.2 × 10^{-9}"
+      },
+      {
+        "id": "D",
+        "text": "4.4 × 10^{-9}\n2013                                                                                                                                                                METALLURGICAL ENGINEERING  -  MT\nGeneral Aptitude (GA) Questions"
+      }
+    ]
+  },
+  {
+    "id": "MT-2013-Q56",
+    "paperId": "GATE-MT-2013",
+    "year": 2013,
+    "number": 56,
+    "section": "MT",
+    "type": "MCQ",
+    "marks": 1,
+    "subject": "Metallurgical Engineering",
+    "topic": "Core Metallurgy",
+    "content": {
+      "format": "latex",
+      "text": "A number is as much greater than 75 as it is smaller than 117. The number is:"
+    },
+    "answer": null,
+    "explanation": null,
+    "verificationStatus": "pending",
+    "verificationFlags": [
+      "missing_answer_key"
+    ],
+    "source": {
+      "pdf": "/papers/2013.pdf",
+      "page": 11
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": "91"
+      },
+      {
+        "id": "B",
+        "text": "93"
+      },
+      {
+        "id": "C",
+        "text": "89"
+      },
+      {
+        "id": "D",
+        "text": "96"
+      }
+    ]
+  },
+  {
+    "id": "MT-2013-Q57",
+    "paperId": "GATE-MT-2013",
+    "year": 2013,
+    "number": 57,
+    "section": "MT",
+    "type": "MCQ",
+    "marks": 1,
+    "subject": "Metallurgical Engineering",
+    "topic": "Core Metallurgy",
+    "content": {
+      "format": "latex",
+      "text": "The professor ordered to the students to go out of the class.\nI                     II                     III                         IV\nWhich of the above underlined parts of the sentence is grammatically incorrect?"
+    },
+    "answer": null,
+    "explanation": null,
+    "verificationStatus": "pending",
+    "verificationFlags": [
+      "missing_answer_key"
+    ],
+    "source": {
+      "pdf": "/papers/2013.pdf",
+      "page": 11
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": "I"
+      },
+      {
+        "id": "B",
+        "text": "II"
+      },
+      {
+        "id": "C",
+        "text": "III"
+      },
+      {
+        "id": "D",
+        "text": "IV"
+      }
+    ]
+  },
+  {
+    "id": "MT-2013-Q58",
+    "paperId": "GATE-MT-2013",
+    "year": 2013,
+    "number": 58,
+    "section": "MT",
+    "type": "MCQ",
+    "marks": 1,
+    "subject": "Metallurgical Engineering",
+    "topic": "Core Metallurgy",
+    "content": {
+      "format": "latex",
+      "text": "Which of the following options is the closest in meaning to the word given below:\nPrimeval",
+      "images": [
+        {
+          "src": "/questions/2013/images/q58_p11_clip1.png",
+          "alt": "GATE MT 2013 Question 58 (Page 11)",
+          "width": 1411,
+          "height": 206
+        }
+      ]
+    },
+    "answer": null,
+    "explanation": null,
+    "verificationStatus": "pending",
+    "verificationFlags": [
+      "missing_answer_key"
+    ],
+    "source": {
+      "pdf": "/papers/2013.pdf",
+      "page": 11
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": "Modern"
+      },
+      {
+        "id": "B",
+        "text": "Historic"
+      },
+      {
+        "id": "C",
+        "text": "Primitive"
+      },
+      {
+        "id": "D",
+        "text": "Antique"
+      }
+    ]
+  },
+  {
+    "id": "MT-2013-Q59",
+    "paperId": "GATE-MT-2013",
+    "year": 2013,
+    "number": 59,
+    "section": "MT",
+    "type": "MCQ",
+    "marks": 1,
+    "subject": "Extractive Metallurgy",
+    "topic": "Iron, Steel & Non-Ferrous Extraction",
+    "content": {
+      "format": "latex",
+      "text": "Friendship, no matter how _________it is, has its limitations."
+    },
+    "answer": null,
+    "explanation": null,
+    "verificationStatus": "pending",
+    "verificationFlags": [
+      "missing_answer_key"
+    ],
+    "source": {
+      "pdf": "/papers/2013.pdf",
+      "page": 11
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": "cordial"
+      },
+      {
+        "id": "B",
+        "text": "intimate"
+      },
+      {
+        "id": "C",
+        "text": "secret"
+      },
+      {
+        "id": "D",
+        "text": "pleasant"
+      }
+    ]
+  },
+  {
+    "id": "MT-2013-Q60",
+    "paperId": "GATE-MT-2013",
+    "year": 2013,
+    "number": 60,
+    "section": "MT",
+    "type": "MCQ",
+    "marks": 1,
+    "subject": "Metallurgical Engineering",
+    "topic": "Core Metallurgy",
+    "content": {
+      "format": "latex",
+      "text": "Select the pair that best expresses a relationship similar to that expressed in the pair:\nMedicine: Health"
+    },
+    "answer": null,
+    "explanation": null,
+    "verificationStatus": "pending",
+    "verificationFlags": [
+      "missing_answer_key"
+    ],
+    "source": {
+      "pdf": "/papers/2013.pdf",
+      "page": 11
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": "Science: Experiment"
+      },
+      {
+        "id": "B",
+        "text": "Wealth: Peace"
+      },
+      {
+        "id": "C",
+        "text": "Education: Knowledge"
+      },
+      {
+        "id": "D",
+        "text": "Money: Happiness"
+      }
+    ]
+  },
+  {
+    "id": "MT-2013-Q61",
+    "paperId": "GATE-MT-2013",
+    "year": 2013,
+    "number": 61,
+    "section": "MT",
+    "type": "MCQ",
+    "marks": 2,
+    "subject": "Metallurgical Engineering",
+    "topic": "Core Metallurgy",
+    "content": {
+      "format": "latex",
+      "text": "X and Y are two positive real numbers such that 2\n\n6 and\n2\n8. For which of the\nfollowing values of , the function ,3\n6 will give maximum value?",
+      "images": [
+        {
+          "src": "/questions/2013/images/q61_p11_clip1.png",
+          "alt": "GATE MT 2013 Question 61 (Page 11)",
+          "width": 1411,
+          "height": 307
+        }
+      ]
+    },
+    "answer": null,
+    "explanation": null,
+    "verificationStatus": "pending",
+    "verificationFlags": [
+      "missing_answer_key"
+    ],
+    "source": {
+      "pdf": "/papers/2013.pdf",
+      "page": 11
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": "(4/3, 10/3)"
+      },
+      {
+        "id": "B",
+        "text": "(8/3, 20/3)"
+      },
+      {
+        "id": "C",
+        "text": "(8/3, 10/3)"
+      },
+      {
+        "id": "D",
+        "text": "(4/3, 20/3)"
+      }
+    ]
+  },
+  {
+    "id": "MT-2013-Q62",
+    "paperId": "GATE-MT-2013",
+    "year": 2013,
+    "number": 62,
+    "section": "MT",
+    "type": "MCQ",
+    "marks": 2,
+    "subject": "Metallurgical Engineering",
+    "topic": "Core Metallurgy",
+    "content": {
+      "format": "latex",
+      "text": "If |4\n7| 5 then the values of 2 || | \n| is:",
+      "images": [
+        {
+          "src": "/questions/2013/images/q62_p11_clip1.png",
+          "alt": "GATE MT 2013 Question 62 (Page 11)",
+          "width": 1411,
+          "height": 307
+        },
+        {
+          "src": "/questions/2013/images/q62_p12_clip2.png",
+          "alt": "GATE MT 2013 Question 62 (Page 12)",
+          "width": 1411,
+          "height": 73
+        }
+      ]
+    },
+    "answer": null,
+    "explanation": null,
+    "verificationStatus": "pending",
+    "verificationFlags": [
+      "missing_answer_key"
+    ],
+    "source": {
+      "pdf": "/papers/2013.pdf",
+      "page": 11
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": "2, 1/3"
+      },
+      {
+        "id": "B",
+        "text": "1/2, 3"
+      },
+      {
+        "id": "C",
+        "text": "3/2, 9"
+      },
+      {
+        "id": "D",
+        "text": "2/3, 9\n2013                                                                                                                                                                METALLURGICAL ENGINEERING  -  MT"
+      }
+    ]
+  },
+  {
+    "id": "MT-2013-Q63",
+    "paperId": "GATE-MT-2013",
+    "year": 2013,
+    "number": 63,
+    "section": "MT",
+    "type": "MCQ",
+    "marks": 2,
+    "subject": "Metallurgical Engineering",
+    "topic": "Core Metallurgy",
+    "content": {
+      "format": "latex",
+      "text": "Following table provides figures (in rupees) on annual expenditure of a firm for two years - 2010\nand 2011.\nCategory\n2010\n2011\nRaw material\n5200\n6240\nPower & fuel\n7000\n9450\nSalary & wages\n9000\n12600\nPlant & machinery\n20000\n25000\nAdvertising\n15000\n19500\nResearch & Development\n22000\n26400\nIn 2011, which of the following two categories have registered increase by same percentage?"
+    },
+    "answer": null,
+    "explanation": null,
+    "verificationStatus": "pending",
+    "verificationFlags": [
+      "missing_answer_key"
+    ],
+    "source": {
+      "pdf": "/papers/2013.pdf",
+      "page": 12
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": "Raw material and Salary & wages"
+      },
+      {
+        "id": "B",
+        "text": "Salary & wages and Advertising"
+      },
+      {
+        "id": "C",
+        "text": "Power & fuel and Advertising"
+      },
+      {
+        "id": "D",
+        "text": "Raw material and Research & Development"
+      }
+    ]
+  },
+  {
+    "id": "MT-2013-Q64",
+    "paperId": "GATE-MT-2013",
+    "year": 2013,
+    "number": 64,
+    "section": "MT",
+    "type": "MCQ",
+    "marks": 2,
+    "subject": "Metallurgical Engineering",
+    "topic": "Core Metallurgy",
+    "content": {
+      "format": "latex",
+      "text": "A firm is selling its product at Rs. 60 per unit. The total cost of production is Rs. 100 and firm is\nearning total profit of Rs. 500. Later, the total cost increased by 30%. By what percentage the price\nshould be increased to maintained the same profit level."
+    },
+    "answer": null,
+    "explanation": null,
+    "verificationStatus": "pending",
+    "verificationFlags": [
+      "missing_answer_key"
+    ],
+    "source": {
+      "pdf": "/papers/2013.pdf",
+      "page": 12
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": "5"
+      },
+      {
+        "id": "B",
+        "text": "10"
+      },
+      {
+        "id": "C",
+        "text": "15"
+      },
+      {
+        "id": "D",
+        "text": "30"
+      }
+    ]
+  },
+  {
+    "id": "MT-2013-Q65",
+    "paperId": "GATE-MT-2013",
+    "year": 2013,
+    "number": 65,
+    "section": "MT",
+    "type": "MCQ",
+    "marks": 2,
+    "subject": "Metallurgical Engineering",
+    "topic": "Core Metallurgy",
+    "content": {
+      "format": "latex",
+      "text": "Abhishek is elder to Savar.\nSavar is younger to Anshul.\nWhich of the given conclusions is logically valid and is inferred from the above\nstatements?"
+    },
+    "answer": null,
+    "explanation": null,
+    "verificationStatus": "pending",
+    "verificationFlags": [
+      "missing_answer_key"
+    ],
+    "source": {
+      "pdf": "/papers/2013.pdf",
+      "page": 12
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": "Abhishek is elder to Anshul"
+      },
+      {
+        "id": "B",
+        "text": "Anshul is elder to Abhishek"
+      },
+      {
+        "id": "C",
+        "text": "Abhishek and Anshul are of the same age"
+      },
+      {
+        "id": "D",
+        "text": "No conclusion follows\nEND OF THE QUESTION PAPER"
+      }
+    ]
+  }
+]

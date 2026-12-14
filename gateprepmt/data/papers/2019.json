@@ -1,0 +1,18 @@
+{
+  "id": "GATE-MT-2019",
+  "year": 2019,
+  "title": "GATE Metallurgical Engineering (MT) 2019",
+  "subject": "Metallurgical Engineering",
+  "durationMinutes": 180,
+  "totalQuestions": 65,
+  "totalMarks": 100,
+  "pdfUrl": "/papers/2019.pdf",
+  "availabilityStatus": "available",
+  "markingScheme": {
+    "mcq1MarkNegative": 0.333333,
+    "mcq2MarkNegative": 0.666667,
+    "msqNegative": 0,
+    "msqPartialCredit": false,
+    "natNegative": 0
+  }
+}

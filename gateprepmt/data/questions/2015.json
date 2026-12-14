@@ -1,0 +1,3159 @@
+[
+  {
+    "id": "MT-2015-Q01",
+    "paperId": "GATE-MT-2015",
+    "year": 2015,
+    "number": 1,
+    "section": "GA",
+    "type": "MCQ",
+    "marks": 1,
+    "subject": "General Aptitude",
+    "topic": "Quantitative & Analytical Aptitude",
+    "content": {
+      "format": "latex",
+      "text": "",
+      "images": [
+        {
+          "src": "/questions/2015/images/q01_p2_clip1.png",
+          "alt": "GATE MT 2015 Question 1 (Page 2)",
+          "width": 1367,
+          "height": 520
+        }
+      ]
+    },
+    "answer": null,
+    "explanation": null,
+    "verificationStatus": "pending",
+    "verificationFlags": [
+      "visual_question_render",
+      "missing_answer_key"
+    ],
+    "source": {
+      "pdf": "/papers/2015.pdf",
+      "page": 2
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": "Option A"
+      },
+      {
+        "id": "B",
+        "text": "Option B"
+      },
+      {
+        "id": "C",
+        "text": "Option C"
+      },
+      {
+        "id": "D",
+        "text": "Option D"
+      }
+    ]
+  },
+  {
+    "id": "MT-2015-Q02",
+    "paperId": "GATE-MT-2015",
+    "year": 2015,
+    "number": 2,
+    "section": "GA",
+    "type": "MCQ",
+    "marks": 1,
+    "subject": "General Aptitude",
+    "topic": "Quantitative & Analytical Aptitude",
+    "content": {
+      "format": "latex",
+      "text": "",
+      "images": [
+        {
+          "src": "/questions/2015/images/q02_p2_clip1.png",
+          "alt": "GATE MT 2015 Question 2 (Page 2)",
+          "width": 1367,
+          "height": 408
+        },
+        {
+          "src": "/questions/2015/images/q02_p3_clip2.png",
+          "alt": "GATE MT 2015 Question 2 (Page 3)",
+          "width": 1367,
+          "height": 537
+        }
+      ]
+    },
+    "answer": null,
+    "explanation": null,
+    "verificationStatus": "pending",
+    "verificationFlags": [
+      "visual_question_render",
+      "missing_answer_key"
+    ],
+    "source": {
+      "pdf": "/papers/2015.pdf",
+      "page": 2
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": "Option A"
+      },
+      {
+        "id": "B",
+        "text": "Option B"
+      },
+      {
+        "id": "C",
+        "text": "Option C"
+      },
+      {
+        "id": "D",
+        "text": "Option D"
+      }
+    ]
+  },
+  {
+    "id": "MT-2015-Q04",
+    "paperId": "GATE-MT-2015",
+    "year": 2015,
+    "number": 4,
+    "section": "GA",
+    "type": "MCQ",
+    "marks": 1,
+    "subject": "General Aptitude",
+    "topic": "Quantitative & Analytical Aptitude",
+    "content": {
+      "format": "latex",
+      "text": "",
+      "images": [
+        {
+          "src": "/questions/2015/images/q04_p3_clip1.png",
+          "alt": "GATE MT 2015 Question 4 (Page 3)",
+          "width": 1367,
+          "height": 689
+        }
+      ]
+    },
+    "answer": null,
+    "explanation": null,
+    "verificationStatus": "pending",
+    "verificationFlags": [
+      "visual_question_render",
+      "missing_answer_key"
+    ],
+    "source": {
+      "pdf": "/papers/2015.pdf",
+      "page": 3
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": "Option A"
+      },
+      {
+        "id": "B",
+        "text": "Option B"
+      },
+      {
+        "id": "C",
+        "text": "Option C"
+      },
+      {
+        "id": "D",
+        "text": "Option D"
+      }
+    ]
+  },
+  {
+    "id": "MT-2015-Q05",
+    "paperId": "GATE-MT-2015",
+    "year": 2015,
+    "number": 5,
+    "section": "GA",
+    "type": "MCQ",
+    "marks": 1,
+    "subject": "General Aptitude",
+    "topic": "Quantitative & Analytical Aptitude",
+    "content": {
+      "format": "latex",
+      "text": "",
+      "images": [
+        {
+          "src": "/questions/2015/images/q05_p3_clip1.png",
+          "alt": "GATE MT 2015 Question 5 (Page 3)",
+          "width": 1367,
+          "height": 582
+        }
+      ]
+    },
+    "answer": null,
+    "explanation": null,
+    "verificationStatus": "pending",
+    "verificationFlags": [
+      "visual_question_render",
+      "missing_answer_key"
+    ],
+    "source": {
+      "pdf": "/papers/2015.pdf",
+      "page": 3
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": "Option A"
+      },
+      {
+        "id": "B",
+        "text": "Option B"
+      },
+      {
+        "id": "C",
+        "text": "Option C"
+      },
+      {
+        "id": "D",
+        "text": "Option D"
+      }
+    ]
+  },
+  {
+    "id": "MT-2015-Q06",
+    "paperId": "GATE-MT-2015",
+    "year": 2015,
+    "number": 6,
+    "section": "GA",
+    "type": "MCQ",
+    "marks": 2,
+    "subject": "General Aptitude",
+    "topic": "Quantitative & Analytical Aptitude",
+    "content": {
+      "format": "latex",
+      "text": "",
+      "images": [
+        {
+          "src": "/questions/2015/images/q06_p3_clip1.png",
+          "alt": "GATE MT 2015 Question 6 (Page 3)",
+          "width": 1367,
+          "height": 255
+        },
+        {
+          "src": "/questions/2015/images/q06_p4_clip2.png",
+          "alt": "GATE MT 2015 Question 6 (Page 4)",
+          "width": 1367,
+          "height": 589
+        }
+      ]
+    },
+    "answer": null,
+    "explanation": null,
+    "verificationStatus": "pending",
+    "verificationFlags": [
+      "visual_question_render",
+      "missing_answer_key"
+    ],
+    "source": {
+      "pdf": "/papers/2015.pdf",
+      "page": 3
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": "Option A"
+      },
+      {
+        "id": "B",
+        "text": "Option B"
+      },
+      {
+        "id": "C",
+        "text": "Option C"
+      },
+      {
+        "id": "D",
+        "text": "Option D"
+      }
+    ]
+  },
+  {
+    "id": "MT-2015-Q07",
+    "paperId": "GATE-MT-2015",
+    "year": 2015,
+    "number": 7,
+    "section": "GA",
+    "type": "MCQ",
+    "marks": 2,
+    "subject": "General Aptitude",
+    "topic": "Quantitative & Analytical Aptitude",
+    "content": {
+      "format": "latex",
+      "text": "",
+      "images": [
+        {
+          "src": "/questions/2015/images/q07_p4_clip1.png",
+          "alt": "GATE MT 2015 Question 7 (Page 4)",
+          "width": 1367,
+          "height": 810
+        }
+      ]
+    },
+    "answer": null,
+    "explanation": null,
+    "verificationStatus": "pending",
+    "verificationFlags": [
+      "visual_question_render",
+      "missing_answer_key"
+    ],
+    "source": {
+      "pdf": "/papers/2015.pdf",
+      "page": 4
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": "Option A"
+      },
+      {
+        "id": "B",
+        "text": "Option B"
+      },
+      {
+        "id": "C",
+        "text": "Option C"
+      },
+      {
+        "id": "D",
+        "text": "Option D"
+      }
+    ]
+  },
+  {
+    "id": "MT-2015-Q08",
+    "paperId": "GATE-MT-2015",
+    "year": 2015,
+    "number": 8,
+    "section": "GA",
+    "type": "NAT",
+    "marks": 2,
+    "subject": "General Aptitude",
+    "topic": "Quantitative & Analytical Aptitude",
+    "content": {
+      "format": "latex",
+      "text": "",
+      "images": [
+        {
+          "src": "/questions/2015/images/q08_p4_clip1.png",
+          "alt": "GATE MT 2015 Question 8 (Page 4)",
+          "width": 1367,
+          "height": 663
+        },
+        {
+          "src": "/questions/2015/images/q08_p5_clip2.png",
+          "alt": "GATE MT 2015 Question 8 (Page 5)",
+          "width": 1367,
+          "height": 82
+        }
+      ]
+    },
+    "answer": {
+      "min": 280.0,
+      "max": 280.0,
+      "exact": 280.0
+    },
+    "explanation": null,
+    "verificationStatus": "verified",
+    "verificationFlags": [
+      "visual_question_render"
+    ],
+    "source": {
+      "pdf": "/papers/2015.pdf",
+      "page": 4
+    }
+  },
+  {
+    "id": "MT-2015-Q09",
+    "paperId": "GATE-MT-2015",
+    "year": 2015,
+    "number": 9,
+    "section": "GA",
+    "type": "MCQ",
+    "marks": 2,
+    "subject": "General Aptitude",
+    "topic": "Quantitative & Analytical Aptitude",
+    "content": {
+      "format": "latex",
+      "text": "",
+      "images": [
+        {
+          "src": "/questions/2015/images/q09_p5_clip1.png",
+          "alt": "GATE MT 2015 Question 9 (Page 5)",
+          "width": 1367,
+          "height": 559
+        }
+      ]
+    },
+    "answer": null,
+    "explanation": null,
+    "verificationStatus": "pending",
+    "verificationFlags": [
+      "visual_question_render",
+      "missing_answer_key"
+    ],
+    "source": {
+      "pdf": "/papers/2015.pdf",
+      "page": 5
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": "Option A"
+      },
+      {
+        "id": "B",
+        "text": "Option B"
+      },
+      {
+        "id": "C",
+        "text": "Option C"
+      },
+      {
+        "id": "D",
+        "text": "Option D"
+      }
+    ]
+  },
+  {
+    "id": "MT-2015-Q10",
+    "paperId": "GATE-MT-2015",
+    "year": 2015,
+    "number": 10,
+    "section": "GA",
+    "type": "MCQ",
+    "marks": 2,
+    "subject": "General Aptitude",
+    "topic": "Quantitative & Analytical Aptitude",
+    "content": {
+      "format": "latex",
+      "text": "",
+      "images": [
+        {
+          "src": "/questions/2015/images/q10_p5_clip1.png",
+          "alt": "GATE MT 2015 Question 10 (Page 5)",
+          "width": 1367,
+          "height": 846
+        }
+      ]
+    },
+    "answer": null,
+    "explanation": null,
+    "verificationStatus": "pending",
+    "verificationFlags": [
+      "visual_question_render",
+      "missing_answer_key"
+    ],
+    "source": {
+      "pdf": "/papers/2015.pdf",
+      "page": 5
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": "Option A"
+      },
+      {
+        "id": "B",
+        "text": "Option B"
+      },
+      {
+        "id": "C",
+        "text": "Option C"
+      },
+      {
+        "id": "D",
+        "text": "Option D"
+      }
+    ]
+  },
+  {
+    "id": "MT-2015-Q11",
+    "paperId": "GATE-MT-2015",
+    "year": 2015,
+    "number": 11,
+    "section": "MT",
+    "type": "NAT",
+    "marks": 1,
+    "subject": "Metallurgical Engineering",
+    "topic": "Core Metallurgy",
+    "content": {
+      "format": "latex",
+      "text": "",
+      "images": [
+        {
+          "src": "/questions/2015/images/q11_p5_clip1.png",
+          "alt": "GATE MT 2015 Question 11 (Page 5)",
+          "width": 1367,
+          "height": 395
+        }
+      ]
+    },
+    "answer": {
+      "min": 3.1,
+      "max": 3.33,
+      "exact": null
+    },
+    "explanation": null,
+    "verificationStatus": "verified",
+    "verificationFlags": [
+      "visual_question_render"
+    ],
+    "source": {
+      "pdf": "/papers/2015.pdf",
+      "page": 5
+    }
+  },
+  {
+    "id": "MT-2015-Q12",
+    "paperId": "GATE-MT-2015",
+    "year": 2015,
+    "number": 12,
+    "section": "MT",
+    "type": "MCQ",
+    "marks": 1,
+    "subject": "Metallurgical Engineering",
+    "topic": "Core Metallurgy",
+    "content": {
+      "format": "latex",
+      "text": "",
+      "images": [
+        {
+          "src": "/questions/2015/images/q12_p5_clip1.png",
+          "alt": "GATE MT 2015 Question 12 (Page 5)",
+          "width": 1367,
+          "height": 182
+        },
+        {
+          "src": "/questions/2015/images/q12_p6_clip2.png",
+          "alt": "GATE MT 2015 Question 12 (Page 6)",
+          "width": 1367,
+          "height": 493
+        }
+      ]
+    },
+    "answer": null,
+    "explanation": null,
+    "verificationStatus": "pending",
+    "verificationFlags": [
+      "visual_question_render",
+      "missing_answer_key"
+    ],
+    "source": {
+      "pdf": "/papers/2015.pdf",
+      "page": 5
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": "Option A"
+      },
+      {
+        "id": "B",
+        "text": "Option B"
+      },
+      {
+        "id": "C",
+        "text": "Option C"
+      },
+      {
+        "id": "D",
+        "text": "Option D"
+      }
+    ]
+  },
+  {
+    "id": "MT-2015-Q13",
+    "paperId": "GATE-MT-2015",
+    "year": 2015,
+    "number": 13,
+    "section": "MT",
+    "type": "MCQ",
+    "marks": 1,
+    "subject": "Metallurgical Engineering",
+    "topic": "Core Metallurgy",
+    "content": {
+      "format": "latex",
+      "text": "",
+      "images": [
+        {
+          "src": "/questions/2015/images/q13_p6_clip1.png",
+          "alt": "GATE MT 2015 Question 13 (Page 6)",
+          "width": 1367,
+          "height": 449
+        }
+      ]
+    },
+    "answer": null,
+    "explanation": null,
+    "verificationStatus": "pending",
+    "verificationFlags": [
+      "visual_question_render",
+      "missing_answer_key"
+    ],
+    "source": {
+      "pdf": "/papers/2015.pdf",
+      "page": 6
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": "Option A"
+      },
+      {
+        "id": "B",
+        "text": "Option B"
+      },
+      {
+        "id": "C",
+        "text": "Option C"
+      },
+      {
+        "id": "D",
+        "text": "Option D"
+      }
+    ]
+  },
+  {
+    "id": "MT-2015-Q14",
+    "paperId": "GATE-MT-2015",
+    "year": 2015,
+    "number": 14,
+    "section": "MT",
+    "type": "MCQ",
+    "marks": 1,
+    "subject": "Metallurgical Engineering",
+    "topic": "Core Metallurgy",
+    "content": {
+      "format": "latex",
+      "text": "",
+      "images": [
+        {
+          "src": "/questions/2015/images/q14_p6_clip1.png",
+          "alt": "GATE MT 2015 Question 14 (Page 6)",
+          "width": 1367,
+          "height": 485
+        }
+      ]
+    },
+    "answer": null,
+    "explanation": null,
+    "verificationStatus": "pending",
+    "verificationFlags": [
+      "visual_question_render",
+      "missing_answer_key"
+    ],
+    "source": {
+      "pdf": "/papers/2015.pdf",
+      "page": 6
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": "Option A"
+      },
+      {
+        "id": "B",
+        "text": "Option B"
+      },
+      {
+        "id": "C",
+        "text": "Option C"
+      },
+      {
+        "id": "D",
+        "text": "Option D"
+      }
+    ]
+  },
+  {
+    "id": "MT-2015-Q15",
+    "paperId": "GATE-MT-2015",
+    "year": 2015,
+    "number": 15,
+    "section": "MT",
+    "type": "MCQ",
+    "marks": 1,
+    "subject": "Metallurgical Engineering",
+    "topic": "Core Metallurgy",
+    "content": {
+      "format": "latex",
+      "text": "",
+      "images": [
+        {
+          "src": "/questions/2015/images/q15_p6_clip1.png",
+          "alt": "GATE MT 2015 Question 15 (Page 6)",
+          "width": 1367,
+          "height": 550
+        }
+      ]
+    },
+    "answer": null,
+    "explanation": null,
+    "verificationStatus": "pending",
+    "verificationFlags": [
+      "visual_question_render",
+      "missing_answer_key"
+    ],
+    "source": {
+      "pdf": "/papers/2015.pdf",
+      "page": 6
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": "Option A"
+      },
+      {
+        "id": "B",
+        "text": "Option B"
+      },
+      {
+        "id": "C",
+        "text": "Option C"
+      },
+      {
+        "id": "D",
+        "text": "Option D"
+      }
+    ]
+  },
+  {
+    "id": "MT-2015-Q16",
+    "paperId": "GATE-MT-2015",
+    "year": 2015,
+    "number": 16,
+    "section": "MT",
+    "type": "MCQ",
+    "marks": 1,
+    "subject": "Metallurgical Engineering",
+    "topic": "Core Metallurgy",
+    "content": {
+      "format": "latex",
+      "text": "",
+      "images": [
+        {
+          "src": "/questions/2015/images/q16_p6_clip1.png",
+          "alt": "GATE MT 2015 Question 16 (Page 6)",
+          "width": 1367,
+          "height": 87
+        },
+        {
+          "src": "/questions/2015/images/q16_p7_clip2.png",
+          "alt": "GATE MT 2015 Question 16 (Page 7)",
+          "width": 1367,
+          "height": 1269
+        }
+      ]
+    },
+    "answer": null,
+    "explanation": null,
+    "verificationStatus": "pending",
+    "verificationFlags": [
+      "visual_question_render",
+      "missing_answer_key"
+    ],
+    "source": {
+      "pdf": "/papers/2015.pdf",
+      "page": 6
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": "Option A"
+      },
+      {
+        "id": "B",
+        "text": "Option B"
+      },
+      {
+        "id": "C",
+        "text": "Option C"
+      },
+      {
+        "id": "D",
+        "text": "Option D"
+      }
+    ]
+  },
+  {
+    "id": "MT-2015-Q17",
+    "paperId": "GATE-MT-2015",
+    "year": 2015,
+    "number": 17,
+    "section": "MT",
+    "type": "MCQ",
+    "marks": 1,
+    "subject": "Metallurgical Engineering",
+    "topic": "Core Metallurgy",
+    "content": {
+      "format": "latex",
+      "text": "",
+      "images": [
+        {
+          "src": "/questions/2015/images/q17_p7_clip1.png",
+          "alt": "GATE MT 2015 Question 17 (Page 7)",
+          "width": 1367,
+          "height": 488
+        }
+      ]
+    },
+    "answer": null,
+    "explanation": null,
+    "verificationStatus": "pending",
+    "verificationFlags": [
+      "visual_question_render",
+      "missing_answer_key"
+    ],
+    "source": {
+      "pdf": "/papers/2015.pdf",
+      "page": 7
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": "Option A"
+      },
+      {
+        "id": "B",
+        "text": "Option B"
+      },
+      {
+        "id": "C",
+        "text": "Option C"
+      },
+      {
+        "id": "D",
+        "text": "Option D"
+      }
+    ]
+  },
+  {
+    "id": "MT-2015-Q18",
+    "paperId": "GATE-MT-2015",
+    "year": 2015,
+    "number": 18,
+    "section": "MT",
+    "type": "MCQ",
+    "marks": 1,
+    "subject": "Metallurgical Engineering",
+    "topic": "Core Metallurgy",
+    "content": {
+      "format": "latex",
+      "text": "",
+      "images": [
+        {
+          "src": "/questions/2015/images/q18_p7_clip1.png",
+          "alt": "GATE MT 2015 Question 18 (Page 7)",
+          "width": 1367,
+          "height": 305
+        },
+        {
+          "src": "/questions/2015/images/q18_p8_clip2.png",
+          "alt": "GATE MT 2015 Question 18 (Page 8)",
+          "width": 1367,
+          "height": 268
+        }
+      ]
+    },
+    "answer": null,
+    "explanation": null,
+    "verificationStatus": "pending",
+    "verificationFlags": [
+      "visual_question_render",
+      "missing_answer_key"
+    ],
+    "source": {
+      "pdf": "/papers/2015.pdf",
+      "page": 7
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": "Option A"
+      },
+      {
+        "id": "B",
+        "text": "Option B"
+      },
+      {
+        "id": "C",
+        "text": "Option C"
+      },
+      {
+        "id": "D",
+        "text": "Option D"
+      }
+    ]
+  },
+  {
+    "id": "MT-2015-Q19",
+    "paperId": "GATE-MT-2015",
+    "year": 2015,
+    "number": 19,
+    "section": "MT",
+    "type": "MCQ",
+    "marks": 1,
+    "subject": "Metallurgical Engineering",
+    "topic": "Core Metallurgy",
+    "content": {
+      "format": "latex",
+      "text": "",
+      "images": [
+        {
+          "src": "/questions/2015/images/q19_p8_clip1.png",
+          "alt": "GATE MT 2015 Question 19 (Page 8)",
+          "width": 1367,
+          "height": 611
+        }
+      ]
+    },
+    "answer": null,
+    "explanation": null,
+    "verificationStatus": "pending",
+    "verificationFlags": [
+      "visual_question_render",
+      "missing_answer_key"
+    ],
+    "source": {
+      "pdf": "/papers/2015.pdf",
+      "page": 8
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": "Option A"
+      },
+      {
+        "id": "B",
+        "text": "Option B"
+      },
+      {
+        "id": "C",
+        "text": "Option C"
+      },
+      {
+        "id": "D",
+        "text": "Option D"
+      }
+    ]
+  },
+  {
+    "id": "MT-2015-Q20",
+    "paperId": "GATE-MT-2015",
+    "year": 2015,
+    "number": 20,
+    "section": "MT",
+    "type": "MCQ",
+    "marks": 1,
+    "subject": "Metallurgical Engineering",
+    "topic": "Core Metallurgy",
+    "content": {
+      "format": "latex",
+      "text": "",
+      "images": [
+        {
+          "src": "/questions/2015/images/q20_p8_clip1.png",
+          "alt": "GATE MT 2015 Question 20 (Page 8)",
+          "width": 1367,
+          "height": 572
+        }
+      ]
+    },
+    "answer": null,
+    "explanation": null,
+    "verificationStatus": "pending",
+    "verificationFlags": [
+      "visual_question_render",
+      "missing_answer_key"
+    ],
+    "source": {
+      "pdf": "/papers/2015.pdf",
+      "page": 8
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": "Option A"
+      },
+      {
+        "id": "B",
+        "text": "Option B"
+      },
+      {
+        "id": "C",
+        "text": "Option C"
+      },
+      {
+        "id": "D",
+        "text": "Option D"
+      }
+    ]
+  },
+  {
+    "id": "MT-2015-Q21",
+    "paperId": "GATE-MT-2015",
+    "year": 2015,
+    "number": 21,
+    "section": "MT",
+    "type": "MCQ",
+    "marks": 1,
+    "subject": "Metallurgical Engineering",
+    "topic": "Core Metallurgy",
+    "content": {
+      "format": "latex",
+      "text": "",
+      "images": [
+        {
+          "src": "/questions/2015/images/q21_p8_clip1.png",
+          "alt": "GATE MT 2015 Question 21 (Page 8)",
+          "width": 1367,
+          "height": 612
+        },
+        {
+          "src": "/questions/2015/images/q21_p9_clip2.png",
+          "alt": "GATE MT 2015 Question 21 (Page 9)",
+          "width": 1367,
+          "height": 1269
+        }
+      ]
+    },
+    "answer": null,
+    "explanation": null,
+    "verificationStatus": "pending",
+    "verificationFlags": [
+      "visual_question_render",
+      "missing_answer_key"
+    ],
+    "source": {
+      "pdf": "/papers/2015.pdf",
+      "page": 8
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": "Option A"
+      },
+      {
+        "id": "B",
+        "text": "Option B"
+      },
+      {
+        "id": "C",
+        "text": "Option C"
+      },
+      {
+        "id": "D",
+        "text": "Option D"
+      }
+    ]
+  },
+  {
+    "id": "MT-2015-Q22",
+    "paperId": "GATE-MT-2015",
+    "year": 2015,
+    "number": 22,
+    "section": "MT",
+    "type": "MCQ",
+    "marks": 1,
+    "subject": "Metallurgical Engineering",
+    "topic": "Core Metallurgy",
+    "content": {
+      "format": "latex",
+      "text": "",
+      "images": [
+        {
+          "src": "/questions/2015/images/q22_p9_clip1.png",
+          "alt": "GATE MT 2015 Question 22 (Page 9)",
+          "width": 1367,
+          "height": 792
+        },
+        {
+          "src": "/questions/2015/images/q22_p10_clip2.png",
+          "alt": "GATE MT 2015 Question 22 (Page 10)",
+          "width": 1367,
+          "height": 1278
+        }
+      ]
+    },
+    "answer": null,
+    "explanation": null,
+    "verificationStatus": "pending",
+    "verificationFlags": [
+      "visual_question_render",
+      "missing_answer_key"
+    ],
+    "source": {
+      "pdf": "/papers/2015.pdf",
+      "page": 9
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": "Option A"
+      },
+      {
+        "id": "B",
+        "text": "Option B"
+      },
+      {
+        "id": "C",
+        "text": "Option C"
+      },
+      {
+        "id": "D",
+        "text": "Option D"
+      }
+    ]
+  },
+  {
+    "id": "MT-2015-Q23",
+    "paperId": "GATE-MT-2015",
+    "year": 2015,
+    "number": 23,
+    "section": "MT",
+    "type": "MCQ",
+    "marks": 1,
+    "subject": "Metallurgical Engineering",
+    "topic": "Core Metallurgy",
+    "content": {
+      "format": "latex",
+      "text": "",
+      "images": [
+        {
+          "src": "/questions/2015/images/q23_p10_clip1.png",
+          "alt": "GATE MT 2015 Question 23 (Page 10)",
+          "width": 1367,
+          "height": 509
+        }
+      ]
+    },
+    "answer": null,
+    "explanation": null,
+    "verificationStatus": "pending",
+    "verificationFlags": [
+      "visual_question_render",
+      "missing_answer_key"
+    ],
+    "source": {
+      "pdf": "/papers/2015.pdf",
+      "page": 10
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": "Option A"
+      },
+      {
+        "id": "B",
+        "text": "Option B"
+      },
+      {
+        "id": "C",
+        "text": "Option C"
+      },
+      {
+        "id": "D",
+        "text": "Option D"
+      }
+    ]
+  },
+  {
+    "id": "MT-2015-Q24",
+    "paperId": "GATE-MT-2015",
+    "year": 2015,
+    "number": 24,
+    "section": "MT",
+    "type": "MCQ",
+    "marks": 1,
+    "subject": "Metallurgical Engineering",
+    "topic": "Core Metallurgy",
+    "content": {
+      "format": "latex",
+      "text": "",
+      "images": [
+        {
+          "src": "/questions/2015/images/q24_p10_clip1.png",
+          "alt": "GATE MT 2015 Question 24 (Page 10)",
+          "width": 1367,
+          "height": 275
+        },
+        {
+          "src": "/questions/2015/images/q24_p11_clip2.png",
+          "alt": "GATE MT 2015 Question 24 (Page 11)",
+          "width": 1367,
+          "height": 268
+        }
+      ]
+    },
+    "answer": null,
+    "explanation": null,
+    "verificationStatus": "pending",
+    "verificationFlags": [
+      "visual_question_render",
+      "missing_answer_key"
+    ],
+    "source": {
+      "pdf": "/papers/2015.pdf",
+      "page": 10
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": "Option A"
+      },
+      {
+        "id": "B",
+        "text": "Option B"
+      },
+      {
+        "id": "C",
+        "text": "Option C"
+      },
+      {
+        "id": "D",
+        "text": "Option D"
+      }
+    ]
+  },
+  {
+    "id": "MT-2015-Q25",
+    "paperId": "GATE-MT-2015",
+    "year": 2015,
+    "number": 25,
+    "section": "MT",
+    "type": "MCQ",
+    "marks": 1,
+    "subject": "Metallurgical Engineering",
+    "topic": "Core Metallurgy",
+    "content": {
+      "format": "latex",
+      "text": "",
+      "images": [
+        {
+          "src": "/questions/2015/images/q25_p11_clip1.png",
+          "alt": "GATE MT 2015 Question 25 (Page 11)",
+          "width": 1367,
+          "height": 451
+        }
+      ]
+    },
+    "answer": null,
+    "explanation": null,
+    "verificationStatus": "pending",
+    "verificationFlags": [
+      "visual_question_render",
+      "missing_answer_key"
+    ],
+    "source": {
+      "pdf": "/papers/2015.pdf",
+      "page": 11
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": "Option A"
+      },
+      {
+        "id": "B",
+        "text": "Option B"
+      },
+      {
+        "id": "C",
+        "text": "Option C"
+      },
+      {
+        "id": "D",
+        "text": "Option D"
+      }
+    ]
+  },
+  {
+    "id": "MT-2015-Q26",
+    "paperId": "GATE-MT-2015",
+    "year": 2015,
+    "number": 26,
+    "section": "MT",
+    "type": "MCQ",
+    "marks": 1,
+    "subject": "Metallurgical Engineering",
+    "topic": "Core Metallurgy",
+    "content": {
+      "format": "latex",
+      "text": "",
+      "images": [
+        {
+          "src": "/questions/2015/images/q26_p11_clip1.png",
+          "alt": "GATE MT 2015 Question 26 (Page 11)",
+          "width": 1367,
+          "height": 503
+        }
+      ]
+    },
+    "answer": null,
+    "explanation": null,
+    "verificationStatus": "pending",
+    "verificationFlags": [
+      "visual_question_render",
+      "missing_answer_key"
+    ],
+    "source": {
+      "pdf": "/papers/2015.pdf",
+      "page": 11
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": "Option A"
+      },
+      {
+        "id": "B",
+        "text": "Option B"
+      },
+      {
+        "id": "C",
+        "text": "Option C"
+      },
+      {
+        "id": "D",
+        "text": "Option D"
+      }
+    ]
+  },
+  {
+    "id": "MT-2015-Q27",
+    "paperId": "GATE-MT-2015",
+    "year": 2015,
+    "number": 27,
+    "section": "MT",
+    "type": "MCQ",
+    "marks": 1,
+    "subject": "Metallurgical Engineering",
+    "topic": "Core Metallurgy",
+    "content": {
+      "format": "latex",
+      "text": "",
+      "images": [
+        {
+          "src": "/questions/2015/images/q27_p11_clip1.png",
+          "alt": "GATE MT 2015 Question 27 (Page 11)",
+          "width": 1367,
+          "height": 492
+        }
+      ]
+    },
+    "answer": null,
+    "explanation": null,
+    "verificationStatus": "pending",
+    "verificationFlags": [
+      "visual_question_render",
+      "missing_answer_key"
+    ],
+    "source": {
+      "pdf": "/papers/2015.pdf",
+      "page": 11
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": "Option A"
+      },
+      {
+        "id": "B",
+        "text": "Option B"
+      },
+      {
+        "id": "C",
+        "text": "Option C"
+      },
+      {
+        "id": "D",
+        "text": "Option D"
+      }
+    ]
+  },
+  {
+    "id": "MT-2015-Q28",
+    "paperId": "GATE-MT-2015",
+    "year": 2015,
+    "number": 28,
+    "section": "MT",
+    "type": "MCQ",
+    "marks": 1,
+    "subject": "Metallurgical Engineering",
+    "topic": "Core Metallurgy",
+    "content": {
+      "format": "latex",
+      "text": "",
+      "images": [
+        {
+          "src": "/questions/2015/images/q28_p11_clip1.png",
+          "alt": "GATE MT 2015 Question 28 (Page 11)",
+          "width": 1367,
+          "height": 350
+        },
+        {
+          "src": "/questions/2015/images/q28_p12_clip2.png",
+          "alt": "GATE MT 2015 Question 28 (Page 12)",
+          "width": 1367,
+          "height": 221
+        }
+      ]
+    },
+    "answer": null,
+    "explanation": null,
+    "verificationStatus": "pending",
+    "verificationFlags": [
+      "visual_question_render",
+      "missing_answer_key"
+    ],
+    "source": {
+      "pdf": "/papers/2015.pdf",
+      "page": 11
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": "Option A"
+      },
+      {
+        "id": "B",
+        "text": "Option B"
+      },
+      {
+        "id": "C",
+        "text": "Option C"
+      },
+      {
+        "id": "D",
+        "text": "Option D"
+      }
+    ]
+  },
+  {
+    "id": "MT-2015-Q29",
+    "paperId": "GATE-MT-2015",
+    "year": 2015,
+    "number": 29,
+    "section": "MT",
+    "type": "MCQ",
+    "marks": 1,
+    "subject": "Metallurgical Engineering",
+    "topic": "Core Metallurgy",
+    "content": {
+      "format": "latex",
+      "text": "",
+      "images": [
+        {
+          "src": "/questions/2015/images/q29_p12_clip1.png",
+          "alt": "GATE MT 2015 Question 29 (Page 12)",
+          "width": 1367,
+          "height": 552
+        }
+      ]
+    },
+    "answer": null,
+    "explanation": null,
+    "verificationStatus": "pending",
+    "verificationFlags": [
+      "visual_question_render",
+      "missing_answer_key"
+    ],
+    "source": {
+      "pdf": "/papers/2015.pdf",
+      "page": 12
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": "Option A"
+      },
+      {
+        "id": "B",
+        "text": "Option B"
+      },
+      {
+        "id": "C",
+        "text": "Option C"
+      },
+      {
+        "id": "D",
+        "text": "Option D"
+      }
+    ]
+  },
+  {
+    "id": "MT-2015-Q30",
+    "paperId": "GATE-MT-2015",
+    "year": 2015,
+    "number": 30,
+    "section": "MT",
+    "type": "MCQ",
+    "marks": 1,
+    "subject": "Metallurgical Engineering",
+    "topic": "Core Metallurgy",
+    "content": {
+      "format": "latex",
+      "text": "",
+      "images": [
+        {
+          "src": "/questions/2015/images/q30_p12_clip1.png",
+          "alt": "GATE MT 2015 Question 30 (Page 12)",
+          "width": 1367,
+          "height": 499
+        }
+      ]
+    },
+    "answer": null,
+    "explanation": null,
+    "verificationStatus": "pending",
+    "verificationFlags": [
+      "visual_question_render",
+      "missing_answer_key"
+    ],
+    "source": {
+      "pdf": "/papers/2015.pdf",
+      "page": 12
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": "Option A"
+      },
+      {
+        "id": "B",
+        "text": "Option B"
+      },
+      {
+        "id": "C",
+        "text": "Option C"
+      },
+      {
+        "id": "D",
+        "text": "Option D"
+      }
+    ]
+  },
+  {
+    "id": "MT-2015-Q31",
+    "paperId": "GATE-MT-2015",
+    "year": 2015,
+    "number": 31,
+    "section": "MT",
+    "type": "MCQ",
+    "marks": 1,
+    "subject": "Metallurgical Engineering",
+    "topic": "Core Metallurgy",
+    "content": {
+      "format": "latex",
+      "text": "",
+      "images": [
+        {
+          "src": "/questions/2015/images/q31_p12_clip1.png",
+          "alt": "GATE MT 2015 Question 31 (Page 12)",
+          "width": 1367,
+          "height": 483
+        }
+      ]
+    },
+    "answer": null,
+    "explanation": null,
+    "verificationStatus": "pending",
+    "verificationFlags": [
+      "visual_question_render",
+      "missing_answer_key"
+    ],
+    "source": {
+      "pdf": "/papers/2015.pdf",
+      "page": 12
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": "Option A"
+      },
+      {
+        "id": "B",
+        "text": "Option B"
+      },
+      {
+        "id": "C",
+        "text": "Option C"
+      },
+      {
+        "id": "D",
+        "text": "Option D"
+      }
+    ]
+  },
+  {
+    "id": "MT-2015-Q32",
+    "paperId": "GATE-MT-2015",
+    "year": 2015,
+    "number": 32,
+    "section": "MT",
+    "type": "NAT",
+    "marks": 1,
+    "subject": "Metallurgical Engineering",
+    "topic": "Core Metallurgy",
+    "content": {
+      "format": "latex",
+      "text": "",
+      "images": [
+        {
+          "src": "/questions/2015/images/q32_p12_clip1.png",
+          "alt": "GATE MT 2015 Question 32 (Page 12)",
+          "width": 1367,
+          "height": 309
+        },
+        {
+          "src": "/questions/2015/images/q32_p13_clip2.png",
+          "alt": "GATE MT 2015 Question 32 (Page 13)",
+          "width": 1367,
+          "height": 218
+        }
+      ]
+    },
+    "answer": {
+      "min": 490.0,
+      "max": 510.0,
+      "exact": null
+    },
+    "explanation": null,
+    "verificationStatus": "verified",
+    "verificationFlags": [
+      "visual_question_render"
+    ],
+    "source": {
+      "pdf": "/papers/2015.pdf",
+      "page": 12
+    }
+  },
+  {
+    "id": "MT-2015-Q33",
+    "paperId": "GATE-MT-2015",
+    "year": 2015,
+    "number": 33,
+    "section": "MT",
+    "type": "MCQ",
+    "marks": 1,
+    "subject": "Metallurgical Engineering",
+    "topic": "Core Metallurgy",
+    "content": {
+      "format": "latex",
+      "text": "",
+      "images": [
+        {
+          "src": "/questions/2015/images/q33_p13_clip1.png",
+          "alt": "GATE MT 2015 Question 33 (Page 13)",
+          "width": 1367,
+          "height": 1099
+        }
+      ]
+    },
+    "answer": null,
+    "explanation": null,
+    "verificationStatus": "pending",
+    "verificationFlags": [
+      "visual_question_render",
+      "missing_answer_key"
+    ],
+    "source": {
+      "pdf": "/papers/2015.pdf",
+      "page": 13
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": "Option A"
+      },
+      {
+        "id": "B",
+        "text": "Option B"
+      },
+      {
+        "id": "C",
+        "text": "Option C"
+      },
+      {
+        "id": "D",
+        "text": "Option D"
+      }
+    ]
+  },
+  {
+    "id": "MT-2015-Q34",
+    "paperId": "GATE-MT-2015",
+    "year": 2015,
+    "number": 34,
+    "section": "MT",
+    "type": "MCQ",
+    "marks": 1,
+    "subject": "Metallurgical Engineering",
+    "topic": "Core Metallurgy",
+    "content": {
+      "format": "latex",
+      "text": "",
+      "images": [
+        {
+          "src": "/questions/2015/images/q34_p13_clip1.png",
+          "alt": "GATE MT 2015 Question 34 (Page 13)",
+          "width": 1367,
+          "height": 591
+        }
+      ]
+    },
+    "answer": null,
+    "explanation": null,
+    "verificationStatus": "pending",
+    "verificationFlags": [
+      "visual_question_render",
+      "missing_answer_key"
+    ],
+    "source": {
+      "pdf": "/papers/2015.pdf",
+      "page": 13
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": "Option A"
+      },
+      {
+        "id": "B",
+        "text": "Option B"
+      },
+      {
+        "id": "C",
+        "text": "Option C"
+      },
+      {
+        "id": "D",
+        "text": "Option D"
+      }
+    ]
+  },
+  {
+    "id": "MT-2015-Q35",
+    "paperId": "GATE-MT-2015",
+    "year": 2015,
+    "number": 35,
+    "section": "MT",
+    "type": "MCQ",
+    "marks": 1,
+    "subject": "Metallurgical Engineering",
+    "topic": "Core Metallurgy",
+    "content": {
+      "format": "latex",
+      "text": "",
+      "images": [
+        {
+          "src": "/questions/2015/images/q35_p13_clip1.png",
+          "alt": "GATE MT 2015 Question 35 (Page 13)",
+          "width": 1367,
+          "height": 155
+        },
+        {
+          "src": "/questions/2015/images/q35_p14_clip2.png",
+          "alt": "GATE MT 2015 Question 35 (Page 14)",
+          "width": 1367,
+          "height": 654
+        }
+      ]
+    },
+    "answer": null,
+    "explanation": null,
+    "verificationStatus": "pending",
+    "verificationFlags": [
+      "visual_question_render",
+      "missing_answer_key"
+    ],
+    "source": {
+      "pdf": "/papers/2015.pdf",
+      "page": 13
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": "Option A"
+      },
+      {
+        "id": "B",
+        "text": "Option B"
+      },
+      {
+        "id": "C",
+        "text": "Option C"
+      },
+      {
+        "id": "D",
+        "text": "Option D"
+      }
+    ]
+  },
+  {
+    "id": "MT-2015-Q36",
+    "paperId": "GATE-MT-2015",
+    "year": 2015,
+    "number": 36,
+    "section": "MT",
+    "type": "NAT",
+    "marks": 2,
+    "subject": "Metallurgical Engineering",
+    "topic": "Core Metallurgy",
+    "content": {
+      "format": "latex",
+      "text": "",
+      "images": [
+        {
+          "src": "/questions/2015/images/q36_p14_clip1.png",
+          "alt": "GATE MT 2015 Question 36 (Page 14)",
+          "width": 1367,
+          "height": 436
+        }
+      ]
+    },
+    "answer": {
+      "min": -1.0,
+      "max": -1.0,
+      "exact": -1.0
+    },
+    "explanation": null,
+    "verificationStatus": "verified",
+    "verificationFlags": [
+      "visual_question_render"
+    ],
+    "source": {
+      "pdf": "/papers/2015.pdf",
+      "page": 14
+    }
+  },
+  {
+    "id": "MT-2015-Q37",
+    "paperId": "GATE-MT-2015",
+    "year": 2015,
+    "number": 37,
+    "section": "MT",
+    "type": "NAT",
+    "marks": 2,
+    "subject": "Metallurgical Engineering",
+    "topic": "Core Metallurgy",
+    "content": {
+      "format": "latex",
+      "text": "",
+      "images": [
+        {
+          "src": "/questions/2015/images/q37_p14_clip1.png",
+          "alt": "GATE MT 2015 Question 37 (Page 14)",
+          "width": 1367,
+          "height": 416
+        }
+      ]
+    },
+    "answer": null,
+    "explanation": null,
+    "verificationStatus": "pending",
+    "verificationFlags": [
+      "visual_question_render",
+      "missing_answer_key"
+    ],
+    "source": {
+      "pdf": "/papers/2015.pdf",
+      "page": 14
+    }
+  },
+  {
+    "id": "MT-2015-Q38",
+    "paperId": "GATE-MT-2015",
+    "year": 2015,
+    "number": 38,
+    "section": "MT",
+    "type": "NAT",
+    "marks": 2,
+    "subject": "Metallurgical Engineering",
+    "topic": "Core Metallurgy",
+    "content": {
+      "format": "latex",
+      "text": "",
+      "images": [
+        {
+          "src": "/questions/2015/images/q38_p14_clip1.png",
+          "alt": "GATE MT 2015 Question 38 (Page 14)",
+          "width": 1367,
+          "height": 437
+        }
+      ]
+    },
+    "answer": {
+      "min": 1.0,
+      "max": 1.0,
+      "exact": 1.0
+    },
+    "explanation": null,
+    "verificationStatus": "verified",
+    "verificationFlags": [
+      "visual_question_render"
+    ],
+    "source": {
+      "pdf": "/papers/2015.pdf",
+      "page": 14
+    }
+  },
+  {
+    "id": "MT-2015-Q39",
+    "paperId": "GATE-MT-2015",
+    "year": 2015,
+    "number": 39,
+    "section": "MT",
+    "type": "MCQ",
+    "marks": 2,
+    "subject": "Metallurgical Engineering",
+    "topic": "Core Metallurgy",
+    "content": {
+      "format": "latex",
+      "text": "",
+      "images": [
+        {
+          "src": "/questions/2015/images/q39_p14_clip1.png",
+          "alt": "GATE MT 2015 Question 39 (Page 14)",
+          "width": 1367,
+          "height": 121
+        },
+        {
+          "src": "/questions/2015/images/q39_p15_clip2.png",
+          "alt": "GATE MT 2015 Question 39 (Page 15)",
+          "width": 1367,
+          "height": 502
+        }
+      ]
+    },
+    "answer": null,
+    "explanation": null,
+    "verificationStatus": "pending",
+    "verificationFlags": [
+      "visual_question_render",
+      "missing_answer_key"
+    ],
+    "source": {
+      "pdf": "/papers/2015.pdf",
+      "page": 14
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": "Option A"
+      },
+      {
+        "id": "B",
+        "text": "Option B"
+      },
+      {
+        "id": "C",
+        "text": "Option C"
+      },
+      {
+        "id": "D",
+        "text": "Option D"
+      }
+    ]
+  },
+  {
+    "id": "MT-2015-Q40",
+    "paperId": "GATE-MT-2015",
+    "year": 2015,
+    "number": 40,
+    "section": "MT",
+    "type": "NAT",
+    "marks": 2,
+    "subject": "Metallurgical Engineering",
+    "topic": "Core Metallurgy",
+    "content": {
+      "format": "latex",
+      "text": "",
+      "images": [
+        {
+          "src": "/questions/2015/images/q40_p15_clip1.png",
+          "alt": "GATE MT 2015 Question 40 (Page 15)",
+          "width": 1367,
+          "height": 393
+        }
+      ]
+    },
+    "answer": {
+      "min": 1.0,
+      "max": 1.0,
+      "exact": 1.0
+    },
+    "explanation": null,
+    "verificationStatus": "verified",
+    "verificationFlags": [
+      "visual_question_render"
+    ],
+    "source": {
+      "pdf": "/papers/2015.pdf",
+      "page": 15
+    }
+  },
+  {
+    "id": "MT-2015-Q41",
+    "paperId": "GATE-MT-2015",
+    "year": 2015,
+    "number": 41,
+    "section": "MT",
+    "type": "MCQ",
+    "marks": 2,
+    "subject": "Metallurgical Engineering",
+    "topic": "Core Metallurgy",
+    "content": {
+      "format": "latex",
+      "text": "",
+      "images": [
+        {
+          "src": "/questions/2015/images/q41_p15_clip1.png",
+          "alt": "GATE MT 2015 Question 41 (Page 15)",
+          "width": 1367,
+          "height": 630
+        }
+      ]
+    },
+    "answer": null,
+    "explanation": null,
+    "verificationStatus": "pending",
+    "verificationFlags": [
+      "visual_question_render",
+      "missing_answer_key"
+    ],
+    "source": {
+      "pdf": "/papers/2015.pdf",
+      "page": 15
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": "Option A"
+      },
+      {
+        "id": "B",
+        "text": "Option B"
+      },
+      {
+        "id": "C",
+        "text": "Option C"
+      },
+      {
+        "id": "D",
+        "text": "Option D"
+      }
+    ]
+  },
+  {
+    "id": "MT-2015-Q42",
+    "paperId": "GATE-MT-2015",
+    "year": 2015,
+    "number": 42,
+    "section": "MT",
+    "type": "NAT",
+    "marks": 2,
+    "subject": "Metallurgical Engineering",
+    "topic": "Core Metallurgy",
+    "content": {
+      "format": "latex",
+      "text": "",
+      "images": [
+        {
+          "src": "/questions/2015/images/q42_p15_clip1.png",
+          "alt": "GATE MT 2015 Question 42 (Page 15)",
+          "width": 1367,
+          "height": 538
+        },
+        {
+          "src": "/questions/2015/images/q42_p16_clip2.png",
+          "alt": "GATE MT 2015 Question 42 (Page 16)",
+          "width": 1367,
+          "height": 150
+        }
+      ]
+    },
+    "answer": {
+      "min": 2.1,
+      "max": 2.3,
+      "exact": null
+    },
+    "explanation": null,
+    "verificationStatus": "verified",
+    "verificationFlags": [
+      "visual_question_render"
+    ],
+    "source": {
+      "pdf": "/papers/2015.pdf",
+      "page": 15
+    }
+  },
+  {
+    "id": "MT-2015-Q43",
+    "paperId": "GATE-MT-2015",
+    "year": 2015,
+    "number": 43,
+    "section": "MT",
+    "type": "NAT",
+    "marks": 2,
+    "subject": "Metallurgical Engineering",
+    "topic": "Core Metallurgy",
+    "content": {
+      "format": "latex",
+      "text": "",
+      "images": [
+        {
+          "src": "/questions/2015/images/q43_p16_clip1.png",
+          "alt": "GATE MT 2015 Question 43 (Page 16)",
+          "width": 1367,
+          "height": 523
+        }
+      ]
+    },
+    "answer": {
+      "min": 1400.0,
+      "max": 1450.0,
+      "exact": null
+    },
+    "explanation": null,
+    "verificationStatus": "verified",
+    "verificationFlags": [
+      "visual_question_render"
+    ],
+    "source": {
+      "pdf": "/papers/2015.pdf",
+      "page": 16
+    }
+  },
+  {
+    "id": "MT-2015-Q44",
+    "paperId": "GATE-MT-2015",
+    "year": 2015,
+    "number": 44,
+    "section": "MT",
+    "type": "MCQ",
+    "marks": 2,
+    "subject": "Metallurgical Engineering",
+    "topic": "Core Metallurgy",
+    "content": {
+      "format": "latex",
+      "text": "",
+      "images": [
+        {
+          "src": "/questions/2015/images/q44_p16_clip1.png",
+          "alt": "GATE MT 2015 Question 44 (Page 16)",
+          "width": 1367,
+          "height": 1270
+        }
+      ]
+    },
+    "answer": null,
+    "explanation": null,
+    "verificationStatus": "pending",
+    "verificationFlags": [
+      "visual_question_render",
+      "missing_answer_key"
+    ],
+    "source": {
+      "pdf": "/papers/2015.pdf",
+      "page": 16
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": "Option A"
+      },
+      {
+        "id": "B",
+        "text": "Option B"
+      },
+      {
+        "id": "C",
+        "text": "Option C"
+      },
+      {
+        "id": "D",
+        "text": "Option D"
+      }
+    ]
+  },
+  {
+    "id": "MT-2015-Q45",
+    "paperId": "GATE-MT-2015",
+    "year": 2015,
+    "number": 45,
+    "section": "MT",
+    "type": "MCQ",
+    "marks": 2,
+    "subject": "Metallurgical Engineering",
+    "topic": "Core Metallurgy",
+    "content": {
+      "format": "latex",
+      "text": "",
+      "images": [
+        {
+          "src": "/questions/2015/images/q45_p16_clip1.png",
+          "alt": "GATE MT 2015 Question 45 (Page 16)",
+          "width": 1367,
+          "height": 120
+        },
+        {
+          "src": "/questions/2015/images/q45_p17_clip2.png",
+          "alt": "GATE MT 2015 Question 45 (Page 17)",
+          "width": 1367,
+          "height": 734
+        }
+      ]
+    },
+    "answer": null,
+    "explanation": null,
+    "verificationStatus": "pending",
+    "verificationFlags": [
+      "visual_question_render",
+      "missing_answer_key"
+    ],
+    "source": {
+      "pdf": "/papers/2015.pdf",
+      "page": 16
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": "Option A"
+      },
+      {
+        "id": "B",
+        "text": "Option B"
+      },
+      {
+        "id": "C",
+        "text": "Option C"
+      },
+      {
+        "id": "D",
+        "text": "Option D"
+      }
+    ]
+  },
+  {
+    "id": "MT-2015-Q46",
+    "paperId": "GATE-MT-2015",
+    "year": 2015,
+    "number": 46,
+    "section": "MT",
+    "type": "NAT",
+    "marks": 2,
+    "subject": "Metallurgical Engineering",
+    "topic": "Core Metallurgy",
+    "content": {
+      "format": "latex",
+      "text": "",
+      "images": [
+        {
+          "src": "/questions/2015/images/q46_p17_clip1.png",
+          "alt": "GATE MT 2015 Question 46 (Page 17)",
+          "width": 1367,
+          "height": 1095
+        }
+      ]
+    },
+    "answer": {
+      "min": 2.9,
+      "max": 3.1,
+      "exact": null
+    },
+    "explanation": null,
+    "verificationStatus": "verified",
+    "verificationFlags": [
+      "visual_question_render"
+    ],
+    "source": {
+      "pdf": "/papers/2015.pdf",
+      "page": 17
+    }
+  },
+  {
+    "id": "MT-2015-Q47",
+    "paperId": "GATE-MT-2015",
+    "year": 2015,
+    "number": 47,
+    "section": "MT",
+    "type": "NAT",
+    "marks": 2,
+    "subject": "Metallurgical Engineering",
+    "topic": "Core Metallurgy",
+    "content": {
+      "format": "latex",
+      "text": "",
+      "images": [
+        {
+          "src": "/questions/2015/images/q47_p17_clip1.png",
+          "alt": "GATE MT 2015 Question 47 (Page 17)",
+          "width": 1367,
+          "height": 233
+        },
+        {
+          "src": "/questions/2015/images/q47_p18_clip2.png",
+          "alt": "GATE MT 2015 Question 47 (Page 18)",
+          "width": 1367,
+          "height": 537
+        }
+      ]
+    },
+    "answer": {
+      "min": 29.5,
+      "max": 30.0,
+      "exact": null
+    },
+    "explanation": null,
+    "verificationStatus": "verified",
+    "verificationFlags": [
+      "visual_question_render"
+    ],
+    "source": {
+      "pdf": "/papers/2015.pdf",
+      "page": 17
+    }
+  },
+  {
+    "id": "MT-2015-Q48",
+    "paperId": "GATE-MT-2015",
+    "year": 2015,
+    "number": 48,
+    "section": "MT",
+    "type": "NAT",
+    "marks": 2,
+    "subject": "Metallurgical Engineering",
+    "topic": "Core Metallurgy",
+    "content": {
+      "format": "latex",
+      "text": "",
+      "images": [
+        {
+          "src": "/questions/2015/images/q48_p18_clip1.png",
+          "alt": "GATE MT 2015 Question 48 (Page 18)",
+          "width": 1367,
+          "height": 467
+        }
+      ]
+    },
+    "answer": {
+      "min": 0.5,
+      "max": 0.5,
+      "exact": 0.5
+    },
+    "explanation": null,
+    "verificationStatus": "verified",
+    "verificationFlags": [
+      "visual_question_render"
+    ],
+    "source": {
+      "pdf": "/papers/2015.pdf",
+      "page": 18
+    }
+  },
+  {
+    "id": "MT-2015-Q49",
+    "paperId": "GATE-MT-2015",
+    "year": 2015,
+    "number": 49,
+    "section": "MT",
+    "type": "NAT",
+    "marks": 2,
+    "subject": "Metallurgical Engineering",
+    "topic": "Core Metallurgy",
+    "content": {
+      "format": "latex",
+      "text": "",
+      "images": [
+        {
+          "src": "/questions/2015/images/q49_p18_clip1.png",
+          "alt": "GATE MT 2015 Question 49 (Page 18)",
+          "width": 1367,
+          "height": 436
+        }
+      ]
+    },
+    "answer": {
+      "min": -1600.0,
+      "max": -1500.0,
+      "exact": null
+    },
+    "explanation": null,
+    "verificationStatus": "verified",
+    "verificationFlags": [
+      "visual_question_render"
+    ],
+    "source": {
+      "pdf": "/papers/2015.pdf",
+      "page": 18
+    }
+  },
+  {
+    "id": "MT-2015-Q50",
+    "paperId": "GATE-MT-2015",
+    "year": 2015,
+    "number": 50,
+    "section": "MT",
+    "type": "MCQ",
+    "marks": 2,
+    "subject": "Metallurgical Engineering",
+    "topic": "Core Metallurgy",
+    "content": {
+      "format": "latex",
+      "text": "",
+      "images": [
+        {
+          "src": "/questions/2015/images/q50_p18_clip1.png",
+          "alt": "GATE MT 2015 Question 50 (Page 18)",
+          "width": 1367,
+          "height": 623
+        },
+        {
+          "src": "/questions/2015/images/q50_p19_clip2.png",
+          "alt": "GATE MT 2015 Question 50 (Page 19)",
+          "width": 1367,
+          "height": 175
+        }
+      ]
+    },
+    "answer": null,
+    "explanation": null,
+    "verificationStatus": "pending",
+    "verificationFlags": [
+      "visual_question_render",
+      "missing_answer_key"
+    ],
+    "source": {
+      "pdf": "/papers/2015.pdf",
+      "page": 18
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": "Option A"
+      },
+      {
+        "id": "B",
+        "text": "Option B"
+      },
+      {
+        "id": "C",
+        "text": "Option C"
+      },
+      {
+        "id": "D",
+        "text": "Option D"
+      }
+    ]
+  },
+  {
+    "id": "MT-2015-Q51",
+    "paperId": "GATE-MT-2015",
+    "year": 2015,
+    "number": 51,
+    "section": "MT",
+    "type": "NAT",
+    "marks": 2,
+    "subject": "Metallurgical Engineering",
+    "topic": "Core Metallurgy",
+    "content": {
+      "format": "latex",
+      "text": "",
+      "images": [
+        {
+          "src": "/questions/2015/images/q51_p19_clip1.png",
+          "alt": "GATE MT 2015 Question 51 (Page 19)",
+          "width": 1367,
+          "height": 491
+        }
+      ]
+    },
+    "answer": {
+      "min": 1.0,
+      "max": 1.0,
+      "exact": 1.0
+    },
+    "explanation": null,
+    "verificationStatus": "verified",
+    "verificationFlags": [
+      "visual_question_render"
+    ],
+    "source": {
+      "pdf": "/papers/2015.pdf",
+      "page": 19
+    }
+  },
+  {
+    "id": "MT-2015-Q52",
+    "paperId": "GATE-MT-2015",
+    "year": 2015,
+    "number": 52,
+    "section": "MT",
+    "type": "MCQ",
+    "marks": 2,
+    "subject": "Metallurgical Engineering",
+    "topic": "Core Metallurgy",
+    "content": {
+      "format": "latex",
+      "text": "",
+      "images": [
+        {
+          "src": "/questions/2015/images/q52_p19_clip1.png",
+          "alt": "GATE MT 2015 Question 52 (Page 19)",
+          "width": 1367,
+          "height": 704
+        }
+      ]
+    },
+    "answer": null,
+    "explanation": null,
+    "verificationStatus": "pending",
+    "verificationFlags": [
+      "visual_question_render",
+      "missing_answer_key"
+    ],
+    "source": {
+      "pdf": "/papers/2015.pdf",
+      "page": 19
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": "Option A"
+      },
+      {
+        "id": "B",
+        "text": "Option B"
+      },
+      {
+        "id": "C",
+        "text": "Option C"
+      },
+      {
+        "id": "D",
+        "text": "Option D"
+      }
+    ]
+  },
+  {
+    "id": "MT-2015-Q53",
+    "paperId": "GATE-MT-2015",
+    "year": 2015,
+    "number": 53,
+    "section": "MT",
+    "type": "MCQ",
+    "marks": 2,
+    "subject": "Metallurgical Engineering",
+    "topic": "Core Metallurgy",
+    "content": {
+      "format": "latex",
+      "text": "",
+      "images": [
+        {
+          "src": "/questions/2015/images/q53_p19_clip1.png",
+          "alt": "GATE MT 2015 Question 53 (Page 19)",
+          "width": 1367,
+          "height": 693
+        },
+        {
+          "src": "/questions/2015/images/q53_p20_clip2.png",
+          "alt": "GATE MT 2015 Question 53 (Page 20)",
+          "width": 1367,
+          "height": 1536
+        }
+      ]
+    },
+    "answer": null,
+    "explanation": null,
+    "verificationStatus": "pending",
+    "verificationFlags": [
+      "visual_question_render",
+      "missing_answer_key"
+    ],
+    "source": {
+      "pdf": "/papers/2015.pdf",
+      "page": 19
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": "Option A"
+      },
+      {
+        "id": "B",
+        "text": "Option B"
+      },
+      {
+        "id": "C",
+        "text": "Option C"
+      },
+      {
+        "id": "D",
+        "text": "Option D"
+      }
+    ]
+  },
+  {
+    "id": "MT-2015-Q54",
+    "paperId": "GATE-MT-2015",
+    "year": 2015,
+    "number": 54,
+    "section": "MT",
+    "type": "NAT",
+    "marks": 2,
+    "subject": "Metallurgical Engineering",
+    "topic": "Core Metallurgy",
+    "content": {
+      "format": "latex",
+      "text": "",
+      "images": [
+        {
+          "src": "/questions/2015/images/q54_p20_clip1.png",
+          "alt": "GATE MT 2015 Question 54 (Page 20)",
+          "width": 1367,
+          "height": 525
+        },
+        {
+          "src": "/questions/2015/images/q54_p21_clip2.png",
+          "alt": "GATE MT 2015 Question 54 (Page 21)",
+          "width": 1367,
+          "height": 1049
+        }
+      ]
+    },
+    "answer": {
+      "min": 0.09,
+      "max": 0.11,
+      "exact": null
+    },
+    "explanation": null,
+    "verificationStatus": "verified",
+    "verificationFlags": [
+      "visual_question_render"
+    ],
+    "source": {
+      "pdf": "/papers/2015.pdf",
+      "page": 20
+    }
+  },
+  {
+    "id": "MT-2015-Q55",
+    "paperId": "GATE-MT-2015",
+    "year": 2015,
+    "number": 55,
+    "section": "MT",
+    "type": "NAT",
+    "marks": 2,
+    "subject": "Metallurgical Engineering",
+    "topic": "Core Metallurgy",
+    "content": {
+      "format": "latex",
+      "text": "",
+      "images": [
+        {
+          "src": "/questions/2015/images/q55_p21_clip1.png",
+          "alt": "GATE MT 2015 Question 55 (Page 21)",
+          "width": 1367,
+          "height": 419
+        }
+      ]
+    },
+    "answer": {
+      "min": 0.9,
+      "max": 1.1,
+      "exact": null
+    },
+    "explanation": null,
+    "verificationStatus": "verified",
+    "verificationFlags": [
+      "visual_question_render"
+    ],
+    "source": {
+      "pdf": "/papers/2015.pdf",
+      "page": 21
+    }
+  },
+  {
+    "id": "MT-2015-Q56",
+    "paperId": "GATE-MT-2015",
+    "year": 2015,
+    "number": 56,
+    "section": "MT",
+    "type": "MCQ",
+    "marks": 2,
+    "subject": "Metallurgical Engineering",
+    "topic": "Core Metallurgy",
+    "content": {
+      "format": "latex",
+      "text": "",
+      "images": [
+        {
+          "src": "/questions/2015/images/q56_p21_clip1.png",
+          "alt": "GATE MT 2015 Question 56 (Page 21)",
+          "width": 1367,
+          "height": 594
+        },
+        {
+          "src": "/questions/2015/images/q56_p22_clip2.png",
+          "alt": "GATE MT 2015 Question 56 (Page 22)",
+          "width": 1367,
+          "height": 221
+        }
+      ]
+    },
+    "answer": null,
+    "explanation": null,
+    "verificationStatus": "pending",
+    "verificationFlags": [
+      "visual_question_render",
+      "missing_answer_key"
+    ],
+    "source": {
+      "pdf": "/papers/2015.pdf",
+      "page": 21
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": "Option A"
+      },
+      {
+        "id": "B",
+        "text": "Option B"
+      },
+      {
+        "id": "C",
+        "text": "Option C"
+      },
+      {
+        "id": "D",
+        "text": "Option D"
+      }
+    ]
+  },
+  {
+    "id": "MT-2015-Q57",
+    "paperId": "GATE-MT-2015",
+    "year": 2015,
+    "number": 57,
+    "section": "MT",
+    "type": "NAT",
+    "marks": 2,
+    "subject": "Metallurgical Engineering",
+    "topic": "Core Metallurgy",
+    "content": {
+      "format": "latex",
+      "text": "",
+      "images": [
+        {
+          "src": "/questions/2015/images/q57_p22_clip1.png",
+          "alt": "GATE MT 2015 Question 57 (Page 22)",
+          "width": 1367,
+          "height": 540
+        }
+      ]
+    },
+    "answer": {
+      "min": 0.39,
+      "max": 0.41,
+      "exact": null
+    },
+    "explanation": null,
+    "verificationStatus": "verified",
+    "verificationFlags": [
+      "visual_question_render"
+    ],
+    "source": {
+      "pdf": "/papers/2015.pdf",
+      "page": 22
+    }
+  },
+  {
+    "id": "MT-2015-Q58",
+    "paperId": "GATE-MT-2015",
+    "year": 2015,
+    "number": 58,
+    "section": "MT",
+    "type": "MCQ",
+    "marks": 2,
+    "subject": "Metallurgical Engineering",
+    "topic": "Core Metallurgy",
+    "content": {
+      "format": "latex",
+      "text": "",
+      "images": [
+        {
+          "src": "/questions/2015/images/q58_p22_clip1.png",
+          "alt": "GATE MT 2015 Question 58 (Page 22)",
+          "width": 1367,
+          "height": 785
+        }
+      ]
+    },
+    "answer": null,
+    "explanation": null,
+    "verificationStatus": "pending",
+    "verificationFlags": [
+      "visual_question_render",
+      "missing_answer_key"
+    ],
+    "source": {
+      "pdf": "/papers/2015.pdf",
+      "page": 22
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": "Option A"
+      },
+      {
+        "id": "B",
+        "text": "Option B"
+      },
+      {
+        "id": "C",
+        "text": "Option C"
+      },
+      {
+        "id": "D",
+        "text": "Option D"
+      }
+    ]
+  },
+  {
+    "id": "MT-2015-Q59",
+    "paperId": "GATE-MT-2015",
+    "year": 2015,
+    "number": 59,
+    "section": "MT",
+    "type": "NAT",
+    "marks": 2,
+    "subject": "Metallurgical Engineering",
+    "topic": "Core Metallurgy",
+    "content": {
+      "format": "latex",
+      "text": "",
+      "images": [
+        {
+          "src": "/questions/2015/images/q59_p22_clip1.png",
+          "alt": "GATE MT 2015 Question 59 (Page 22)",
+          "width": 1367,
+          "height": 455
+        }
+      ]
+    },
+    "answer": {
+      "min": 10.0,
+      "max": 10.0,
+      "exact": 10.0
+    },
+    "explanation": null,
+    "verificationStatus": "verified",
+    "verificationFlags": [
+      "visual_question_render"
+    ],
+    "source": {
+      "pdf": "/papers/2015.pdf",
+      "page": 22
+    }
+  },
+  {
+    "id": "MT-2015-Q60",
+    "paperId": "GATE-MT-2015",
+    "year": 2015,
+    "number": 60,
+    "section": "MT",
+    "type": "MCQ",
+    "marks": 2,
+    "subject": "Metallurgical Engineering",
+    "topic": "Core Metallurgy",
+    "content": {
+      "format": "latex",
+      "text": "",
+      "images": [
+        {
+          "src": "/questions/2015/images/q60_p22_clip1.png",
+          "alt": "GATE MT 2015 Question 60 (Page 22)",
+          "width": 1367,
+          "height": 63
+        },
+        {
+          "src": "/questions/2015/images/q60_p23_clip2.png",
+          "alt": "GATE MT 2015 Question 60 (Page 23)",
+          "width": 1367,
+          "height": 717
+        }
+      ]
+    },
+    "answer": null,
+    "explanation": null,
+    "verificationStatus": "pending",
+    "verificationFlags": [
+      "visual_question_render",
+      "missing_answer_key"
+    ],
+    "source": {
+      "pdf": "/papers/2015.pdf",
+      "page": 22
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": "Option A"
+      },
+      {
+        "id": "B",
+        "text": "Option B"
+      },
+      {
+        "id": "C",
+        "text": "Option C"
+      },
+      {
+        "id": "D",
+        "text": "Option D"
+      }
+    ]
+  },
+  {
+    "id": "MT-2015-Q61",
+    "paperId": "GATE-MT-2015",
+    "year": 2015,
+    "number": 61,
+    "section": "MT",
+    "type": "MCQ",
+    "marks": 2,
+    "subject": "Metallurgical Engineering",
+    "topic": "Core Metallurgy",
+    "content": {
+      "format": "latex",
+      "text": "",
+      "images": [
+        {
+          "src": "/questions/2015/images/q61_p23_clip1.png",
+          "alt": "GATE MT 2015 Question 61 (Page 23)",
+          "width": 1367,
+          "height": 760
+        }
+      ]
+    },
+    "answer": null,
+    "explanation": null,
+    "verificationStatus": "pending",
+    "verificationFlags": [
+      "visual_question_render",
+      "missing_answer_key"
+    ],
+    "source": {
+      "pdf": "/papers/2015.pdf",
+      "page": 23
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": "Option A"
+      },
+      {
+        "id": "B",
+        "text": "Option B"
+      },
+      {
+        "id": "C",
+        "text": "Option C"
+      },
+      {
+        "id": "D",
+        "text": "Option D"
+      }
+    ]
+  },
+  {
+    "id": "MT-2015-Q62",
+    "paperId": "GATE-MT-2015",
+    "year": 2015,
+    "number": 62,
+    "section": "MT",
+    "type": "MCQ",
+    "marks": 2,
+    "subject": "Metallurgical Engineering",
+    "topic": "Core Metallurgy",
+    "content": {
+      "format": "latex",
+      "text": "",
+      "images": [
+        {
+          "src": "/questions/2015/images/q62_p23_clip1.png",
+          "alt": "GATE MT 2015 Question 62 (Page 23)",
+          "width": 1367,
+          "height": 585
+        },
+        {
+          "src": "/questions/2015/images/q62_p24_clip2.png",
+          "alt": "GATE MT 2015 Question 62 (Page 24)",
+          "width": 1367,
+          "height": 221
+        }
+      ]
+    },
+    "answer": null,
+    "explanation": null,
+    "verificationStatus": "pending",
+    "verificationFlags": [
+      "visual_question_render",
+      "missing_answer_key"
+    ],
+    "source": {
+      "pdf": "/papers/2015.pdf",
+      "page": 23
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": "Option A"
+      },
+      {
+        "id": "B",
+        "text": "Option B"
+      },
+      {
+        "id": "C",
+        "text": "Option C"
+      },
+      {
+        "id": "D",
+        "text": "Option D"
+      }
+    ]
+  },
+  {
+    "id": "MT-2015-Q63",
+    "paperId": "GATE-MT-2015",
+    "year": 2015,
+    "number": 63,
+    "section": "MT",
+    "type": "NAT",
+    "marks": 2,
+    "subject": "Metallurgical Engineering",
+    "topic": "Core Metallurgy",
+    "content": {
+      "format": "latex",
+      "text": "",
+      "images": [
+        {
+          "src": "/questions/2015/images/q63_p24_clip1.png",
+          "alt": "GATE MT 2015 Question 63 (Page 24)",
+          "width": 1367,
+          "height": 419
+        }
+      ]
+    },
+    "answer": {
+      "min": 3.0,
+      "max": 3.0,
+      "exact": 3.0
+    },
+    "explanation": null,
+    "verificationStatus": "verified",
+    "verificationFlags": [
+      "visual_question_render"
+    ],
+    "source": {
+      "pdf": "/papers/2015.pdf",
+      "page": 24
+    }
+  },
+  {
+    "id": "MT-2015-Q64",
+    "paperId": "GATE-MT-2015",
+    "year": 2015,
+    "number": 64,
+    "section": "MT",
+    "type": "MCQ",
+    "marks": 2,
+    "subject": "Metallurgical Engineering",
+    "topic": "Core Metallurgy",
+    "content": {
+      "format": "latex",
+      "text": "",
+      "images": [
+        {
+          "src": "/questions/2015/images/q64_p24_clip1.png",
+          "alt": "GATE MT 2015 Question 64 (Page 24)",
+          "width": 1367,
+          "height": 739
+        }
+      ]
+    },
+    "answer": null,
+    "explanation": null,
+    "verificationStatus": "pending",
+    "verificationFlags": [
+      "visual_question_render",
+      "missing_answer_key"
+    ],
+    "source": {
+      "pdf": "/papers/2015.pdf",
+      "page": 24
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": "Option A"
+      },
+      {
+        "id": "B",
+        "text": "Option B"
+      },
+      {
+        "id": "C",
+        "text": "Option C"
+      },
+      {
+        "id": "D",
+        "text": "Option D"
+      }
+    ]
+  },
+  {
+    "id": "MT-2015-Q65",
+    "paperId": "GATE-MT-2015",
+    "year": 2015,
+    "number": 65,
+    "section": "MT",
+    "type": "NAT",
+    "marks": 2,
+    "subject": "Metallurgical Engineering",
+    "topic": "Core Metallurgy",
+    "content": {
+      "format": "latex",
+      "text": "",
+      "images": [
+        {
+          "src": "/questions/2015/images/q65_p24_clip1.png",
+          "alt": "GATE MT 2015 Question 65 (Page 24)",
+          "width": 1367,
+          "height": 684
+        }
+      ]
+    },
+    "answer": {
+      "min": 100.0,
+      "max": 100.0,
+      "exact": 100.0
+    },
+    "explanation": null,
+    "verificationStatus": "verified",
+    "verificationFlags": [
+      "visual_question_render"
+    ],
+    "source": {
+      "pdf": "/papers/2015.pdf",
+      "page": 24
+    }
+  }
+]

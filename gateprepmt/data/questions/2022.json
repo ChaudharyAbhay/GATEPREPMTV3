@@ -1,0 +1,2803 @@
+[
+  {
+    "id": "MT-2022-Q01",
+    "paperId": "GATE-MT-2022",
+    "year": 2022,
+    "number": 1,
+    "section": "GA",
+    "type": "MCQ",
+    "marks": 1,
+    "subject": "General Aptitude",
+    "topic": "Quantitative & Analytical Aptitude",
+    "content": {
+      "format": "latex",
+      "text": "Mr. X speaks _________ Japanese _________ Chinese."
+    },
+    "answer": [
+      "C"
+    ],
+    "explanation": null,
+    "verificationStatus": "verified",
+    "verificationFlags": [],
+    "source": {
+      "pdf": "/papers/2022.pdf",
+      "page": 1
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": "neither / or"
+      },
+      {
+        "id": "B",
+        "text": "either / nor"
+      },
+      {
+        "id": "C",
+        "text": "neither / nor"
+      },
+      {
+        "id": "D",
+        "text": "also / but"
+      }
+    ]
+  },
+  {
+    "id": "MT-2022-Q02",
+    "paperId": "GATE-MT-2022",
+    "year": 2022,
+    "number": 2,
+    "section": "GA",
+    "type": "MCQ",
+    "marks": 1,
+    "subject": "General Aptitude",
+    "topic": "Quantitative & Analytical Aptitude",
+    "content": {
+      "format": "latex",
+      "text": "A sum of money is to be distributed among P, Q, R, and S in the\nproportion 5 : 2 : 4 : 3, respectively.\nIf R gets  ₹ 1000 more than S, what is the share of Q (in ₹)?"
+    },
+    "answer": [
+      "D"
+    ],
+    "explanation": null,
+    "verificationStatus": "verified",
+    "verificationFlags": [],
+    "source": {
+      "pdf": "/papers/2022.pdf",
+      "page": 1
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": "500"
+      },
+      {
+        "id": "B",
+        "text": "1000"
+      },
+      {
+        "id": "C",
+        "text": "1500"
+      },
+      {
+        "id": "D",
+        "text": "2000"
+      }
+    ]
+  },
+  {
+    "id": "MT-2022-Q03",
+    "paperId": "GATE-MT-2022",
+    "year": 2022,
+    "number": 3,
+    "section": "GA",
+    "type": "MCQ",
+    "marks": 1,
+    "subject": "General Aptitude",
+    "topic": "Quantitative & Analytical Aptitude",
+    "content": {
+      "format": "latex",
+      "text": "A trapezium has vertices marked as P, Q, R and S (in that order anticlockwise).\nThe side PQ is parallel to side SR.\nFurther, it is given that, PQ = 11 cm, QR = 4 cm, RS = 6 cm and SP = 3 cm.\nWhat is the shortest distance between PQ and SR (in cm)?"
+    },
+    "answer": [
+      "B"
+    ],
+    "explanation": null,
+    "verificationStatus": "verified",
+    "verificationFlags": [],
+    "source": {
+      "pdf": "/papers/2022.pdf",
+      "page": 2
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": "1.80"
+      },
+      {
+        "id": "B",
+        "text": "2.40"
+      },
+      {
+        "id": "C",
+        "text": "4.20"
+      },
+      {
+        "id": "D",
+        "text": "5.76"
+      }
+    ]
+  },
+  {
+    "id": "MT-2022-Q04",
+    "paperId": "GATE-MT-2022",
+    "year": 2022,
+    "number": 4,
+    "section": "GA",
+    "type": "MCQ",
+    "marks": 1,
+    "subject": "General Aptitude",
+    "topic": "Quantitative & Analytical Aptitude",
+    "content": {
+      "format": "latex",
+      "text": "The figure shows a grid formed by a collection of unit squares. The unshaded\nunit square in the grid represents a hole.\nWhat is the maximum number of squares without a “hole in the interior” that\ncan be formed within the 4 × 4 grid using the unit squares as building blocks?",
+      "images": [
+        {
+          "src": "/questions/2022/images/q04_p3_1.jpeg",
+          "alt": "Diagram for GATE MT 2022 Question 4",
+          "width": 737,
+          "height": 745
+        }
+      ]
+    },
+    "answer": [
+      "B"
+    ],
+    "explanation": null,
+    "verificationStatus": "verified",
+    "verificationFlags": [],
+    "source": {
+      "pdf": "/papers/2022.pdf",
+      "page": 3
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": "15"
+      },
+      {
+        "id": "B",
+        "text": "20"
+      },
+      {
+        "id": "C",
+        "text": "21"
+      },
+      {
+        "id": "D",
+        "text": "26"
+      }
+    ]
+  },
+  {
+    "id": "MT-2022-Q05",
+    "paperId": "GATE-MT-2022",
+    "year": 2022,
+    "number": 5,
+    "section": "GA",
+    "type": "MCQ",
+    "marks": 1,
+    "subject": "General Aptitude",
+    "topic": "Quantitative & Analytical Aptitude",
+    "content": {
+      "format": "latex",
+      "text": "An art gallery engages a security guard to ensure that the items displayed are\nprotected. The diagram below represents the plan of the gallery where the\nboundary walls are opaque. The location the security guard posted is identified\nsuch that all the inner space (shaded region in the plan) of the gallery is within\nthe line of sight of the security guard.\nIf the security guard does not move around the posted location and has a 360^{o}\nview, which one of the following correctly represents the set of ALL possible\nlocations among the locations P, Q, R and S, where the security guard can be\nposted to watch over the entire inner space of the gallery.",
+      "images": [
+        {
+          "src": "/questions/2022/images/q05_p4_1.jpeg",
+          "alt": "Diagram for GATE MT 2022 Question 5",
+          "width": 644,
+          "height": 642
+        }
+      ]
+    },
+    "answer": [
+      "C"
+    ],
+    "explanation": null,
+    "verificationStatus": "verified",
+    "verificationFlags": [],
+    "source": {
+      "pdf": "/papers/2022.pdf",
+      "page": 4
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": "P and Q"
+      },
+      {
+        "id": "B",
+        "text": "Q"
+      },
+      {
+        "id": "C",
+        "text": "Q and S"
+      },
+      {
+        "id": "D",
+        "text": "R and S"
+      }
+    ]
+  },
+  {
+    "id": "MT-2022-Q06",
+    "paperId": "GATE-MT-2022",
+    "year": 2022,
+    "number": 6,
+    "section": "GA",
+    "type": "MCQ",
+    "marks": 2,
+    "subject": "General Aptitude",
+    "topic": "Verbal Aptitude",
+    "content": {
+      "format": "latex",
+      "text": "Mosquitoes pose a threat to human health. Controlling mosquitoes using\nchemicals may have undesired consequences. In Florida, authorities have used\ngenetically modified mosquitoes to control the overall mosquito population. It\nremains to be seen if this novel approach has unforeseen consequences.\nWhich one of the following is the correct logical inference based on the\ninformation in the above passage?"
+    },
+    "answer": [
+      "D"
+    ],
+    "explanation": null,
+    "verificationStatus": "verified",
+    "verificationFlags": [],
+    "source": {
+      "pdf": "/papers/2022.pdf",
+      "page": 5
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": "Using chemicals to kill mosquitoes is better than using genetically modified\nmosquitoes because genetic engineering is dangerous"
+      },
+      {
+        "id": "B",
+        "text": "Using genetically modified mosquitoes is better than using chemicals to kill\nmosquitoes because they do not have any side effects"
+      },
+      {
+        "id": "C",
+        "text": "Both using genetically modified mosquitoes and chemicals have undesired\nconsequences and can be dangerous"
+      },
+      {
+        "id": "D",
+        "text": "Using chemicals to kill mosquitoes may have undesired consequences but it is\nnot clear if using genetically modified mosquitoes has any negative\nconsequence"
+      }
+    ]
+  },
+  {
+    "id": "MT-2022-Q07",
+    "paperId": "GATE-MT-2022",
+    "year": 2022,
+    "number": 7,
+    "section": "GA",
+    "type": "MCQ",
+    "marks": 2,
+    "subject": "General Aptitude",
+    "topic": "Quantitative & Analytical Aptitude",
+    "content": {
+      "format": "latex",
+      "text": "Consider the following inequalities.\n(i)\n2x-1 > 7\n(ii)\n2x-9 < 1\nWhich one of the following expressions below satisfies the above two\ninequalities?"
+    },
+    "answer": [
+      "C"
+    ],
+    "explanation": null,
+    "verificationStatus": "verified",
+    "verificationFlags": [],
+    "source": {
+      "pdf": "/papers/2022.pdf",
+      "page": 6
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": "x≤-4"
+      },
+      {
+        "id": "B",
+        "text": "-4 < x≤4"
+      },
+      {
+        "id": "C",
+        "text": "4 < x< 5"
+      },
+      {
+        "id": "D",
+        "text": "x≥5\nFour points P(0, 1), Q(0, -3), R(-2, -1),  and S(2, -1) represent the vertices"
+      }
+    ]
+  },
+  {
+    "id": "MT-2022-Q08",
+    "paperId": "GATE-MT-2022",
+    "year": 2022,
+    "number": 8,
+    "section": "GA",
+    "type": "MCQ",
+    "marks": 2,
+    "subject": "General Aptitude",
+    "topic": "Quantitative & Analytical Aptitude",
+    "content": {
+      "format": "latex",
+      "text": "of a quadrilateral.\nWhat is the area enclosed by the quadrilateral?",
+      "images": [
+        {
+          "src": "/questions/2022/images/q08_p6_clip1.png",
+          "alt": "GATE MT 2022 Question 8 (Page 6)",
+          "width": 1411,
+          "height": 722
+        },
+        {
+          "src": "/questions/2022/images/q08_p7_clip2.png",
+          "alt": "GATE MT 2022 Question 8 (Page 7)",
+          "width": 1411,
+          "height": 238
+        }
+      ]
+    },
+    "answer": [
+      "C"
+    ],
+    "explanation": null,
+    "verificationStatus": "verified",
+    "verificationFlags": [],
+    "source": {
+      "pdf": "/papers/2022.pdf",
+      "page": 6
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": "4"
+      },
+      {
+        "id": "B",
+        "text": "42"
+      },
+      {
+        "id": "C",
+        "text": "8"
+      },
+      {
+        "id": "D",
+        "text": "8√2"
+      }
+    ]
+  },
+  {
+    "id": "MT-2022-Q09",
+    "paperId": "GATE-MT-2022",
+    "year": 2022,
+    "number": 9,
+    "section": "GA",
+    "type": "MCQ",
+    "marks": 2,
+    "subject": "General Aptitude",
+    "topic": "Quantitative & Analytical Aptitude",
+    "content": {
+      "format": "latex",
+      "text": "In a class of five students P, Q, R, S and T, only one student is known to have\ncopied in the exam. The disciplinary committee has investigated the situation\nand recorded the statements from the students as given below.\nStatement of P: R has copied in the exam.\nStatement of Q: S has copied in the exam.\nStatement of R: P did not copy in the exam.\nStatement of S: Only one of us is telling the truth.\nStatement of T: R is telling the truth.\nThe investigating team had authentic information that S never lies.\nBased on the information given above, the person who has copied in the exam is",
+      "images": [
+        {
+          "src": "/questions/2022/images/q09_p7_clip1.png",
+          "alt": "GATE MT 2022 Question 9 (Page 7)",
+          "width": 1411,
+          "height": 1543
+        },
+        {
+          "src": "/questions/2022/images/q09_p8_clip2.png",
+          "alt": "GATE MT 2022 Question 9 (Page 8)",
+          "width": 1411,
+          "height": 175
+        }
+      ]
+    },
+    "answer": [
+      "B"
+    ],
+    "explanation": null,
+    "verificationStatus": "verified",
+    "verificationFlags": [],
+    "source": {
+      "pdf": "/papers/2022.pdf",
+      "page": 7
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": "R"
+      },
+      {
+        "id": "B",
+        "text": "P"
+      },
+      {
+        "id": "C",
+        "text": "Q"
+      },
+      {
+        "id": "D",
+        "text": "T"
+      }
+    ]
+  },
+  {
+    "id": "MT-2022-Q10",
+    "paperId": "GATE-MT-2022",
+    "year": 2022,
+    "number": 10,
+    "section": "GA",
+    "type": "MCQ",
+    "marks": 2,
+    "subject": "General Aptitude",
+    "topic": "Quantitative & Analytical Aptitude",
+    "content": {
+      "format": "latex",
+      "text": "Consider the following square with the four corners and the\ncenter marked as P, Q, R, S and T respectively.\nLet X, Y and Z represent the following operations:\nX: rotation of the square by 180 degree with respect to the\nS-Q axis.\nY: rotation of the square by 180 degree with respect to the P-R axis.\nZ: rotation of the square by 90 degree clockwise with respect to the axis\nperpendicular, going into the screen and passing through the point T.\nConsider the following three distinct sequences of operation (which are applied\nin the left to right order).\n(1) XYZZ\n(2) XY\n(3) ZZZZ\nWhich one of the following statements is correct as per the information\nprovided above?",
+      "images": [
+        {
+          "src": "/questions/2022/images/q10_p8_1.jpeg",
+          "alt": "Diagram for GATE MT 2022 Question 10",
+          "width": 362,
+          "height": 362
+        }
+      ]
+    },
+    "answer": [
+      "B"
+    ],
+    "explanation": null,
+    "verificationStatus": "verified",
+    "verificationFlags": [],
+    "source": {
+      "pdf": "/papers/2022.pdf",
+      "page": 8
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": "The sequence of operations (1) and (2) are equivalent"
+      },
+      {
+        "id": "B",
+        "text": "The sequence of operations (1) and (3) are equivalent"
+      },
+      {
+        "id": "C",
+        "text": "The sequence of operations (2) and (3) are equivalent"
+      },
+      {
+        "id": "D",
+        "text": "The sequence of operations (1), (2) and (3) are equivalent\nGATE 2022 Metallurgical Engineering (MT)\n+\n=\n+truncated"
+      }
+    ]
+  },
+  {
+    "id": "MT-2022-Q11",
+    "paperId": "GATE-MT-2022",
+    "year": 2022,
+    "number": 11,
+    "section": "MT",
+    "type": "MCQ",
+    "marks": 1,
+    "subject": "Engineering Mathematics",
+    "topic": "Linear Algebra, Calculus & Numerical Methods",
+    "content": {
+      "format": "latex",
+      "text": "The Taylor series expansion around\n0\nx =\nof the function\n[Equation / expression shown in attached figure]\nf x\ne\nto first two terms is __________",
+      "images": [
+        {
+          "src": "/questions/2022/images/q11_p9_clip1.png",
+          "alt": "GATE MT 2022 Question 11 (Page 9)",
+          "width": 1411,
+          "height": 772
+        }
+      ]
+    },
+    "answer": [
+      "A"
+    ],
+    "explanation": null,
+    "verificationStatus": "verified",
+    "verificationFlags": [],
+    "source": {
+      "pdf": "/papers/2022.pdf",
+      "page": 9
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": "1\n1\n2\n4 x\n+"
+      },
+      {
+        "id": "B",
+        "text": "1\n1\n2\n2 x\n+"
+      },
+      {
+        "id": "C",
+        "text": "[Equation / expression shown in attached figure]"
+      },
+      {
+        "id": "D",
+        "text": "[Equation / expression shown in attached figure]"
+      }
+    ]
+  },
+  {
+    "id": "MT-2022-Q12",
+    "paperId": "GATE-MT-2022",
+    "year": 2022,
+    "number": 12,
+    "section": "MT",
+    "type": "MCQ",
+    "marks": 1,
+    "subject": "Metallurgical Engineering",
+    "topic": "Core Metallurgy",
+    "content": {
+      "format": "latex",
+      "text": "According to Sieverts’ law, the equilibrium solubility of N2 (gas) in molten steel\nis proportional to _________\nGiven: Equilibrium partial pressure of N2 (gas) is p",
+      "images": [
+        {
+          "src": "/questions/2022/images/q12_p9_clip1.png",
+          "alt": "GATE MT 2022 Question 12 (Page 9)",
+          "width": 1411,
+          "height": 793
+        },
+        {
+          "src": "/questions/2022/images/q12_p10_clip2.png",
+          "alt": "GATE MT 2022 Question 12 (Page 10)",
+          "width": 1411,
+          "height": 269
+        }
+      ]
+    },
+    "answer": [
+      "B"
+    ],
+    "explanation": null,
+    "verificationStatus": "verified",
+    "verificationFlags": [],
+    "source": {
+      "pdf": "/papers/2022.pdf",
+      "page": 9
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": "p"
+      },
+      {
+        "id": "B",
+        "text": "p"
+      },
+      {
+        "id": "C",
+        "text": "1\np"
+      },
+      {
+        "id": "D",
+        "text": "p\n\nGATE 2022 Metallurgical Engineering (MT)"
+      }
+    ]
+  },
+  {
+    "id": "MT-2022-Q13",
+    "paperId": "GATE-MT-2022",
+    "year": 2022,
+    "number": 13,
+    "section": "MT",
+    "type": "MCQ",
+    "marks": 1,
+    "subject": "Extractive Metallurgy",
+    "topic": "Iron, Steel & Non-Ferrous Extraction",
+    "content": {
+      "format": "latex",
+      "text": "Titanium is produced commercially by ____________"
+    },
+    "answer": [
+      "C"
+    ],
+    "explanation": null,
+    "verificationStatus": "verified",
+    "verificationFlags": [],
+    "source": {
+      "pdf": "/papers/2022.pdf",
+      "page": 10
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": "smelting reduction of TiO2"
+      },
+      {
+        "id": "B",
+        "text": "thermal dissociation of TiH2"
+      },
+      {
+        "id": "C",
+        "text": "reduction of TiCl4 by Mg"
+      },
+      {
+        "id": "D",
+        "text": "reduction of TiO2 by H2"
+      }
+    ]
+  },
+  {
+    "id": "MT-2022-Q14",
+    "paperId": "GATE-MT-2022",
+    "year": 2022,
+    "number": 14,
+    "section": "MT",
+    "type": "MCQ",
+    "marks": 1,
+    "subject": "Metallurgical Engineering",
+    "topic": "Core Metallurgy",
+    "content": {
+      "format": "latex",
+      "text": "Magnesium treatment is carried out to produce ___________ cast iron."
+    },
+    "answer": [
+      "C"
+    ],
+    "explanation": null,
+    "verificationStatus": "verified",
+    "verificationFlags": [],
+    "source": {
+      "pdf": "/papers/2022.pdf",
+      "page": 10
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": "white"
+      },
+      {
+        "id": "B",
+        "text": "gray"
+      },
+      {
+        "id": "C",
+        "text": "spheroidal graphite"
+      },
+      {
+        "id": "D",
+        "text": "malleable\nGATE 2022 Metallurgical Engineering (MT)"
+      }
+    ]
+  },
+  {
+    "id": "MT-2022-Q15",
+    "paperId": "GATE-MT-2022",
+    "year": 2022,
+    "number": 15,
+    "section": "MT",
+    "type": "MCQ",
+    "marks": 1,
+    "subject": "Physical Metallurgy",
+    "topic": "Crystal Structures & Phase Diagrams",
+    "content": {
+      "format": "latex",
+      "text": "The sequence of peaks corresponding to the planes (in the order of increasing 2𝜃)\nobserved in the X-ray diffractogram of a pure copper powder sample is\n__________"
+    },
+    "answer": [
+      "A"
+    ],
+    "explanation": null,
+    "verificationStatus": "verified",
+    "verificationFlags": [],
+    "source": {
+      "pdf": "/papers/2022.pdf",
+      "page": 11
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": "111, 200, 220, 311"
+      },
+      {
+        "id": "B",
+        "text": "110, 200, 211, 220"
+      },
+      {
+        "id": "C",
+        "text": "110, 200, 211, 311"
+      },
+      {
+        "id": "D",
+        "text": "111, 200, 311, 220"
+      }
+    ]
+  },
+  {
+    "id": "MT-2022-Q16",
+    "paperId": "GATE-MT-2022",
+    "year": 2022,
+    "number": 16,
+    "section": "MT",
+    "type": "MCQ",
+    "marks": 1,
+    "subject": "Manufacturing Processes",
+    "topic": "Casting, Welding, Forming & NDT",
+    "content": {
+      "format": "latex",
+      "text": "Which one of the following Non Destructive Testing (NDT) techniques\nCANNOT be used to identify volume defects in the interior of a casting?"
+    },
+    "answer": [
+      "C"
+    ],
+    "explanation": null,
+    "verificationStatus": "verified",
+    "verificationFlags": [],
+    "source": {
+      "pdf": "/papers/2022.pdf",
+      "page": 11
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": "Ultrasonic testing"
+      },
+      {
+        "id": "B",
+        "text": "X-ray computed tomography"
+      },
+      {
+        "id": "C",
+        "text": "Dye-penetrant testing"
+      },
+      {
+        "id": "D",
+        "text": "Gamma ray radiography\nGATE 2022 Metallurgical Engineering (MT)"
+      }
+    ]
+  },
+  {
+    "id": "MT-2022-Q17",
+    "paperId": "GATE-MT-2022",
+    "year": 2022,
+    "number": 17,
+    "section": "MT",
+    "type": "MCQ",
+    "marks": 1,
+    "subject": "Manufacturing Processes",
+    "topic": "Casting, Welding, Forming & NDT",
+    "content": {
+      "format": "latex",
+      "text": "Neutral point in rolling is defined as the point along the surface of contact\nbetween the roll and the sheet, where the surface velocity of the roll is\n_________"
+    },
+    "answer": [
+      "D"
+    ],
+    "explanation": null,
+    "verificationStatus": "verified",
+    "verificationFlags": [],
+    "source": {
+      "pdf": "/papers/2022.pdf",
+      "page": 12
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": "zero"
+      },
+      {
+        "id": "B",
+        "text": "half the velocity of the sheet"
+      },
+      {
+        "id": "C",
+        "text": "twice the velocity of the sheet"
+      },
+      {
+        "id": "D",
+        "text": "equal to the velocity of the sheet"
+      }
+    ]
+  },
+  {
+    "id": "MT-2022-Q18",
+    "paperId": "GATE-MT-2022",
+    "year": 2022,
+    "number": 18,
+    "section": "MT",
+    "type": "MCQ",
+    "marks": 1,
+    "subject": "Metallurgical Engineering",
+    "topic": "Core Metallurgy",
+    "content": {
+      "format": "latex",
+      "text": "In fluid flow, the dimensionless number that describes the transition from\nlaminar to turbulent flow is _______"
+    },
+    "answer": [
+      "A"
+    ],
+    "explanation": null,
+    "verificationStatus": "verified",
+    "verificationFlags": [],
+    "source": {
+      "pdf": "/papers/2022.pdf",
+      "page": 12
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": "Reynolds number"
+      },
+      {
+        "id": "B",
+        "text": "Schmidt number"
+      },
+      {
+        "id": "C",
+        "text": "Biot number"
+      },
+      {
+        "id": "D",
+        "text": "Prandtl number\nGATE 2022 Metallurgical Engineering (MT)"
+      }
+    ]
+  },
+  {
+    "id": "MT-2022-Q19",
+    "paperId": "GATE-MT-2022",
+    "year": 2022,
+    "number": 19,
+    "section": "MT",
+    "type": "MCQ",
+    "marks": 1,
+    "subject": "Extractive Metallurgy",
+    "topic": "Iron, Steel & Non-Ferrous Extraction",
+    "content": {
+      "format": "latex",
+      "text": "Which one of the following elements has the slowest removal rate from hot metal\nin basic oxygen furnace (BOF) steelmaking?"
+    },
+    "answer": [
+      "B"
+    ],
+    "explanation": null,
+    "verificationStatus": "verified",
+    "verificationFlags": [],
+    "source": {
+      "pdf": "/papers/2022.pdf",
+      "page": 13
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": "Carbon"
+      },
+      {
+        "id": "B",
+        "text": "Sulfur"
+      },
+      {
+        "id": "C",
+        "text": "Silicon"
+      },
+      {
+        "id": "D",
+        "text": "Phosphorus"
+      }
+    ]
+  },
+  {
+    "id": "MT-2022-Q20",
+    "paperId": "GATE-MT-2022",
+    "year": 2022,
+    "number": 20,
+    "section": "MT",
+    "type": "MCQ",
+    "marks": 1,
+    "subject": "Metallurgical Engineering",
+    "topic": "Core Metallurgy",
+    "content": {
+      "format": "latex",
+      "text": "Match the nature of bonding (Column I) with material (Column II)\nColumn I\nColumn II\n(P) Ionic\n(1) Diamond\n(Q) Covalent\n(2) Silver\n(R) Metallic\n(3) NaCl\n(S) Secondary\n(4) Solid argon",
+      "images": [
+        {
+          "src": "/questions/2022/images/q20_p14_1.jpeg",
+          "alt": "Diagram for GATE MT 2022 Question 20",
+          "width": 545,
+          "height": 330
+        },
+        {
+          "src": "/questions/2022/images/q20_p14_2.jpeg",
+          "alt": "Diagram for GATE MT 2022 Question 20",
+          "width": 439,
+          "height": 330
+        },
+        {
+          "src": "/questions/2022/images/q20_p14_3.jpeg",
+          "alt": "Diagram for GATE MT 2022 Question 20",
+          "width": 477,
+          "height": 487
+        },
+        {
+          "src": "/questions/2022/images/q20_p14_4.jpeg",
+          "alt": "Diagram for GATE MT 2022 Question 20",
+          "width": 346,
+          "height": 479
+        }
+      ]
+    },
+    "answer": [
+      "D"
+    ],
+    "explanation": null,
+    "verificationStatus": "verified",
+    "verificationFlags": [],
+    "source": {
+      "pdf": "/papers/2022.pdf",
+      "page": 13
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": "P - 4, Q - 3, R - 2, S - 1"
+      },
+      {
+        "id": "B",
+        "text": "P - 2, Q - 1, R - 3, S - 4"
+      },
+      {
+        "id": "C",
+        "text": "P - 3, Q - 1, R - 4, S - 2"
+      },
+      {
+        "id": "D",
+        "text": "P - 3, Q - 1, R - 2, S - 4\nGATE 2022 Metallurgical Engineering (MT)"
+      }
+    ]
+  },
+  {
+    "id": "MT-2022-Q21",
+    "paperId": "GATE-MT-2022",
+    "year": 2022,
+    "number": 21,
+    "section": "MT",
+    "type": "MCQ",
+    "marks": 1,
+    "subject": "Metallurgical Engineering",
+    "topic": "Core Metallurgy",
+    "content": {
+      "format": "latex",
+      "text": "Which one of the following figures illustrates a lap joint with fillet weld?",
+      "images": [
+        {
+          "src": "/questions/2022/images/q21_p15_1.jpeg",
+          "alt": "Diagram for GATE MT 2022 Question 21",
+          "width": 961,
+          "height": 1009
+        }
+      ]
+    },
+    "answer": [
+      "B"
+    ],
+    "explanation": null,
+    "verificationStatus": "verified",
+    "verificationFlags": [],
+    "source": {
+      "pdf": "/papers/2022.pdf",
+      "page": 14
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": "I"
+      },
+      {
+        "id": "B",
+        "text": "II"
+      },
+      {
+        "id": "C",
+        "text": "III"
+      },
+      {
+        "id": "D",
+        "text": "IV\nGATE 2022 Metallurgical Engineering (MT)"
+      }
+    ]
+  },
+  {
+    "id": "MT-2022-Q22",
+    "paperId": "GATE-MT-2022",
+    "year": 2022,
+    "number": 22,
+    "section": "MT",
+    "type": "MCQ",
+    "marks": 1,
+    "subject": "Metallurgical Engineering",
+    "topic": "Core Metallurgy",
+    "content": {
+      "format": "latex",
+      "text": "The CCT diagram of a eutectoid steel with a superimposed cooling curve is\nshown in the figure. The microstructure at room temperature (RT) after this heat\ntreatment is ____________",
+      "images": [
+        {
+          "src": "/questions/2022/images/q22_p15_clip1.png",
+          "alt": "GATE MT 2022 Question 22 (Page 15)",
+          "width": 1411,
+          "height": 1669
+        },
+        {
+          "src": "/questions/2022/images/q22_p16_clip2.png",
+          "alt": "GATE MT 2022 Question 22 (Page 16)",
+          "width": 1411,
+          "height": 112
+        }
+      ]
+    },
+    "answer": [
+      "D"
+    ],
+    "explanation": null,
+    "verificationStatus": "verified",
+    "verificationFlags": [],
+    "source": {
+      "pdf": "/papers/2022.pdf",
+      "page": 15
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": "pearlite only"
+      },
+      {
+        "id": "B",
+        "text": "pearlite + retained austenite"
+      },
+      {
+        "id": "C",
+        "text": "martensite only"
+      },
+      {
+        "id": "D",
+        "text": "pearlite + martensite\nGATE 2022 Metallurgical Engineering (MT)"
+      }
+    ]
+  },
+  {
+    "id": "MT-2022-Q23",
+    "paperId": "GATE-MT-2022",
+    "year": 2022,
+    "number": 23,
+    "section": "MT",
+    "type": "MCQ",
+    "marks": 1,
+    "subject": "Engineering Mathematics",
+    "topic": "Linear Algebra, Calculus & Numerical Methods",
+    "content": {
+      "format": "latex",
+      "text": "Given that V is a closed volume in space bounded by the surface S with unit\nnormal nρ. If f\nρ\nρ\nis any non-zero vector and ∇\nis the gradient operator, then the\n[Equation / expression shown in attached figure]\nvolume integral (\n)\nis equal to the surface integral (\n[Equation / expression shown in attached figure]\nn f\n[Equation / expression shown in attached figure]\nvirtue of ___________",
+      "images": [
+        {
+          "src": "/questions/2022/images/q23_p16_clip1.png",
+          "alt": "GATE MT 2022 Question 23 (Page 16)",
+          "width": 1411,
+          "height": 745
+        }
+      ]
+    },
+    "answer": [
+      "D"
+    ],
+    "explanation": null,
+    "verificationStatus": "verified",
+    "verificationFlags": [],
+    "source": {
+      "pdf": "/papers/2022.pdf",
+      "page": 16
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": "Stokes Curl theorem"
+      },
+      {
+        "id": "B",
+        "text": "Reynolds transport theorem"
+      },
+      {
+        "id": "C",
+        "text": "Buckingham Pi theorem"
+      },
+      {
+        "id": "D",
+        "text": "Gauss divergence theorem"
+      }
+    ]
+  },
+  {
+    "id": "MT-2022-Q24",
+    "paperId": "GATE-MT-2022",
+    "year": 2022,
+    "number": 24,
+    "section": "MT",
+    "type": "MCQ",
+    "marks": 1,
+    "subject": "Manufacturing Processes",
+    "topic": "Casting, Welding, Forming & NDT",
+    "content": {
+      "format": "latex",
+      "text": "In green sand moulding, the casting defect resulting from the displacement of\nmould cavity by an oversized core is known as _________"
+    },
+    "answer": [
+      "A"
+    ],
+    "explanation": null,
+    "verificationStatus": "verified",
+    "verificationFlags": [],
+    "source": {
+      "pdf": "/papers/2022.pdf",
+      "page": 16
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": "crush"
+      },
+      {
+        "id": "B",
+        "text": "hot tear"
+      },
+      {
+        "id": "C",
+        "text": "blow"
+      },
+      {
+        "id": "D",
+        "text": "fin\nGATE 2022 Metallurgical Engineering (MT)"
+      }
+    ]
+  },
+  {
+    "id": "MT-2022-Q25",
+    "paperId": "GATE-MT-2022",
+    "year": 2022,
+    "number": 25,
+    "section": "MT",
+    "type": "MCQ",
+    "marks": 1,
+    "subject": "Extractive Metallurgy",
+    "topic": "Iron, Steel & Non-Ferrous Extraction",
+    "content": {
+      "format": "latex",
+      "text": "Which one of the following modern practices is used for retarding the solution\nloss reaction in blast furnace ironmaking?"
+    },
+    "answer": [
+      "A"
+    ],
+    "explanation": null,
+    "verificationStatus": "verified",
+    "verificationFlags": [],
+    "source": {
+      "pdf": "/papers/2022.pdf",
+      "page": 17
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": "High top pressure"
+      },
+      {
+        "id": "B",
+        "text": "Bell-less top"
+      },
+      {
+        "id": "C",
+        "text": "Pulverized coal injection"
+      },
+      {
+        "id": "D",
+        "text": "Rotating chute for burden distribution"
+      }
+    ]
+  },
+  {
+    "id": "MT-2022-Q26",
+    "paperId": "GATE-MT-2022",
+    "year": 2022,
+    "number": 26,
+    "section": "MT",
+    "type": "MCQ",
+    "marks": 1,
+    "subject": "Mechanical Metallurgy",
+    "topic": "Deformation, Fracture & Testing",
+    "content": {
+      "format": "latex",
+      "text": "For a material that undergoes strain hardening, necking instability occurs during\ntensile testing when ___________\nGiven: σ = true stress and ϵ = true strain."
+    },
+    "answer": [
+      "C"
+    ],
+    "explanation": null,
+    "verificationStatus": "verified",
+    "verificationFlags": [],
+    "source": {
+      "pdf": "/papers/2022.pdf",
+      "page": 17
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": "d𝜎\nd𝜖= 0"
+      },
+      {
+        "id": "B",
+        "text": "d𝜎\nd𝜖= ϵ"
+      },
+      {
+        "id": "C",
+        "text": "d𝜎\nd𝜖= σ"
+      },
+      {
+        "id": "D",
+        "text": "d𝜎\nd𝜖= ∞\nGATE 2022 Metallurgical Engineering (MT)"
+      }
+    ]
+  },
+  {
+    "id": "MT-2022-Q27",
+    "paperId": "GATE-MT-2022",
+    "year": 2022,
+    "number": 27,
+    "section": "MT",
+    "type": "MCQ",
+    "marks": 1,
+    "subject": "Manufacturing Processes",
+    "topic": "Casting, Welding, Forming & NDT",
+    "content": {
+      "format": "latex",
+      "text": "Match the processes (Column I) with the corresponding defects (Column II).\nColumn I\nColumn II\n(P) Extrusion\n(1) Earing\n(Q) Deep drawing\n(2) Cold shut\n(R) Forging\n(3) Edge cracking\n(S) Rolling\n(4) Fir-tree cracking"
+    },
+    "answer": [
+      "D"
+    ],
+    "explanation": null,
+    "verificationStatus": "verified",
+    "verificationFlags": [],
+    "source": {
+      "pdf": "/papers/2022.pdf",
+      "page": 18
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": "P - 1, Q - 4, R - 2, S - 3"
+      },
+      {
+        "id": "B",
+        "text": "P - 2, Q - 1, R - 4, S - 3"
+      },
+      {
+        "id": "C",
+        "text": "P - 4, Q - 1, R - 3, S - 2"
+      },
+      {
+        "id": "D",
+        "text": "P - 4, Q - 1, R - 2, S - 3"
+      }
+    ]
+  },
+  {
+    "id": "MT-2022-Q28",
+    "paperId": "GATE-MT-2022",
+    "year": 2022,
+    "number": 28,
+    "section": "MT",
+    "type": "MCQ",
+    "marks": 1,
+    "subject": "Physical Metallurgy",
+    "topic": "Crystal Structures & Phase Diagrams",
+    "content": {
+      "format": "latex",
+      "text": "With increase in carbon content (up to 2 mass%) in Fe-C alloy, which one of the\nfollowing statements is correct with respect to the lattice parameters (c and a) of\nBCT martensite?"
+    },
+    "answer": [
+      "B"
+    ],
+    "explanation": null,
+    "verificationStatus": "verified",
+    "verificationFlags": [],
+    "source": {
+      "pdf": "/papers/2022.pdf",
+      "page": 18
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": "Both c and a increase"
+      },
+      {
+        "id": "B",
+        "text": "c increases but a decreases"
+      },
+      {
+        "id": "C",
+        "text": "c decreases but a increases"
+      },
+      {
+        "id": "D",
+        "text": "Both c and a decrease\nGATE 2022 Metallurgical Engineering (MT)"
+      }
+    ]
+  },
+  {
+    "id": "MT-2022-Q29",
+    "paperId": "GATE-MT-2022",
+    "year": 2022,
+    "number": 29,
+    "section": "MT",
+    "type": "MCQ",
+    "marks": 1,
+    "subject": "Mechanical Metallurgy",
+    "topic": "Deformation, Fracture & Testing",
+    "content": {
+      "format": "latex",
+      "text": "With reference to the stress intensity factor, find the correct match of\nnomenclature (Column A) with the mode of deformation applied to the crack\n(Column B).\nColumn A\nColumn B\n(P) Mode I\n(X) Forward shear mode\n(Q) Mode II\n(Y) Parallel shear mode\n(R) Mode III\n(Z) Crack opening mode"
+    },
+    "answer": [
+      "B"
+    ],
+    "explanation": null,
+    "verificationStatus": "verified",
+    "verificationFlags": [],
+    "source": {
+      "pdf": "/papers/2022.pdf",
+      "page": 19
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": "P - Z, Q - Y, R - X"
+      },
+      {
+        "id": "B",
+        "text": "P - Z, Q - X, R - Y"
+      },
+      {
+        "id": "C",
+        "text": "P - Y, Q - X, R - Z"
+      },
+      {
+        "id": "D",
+        "text": "P - Y, Q - Z, R - X\nGATE 2022 Metallurgical Engineering (MT)"
+      }
+    ]
+  },
+  {
+    "id": "MT-2022-Q30",
+    "paperId": "GATE-MT-2022",
+    "year": 2022,
+    "number": 30,
+    "section": "MT",
+    "type": "MSQ",
+    "marks": 1,
+    "subject": "Manufacturing Processes",
+    "topic": "Casting, Welding, Forming & NDT",
+    "content": {
+      "format": "latex",
+      "text": "In continuous casting of steel, mould flux is used for ________"
+    },
+    "answer": [
+      "A",
+      "B",
+      "C"
+    ],
+    "explanation": null,
+    "verificationStatus": "verified",
+    "verificationFlags": [],
+    "source": {
+      "pdf": "/papers/2022.pdf",
+      "page": 20
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": "lubrication"
+      },
+      {
+        "id": "B",
+        "text": "reducing heat loss"
+      },
+      {
+        "id": "C",
+        "text": "inclusion control"
+      },
+      {
+        "id": "D",
+        "text": "reducing solidification shrinkage"
+      }
+    ]
+  },
+  {
+    "id": "MT-2022-Q31",
+    "paperId": "GATE-MT-2022",
+    "year": 2022,
+    "number": 31,
+    "section": "MT",
+    "type": "MSQ",
+    "marks": 1,
+    "subject": "Metallurgical Engineering",
+    "topic": "Core Metallurgy",
+    "content": {
+      "format": "latex",
+      "text": "Identify the correct statement(s) with respect to the role of nickel as an alloying\nelement in steels.",
+      "images": [
+        {
+          "src": "/questions/2022/images/q31_p20_clip1.png",
+          "alt": "GATE MT 2022 Question 31 (Page 20)",
+          "width": 1411,
+          "height": 916
+        },
+        {
+          "src": "/questions/2022/images/q31_p21_clip2.png",
+          "alt": "GATE MT 2022 Question 31 (Page 21)",
+          "width": 1411,
+          "height": 112
+        }
+      ]
+    },
+    "answer": [
+      "B",
+      "C"
+    ],
+    "explanation": null,
+    "verificationStatus": "verified",
+    "verificationFlags": [],
+    "source": {
+      "pdf": "/papers/2022.pdf",
+      "page": 20
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": "It increases the M temperature"
+      },
+      {
+        "id": "B",
+        "text": "It is an austenite stabiliser"
+      },
+      {
+        "id": "C",
+        "text": "It decreases the Mtemperature"
+      },
+      {
+        "id": "D",
+        "text": "It is a carbide former\nGATE 2022 Metallurgical Engineering (MT)"
+      }
+    ]
+  },
+  {
+    "id": "MT-2022-Q32",
+    "paperId": "GATE-MT-2022",
+    "year": 2022,
+    "number": 32,
+    "section": "MT",
+    "type": "MSQ",
+    "marks": 1,
+    "subject": "Mechanical Metallurgy",
+    "topic": "Deformation, Fracture & Testing",
+    "content": {
+      "format": "latex",
+      "text": "While designing a material for high temperature application, which of the\nfollowing characteristic(s)/attribute(s) is(are) desirable for achieving better creep\nresistance?"
+    },
+    "answer": [
+      "B",
+      "C"
+    ],
+    "explanation": null,
+    "verificationStatus": "verified",
+    "verificationFlags": [],
+    "source": {
+      "pdf": "/papers/2022.pdf",
+      "page": 21
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": "Fine grain size"
+      },
+      {
+        "id": "B",
+        "text": "FCC crystal structure"
+      },
+      {
+        "id": "C",
+        "text": "High melting point"
+      },
+      {
+        "id": "D",
+        "text": "Cold worked microstructure"
+      }
+    ]
+  },
+  {
+    "id": "MT-2022-Q33",
+    "paperId": "GATE-MT-2022",
+    "year": 2022,
+    "number": 33,
+    "section": "MT",
+    "type": "MSQ",
+    "marks": 1,
+    "subject": "Physical Metallurgy",
+    "topic": "Crystal Structures & Phase Diagrams",
+    "content": {
+      "format": "latex",
+      "text": "Given the strain rate (𝜖̇), dislocation density (𝜌), dislocation velocity (v), which\nof the following relationship(s) is(are) correct? Assume that Orowan equation for\nplastic flow due to the dislocation movement is obeyed.",
+      "images": [
+        {
+          "src": "/questions/2022/images/q33_p22_1.jpeg",
+          "alt": "Diagram for GATE MT 2022 Question 33",
+          "width": 487,
+          "height": 218
+        }
+      ]
+    },
+    "answer": [
+      "B",
+      "D"
+    ],
+    "explanation": null,
+    "verificationStatus": "verified",
+    "verificationFlags": [],
+    "source": {
+      "pdf": "/papers/2022.pdf",
+      "page": 21
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": "𝜖̇ ∝v"
+      },
+      {
+        "id": "B",
+        "text": "𝜖̇ ∝v"
+      },
+      {
+        "id": "C",
+        "text": "𝜖̇ ∝𝜌"
+      },
+      {
+        "id": "D",
+        "text": "𝜖̇ ∝𝜌\nGATE 2022 Metallurgical Engineering (MT)"
+      }
+    ]
+  },
+  {
+    "id": "MT-2022-Q34",
+    "paperId": "GATE-MT-2022",
+    "year": 2022,
+    "number": 34,
+    "section": "MT",
+    "type": "NAT",
+    "marks": 1,
+    "subject": "Engineering Mathematics",
+    "topic": "Linear Algebra, Calculus & Numerical Methods",
+    "content": {
+      "format": "latex",
+      "text": "A set of observations with normal distribution of error as ±1.96σ (where σ is\nstandard deviation) is equivalent to the confidence interval of ________% (round\noff to the nearest integer)."
+    },
+    "answer": {
+      "min": 95.0,
+      "max": 95.0,
+      "exact": 95.0
+    },
+    "explanation": null,
+    "verificationStatus": "verified",
+    "verificationFlags": [],
+    "source": {
+      "pdf": "/papers/2022.pdf",
+      "page": 22
+    }
+  },
+  {
+    "id": "MT-2022-Q35",
+    "paperId": "GATE-MT-2022",
+    "year": 2022,
+    "number": 35,
+    "section": "MT",
+    "type": "NAT",
+    "marks": 1,
+    "subject": "Mechanical Metallurgy",
+    "topic": "Deformation, Fracture & Testing",
+    "content": {
+      "format": "latex",
+      "text": "A Newtonian incompressible liquid is contained between two parallel metal\nplates separated by 10 m (see figure). A stress of 5 Pa is required to maintain\nthe upper plate in motion with a constant speed of 2 m·s^{-1} in the horizontal\ndirection relative to the bottom plate.\nThe viscosity of liquid contained between the plates is ________ × 10Pa·s\n(answer rounded off to 1 decimal place).\nGATE 2022 Metallurgical Engineering (MT)",
+      "images": [
+        {
+          "src": "/questions/2022/images/q35_p22_clip1.png",
+          "alt": "GATE MT 2022 Question 35 (Page 22)",
+          "width": 1411,
+          "height": 1201
+        },
+        {
+          "src": "/questions/2022/images/q35_p23_clip2.png",
+          "alt": "GATE MT 2022 Question 35 (Page 23)",
+          "width": 1411,
+          "height": 271
+        }
+      ]
+    },
+    "answer": {
+      "min": 2.5,
+      "max": 2.5,
+      "exact": 2.5
+    },
+    "explanation": null,
+    "verificationStatus": "verified",
+    "verificationFlags": [],
+    "source": {
+      "pdf": "/papers/2022.pdf",
+      "page": 22
+    }
+  },
+  {
+    "id": "MT-2022-Q36",
+    "paperId": "GATE-MT-2022",
+    "year": 2022,
+    "number": 36,
+    "section": "MT",
+    "type": "MCQ",
+    "marks": 2,
+    "subject": "Engineering Mathematics",
+    "topic": "Linear Algebra, Calculus & Numerical Methods",
+    "content": {
+      "format": "latex",
+      "text": "The general solution to the following differential equation is __________ , where\nA and B are constants\ndy\ndt-4 dy\ndt+ 4y= 0",
+      "images": [
+        {
+          "src": "/questions/2022/images/q36_p23_clip1.png",
+          "alt": "GATE MT 2022 Question 36 (Page 23)",
+          "width": 1411,
+          "height": 728
+        }
+      ]
+    },
+    "answer": [
+      "D"
+    ],
+    "explanation": null,
+    "verificationStatus": "verified",
+    "verificationFlags": [],
+    "source": {
+      "pdf": "/papers/2022.pdf",
+      "page": 23
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": "y= Asin(2t) + B"
+      },
+      {
+        "id": "B",
+        "text": "y= Asin(2t) + Bcos(2t)"
+      },
+      {
+        "id": "C",
+        "text": "y= Ae+ Be"
+      },
+      {
+        "id": "D",
+        "text": "y= Ae+ Bte"
+      }
+    ]
+  },
+  {
+    "id": "MT-2022-Q37",
+    "paperId": "GATE-MT-2022",
+    "year": 2022,
+    "number": 37,
+    "section": "MT",
+    "type": "MCQ",
+    "marks": 2,
+    "subject": "Engineering Mathematics",
+    "topic": "Linear Algebra, Calculus & Numerical Methods",
+    "content": {
+      "format": "latex",
+      "text": "Which one of the following equations will fail to converge to a root with an\ninitial guess value of x = 0.5, using the Newton-Raphson method?"
+    },
+    "answer": [
+      "A"
+    ],
+    "explanation": null,
+    "verificationStatus": "verified",
+    "verificationFlags": [],
+    "source": {
+      "pdf": "/papers/2022.pdf",
+      "page": 23
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": "x(1- x) = 0"
+      },
+      {
+        "id": "B",
+        "text": "e^{x} - 3x^{2} = 0"
+      },
+      {
+        "id": "C",
+        "text": "x - ln(3x) = 0"
+      },
+      {
+        "id": "D",
+        "text": "tan(x) - x = 0\nGATE 2022 Metallurgical Engineering (MT)"
+      }
+    ]
+  },
+  {
+    "id": "MT-2022-Q38",
+    "paperId": "GATE-MT-2022",
+    "year": 2022,
+    "number": 38,
+    "section": "MT",
+    "type": "MCQ",
+    "marks": 2,
+    "subject": "Extractive Metallurgy",
+    "topic": "Iron, Steel & Non-Ferrous Extraction",
+    "content": {
+      "format": "latex",
+      "text": "Match the following mineral processing operations (Column I) with the\ncorresponding physical principles (Column II)\nColumn I\nColumn II\n(P) Flotation\n(1) Difference in speed of lateral movements\n(Q) Jigging\n(2) Hydrophobicity\n(R) Tabling\n(3) Difference in size reduction\n(S) Comminution\n(4) Difference in initial acceleration",
+      "images": [
+        {
+          "src": "/questions/2022/images/q38_p25_1.jpeg",
+          "alt": "Diagram for GATE MT 2022 Question 38",
+          "width": 985,
+          "height": 1152
+        }
+      ]
+    },
+    "answer": [
+      "A"
+    ],
+    "explanation": null,
+    "verificationStatus": "verified",
+    "verificationFlags": [],
+    "source": {
+      "pdf": "/papers/2022.pdf",
+      "page": 24
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": "P - 2, Q - 4, R - 1, S - 3"
+      },
+      {
+        "id": "B",
+        "text": "P - 2, Q - 3, R - 1, S - 4"
+      },
+      {
+        "id": "C",
+        "text": "P - 3, Q - 1, R - 4, S - 2"
+      },
+      {
+        "id": "D",
+        "text": "P - 1, Q - 4, R - 2, S - 3\nGATE 2022 Metallurgical Engineering (MT)"
+      }
+    ]
+  },
+  {
+    "id": "MT-2022-Q39",
+    "paperId": "GATE-MT-2022",
+    "year": 2022,
+    "number": 39,
+    "section": "MT",
+    "type": "MCQ",
+    "marks": 2,
+    "subject": "Metallurgical Engineering",
+    "topic": "Core Metallurgy",
+    "content": {
+      "format": "latex",
+      "text": "Figures P, Q, R and S schematically show the atomic dipole moments in the\nabsence of external magnetic field. Which one of the following is the correct\nmapping of nature of magnetism to atomic dipole moments?"
+    },
+    "answer": [
+      "B"
+    ],
+    "explanation": null,
+    "verificationStatus": "verified",
+    "verificationFlags": [],
+    "source": {
+      "pdf": "/papers/2022.pdf",
+      "page": 25
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": "P - Diamagnetism, Q - Antiferromagnetism, R - Paramagnetism,\nS - Ferromagnetism"
+      },
+      {
+        "id": "B",
+        "text": "P - Ferromagnetism, Q - Antiferromagnetism, R - Diamagnetism,\nS - Paramagnetism"
+      },
+      {
+        "id": "C",
+        "text": "P - Paramagnetism, Q - Ferromagnetism, R - Diamagnetism,\nS - Antiferromagnetism"
+      },
+      {
+        "id": "D",
+        "text": "P - Ferromagnetism, Q - Diamagnetism, R - Antiferromagnetism,\nS - Paramagnetism\nGATE 2022 Metallurgical Engineering (MT)"
+      }
+    ]
+  },
+  {
+    "id": "MT-2022-Q40",
+    "paperId": "GATE-MT-2022",
+    "year": 2022,
+    "number": 40,
+    "section": "MT",
+    "type": "MCQ",
+    "marks": 2,
+    "subject": "Physical Metallurgy",
+    "topic": "Crystal Structures & Phase Diagrams",
+    "content": {
+      "format": "latex",
+      "text": "Find the correct match between dislocation reactions (Column A) to the\ndescriptions (Column B)\nColumn A\nColumn B\n\n[111] = a[001]\n(1) Leading partials merging to form\n(P)\n[1 1 1] +\na Lomer-Cottrell lock in an FCC\nmetal\n\n[011]\n(2) Energetically unfavorable\n(Q)\n[121] +\n[112] =\ndislocation reaction in an FCC\nmetal\n\n[011]\n(3) Typical dislocation reaction in a\n(R)\n[121] +\n[1 1 2] =\nBCC metal",
+      "images": [
+        {
+          "src": "/questions/2022/images/q40_p26_clip1.png",
+          "alt": "GATE MT 2022 Question 40 (Page 26)",
+          "width": 1411,
+          "height": 1512
+        },
+        {
+          "src": "/questions/2022/images/q40_p27_clip2.png",
+          "alt": "GATE MT 2022 Question 40 (Page 27)",
+          "width": 1411,
+          "height": 217
+        }
+      ]
+    },
+    "answer": [
+      "B"
+    ],
+    "explanation": null,
+    "verificationStatus": "verified",
+    "verificationFlags": [],
+    "source": {
+      "pdf": "/papers/2022.pdf",
+      "page": 26
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": "P - 3, Q - 2, R - 1"
+      },
+      {
+        "id": "B",
+        "text": "P - 3, Q - 1, R - 2"
+      },
+      {
+        "id": "C",
+        "text": "P - 2, Q - 3, R - 1"
+      },
+      {
+        "id": "D",
+        "text": "P - 2, Q - 1, R - 3\nGATE 2022 Metallurgical Engineering (MT)"
+      }
+    ]
+  },
+  {
+    "id": "MT-2022-Q41",
+    "paperId": "GATE-MT-2022",
+    "year": 2022,
+    "number": 41,
+    "section": "MT",
+    "type": "MCQ",
+    "marks": 2,
+    "subject": "Mechanical Metallurgy",
+    "topic": "Deformation, Fracture & Testing",
+    "content": {
+      "format": "latex",
+      "text": "Match the phenomena (Column I) with the descriptions (Column II)\nColumn I\nColumn II\n(P) Cottrell atmosphere\n(1) Decrease in yield stress when loading\ndirection is reversed\n(Q) Suzuki interaction\n(2) Stress assisted diffusion of vacancies\nresulting in plastic deformation in a\npolycrystalline material\n(R) Bauschinger effect\n(3) Lüders bands\n(S) Nabarro-Herring creep\n(4) Segregation of solutes to the stacking fault"
+    },
+    "answer": [
+      "C"
+    ],
+    "explanation": null,
+    "verificationStatus": "verified",
+    "verificationFlags": [],
+    "source": {
+      "pdf": "/papers/2022.pdf",
+      "page": 27
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": "P - 1, Q - 2, R - 3, S - 4"
+      },
+      {
+        "id": "B",
+        "text": "P - 1, Q - 2, R - 4, S - 3"
+      },
+      {
+        "id": "C",
+        "text": "P - 3, Q - 4, R - 1, S - 2"
+      },
+      {
+        "id": "D",
+        "text": "P - 3, Q - 1, R - 4, S - 2\nGATE 2022 Metallurgical Engineering (MT)"
+      }
+    ]
+  },
+  {
+    "id": "MT-2022-Q42",
+    "paperId": "GATE-MT-2022",
+    "year": 2022,
+    "number": 42,
+    "section": "MT",
+    "type": "MCQ",
+    "marks": 2,
+    "subject": "Engineering Mathematics",
+    "topic": "Linear Algebra, Calculus & Numerical Methods",
+    "content": {
+      "format": "latex",
+      "text": "For a 3×3 matrix, the value of the determinant is -48 and the trace is 8. If one of\nthe eigenvalues is 4, the other two are ________"
+    },
+    "answer": [
+      "C"
+    ],
+    "explanation": null,
+    "verificationStatus": "verified",
+    "verificationFlags": [],
+    "source": {
+      "pdf": "/papers/2022.pdf",
+      "page": 28
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": "2, -3"
+      },
+      {
+        "id": "B",
+        "text": "1, -3"
+      },
+      {
+        "id": "C",
+        "text": "6, -2"
+      },
+      {
+        "id": "D",
+        "text": "-4, 0\nGATE 2022 Metallurgical Engineering (MT)"
+      }
+    ]
+  },
+  {
+    "id": "MT-2022-Q43",
+    "paperId": "GATE-MT-2022",
+    "year": 2022,
+    "number": 43,
+    "section": "MT",
+    "type": "MSQ",
+    "marks": 2,
+    "subject": "Metallurgical Engineering",
+    "topic": "Core Metallurgy",
+    "content": {
+      "format": "latex",
+      "text": "Which of the following statement(s) is(are) TRUE about black body radiation?"
+    },
+    "answer": [
+      "C",
+      "D"
+    ],
+    "explanation": null,
+    "verificationStatus": "verified",
+    "verificationFlags": [],
+    "source": {
+      "pdf": "/papers/2022.pdf",
+      "page": 29
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": "Among all radiation emitted by an ideal black body at room temperature, the\nmost intense radiation falls in the visible light spectrum"
+      },
+      {
+        "id": "B",
+        "text": "The total emissive power of an ideal black body is proportional to the square of\nits absolute temperature"
+      },
+      {
+        "id": "C",
+        "text": "The emissive power of an ideal black body peaks at a wavelength λ which is\ninversely proportional to its absolute temperature"
+      },
+      {
+        "id": "D",
+        "text": "The radiant energy emitted by an ideal black body is greater than that emitted by\nthe non-black body at all temperatures above 0 K"
+      }
+    ]
+  },
+  {
+    "id": "MT-2022-Q44",
+    "paperId": "GATE-MT-2022",
+    "year": 2022,
+    "number": 44,
+    "section": "MT",
+    "type": "MSQ",
+    "marks": 2,
+    "subject": "Manufacturing Processes",
+    "topic": "Casting, Welding, Forming & NDT",
+    "content": {
+      "format": "latex",
+      "text": "Which of the following parameter(s) influence(s) the melting rate of the\nconsumable wire in a gas metal arc welding process?",
+      "images": [
+        {
+          "src": "/questions/2022/images/q44_p30_1.jpeg",
+          "alt": "Diagram for GATE MT 2022 Question 44",
+          "width": 660,
+          "height": 317
+        }
+      ]
+    },
+    "answer": [
+      "A",
+      "C",
+      "D"
+    ],
+    "explanation": null,
+    "verificationStatus": "verified",
+    "verificationFlags": [],
+    "source": {
+      "pdf": "/papers/2022.pdf",
+      "page": 29
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": "Stick-out length"
+      },
+      {
+        "id": "B",
+        "text": "Welding speed"
+      },
+      {
+        "id": "C",
+        "text": "Welding current"
+      },
+      {
+        "id": "D",
+        "text": "Diameter of the consumable wire\nGATE 2022 Metallurgical Engineering (MT)"
+      }
+    ]
+  },
+  {
+    "id": "MT-2022-Q45",
+    "paperId": "GATE-MT-2022",
+    "year": 2022,
+    "number": 45,
+    "section": "MT",
+    "type": "MSQ",
+    "marks": 2,
+    "subject": "Metallurgical Engineering",
+    "topic": "Core Metallurgy",
+    "content": {
+      "format": "latex",
+      "text": "A non-rotating smooth solid spherical object is fixed in the stream of an inviscid\nincompressible fluid of density 𝜌 (see figure). The flow is horizontal, slow, steady,\nand fully developed far from the object as shown by the streamline arrows near\npoint O. Which of the following statement(s) is(are) TRUE?\n(Note: B is the center of the sphere and the straight horizontal line OAB intersects\nthe surface of the sphere at the point A.)",
+      "images": [
+        {
+          "src": "/questions/2022/images/q45_p30_clip1.png",
+          "alt": "GATE MT 2022 Question 45 (Page 30)",
+          "width": 1411,
+          "height": 1669
+        },
+        {
+          "src": "/questions/2022/images/q45_p31_clip2.png",
+          "alt": "GATE MT 2022 Question 45 (Page 31)",
+          "width": 1411,
+          "height": 269
+        }
+      ]
+    },
+    "answer": [
+      "A",
+      "B",
+      "D"
+    ],
+    "explanation": null,
+    "verificationStatus": "verified",
+    "verificationFlags": [],
+    "source": {
+      "pdf": "/papers/2022.pdf",
+      "page": 30
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": "The velocity of the fluid at the point A is zero\n𝒗^{𝟐}"
+      },
+      {
+        "id": "B",
+        "text": "The fluid pressure at the point A exceeds that at point O by the amount\n ,\nwhere 𝒗 is the fluid velocity at point O"
+      },
+      {
+        "id": "C",
+        "text": "Fluid moving precisely along OA will turn perpendicular to OA to circumvent the\nobject"
+      },
+      {
+        "id": "D",
+        "text": "On each side of the central streamline OA, the flow will be deflected round the\nobject\nGATE 2022 Metallurgical Engineering (MT)"
+      }
+    ]
+  },
+  {
+    "id": "MT-2022-Q46",
+    "paperId": "GATE-MT-2022",
+    "year": 2022,
+    "number": 46,
+    "section": "MT",
+    "type": "NAT",
+    "marks": 2,
+    "subject": "Mechanical Metallurgy",
+    "topic": "Deformation, Fracture & Testing",
+    "content": {
+      "format": "latex",
+      "text": "From high temperature tensile testing, the flow stress (measured at the same\nvalue of strain) of an alloy was found to be 50 MPa at a strain rate of 0.1 s and\n70 MPa at a strain rate of 10 s. The strain rate sensitivity parameter is\n_______ (round off to 3 decimal places).",
+      "images": [
+        {
+          "src": "/questions/2022/images/q46_p31_clip1.png",
+          "alt": "GATE MT 2022 Question 46 (Page 31)",
+          "width": 1411,
+          "height": 291
+        }
+      ]
+    },
+    "answer": {
+      "min": 0.069,
+      "max": 0.075,
+      "exact": null
+    },
+    "explanation": null,
+    "verificationStatus": "verified",
+    "verificationFlags": [],
+    "source": {
+      "pdf": "/papers/2022.pdf",
+      "page": 31
+    }
+  },
+  {
+    "id": "MT-2022-Q47",
+    "paperId": "GATE-MT-2022",
+    "year": 2022,
+    "number": 47,
+    "section": "MT",
+    "type": "NAT",
+    "marks": 2,
+    "subject": "Metallurgical Engineering",
+    "topic": "Core Metallurgy",
+    "content": {
+      "format": "latex",
+      "text": "A spherical gas bubble of radius 0.01 mm is entrapped in molten steel held at\n1773 K. If the pressure outside the bubble is 1.5 bar, the pressure inside the bubble\nis _____ bar (round off to 1 decimal place).\nGiven: 1 bar = 10 Pa and the surface tension of the steel at 1773 K is 1.4 N⋅m.\n\nratio for the given reaction at 1873 K? (round off to 2",
+      "images": [
+        {
+          "src": "/questions/2022/images/q47_p31_clip1.png",
+          "alt": "GATE MT 2022 Question 47 (Page 31)",
+          "width": 1411,
+          "height": 317
+        }
+      ]
+    },
+    "answer": {
+      "min": 4.3,
+      "max": 4.3,
+      "exact": 4.3
+    },
+    "explanation": null,
+    "verificationStatus": "verified",
+    "verificationFlags": [],
+    "source": {
+      "pdf": "/papers/2022.pdf",
+      "page": 31
+    }
+  },
+  {
+    "id": "MT-2022-Q48",
+    "paperId": "GATE-MT-2022",
+    "year": 2022,
+    "number": 48,
+    "section": "MT",
+    "type": "NAT",
+    "marks": 2,
+    "subject": "Metallurgical Engineering",
+    "topic": "Core Metallurgy",
+    "content": {
+      "format": "latex",
+      "text": "What is the equilibrium\ndecimal places)\nMo(s) + O2(g) ⇌ MoO2(s)\n∘\n = -120860 J for the\nreaction CO(g) + 0.5O2(g) ⇌ CO2(g); R = 8.314 J·K^{-1}·mol^{-1}.\n∘\n= -262300 J; aMoO2(s) = 0.5 and ΔG\nGiven: ΔG",
+      "images": [
+        {
+          "src": "/questions/2022/images/q48_p31_clip1.png",
+          "alt": "GATE MT 2022 Question 48 (Page 31)",
+          "width": 1411,
+          "height": 405
+        }
+      ]
+    },
+    "answer": {
+      "min": 2.7,
+      "max": 2.76,
+      "exact": null
+    },
+    "explanation": null,
+    "verificationStatus": "verified",
+    "verificationFlags": [],
+    "source": {
+      "pdf": "/papers/2022.pdf",
+      "page": 31
+    }
+  },
+  {
+    "id": "MT-2022-Q49",
+    "paperId": "GATE-MT-2022",
+    "year": 2022,
+    "number": 49,
+    "section": "MT",
+    "type": "NAT",
+    "marks": 2,
+    "subject": "Thermodynamics & Rate Processes",
+    "topic": "Metallurgical Thermodynamics",
+    "content": {
+      "format": "latex",
+      "text": "The emf of the cell\nAu-Pb(liquid) |PbCl2-KCl(liquid) |Cl2(gas, 0.5 atm), C(graphite)\nis 1.2327 V at 873 K.  Activity of Pb in the Au-Pb alloy is 0.72 and the activity of\nPbCl2 in the electrolyte is 0.18. The standard Gibbs energy of formation of\nPbCl2(liquid) at 873 K is _______ kJ·mol^{-1} (round off to 1 decimal place).\nGiven: R = 8.314 J·K^{-1}·mol^{-1}and F = 96500 C·mol^{-1}.\nGATE 2022 Metallurgical Engineering (MT)",
+      "images": [
+        {
+          "src": "/questions/2022/images/q49_p32_1.jpeg",
+          "alt": "Diagram for GATE MT 2022 Question 49",
+          "width": 524,
+          "height": 330
+        }
+      ]
+    },
+    "answer": {
+      "min": -233.5,
+      "max": -232.5,
+      "exact": null
+    },
+    "explanation": null,
+    "verificationStatus": "verified",
+    "verificationFlags": [],
+    "source": {
+      "pdf": "/papers/2022.pdf",
+      "page": 31
+    }
+  },
+  {
+    "id": "MT-2022-Q50",
+    "paperId": "GATE-MT-2022",
+    "year": 2022,
+    "number": 50,
+    "section": "MT",
+    "type": "NAT",
+    "marks": 2,
+    "subject": "Physical Metallurgy",
+    "topic": "Crystal Structures & Phase Diagrams",
+    "content": {
+      "format": "latex",
+      "text": "Consider a tilt boundary of misorientation of 2in an aluminium grain. The\nlattice parameter of aluminium is 0.143 nm. The spacing between the\ndislocations that form the tilt boundary is ____________ nm (round off to 2\ndecimal places).",
+      "images": [
+        {
+          "src": "/questions/2022/images/q50_p32_clip1.png",
+          "alt": "GATE MT 2022 Question 50 (Page 32)",
+          "width": 1411,
+          "height": 290
+        }
+      ]
+    },
+    "answer": {
+      "min": 2.86,
+      "max": 2.93,
+      "exact": null
+    },
+    "explanation": null,
+    "verificationStatus": "verified",
+    "verificationFlags": [],
+    "source": {
+      "pdf": "/papers/2022.pdf",
+      "page": 32
+    }
+  },
+  {
+    "id": "MT-2022-Q51",
+    "paperId": "GATE-MT-2022",
+    "year": 2022,
+    "number": 51,
+    "section": "MT",
+    "type": "NAT",
+    "marks": 2,
+    "subject": "Extractive Metallurgy",
+    "topic": "Iron, Steel & Non-Ferrous Extraction",
+    "content": {
+      "format": "latex",
+      "text": "Molten steel at 1873 K weighing 100 metric tons is desulfurized using 1250 kg of\nsynthetic slag by equilibration. If the sulfur content in the steel is reduced from\n0.015 mass% to 0.0025 mass%, the desulfurizing index is _______ (round off to\nthe nearest integer)."
+    },
+    "answer": {
+      "min": 400.0,
+      "max": 400.0,
+      "exact": 400.0
+    },
+    "explanation": null,
+    "verificationStatus": "verified",
+    "verificationFlags": [],
+    "source": {
+      "pdf": "/papers/2022.pdf",
+      "page": 32
+    }
+  },
+  {
+    "id": "MT-2022-Q52",
+    "paperId": "GATE-MT-2022",
+    "year": 2022,
+    "number": 52,
+    "section": "MT",
+    "type": "NAT",
+    "marks": 2,
+    "subject": "Mechanical Metallurgy",
+    "topic": "Deformation, Fracture & Testing",
+    "content": {
+      "format": "latex",
+      "text": "High cycle fatigue data for an alloy at various alternating stresses, 𝜎 (see figure)\nis given below\nStress, 𝜎\n(MPa)\nN, Number of\ncycles to failure\n[Equation / expression shown in attached figure]\nA specimen of this alloy is subjected to multiple stress cycles sequentially in the\nfollowing order: (i) first 5000 cycles at σ = 400 MPa followed by (ii) 25000\ncycles at σ = 300 MPa and finally (iii) at σ = 500 MPa. Assuming that Miner’s\nlaw is obeyed, the number of cycles to failure at the final applied stress of\n500 MPa is ___________.\nGATE 2022 Metallurgical Engineering (MT)",
+      "images": [
+        {
+          "src": "/questions/2022/images/q52_p33_1.jpeg",
+          "alt": "Diagram for GATE MT 2022 Question 52",
+          "width": 528,
+          "height": 426
+        }
+      ]
+    },
+    "answer": {
+      "min": 250.0,
+      "max": 250.0,
+      "exact": 250.0
+    },
+    "explanation": null,
+    "verificationStatus": "verified",
+    "verificationFlags": [],
+    "source": {
+      "pdf": "/papers/2022.pdf",
+      "page": 32
+    }
+  },
+  {
+    "id": "MT-2022-Q53",
+    "paperId": "GATE-MT-2022",
+    "year": 2022,
+    "number": 53,
+    "section": "MT",
+    "type": "NAT",
+    "marks": 2,
+    "subject": "Thermodynamics & Rate Processes",
+    "topic": "Metallurgical Thermodynamics",
+    "content": {
+      "format": "latex",
+      "text": "The partial molar enthalpy of Au in Ag-Au melt containing 25 mol% Au at\n1400 K is -8300 J·mol^{-1}. Assuming regular solution behavior, the activity of Au\nin the melt is _______ (round off to 3 decimal places).\nGiven: R = 8.314 J·K^{-1}·mol^{-1}"
+    },
+    "answer": {
+      "min": 0.121,
+      "max": 0.125,
+      "exact": null
+    },
+    "explanation": null,
+    "verificationStatus": "verified",
+    "verificationFlags": [],
+    "source": {
+      "pdf": "/papers/2022.pdf",
+      "page": 33
+    }
+  },
+  {
+    "id": "MT-2022-Q54",
+    "paperId": "GATE-MT-2022",
+    "year": 2022,
+    "number": 54,
+    "section": "MT",
+    "type": "NAT",
+    "marks": 2,
+    "subject": "Metallurgical Engineering",
+    "topic": "Core Metallurgy",
+    "content": {
+      "format": "latex",
+      "text": "A rectangular block made of Material I and Material II of identical cross sections\n(as shown in the figure) has a temperature (T) of 435 K and 400 K at the bottom\nand top surfaces, respectively. Assuming purely steady state conductive heat\ntransfer, the temperature at the interface is _______ K (round off to nearest\ninteger).\n(Given: The two parts of the block made of Material I and Material II have equal\nthickness of 25 mm each. The thermal conductivities of Material I and Material II\nare 50 W·m^{-1}·K^{-1} and 200 W·m^{-1}·K^{-1}, respectively.)\nGATE 2022 Metallurgical Engineering (MT)",
+      "images": [
+        {
+          "src": "/questions/2022/images/q54_p33_clip1.png",
+          "alt": "GATE MT 2022 Question 54 (Page 33)",
+          "width": 1411,
+          "height": 1140
+        },
+        {
+          "src": "/questions/2022/images/q54_p34_clip2.png",
+          "alt": "GATE MT 2022 Question 54 (Page 34)",
+          "width": 1411,
+          "height": 217
+        }
+      ]
+    },
+    "answer": {
+      "min": 406.0,
+      "max": 408.0,
+      "exact": null
+    },
+    "explanation": null,
+    "verificationStatus": "verified",
+    "verificationFlags": [],
+    "source": {
+      "pdf": "/papers/2022.pdf",
+      "page": 33
+    }
+  },
+  {
+    "id": "MT-2022-Q55",
+    "paperId": "GATE-MT-2022",
+    "year": 2022,
+    "number": 55,
+    "section": "MT",
+    "type": "NAT",
+    "marks": 2,
+    "subject": "Manufacturing Processes",
+    "topic": "Casting, Welding, Forming & NDT",
+    "content": {
+      "format": "latex",
+      "text": "During solidification of a pure metal, the radius of critical nucleus at an\nundercooling of 10 K is __________ × 10m (answer rounded off to 1 decimal\nplace).\nGiven: solid/liquid interface energy = 0.177 J·m^{-2},\nmelting point of the metal = 1356 K and\nlatent heat of fusion = 1.88 × 10^{9} J·m^{-3}",
+      "images": [
+        {
+          "src": "/questions/2022/images/q55_p34_clip1.png",
+          "alt": "GATE MT 2022 Question 55 (Page 34)",
+          "width": 1411,
+          "height": 752
+        }
+      ]
+    },
+    "answer": {
+      "min": 25.1,
+      "max": 25.9,
+      "exact": null
+    },
+    "explanation": null,
+    "verificationStatus": "verified",
+    "verificationFlags": [],
+    "source": {
+      "pdf": "/papers/2022.pdf",
+      "page": 34
+    }
+  },
+  {
+    "id": "MT-2022-Q56",
+    "paperId": "GATE-MT-2022",
+    "year": 2022,
+    "number": 56,
+    "section": "MT",
+    "type": "NAT",
+    "marks": 2,
+    "subject": "Physical Metallurgy",
+    "topic": "Crystal Structures & Phase Diagrams",
+    "content": {
+      "format": "latex",
+      "text": "The concentration C of a solute (in units of atoms·mm^{-3}) in a solid along x\ndirection (for x > 0) follows the expression\nC= ax+ ax\nwhere x is in mm, a and a are in units of atoms·mm^{-5}and atoms·mm^{-4},\nrespectively. Assuming a=  a= 1, the magnitude of flux at x= 2 mm is\n______ × 10 atoms·mm^{-2}·s^{-1}(answer rounded off to the nearest integer).\nGiven: diffusion coefficient of the solute in the solid is 3 × 10 mm^{2}⋅s^{-1}.\nGATE 2022 Metallurgical Engineering (MT)",
+      "images": [
+        {
+          "src": "/questions/2022/images/q56_p34_clip1.png",
+          "alt": "GATE MT 2022 Question 56 (Page 34)",
+          "width": 1411,
+          "height": 813
+        },
+        {
+          "src": "/questions/2022/images/q56_p35_clip2.png",
+          "alt": "GATE MT 2022 Question 56 (Page 35)",
+          "width": 1411,
+          "height": 217
+        }
+      ]
+    },
+    "answer": {
+      "min": 15.0,
+      "max": 15.0,
+      "exact": 15.0
+    },
+    "explanation": null,
+    "verificationStatus": "verified",
+    "verificationFlags": [],
+    "source": {
+      "pdf": "/papers/2022.pdf",
+      "page": 34
+    }
+  },
+  {
+    "id": "MT-2022-Q57",
+    "paperId": "GATE-MT-2022",
+    "year": 2022,
+    "number": 57,
+    "section": "MT",
+    "type": "NAT",
+    "marks": 2,
+    "subject": "Metallurgical Engineering",
+    "topic": "Core Metallurgy",
+    "content": {
+      "format": "latex",
+      "text": "Assuming that Dulong-Petit law is valid for a monoatomic solid, the ratio of heat\n\nat 500 K is _______ (round off to 3 decimals).\ncapacities\nGiven:  molar volume = 7×10^{-6} m^{3}·mol^{-1},\nisothermal compressibility = 8×10^{-12} Pa^{-1},\nisobaric expansivity = 6×10^{-5} K^{-1} and\nR = 8.314 J·K^{-1}·mol^{-1}.",
+      "images": [
+        {
+          "src": "/questions/2022/images/q57_p35_clip1.png",
+          "alt": "GATE MT 2022 Question 57 (Page 35)",
+          "width": 1411,
+          "height": 499
+        }
+      ]
+    },
+    "answer": {
+      "min": 1.059,
+      "max": 1.071,
+      "exact": null
+    },
+    "explanation": null,
+    "verificationStatus": "verified",
+    "verificationFlags": [],
+    "source": {
+      "pdf": "/papers/2022.pdf",
+      "page": 35
+    }
+  },
+  {
+    "id": "MT-2022-Q58",
+    "paperId": "GATE-MT-2022",
+    "year": 2022,
+    "number": 58,
+    "section": "MT",
+    "type": "NAT",
+    "marks": 2,
+    "subject": "Metallurgical Engineering",
+    "topic": "Core Metallurgy",
+    "content": {
+      "format": "latex",
+      "text": "A sieve made of steel wire of diameter 53 µm has an aperture size of 74 µm. Its\nmesh number is ______ (round off to the nearest integer)."
+    },
+    "answer": {
+      "min": 197.0,
+      "max": 201.0,
+      "exact": null
+    },
+    "explanation": null,
+    "verificationStatus": "verified",
+    "verificationFlags": [],
+    "source": {
+      "pdf": "/papers/2022.pdf",
+      "page": 35
+    }
+  },
+  {
+    "id": "MT-2022-Q59",
+    "paperId": "GATE-MT-2022",
+    "year": 2022,
+    "number": 59,
+    "section": "MT",
+    "type": "NAT",
+    "marks": 2,
+    "subject": "Manufacturing Processes",
+    "topic": "Casting, Welding, Forming & NDT",
+    "content": {
+      "format": "latex",
+      "text": "Steel plates are welded autogenously using Gas Tungsten Arc welding with an\narc heat transfer efficiency of 0.65. The first weld is made using a welding\ncurrent of 200 A at an arc voltage of 18 V with a welding speed of 0.002 m·s.\nThe second weld is made at a welding speed of 0.0022 m·s with the same arc\nvoltage. If both the welds have identical heat input, the welding current of the\nsecond weld is _________ A (round off to the nearest integer).",
+      "images": [
+        {
+          "src": "/questions/2022/images/q59_p35_clip1.png",
+          "alt": "GATE MT 2022 Question 59 (Page 35)",
+          "width": 1411,
+          "height": 354
+        }
+      ]
+    },
+    "answer": {
+      "min": 220.0,
+      "max": 220.0,
+      "exact": 220.0
+    },
+    "explanation": null,
+    "verificationStatus": "verified",
+    "verificationFlags": [],
+    "source": {
+      "pdf": "/papers/2022.pdf",
+      "page": 35
+    }
+  },
+  {
+    "id": "MT-2022-Q60",
+    "paperId": "GATE-MT-2022",
+    "year": 2022,
+    "number": 60,
+    "section": "MT",
+    "type": "NAT",
+    "marks": 2,
+    "subject": "Metallurgical Engineering",
+    "topic": "Core Metallurgy",
+    "content": {
+      "format": "latex",
+      "text": "A cylindrical specimen of an Al alloy with diameter of 30 mm is cold extruded to\na diameter of 20 mm. If the flow behavior of the alloy is expressed by the\nequation, 𝜎= 350 𝜖^{.} MPa, the ideal plastic work of deformation per unit\nvolume is ________ × 10 J (answer rounded off to the nearest integer).\nGATE 2022 Metallurgical Engineering (MT)",
+      "images": [
+        {
+          "src": "/questions/2022/images/q60_p35_clip1.png",
+          "alt": "GATE MT 2022 Question 60 (Page 35)",
+          "width": 1411,
+          "height": 436
+        },
+        {
+          "src": "/questions/2022/images/q60_p36_clip2.png",
+          "alt": "GATE MT 2022 Question 60 (Page 36)",
+          "width": 1411,
+          "height": 112
+        }
+      ]
+    },
+    "answer": {
+      "min": 200.0,
+      "max": 210.0,
+      "exact": null
+    },
+    "explanation": null,
+    "verificationStatus": "verified",
+    "verificationFlags": [],
+    "source": {
+      "pdf": "/papers/2022.pdf",
+      "page": 35
+    }
+  },
+  {
+    "id": "MT-2022-Q61",
+    "paperId": "GATE-MT-2022",
+    "year": 2022,
+    "number": 61,
+    "section": "MT",
+    "type": "NAT",
+    "marks": 2,
+    "subject": "Engineering Mathematics",
+    "topic": "Linear Algebra, Calculus & Numerical Methods",
+    "content": {
+      "format": "latex",
+      "text": "The integral of the function\n2\n( )\n0.2 10\nf x\nx\n=\n+\nestimated by the trapezoidal rule\nwith a single segment from\n[Equation / expression shown in attached figure]\nx =is _________ (round off to 1 decimal\nplace).",
+      "images": [
+        {
+          "src": "/questions/2022/images/q61_p36_clip1.png",
+          "alt": "GATE MT 2022 Question 61 (Page 36)",
+          "width": 1411,
+          "height": 268
+        }
+      ]
+    },
+    "answer": {
+      "min": 5.1,
+      "max": 5.3,
+      "exact": null
+    },
+    "explanation": null,
+    "verificationStatus": "verified",
+    "verificationFlags": [],
+    "source": {
+      "pdf": "/papers/2022.pdf",
+      "page": 36
+    }
+  },
+  {
+    "id": "MT-2022-Q62",
+    "paperId": "GATE-MT-2022",
+    "year": 2022,
+    "number": 62,
+    "section": "MT",
+    "type": "NAT",
+    "marks": 2,
+    "subject": "Thermodynamics & Rate Processes",
+    "topic": "Metallurgical Thermodynamics",
+    "content": {
+      "format": "latex",
+      "text": "Air at 300 K is passed at a mass flow rate of 1.5 kg·s^{-1} through a metallic tube of\ninner diameter 0.08 m. Inner wall temperature of the tube is maintained at 700 K.\nTemperature of the air leaving the tube is 600 K. Assuming that heat transfer\noccurs entirely by steady state convection, length of the tube is ___________ m\n(round off to 2 decimal places).\nGiven: the coefficient of convective heat transfer from tube wall to air is\n500 W·m^{-2}·K^{-1}. Assume specific heat capacity of air to be constant and equal to\n1080 J·kg^{-1}·K^{-1} and π = 3.14"
+    },
+    "answer": {
+      "min": 16.55,
+      "max": 18.55,
+      "exact": null
+    },
+    "explanation": null,
+    "verificationStatus": "verified",
+    "verificationFlags": [],
+    "source": {
+      "pdf": "/papers/2022.pdf",
+      "page": 36
+    }
+  },
+  {
+    "id": "MT-2022-Q63",
+    "paperId": "GATE-MT-2022",
+    "year": 2022,
+    "number": 63,
+    "section": "MT",
+    "type": "NAT",
+    "marks": 2,
+    "subject": "Mechanical Metallurgy",
+    "topic": "Deformation, Fracture & Testing",
+    "content": {
+      "format": "latex",
+      "text": "Given the stress tensor\n[Equation / expression shown in attached figure]\nthe maximum shear stress is _________ MPa (round off to the nearest integer).",
+      "images": [
+        {
+          "src": "/questions/2022/images/q63_p36_clip1.png",
+          "alt": "GATE MT 2022 Question 63 (Page 36)",
+          "width": 1411,
+          "height": 367
+        }
+      ]
+    },
+    "answer": {
+      "min": 70.0,
+      "max": 70.0,
+      "exact": 70.0
+    },
+    "explanation": null,
+    "verificationStatus": "verified",
+    "verificationFlags": [],
+    "source": {
+      "pdf": "/papers/2022.pdf",
+      "page": 36
+    }
+  },
+  {
+    "id": "MT-2022-Q64",
+    "paperId": "GATE-MT-2022",
+    "year": 2022,
+    "number": 64,
+    "section": "MT",
+    "type": "NAT",
+    "marks": 2,
+    "subject": "Engineering Mathematics",
+    "topic": "Linear Algebra, Calculus & Numerical Methods",
+    "content": {
+      "format": "latex",
+      "text": "A set of 11 (x, y) data points is least-squares fitted to a quadratic polynomial. If\nthe sum of squares of error is 2.4, the variance of error is ________ (round off to 1\ndecimal place)."
+    },
+    "answer": {
+      "min": 0.3,
+      "max": 0.3,
+      "exact": 0.3
+    },
+    "explanation": null,
+    "verificationStatus": "verified",
+    "verificationFlags": [],
+    "source": {
+      "pdf": "/papers/2022.pdf",
+      "page": 36
+    }
+  },
+  {
+    "id": "MT-2022-Q65",
+    "paperId": "GATE-MT-2022",
+    "year": 2022,
+    "number": 65,
+    "section": "MT",
+    "type": "NAT",
+    "marks": 2,
+    "subject": "Metallurgical Engineering",
+    "topic": "Core Metallurgy",
+    "content": {
+      "format": "latex",
+      "text": "The equilibrium microstructure of an alloy A-B consists of two phases α and β in\nthe molar proportion 2:1. If the overall composition of the alloy is 70 mol% B and\nthe composition of β is 90 mol% B, the composition of α is  ______ (in mol% B)\n(round off to the nearest integer)."
+    },
+    "answer": {
+      "min": 59.0,
+      "max": 61.0,
+      "exact": null
+    },
+    "explanation": null,
+    "verificationStatus": "verified",
+    "verificationFlags": [],
+    "source": {
+      "pdf": "/papers/2022.pdf",
+      "page": 36
+    }
+  }
+]

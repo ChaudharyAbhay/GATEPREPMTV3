@@ -1,0 +1,2591 @@
+[
+  {
+    "id": "MT-2018-Q01",
+    "paperId": "GATE-MT-2018",
+    "year": 2018,
+    "number": 1,
+    "section": "GA",
+    "type": "MCQ",
+    "marks": 1,
+    "subject": "General Aptitude",
+    "topic": "Verbal Aptitude",
+    "content": {
+      "format": "latex",
+      "text": "“When she fell down the _______, she received many _______ but little help.”\nThe words that best fill the blanks in the above sentence are"
+    },
+    "answer": null,
+    "explanation": null,
+    "verificationStatus": "pending",
+    "verificationFlags": [
+      "missing_answer_key"
+    ],
+    "source": {
+      "pdf": "/papers/2018.pdf",
+      "page": 1
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": "stairs, stares"
+      },
+      {
+        "id": "B",
+        "text": "stairs, stairs"
+      },
+      {
+        "id": "C",
+        "text": "stares, stairs"
+      },
+      {
+        "id": "D",
+        "text": "stares, stares"
+      }
+    ]
+  },
+  {
+    "id": "MT-2018-Q02",
+    "paperId": "GATE-MT-2018",
+    "year": 2018,
+    "number": 2,
+    "section": "GA",
+    "type": "MCQ",
+    "marks": 1,
+    "subject": "General Aptitude",
+    "topic": "Verbal Aptitude",
+    "content": {
+      "format": "latex",
+      "text": "“In spite of being warned repeatedly, he failed to correct his _________ behaviour.”\nThe word that best fills the blank in the above sentence is"
+    },
+    "answer": null,
+    "explanation": null,
+    "verificationStatus": "pending",
+    "verificationFlags": [
+      "missing_answer_key"
+    ],
+    "source": {
+      "pdf": "/papers/2018.pdf",
+      "page": 1
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": "rational"
+      },
+      {
+        "id": "B",
+        "text": "reasonable"
+      },
+      {
+        "id": "C",
+        "text": "errant"
+      },
+      {
+        "id": "D",
+        "text": "good"
+      }
+    ]
+  },
+  {
+    "id": "MT-2018-Q03",
+    "paperId": "GATE-MT-2018",
+    "year": 2018,
+    "number": 3,
+    "section": "GA",
+    "type": "MCQ",
+    "marks": 1,
+    "subject": "General Aptitude",
+    "topic": "Quantitative & Analytical Aptitude",
+    "content": {
+      "format": "latex",
+      "text": "For 0 ≤x≤2𝜋, sin x and cos x are both decreasing functions in the interval ________.\n[Equation / expression shown in attached figure]",
+      "images": [
+        {
+          "src": "/questions/2018/images/q03_p1_clip1.png",
+          "alt": "GATE MT 2018 Question 3 (Page 1)",
+          "width": 1371,
+          "height": 206
+        }
+      ]
+    },
+    "answer": null,
+    "explanation": null,
+    "verificationStatus": "pending",
+    "verificationFlags": [
+      "missing_answer_key"
+    ],
+    "source": {
+      "pdf": "/papers/2018.pdf",
+      "page": 1
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": "(0,\n2)"
+      },
+      {
+        "id": "B",
+        "text": "(\n2 , 𝜋)"
+      },
+      {
+        "id": "C",
+        "text": "(𝜋,\n2 )"
+      },
+      {
+        "id": "D",
+        "text": "("
+      }
+    ]
+  },
+  {
+    "id": "MT-2018-Q04",
+    "paperId": "GATE-MT-2018",
+    "year": 2018,
+    "number": 4,
+    "section": "GA",
+    "type": "MCQ",
+    "marks": 1,
+    "subject": "General Aptitude",
+    "topic": "Quantitative & Analytical Aptitude",
+    "content": {
+      "format": "latex",
+      "text": "The area of an equilateral triangle is √3. What is the perimeter of the triangle?"
+    },
+    "answer": null,
+    "explanation": null,
+    "verificationStatus": "pending",
+    "verificationFlags": [
+      "missing_answer_key"
+    ],
+    "source": {
+      "pdf": "/papers/2018.pdf",
+      "page": 1
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": "2"
+      },
+      {
+        "id": "B",
+        "text": "4"
+      },
+      {
+        "id": "C",
+        "text": "6"
+      },
+      {
+        "id": "D",
+        "text": "8"
+      }
+    ]
+  },
+  {
+    "id": "MT-2018-Q05",
+    "paperId": "GATE-MT-2018",
+    "year": 2018,
+    "number": 5,
+    "section": "GA",
+    "type": "MCQ",
+    "marks": 1,
+    "subject": "General Aptitude",
+    "topic": "Quantitative & Analytical Aptitude",
+    "content": {
+      "format": "latex",
+      "text": "Arrange the following three-dimensional objects in the descending order of their volumes:\n(i)\n A cuboid with dimensions 10 cm, 8 cm and 6 cm\n(ii)\n A cube of side 8 cm\n(iii)\n A cylinder with base radius 7 cm and height 7 cm\n(iv)\n A sphere of radius 7 cm"
+    },
+    "answer": null,
+    "explanation": null,
+    "verificationStatus": "pending",
+    "verificationFlags": [
+      "missing_answer_key"
+    ],
+    "source": {
+      "pdf": "/papers/2018.pdf",
+      "page": 1
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": "(i), (ii), (iii), (iv)"
+      },
+      {
+        "id": "B",
+        "text": "(ii), (i), (iv), (iii)"
+      },
+      {
+        "id": "C",
+        "text": "(iii), (ii), (i), (iv)"
+      },
+      {
+        "id": "D",
+        "text": "(iv), (iii), (ii), (i)"
+      }
+    ]
+  },
+  {
+    "id": "MT-2018-Q06",
+    "paperId": "GATE-MT-2018",
+    "year": 2018,
+    "number": 6,
+    "section": "GA",
+    "type": "MCQ",
+    "marks": 2,
+    "subject": "General Aptitude",
+    "topic": "Quantitative & Analytical Aptitude",
+    "content": {
+      "format": "latex",
+      "text": "An automobile travels from city A to city B and returns to city A by the same route. The\nspeed of the vehicle during the onward and return journeys were constant at 60 km/h and\n90 km/h, respectively. What is the average speed in km/h for the entire journey?"
+    },
+    "answer": null,
+    "explanation": null,
+    "verificationStatus": "pending",
+    "verificationFlags": [
+      "missing_answer_key"
+    ],
+    "source": {
+      "pdf": "/papers/2018.pdf",
+      "page": 1
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": "72"
+      },
+      {
+        "id": "B",
+        "text": "73"
+      },
+      {
+        "id": "C",
+        "text": "74"
+      },
+      {
+        "id": "D",
+        "text": "75"
+      }
+    ]
+  },
+  {
+    "id": "MT-2018-Q07",
+    "paperId": "GATE-MT-2018",
+    "year": 2018,
+    "number": 7,
+    "section": "GA",
+    "type": "MCQ",
+    "marks": 2,
+    "subject": "General Aptitude",
+    "topic": "Quantitative & Analytical Aptitude",
+    "content": {
+      "format": "latex",
+      "text": "A set of 4 parallel lines intersect with another set of 5 parallel lines. How many\nparallelograms are formed?"
+    },
+    "answer": null,
+    "explanation": null,
+    "verificationStatus": "pending",
+    "verificationFlags": [
+      "missing_answer_key"
+    ],
+    "source": {
+      "pdf": "/papers/2018.pdf",
+      "page": 2
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": "20"
+      },
+      {
+        "id": "B",
+        "text": "48"
+      },
+      {
+        "id": "C",
+        "text": "60"
+      },
+      {
+        "id": "D",
+        "text": "72"
+      }
+    ]
+  },
+  {
+    "id": "MT-2018-Q08",
+    "paperId": "GATE-MT-2018",
+    "year": 2018,
+    "number": 8,
+    "section": "GA",
+    "type": "MCQ",
+    "marks": 2,
+    "subject": "General Aptitude",
+    "topic": "Quantitative & Analytical Aptitude",
+    "content": {
+      "format": "latex",
+      "text": "To pass a test, a candidate needs to answer at least 2 out of 3 questions correctly. A total of\n6,30,000 candidates appeared for the test. Question A was correctly answered by 3,30,000\ncandidates. Question B was answered correctly by 2,50,000 candidates. Question C was\nanswered correctly by 2,60,000 candidates. Both questions A and B were answered\ncorrectly by 1,00,000 candidates. Both questions B and C were answered correctly by\n90,000 candidates. Both questions A and C were answered correctly by 80,000 candidates.\nIf the number of students answering all questions correctly is the same as the number\nanswering none, how many candidates failed to clear the test?"
+    },
+    "answer": null,
+    "explanation": null,
+    "verificationStatus": "pending",
+    "verificationFlags": [
+      "missing_answer_key"
+    ],
+    "source": {
+      "pdf": "/papers/2018.pdf",
+      "page": 2
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": "30,000"
+      },
+      {
+        "id": "B",
+        "text": "2,70,000"
+      },
+      {
+        "id": "C",
+        "text": "3,90,000"
+      },
+      {
+        "id": "D",
+        "text": "4,20,000"
+      }
+    ]
+  },
+  {
+    "id": "MT-2018-Q09",
+    "paperId": "GATE-MT-2018",
+    "year": 2018,
+    "number": 9,
+    "section": "GA",
+    "type": "MCQ",
+    "marks": 2,
+    "subject": "General Aptitude",
+    "topic": "Quantitative & Analytical Aptitude",
+    "content": {
+      "format": "latex",
+      "text": "If x^{2} + x-1 = 0 what is the value of x^{4} +\n1\nx^{4}?"
+    },
+    "answer": null,
+    "explanation": null,
+    "verificationStatus": "pending",
+    "verificationFlags": [
+      "missing_answer_key"
+    ],
+    "source": {
+      "pdf": "/papers/2018.pdf",
+      "page": 2
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": "1"
+      },
+      {
+        "id": "B",
+        "text": "5"
+      },
+      {
+        "id": "C",
+        "text": "7"
+      },
+      {
+        "id": "D",
+        "text": "9"
+      }
+    ]
+  },
+  {
+    "id": "MT-2018-Q10",
+    "paperId": "GATE-MT-2018",
+    "year": 2018,
+    "number": 10,
+    "section": "GA",
+    "type": "MCQ",
+    "marks": 2,
+    "subject": "General Aptitude",
+    "topic": "Quantitative & Analytical Aptitude",
+    "content": {
+      "format": "latex",
+      "text": "In a detailed study of annual crow births in India, it was found that there was relatively no\ngrowth during the period 2002 to 2004 and a sudden spike from 2004 to 2005. In another\nunrelated study, it was found that the revenue from cracker sales in India which remained\nfairly flat from 2002 to 2004, saw a sudden spike in 2005 before declining again in 2006.\nThe solid line in the graph below refers to annual sale of crackers and the dashed line refers\nto the annual crow births in India. Choose the most appropriate inference from the above\ndata.",
+      "images": [
+        {
+          "src": "/questions/2018/images/q10_p2_1.jpeg",
+          "alt": "Diagram for GATE MT 2018 Question 10",
+          "width": 480,
+          "height": 432
+        }
+      ]
+    },
+    "answer": null,
+    "explanation": null,
+    "verificationStatus": "pending",
+    "verificationFlags": [
+      "missing_answer_key"
+    ],
+    "source": {
+      "pdf": "/papers/2018.pdf",
+      "page": 2
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": "There is a strong correlation between crow birth and cracker sales."
+      },
+      {
+        "id": "B",
+        "text": "Cracker usage increases crow birth rate."
+      },
+      {
+        "id": "C",
+        "text": "If cracker sale declines, crow birth will decline."
+      },
+      {
+        "id": "D",
+        "text": "Increased birth rate of crows will cause an increase in the sale of crackers.\nEND OF THE QUESTION PAPER\nGATE 2018                                                                                                                                                                                    Metallurgical Engineering"
+      }
+    ]
+  },
+  {
+    "id": "MT-2018-Q11",
+    "paperId": "GATE-MT-2018",
+    "year": 2018,
+    "number": 11,
+    "section": "MT",
+    "type": "MCQ",
+    "marks": 1,
+    "subject": "Metallurgical Engineering",
+    "topic": "Core Metallurgy",
+    "content": {
+      "format": "latex",
+      "text": "For a laminar flow of a liquid metal over a flat plate, the thicknesses of the velocity and\nthermal boundary layers are 𝛿v and 𝛿t respectively. Kinematic viscosity\n(viscosity/density) of liquid metal is significantly lower than its thermal diffusivity\n[thermal conductivity / (density × specific heat)]. Based on this information, pick the\ncorrect option.\n(Note: The temperature of the liquid metal is different from that of the plate)."
+    },
+    "answer": null,
+    "explanation": null,
+    "verificationStatus": "pending",
+    "verificationFlags": [
+      "missing_answer_key"
+    ],
+    "source": {
+      "pdf": "/papers/2018.pdf",
+      "page": 3
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": "𝛿v< 𝛿t"
+      },
+      {
+        "id": "B",
+        "text": "𝛿v> 𝛿t"
+      },
+      {
+        "id": "C",
+        "text": "𝛿v= 𝛿t"
+      },
+      {
+        "id": "D",
+        "text": "Information insufficient"
+      }
+    ]
+  },
+  {
+    "id": "MT-2018-Q12",
+    "paperId": "GATE-MT-2018",
+    "year": 2018,
+    "number": 12,
+    "section": "MT",
+    "type": "MCQ",
+    "marks": 1,
+    "subject": "Metallurgical Engineering",
+    "topic": "Core Metallurgy",
+    "content": {
+      "format": "latex",
+      "text": "What is the most-abundant anion in a 2CaO.SiO2 melt?"
+    },
+    "answer": null,
+    "explanation": null,
+    "verificationStatus": "pending",
+    "verificationFlags": [
+      "missing_answer_key"
+    ],
+    "source": {
+      "pdf": "/papers/2018.pdf",
+      "page": 3
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": "(SiO4) ^{4-}"
+      },
+      {
+        "id": "B",
+        "text": "(Si2O7) ^{6-}"
+      },
+      {
+        "id": "C",
+        "text": "(Si3O10) ^{8-}"
+      },
+      {
+        "id": "D",
+        "text": "(Si4O14) ^{10-}"
+      }
+    ]
+  },
+  {
+    "id": "MT-2018-Q13",
+    "paperId": "GATE-MT-2018",
+    "year": 2018,
+    "number": 13,
+    "section": "MT",
+    "type": "MCQ",
+    "marks": 1,
+    "subject": "Metallurgical Engineering",
+    "topic": "Core Metallurgy",
+    "content": {
+      "format": "latex",
+      "text": "Analysis of a flow phenomenon in a system requires the following variables:\ni.\nPressure [M L^{-1} T ^{-2}]\nii.\nVelocity of the fluid [L T ^{-1}]\niii.\nSize of the system [L]\niv.\nDensity of the fluid [M L^{-3}]\nv.\nViscosity of the fluid [M L^{-1} T ^{-1}]\nAccording to Buckingham Pi theorem (dimensional analysis) what is the number of\nindependent DIMENSIONLESS variables needed to describe this system?"
+    },
+    "answer": null,
+    "explanation": null,
+    "verificationStatus": "pending",
+    "verificationFlags": [
+      "missing_answer_key"
+    ],
+    "source": {
+      "pdf": "/papers/2018.pdf",
+      "page": 3
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": "2"
+      },
+      {
+        "id": "B",
+        "text": "3"
+      },
+      {
+        "id": "C",
+        "text": "4"
+      },
+      {
+        "id": "D",
+        "text": "5\nGATE 2018                                                                                                                                                                                    Metallurgical Engineering"
+      }
+    ]
+  },
+  {
+    "id": "MT-2018-Q14",
+    "paperId": "GATE-MT-2018",
+    "year": 2018,
+    "number": 14,
+    "section": "MT",
+    "type": "MCQ",
+    "marks": 1,
+    "subject": "Extractive Metallurgy",
+    "topic": "Iron, Steel & Non-Ferrous Extraction",
+    "content": {
+      "format": "latex",
+      "text": "In froth flotation, the primary purpose of adding collectors is to:"
+    },
+    "answer": null,
+    "explanation": null,
+    "verificationStatus": "pending",
+    "verificationFlags": [
+      "missing_answer_key"
+    ],
+    "source": {
+      "pdf": "/papers/2018.pdf",
+      "page": 4
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": "make the surface of the mineral hydrophobic."
+      },
+      {
+        "id": "B",
+        "text": "make the surface of the mineral hydrophilic."
+      },
+      {
+        "id": "C",
+        "text": "stabilize the froth."
+      },
+      {
+        "id": "D",
+        "text": "adjust the pH."
+      }
+    ]
+  },
+  {
+    "id": "MT-2018-Q15",
+    "paperId": "GATE-MT-2018",
+    "year": 2018,
+    "number": 15,
+    "section": "MT",
+    "type": "MCQ",
+    "marks": 1,
+    "subject": "Extractive Metallurgy",
+    "topic": "Iron, Steel & Non-Ferrous Extraction",
+    "content": {
+      "format": "latex",
+      "text": "Arrange the following in the correct sequence of operations in an integrated steel plant:\ni.\nBasic Oxygen Furnace (BOF)\nii.\nBlast Furnace (BF)\niii.\nRuhrstahl Heraeus Degassing Process (RH)\niv.\nLadle Furnace Process (LF)"
+    },
+    "answer": null,
+    "explanation": null,
+    "verificationStatus": "pending",
+    "verificationFlags": [
+      "missing_answer_key"
+    ],
+    "source": {
+      "pdf": "/papers/2018.pdf",
+      "page": 4
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": "BOFBFLFRH"
+      },
+      {
+        "id": "B",
+        "text": "BFLFBOFRH"
+      },
+      {
+        "id": "C",
+        "text": "RHLFBFBOF"
+      },
+      {
+        "id": "D",
+        "text": "BFBOFLFRH"
+      }
+    ]
+  },
+  {
+    "id": "MT-2018-Q16",
+    "paperId": "GATE-MT-2018",
+    "year": 2018,
+    "number": 16,
+    "section": "MT",
+    "type": "MCQ",
+    "marks": 1,
+    "subject": "Thermodynamics & Rate Processes",
+    "topic": "Metallurgical Thermodynamics",
+    "content": {
+      "format": "latex",
+      "text": "During decarburization in a steel bath at 1550 ^{o}C, the compositions of dissolved C (wt.%C)\nand dissolved O (wt.%O) follow the relation:\n(wt.%C)(wt.%O) = K\nWhen the partial pressure of CO (pCO) is 1 atm, K =  0.002.\nIf pCO = 0.1 atm, what is the value of K, at the same temperature?\nNote: Assume Henry’s law is applicable.",
+      "images": [
+        {
+          "src": "/questions/2018/images/q16_p5_1.jpeg",
+          "alt": "Diagram for GATE MT 2018 Question 16",
+          "width": 371,
+          "height": 371
+        }
+      ]
+    },
+    "answer": null,
+    "explanation": null,
+    "verificationStatus": "pending",
+    "verificationFlags": [
+      "missing_answer_key"
+    ],
+    "source": {
+      "pdf": "/papers/2018.pdf",
+      "page": 4
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": "0.06"
+      },
+      {
+        "id": "B",
+        "text": "0.002"
+      },
+      {
+        "id": "C",
+        "text": "0.02"
+      },
+      {
+        "id": "D",
+        "text": "0.0002\nGATE 2018                                                                                                                                                                                    Metallurgical Engineering"
+      }
+    ]
+  },
+  {
+    "id": "MT-2018-Q17",
+    "paperId": "GATE-MT-2018",
+    "year": 2018,
+    "number": 17,
+    "section": "MT",
+    "type": "MCQ",
+    "marks": 1,
+    "subject": "Mechanical Metallurgy",
+    "topic": "Deformation, Fracture & Testing",
+    "content": {
+      "format": "latex",
+      "text": "During upset forging, and considering friction, which of the following profiles represents\nthe axial compressive stress?\nNote: In these profiles, the absolute value of the axial compressive stress is plotted on the\ny-axis."
+    },
+    "answer": null,
+    "explanation": null,
+    "verificationStatus": "pending",
+    "verificationFlags": [
+      "missing_answer_key"
+    ],
+    "source": {
+      "pdf": "/papers/2018.pdf",
+      "page": 5
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": "P"
+      },
+      {
+        "id": "B",
+        "text": "Q"
+      },
+      {
+        "id": "C",
+        "text": "R"
+      },
+      {
+        "id": "D",
+        "text": "S"
+      }
+    ]
+  },
+  {
+    "id": "MT-2018-Q18",
+    "paperId": "GATE-MT-2018",
+    "year": 2018,
+    "number": 18,
+    "section": "MT",
+    "type": "MCQ",
+    "marks": 1,
+    "subject": "Manufacturing Processes",
+    "topic": "Casting, Welding, Forming & NDT",
+    "content": {
+      "format": "latex",
+      "text": "Consider the following engineering components:\nP. Gas turbine blades\nQ. Tungsten-based heavy alloy penetrators\nR. Self-lubricating bearings\nS. Engine block of an automobile\nWhich of the following two components are produced by powder metallurgy?"
+    },
+    "answer": null,
+    "explanation": null,
+    "verificationStatus": "pending",
+    "verificationFlags": [
+      "missing_answer_key"
+    ],
+    "source": {
+      "pdf": "/papers/2018.pdf",
+      "page": 5
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": "P & Q"
+      },
+      {
+        "id": "B",
+        "text": "Q & R"
+      },
+      {
+        "id": "C",
+        "text": "Q & S"
+      },
+      {
+        "id": "D",
+        "text": "P & S\nGATE 2018                                                                                                                                                                                    Metallurgical Engineering"
+      }
+    ]
+  },
+  {
+    "id": "MT-2018-Q19",
+    "paperId": "GATE-MT-2018",
+    "year": 2018,
+    "number": 19,
+    "section": "MT",
+    "type": "MCQ",
+    "marks": 1,
+    "subject": "Extractive Metallurgy",
+    "topic": "Iron, Steel & Non-Ferrous Extraction",
+    "content": {
+      "format": "latex",
+      "text": "Which of the following materials are protected by passivation (i.e., formation of a thin\nadherent film on the surface) from corrosion?\nP. Aluminium alloys\nQ. Mild steel\nR. Stainless steel\nS. Silver"
+    },
+    "answer": null,
+    "explanation": null,
+    "verificationStatus": "pending",
+    "verificationFlags": [
+      "missing_answer_key"
+    ],
+    "source": {
+      "pdf": "/papers/2018.pdf",
+      "page": 6
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": "P & Q"
+      },
+      {
+        "id": "B",
+        "text": "Q & R"
+      },
+      {
+        "id": "C",
+        "text": "Q & S"
+      },
+      {
+        "id": "D",
+        "text": "P & R"
+      }
+    ]
+  },
+  {
+    "id": "MT-2018-Q20",
+    "paperId": "GATE-MT-2018",
+    "year": 2018,
+    "number": 20,
+    "section": "MT",
+    "type": "MCQ",
+    "marks": 1,
+    "subject": "Physical Metallurgy",
+    "topic": "Crystal Structures & Phase Diagrams",
+    "content": {
+      "format": "latex",
+      "text": "The c/a ratio of Zn (hcp) is 1.856. Slip at room temperature occurs most easily on which of\nthe following slip systems in Zn:\nNote: In hcp metals, the ideal c/a ratio is 1.633."
+    },
+    "answer": null,
+    "explanation": null,
+    "verificationStatus": "pending",
+    "verificationFlags": [
+      "missing_answer_key"
+    ],
+    "source": {
+      "pdf": "/papers/2018.pdf",
+      "page": 6
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": "{11̅00} 〈112̅0〉"
+      },
+      {
+        "id": "B",
+        "text": "{11̅00} 〈0002〉"
+      },
+      {
+        "id": "C",
+        "text": "{0001} 〈112̅0〉"
+      },
+      {
+        "id": "D",
+        "text": "{101̅1̅} 〈112̅3〉"
+      }
+    ]
+  },
+  {
+    "id": "MT-2018-Q21",
+    "paperId": "GATE-MT-2018",
+    "year": 2018,
+    "number": 21,
+    "section": "MT",
+    "type": "MCQ",
+    "marks": 1,
+    "subject": "Metallurgical Engineering",
+    "topic": "Core Metallurgy",
+    "content": {
+      "format": "latex",
+      "text": "At equilibrium, the maximum number of phases in a three-component system at\nCONSTANT PRESSURE is:"
+    },
+    "answer": null,
+    "explanation": null,
+    "verificationStatus": "pending",
+    "verificationFlags": [
+      "missing_answer_key"
+    ],
+    "source": {
+      "pdf": "/papers/2018.pdf",
+      "page": 6
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": "1"
+      },
+      {
+        "id": "B",
+        "text": "2"
+      },
+      {
+        "id": "C",
+        "text": "3"
+      },
+      {
+        "id": "D",
+        "text": "4\nGATE 2018                                                                                                                                                                                    Metallurgical Engineering"
+      }
+    ]
+  },
+  {
+    "id": "MT-2018-Q22",
+    "paperId": "GATE-MT-2018",
+    "year": 2018,
+    "number": 22,
+    "section": "MT",
+    "type": "MCQ",
+    "marks": 1,
+    "subject": "Thermodynamics & Rate Processes",
+    "topic": "Metallurgical Thermodynamics",
+    "content": {
+      "format": "latex",
+      "text": "For a single phase system with K components, the exact differential of Gibbs free energy is\ngiven as :\nK\ndG= -SdT+ VdP+ ∑𝜇idni\ni=1\nWhich one of the following can be derived from the above expression as a Maxwell’s\nrelation?\n𝜕S\n𝜕V",
+      "images": [
+        {
+          "src": "/questions/2018/images/q22_p7_clip1.png",
+          "alt": "GATE MT 2018 Question 22 (Page 7)",
+          "width": 1371,
+          "height": 873
+        }
+      ]
+    },
+    "answer": null,
+    "explanation": null,
+    "verificationStatus": "pending",
+    "verificationFlags": [
+      "missing_answer_key"
+    ],
+    "source": {
+      "pdf": "/papers/2018.pdf",
+      "page": 7
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": "[Equation / expression shown in attached figure]"
+      },
+      {
+        "id": "B",
+        "text": "[Equation / expression shown in attached figure]"
+      },
+      {
+        "id": "C",
+        "text": "[Equation / expression shown in attached figure]"
+      },
+      {
+        "id": "D",
+        "text": "[Equation / expression shown in attached figure]"
+      }
+    ]
+  },
+  {
+    "id": "MT-2018-Q23",
+    "paperId": "GATE-MT-2018",
+    "year": 2018,
+    "number": 23,
+    "section": "MT",
+    "type": "MCQ",
+    "marks": 1,
+    "subject": "Metallurgical Engineering",
+    "topic": "Core Metallurgy",
+    "content": {
+      "format": "latex",
+      "text": "For intrinsic Si at room temperature, the electron concentration = the hole\nconcentration = 1 × 10^{16}m^{-3}, and the electron and hole mobilities are\n0.1 and 0.2 m^{2}. V^{-1}. s^{-1} respectively. What is the room temperature electrical\nconductivity?\nThe charge of an electron is 1.6 × 10^{-19}C."
+    },
+    "answer": null,
+    "explanation": null,
+    "verificationStatus": "pending",
+    "verificationFlags": [
+      "missing_answer_key"
+    ],
+    "source": {
+      "pdf": "/papers/2018.pdf",
+      "page": 7
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": "0 (Ω.m)^{-1}"
+      },
+      {
+        "id": "B",
+        "text": "1.6 × 10 ^{-4} (Ω.m)^{-1}"
+      },
+      {
+        "id": "C",
+        "text": "3.2 × 10 ^{-4} (Ω.m)^{-1}"
+      },
+      {
+        "id": "D",
+        "text": "4.8 × 10 ^{-4} (Ω.m)^{-1}"
+      }
+    ]
+  },
+  {
+    "id": "MT-2018-Q24",
+    "paperId": "GATE-MT-2018",
+    "year": 2018,
+    "number": 24,
+    "section": "MT",
+    "type": "MCQ",
+    "marks": 1,
+    "subject": "Extractive Metallurgy",
+    "topic": "Iron, Steel & Non-Ferrous Extraction",
+    "content": {
+      "format": "latex",
+      "text": "To minimize refractory loss during BOF steel-making, slag is supersaturated with which of\nthe following:"
+    },
+    "answer": null,
+    "explanation": null,
+    "verificationStatus": "pending",
+    "verificationFlags": [
+      "missing_answer_key"
+    ],
+    "source": {
+      "pdf": "/papers/2018.pdf",
+      "page": 7
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": "Al2O3"
+      },
+      {
+        "id": "B",
+        "text": "Fe2O3"
+      },
+      {
+        "id": "C",
+        "text": "SiO2"
+      },
+      {
+        "id": "D",
+        "text": "MgO\nGATE 2018                                                                                                                                                                                    Metallurgical Engineering"
+      }
+    ]
+  },
+  {
+    "id": "MT-2018-Q25",
+    "paperId": "GATE-MT-2018",
+    "year": 2018,
+    "number": 25,
+    "section": "MT",
+    "type": "MCQ",
+    "marks": 1,
+    "subject": "Manufacturing Processes",
+    "topic": "Casting, Welding, Forming & NDT",
+    "content": {
+      "format": "latex",
+      "text": "Which of the following welding processes is NOT suitable for joining thin metal sheets?"
+    },
+    "answer": null,
+    "explanation": null,
+    "verificationStatus": "pending",
+    "verificationFlags": [
+      "missing_answer_key"
+    ],
+    "source": {
+      "pdf": "/papers/2018.pdf",
+      "page": 8
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": "Gas Metal Arc Welding"
+      },
+      {
+        "id": "B",
+        "text": "Electro Slag Welding"
+      },
+      {
+        "id": "C",
+        "text": "Electron Beam Welding"
+      },
+      {
+        "id": "D",
+        "text": "Laser Beam Welding"
+      }
+    ]
+  },
+  {
+    "id": "MT-2018-Q26",
+    "paperId": "GATE-MT-2018",
+    "year": 2018,
+    "number": 26,
+    "section": "MT",
+    "type": "MCQ",
+    "marks": 1,
+    "subject": "Metallurgical Engineering",
+    "topic": "Core Metallurgy",
+    "content": {
+      "format": "latex",
+      "text": "Which of the following categories of materials is suitable as a filler for brazing of steel\nsheets?"
+    },
+    "answer": null,
+    "explanation": null,
+    "verificationStatus": "pending",
+    "verificationFlags": [
+      "missing_answer_key"
+    ],
+    "source": {
+      "pdf": "/papers/2018.pdf",
+      "page": 8
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": "Epoxy resins"
+      },
+      {
+        "id": "B",
+        "text": "Near-eutectic alloys"
+      },
+      {
+        "id": "C",
+        "text": "Refractory  alloys"
+      },
+      {
+        "id": "D",
+        "text": "Large freezing range alloys"
+      }
+    ]
+  },
+  {
+    "id": "MT-2018-Q27",
+    "paperId": "GATE-MT-2018",
+    "year": 2018,
+    "number": 27,
+    "section": "MT",
+    "type": "MCQ",
+    "marks": 1,
+    "subject": "Manufacturing Processes",
+    "topic": "Casting, Welding, Forming & NDT",
+    "content": {
+      "format": "latex",
+      "text": "Arrange the following processes in INCREASING magnitude of surface roughness of the\ncasting.\nP. Investment casting\nQ. Permanent mould casting\nR. Pressure die casting\nS. Sand casting"
+    },
+    "answer": null,
+    "explanation": null,
+    "verificationStatus": "pending",
+    "verificationFlags": [
+      "missing_answer_key"
+    ],
+    "source": {
+      "pdf": "/papers/2018.pdf",
+      "page": 8
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": "R < S < Q < P"
+      },
+      {
+        "id": "B",
+        "text": "P < S < Q < R"
+      },
+      {
+        "id": "C",
+        "text": "R < P < Q < S"
+      },
+      {
+        "id": "D",
+        "text": "Q < P < R < S"
+      }
+    ]
+  },
+  {
+    "id": "MT-2018-Q28",
+    "paperId": "GATE-MT-2018",
+    "year": 2018,
+    "number": 28,
+    "section": "MT",
+    "type": "MCQ",
+    "marks": 1,
+    "subject": "Metallurgical Engineering",
+    "topic": "Core Metallurgy",
+    "content": {
+      "format": "latex",
+      "text": "In a Jominy end-quench test of the eutectoid plain-carbon steel, which of the following\nrepresents the sequence of microstructures observed from the quenched end of the\nspecimen?",
+      "images": [
+        {
+          "src": "/questions/2018/images/q28_p8_clip1.png",
+          "alt": "GATE MT 2018 Question 28 (Page 8)",
+          "width": 1371,
+          "height": 595
+        },
+        {
+          "src": "/questions/2018/images/q28_p9_clip2.png",
+          "alt": "GATE MT 2018 Question 28 (Page 9)",
+          "width": 1371,
+          "height": 92
+        }
+      ]
+    },
+    "answer": null,
+    "explanation": null,
+    "verificationStatus": "pending",
+    "verificationFlags": [
+      "missing_answer_key"
+    ],
+    "source": {
+      "pdf": "/papers/2018.pdf",
+      "page": 8
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": "Fine Pearlite,\nCoarse Pearlite,\nMartensite and Pearlite,\nMartensite"
+      },
+      {
+        "id": "B",
+        "text": "Martensite,\nMartensite and Pearlite,  Fine Pearlite,\nCoarse Pearlite"
+      },
+      {
+        "id": "C",
+        "text": "Coarse Pearlite,  Pearlite and Martensite,  Fine Pearlite,\nMartensite"
+      },
+      {
+        "id": "D",
+        "text": "Martensite,\nMartensite and Pearlite,\nCoarse Pearlite,\nFine Pearlite\nGATE 2018                                                                                                                                                                                    Metallurgical Engineering"
+      }
+    ]
+  },
+  {
+    "id": "MT-2018-Q29",
+    "paperId": "GATE-MT-2018",
+    "year": 2018,
+    "number": 29,
+    "section": "MT",
+    "type": "MCQ",
+    "marks": 1,
+    "subject": "Metallurgical Engineering",
+    "topic": "Core Metallurgy",
+    "content": {
+      "format": "latex",
+      "text": "A long oil pipeline made of steel is suspected to have developed a scale on the inner\nsurface due to corrosion. Which of the following non-destructive techniques is the most\nsuitable for detecting and quantifying such a defect?"
+    },
+    "answer": null,
+    "explanation": null,
+    "verificationStatus": "pending",
+    "verificationFlags": [
+      "missing_answer_key"
+    ],
+    "source": {
+      "pdf": "/papers/2018.pdf",
+      "page": 9
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": "Dye penetrant test"
+      },
+      {
+        "id": "B",
+        "text": "Magnetic particle inspection"
+      },
+      {
+        "id": "C",
+        "text": "Ultrasonic inspection"
+      },
+      {
+        "id": "D",
+        "text": "Acoustic emission"
+      }
+    ]
+  },
+  {
+    "id": "MT-2018-Q30",
+    "paperId": "GATE-MT-2018",
+    "year": 2018,
+    "number": 30,
+    "section": "MT",
+    "type": "MCQ",
+    "marks": 1,
+    "subject": "Physical Metallurgy",
+    "topic": "Crystal Structures & Phase Diagrams",
+    "content": {
+      "format": "latex",
+      "text": "A steel is plastically worked in the temperature range below the nose of the TTT curve and\nabove Ms, followed by quenching to produce fine martensite. What is this process called?"
+    },
+    "answer": null,
+    "explanation": null,
+    "verificationStatus": "pending",
+    "verificationFlags": [
+      "missing_answer_key"
+    ],
+    "source": {
+      "pdf": "/papers/2018.pdf",
+      "page": 9
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": "Martempering"
+      },
+      {
+        "id": "B",
+        "text": "Ausforming"
+      },
+      {
+        "id": "C",
+        "text": "Inter-critical forming"
+      },
+      {
+        "id": "D",
+        "text": "Normalizing"
+      }
+    ]
+  },
+  {
+    "id": "MT-2018-Q31",
+    "paperId": "GATE-MT-2018",
+    "year": 2018,
+    "number": 31,
+    "section": "MT",
+    "type": "MCQ",
+    "marks": 1,
+    "subject": "Physical Metallurgy",
+    "topic": "Crystal Structures & Phase Diagrams",
+    "content": {
+      "format": "latex",
+      "text": "What is the requirement for equilibrium at a triple junction as shown in the schematic, with\nγ12 , γ23 and γ13 as grain boundary tensions and θ1 , θ2 and θ3 as dihedral angles?\n[Equation / expression shown in attached figure]",
+      "images": [
+        {
+          "src": "/questions/2018/images/q31_p10_1.jpeg",
+          "alt": "Diagram for GATE MT 2018 Question 31",
+          "width": 375,
+          "height": 308
+        }
+      ]
+    },
+    "answer": null,
+    "explanation": null,
+    "verificationStatus": "pending",
+    "verificationFlags": [
+      "missing_answer_key"
+    ],
+    "source": {
+      "pdf": "/papers/2018.pdf",
+      "page": 9
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": "[Equation / expression shown in attached figure]"
+      },
+      {
+        "id": "B",
+        "text": "𝛾23\nsin(𝜃2).sin (𝜃3) =\n𝛾13\nsin(𝜃1).sin (𝜃3) =\n𝛾12\nsin(𝜃1).sin (𝜃2)"
+      },
+      {
+        "id": "C",
+        "text": ""
+      },
+      {
+        "id": "D",
+        "text": "𝛾23sin (𝜃1) = 𝛾13sin (𝜃2) = 𝛾12sin (𝜃3)\nGATE 2018                                                                                                                                                                                    Metallurgical Engineering"
+      }
+    ]
+  },
+  {
+    "id": "MT-2018-Q32",
+    "paperId": "GATE-MT-2018",
+    "year": 2018,
+    "number": 32,
+    "section": "MT",
+    "type": "NAT",
+    "marks": 1,
+    "subject": "Physical Metallurgy",
+    "topic": "Crystal Structures & Phase Diagrams",
+    "content": {
+      "format": "latex",
+      "text": "In the A-rich end of the A-B binary eutectic phase diagram (shown below), the solidus and\nliquidus are straight lines.\nThe freezing range of the alloy with 16% B is _________ (in ^{o}C to one decimal place)",
+      "images": [
+        {
+          "src": "/questions/2018/images/q32_p10_clip1.png",
+          "alt": "GATE MT 2018 Question 32 (Page 10)",
+          "width": 1371,
+          "height": 900
+        }
+      ]
+    },
+    "answer": null,
+    "explanation": null,
+    "verificationStatus": "pending",
+    "verificationFlags": [
+      "missing_answer_key"
+    ],
+    "source": {
+      "pdf": "/papers/2018.pdf",
+      "page": 10
+    }
+  },
+  {
+    "id": "MT-2018-Q33",
+    "paperId": "GATE-MT-2018",
+    "year": 2018,
+    "number": 33,
+    "section": "MT",
+    "type": "NAT",
+    "marks": 1,
+    "subject": "Engineering Mathematics",
+    "topic": "Linear Algebra, Calculus & Numerical Methods",
+    "content": {
+      "format": "latex",
+      "text": "A vector field is given as follows:\nf⃗= (-x^{2}y+ xy^{2}) î + (x^{2}y) ĵ\nThe divergence of this field evaluated at (x, y) = (2, 2) is _______________ ."
+    },
+    "answer": null,
+    "explanation": null,
+    "verificationStatus": "pending",
+    "verificationFlags": [
+      "missing_answer_key"
+    ],
+    "source": {
+      "pdf": "/papers/2018.pdf",
+      "page": 10
+    }
+  },
+  {
+    "id": "MT-2018-Q34",
+    "paperId": "GATE-MT-2018",
+    "year": 2018,
+    "number": 34,
+    "section": "MT",
+    "type": "NAT",
+    "marks": 1,
+    "subject": "Extractive Metallurgy",
+    "topic": "Iron, Steel & Non-Ferrous Extraction",
+    "content": {
+      "format": "latex",
+      "text": "A plate of thickness h = 120 mm is cold rolled in a mill with a roll diameter of 200 mm. If\nthe coefficient of friction µ is 0.1, the maximum possible reduction Δh in a single pass is\n________ (in mm to one decimal place)\nGATE 2018                                                                                                                                                                                    Metallurgical Engineering"
+    },
+    "answer": null,
+    "explanation": null,
+    "verificationStatus": "pending",
+    "verificationFlags": [
+      "missing_answer_key"
+    ],
+    "source": {
+      "pdf": "/papers/2018.pdf",
+      "page": 10
+    }
+  },
+  {
+    "id": "MT-2018-Q35",
+    "paperId": "GATE-MT-2018",
+    "year": 2018,
+    "number": 35,
+    "section": "MT",
+    "type": "NAT",
+    "marks": 1,
+    "subject": "Extractive Metallurgy",
+    "topic": "Iron, Steel & Non-Ferrous Extraction",
+    "content": {
+      "format": "latex",
+      "text": "A copper-aluminium diffusion couple develops a certain concentration profile after an\nisothermal treatment at 600°C for 10 hours. The time required to achieve the same\nconcentration profile at 500°C is _________ (in hours to 1 decimal place)\nGiven: The interdiffusion coefficient for copper in aluminium at 500°C and 600°C are\n4×10^{-14} m^{2}s^{-1} and 8×10^{-13} m^{2}s^{-1}.\nGATE 2018                                                                                                                                                                                    Metallurgical Engineering"
+    },
+    "answer": null,
+    "explanation": null,
+    "verificationStatus": "pending",
+    "verificationFlags": [
+      "missing_answer_key"
+    ],
+    "source": {
+      "pdf": "/papers/2018.pdf",
+      "page": 11
+    }
+  },
+  {
+    "id": "MT-2018-Q36",
+    "paperId": "GATE-MT-2018",
+    "year": 2018,
+    "number": 36,
+    "section": "MT",
+    "type": "MCQ",
+    "marks": 2,
+    "subject": "Metallurgical Engineering",
+    "topic": "Core Metallurgy",
+    "content": {
+      "format": "latex",
+      "text": "The molar free energy (J mol^{-1}) of a liquid solution of a binary A-B alloy as a function of\ntemperature ( T ) and composition (x, the mole fraction of B) is given by:\n0,L+ xGB\n0,L+ RT[xln x+ (1 -x) ln(1 -x)] + 4000x(1 -x).\nG^{L}(T, x) = (1 -x)GA\nwhere GA\n0,L and GB\n0,L are the molar free energies of pure liquid A and pure liquid B.\nWhat is the excess molar free energy, G^{XS,L}, for an alloy with x= 0.5 at T= 1000 K?\nGiven: Gas constant R = 8.314 J K^{-1}mol^{-1}"
+    },
+    "answer": null,
+    "explanation": null,
+    "verificationStatus": "pending",
+    "verificationFlags": [
+      "missing_answer_key"
+    ],
+    "source": {
+      "pdf": "/papers/2018.pdf",
+      "page": 12
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": "1000 J mol^{-1}"
+      },
+      {
+        "id": "B",
+        "text": "- 2000 J mol^{-1}"
+      },
+      {
+        "id": "C",
+        "text": "4763 J mol^{-1}"
+      },
+      {
+        "id": "D",
+        "text": "- 5763 J mol^{-1}"
+      }
+    ]
+  },
+  {
+    "id": "MT-2018-Q37",
+    "paperId": "GATE-MT-2018",
+    "year": 2018,
+    "number": 37,
+    "section": "MT",
+    "type": "MCQ",
+    "marks": 2,
+    "subject": "Physical Metallurgy",
+    "topic": "Crystal Structures & Phase Diagrams",
+    "content": {
+      "format": "latex",
+      "text": "Determine the correctness (or otherwise) of the following Assertion [A] and the Reason [R]\nAssertion [A]: For a material exhibiting Coble creep, a reduction in grain size results in a\nsignificant increase in creep rate\nReason [R]: Grain boundaries act as a barrier to motion of dislocations"
+    },
+    "answer": null,
+    "explanation": null,
+    "verificationStatus": "pending",
+    "verificationFlags": [
+      "missing_answer_key"
+    ],
+    "source": {
+      "pdf": "/papers/2018.pdf",
+      "page": 12
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": "Both [A] and [R] are true and [R] is the correct reason for [A]"
+      },
+      {
+        "id": "B",
+        "text": "Both [A] and [R] are true, but [R] is not the correct reason for [A]"
+      },
+      {
+        "id": "C",
+        "text": "Both [A] and [R] are false"
+      },
+      {
+        "id": "D",
+        "text": "[A] is true but [R] is false\nGATE 2018                                                                                                                                                                                    Metallurgical Engineering"
+      }
+    ]
+  },
+  {
+    "id": "MT-2018-Q38",
+    "paperId": "GATE-MT-2018",
+    "year": 2018,
+    "number": 38,
+    "section": "MT",
+    "type": "MCQ",
+    "marks": 2,
+    "subject": "Physical Metallurgy",
+    "topic": "Crystal Structures & Phase Diagrams",
+    "content": {
+      "format": "latex",
+      "text": "Determine the correctness (or otherwise) of the following Assertion [A] and the Reason [R]\nAssertion [A]: Refractory BCC metals like W and Mo are less ductile than FCC metals like\nNi and Pt at room temperature\nReason [R]: BCC metals have fewer independent slip systems than FCC metals"
+    },
+    "answer": null,
+    "explanation": null,
+    "verificationStatus": "pending",
+    "verificationFlags": [
+      "missing_answer_key"
+    ],
+    "source": {
+      "pdf": "/papers/2018.pdf",
+      "page": 13
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": "Both [A] and [R] are true and [R] is the correct reason for [A]"
+      },
+      {
+        "id": "B",
+        "text": "Both [A] and [R] are true, but [R] is not the correct reason for [A]"
+      },
+      {
+        "id": "C",
+        "text": "Both [A] and [R] are false"
+      },
+      {
+        "id": "D",
+        "text": "[A] is true but [R] is false"
+      }
+    ]
+  },
+  {
+    "id": "MT-2018-Q39",
+    "paperId": "GATE-MT-2018",
+    "year": 2018,
+    "number": 39,
+    "section": "MT",
+    "type": "MCQ",
+    "marks": 2,
+    "subject": "Mechanical Metallurgy",
+    "topic": "Deformation, Fracture & Testing",
+    "content": {
+      "format": "latex",
+      "text": "A glass fibre of 5 micron diameter is subjected to a tensile stress of 20 MPa. The surface\nenergy and elastic modulus of this material are 0.3 Jm^{-2} and 70 GPa, respectively. Pick the\ncorrect answer based on the information provided above:\nNote: The glass fibre contains a population of flaws of different lengths.",
+      "images": [
+        {
+          "src": "/questions/2018/images/q39_p13_clip1.png",
+          "alt": "GATE MT 2018 Question 39 (Page 13)",
+          "width": 1371,
+          "height": 1201
+        },
+        {
+          "src": "/questions/2018/images/q39_p14_clip2.png",
+          "alt": "GATE MT 2018 Question 39 (Page 14)",
+          "width": 1371,
+          "height": 92
+        }
+      ]
+    },
+    "answer": null,
+    "explanation": null,
+    "verificationStatus": "pending",
+    "verificationFlags": [
+      "missing_answer_key"
+    ],
+    "source": {
+      "pdf": "/papers/2018.pdf",
+      "page": 13
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": "The fibre will undergo brittle fracture"
+      },
+      {
+        "id": "B",
+        "text": "The fibre will undergo plastic deformation, but not fracture"
+      },
+      {
+        "id": "C",
+        "text": "The fibre will undergo elastic deformation, but not fracture"
+      },
+      {
+        "id": "D",
+        "text": "The fibre will undergo buckling\nGATE 2018                                                                                                                                                                                    Metallurgical Engineering"
+      }
+    ]
+  },
+  {
+    "id": "MT-2018-Q40",
+    "paperId": "GATE-MT-2018",
+    "year": 2018,
+    "number": 40,
+    "section": "MT",
+    "type": "MCQ",
+    "marks": 2,
+    "subject": "Engineering Mathematics",
+    "topic": "Linear Algebra, Calculus & Numerical Methods",
+    "content": {
+      "format": "latex",
+      "text": "Two equal and opposite point charges + Q and  - Q are located as shown in the figure\nabove. A surface integral, Fi is defined on surface Si of a sphere of radius ri as follows:\nFi= ∮(E⃗⃗∙n̂)dS\nSi\n,\nwhere E⃗⃗ is the electric field, and n̂ is the unit normal to the surface of integration.\nIf r1: r2: r3 are in the ratio 1: 2: 5, use the Gauss divergence theorem to determine the ratio\nF1: F2: F3 .",
+      "images": [
+        {
+          "src": "/questions/2018/images/q40_p14_clip1.png",
+          "alt": "GATE MT 2018 Question 40 (Page 14)",
+          "width": 1371,
+          "height": 1809
+        },
+        {
+          "src": "/questions/2018/images/q40_p15_clip2.png",
+          "alt": "GATE MT 2018 Question 40 (Page 15)",
+          "width": 1371,
+          "height": 92
+        }
+      ]
+    },
+    "answer": null,
+    "explanation": null,
+    "verificationStatus": "pending",
+    "verificationFlags": [
+      "missing_answer_key"
+    ],
+    "source": {
+      "pdf": "/papers/2018.pdf",
+      "page": 14
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": "1 : 2 : 5"
+      },
+      {
+        "id": "B",
+        "text": "5 : 2 : 1"
+      },
+      {
+        "id": "C",
+        "text": "1 : -1 : 0"
+      },
+      {
+        "id": "D",
+        "text": "1 : 1 : 0\nGATE 2018                                                                                                                                                                                    Metallurgical Engineering"
+      }
+    ]
+  },
+  {
+    "id": "MT-2018-Q41",
+    "paperId": "GATE-MT-2018",
+    "year": 2018,
+    "number": 41,
+    "section": "MT",
+    "type": "MCQ",
+    "marks": 2,
+    "subject": "Mechanical Metallurgy",
+    "topic": "Deformation, Fracture & Testing",
+    "content": {
+      "format": "latex",
+      "text": "Match the four tensile stress-strain curves (P,Q, R, S) with the materials listed in the box:\n1. Polyester (PET)\n2. High purity Copper\n3. Mild Steel\n4. Soda-lime Glass",
+      "images": [
+        {
+          "src": "/questions/2018/images/q41_p15_clip1.png",
+          "alt": "GATE MT 2018 Question 41 (Page 15)",
+          "width": 1371,
+          "height": 1043
+        }
+      ]
+    },
+    "answer": null,
+    "explanation": null,
+    "verificationStatus": "pending",
+    "verificationFlags": [
+      "missing_answer_key"
+    ],
+    "source": {
+      "pdf": "/papers/2018.pdf",
+      "page": 15
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": "P-1, Q-2, R-3, S-4"
+      },
+      {
+        "id": "B",
+        "text": "P-3, Q-1, R-4, S-2"
+      },
+      {
+        "id": "C",
+        "text": "P-3, Q-2, R-4, S-1"
+      },
+      {
+        "id": "D",
+        "text": "P-2, Q-3, R-4, S-1"
+      }
+    ]
+  },
+  {
+    "id": "MT-2018-Q42",
+    "paperId": "GATE-MT-2018",
+    "year": 2018,
+    "number": 42,
+    "section": "MT",
+    "type": "MCQ",
+    "marks": 2,
+    "subject": "Extractive Metallurgy",
+    "topic": "Iron, Steel & Non-Ferrous Extraction",
+    "content": {
+      "format": "latex",
+      "text": "Match the metal in Group 1 with the appropriate extractive process in Group 2\nGroup 1\nGroup 2\nP. Fe\n1. Metallothermic Reduction\nQ. Ni\n2. Carbothermic reduction\nR. Al\n3. Matte Smelting\nS. Cr\n4. Fused Salt Electrolysis"
+    },
+    "answer": null,
+    "explanation": null,
+    "verificationStatus": "pending",
+    "verificationFlags": [
+      "missing_answer_key"
+    ],
+    "source": {
+      "pdf": "/papers/2018.pdf",
+      "page": 15
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": "P-1, Q-2, R-4, S-3"
+      },
+      {
+        "id": "B",
+        "text": "P-2, Q-4, R-1, S-3"
+      },
+      {
+        "id": "C",
+        "text": "P-2, Q-3, R-4, S-1"
+      },
+      {
+        "id": "D",
+        "text": "P-2, Q-1, R-4, S-3\nGATE 2018                                                                                                                                                                                    Metallurgical Engineering"
+      }
+    ]
+  },
+  {
+    "id": "MT-2018-Q43",
+    "paperId": "GATE-MT-2018",
+    "year": 2018,
+    "number": 43,
+    "section": "MT",
+    "type": "MCQ",
+    "marks": 2,
+    "subject": "Metallurgical Engineering",
+    "topic": "Core Metallurgy",
+    "content": {
+      "format": "latex",
+      "text": "Fe is produced in a reactor using pure Fe2O3, C and O2. For every mole of Fe produced,\n2.38 moles of C is used.  The exit gas from the reactor contains CO and CO2 in the molar\nratio of 1:1.  How many moles of O2 is consumed for every mole of Fe produced?"
+    },
+    "answer": null,
+    "explanation": null,
+    "verificationStatus": "pending",
+    "verificationFlags": [
+      "missing_answer_key"
+    ],
+    "source": {
+      "pdf": "/papers/2018.pdf",
+      "page": 16
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": "1.035"
+      },
+      {
+        "id": "B",
+        "text": "2.072"
+      },
+      {
+        "id": "C",
+        "text": "0.513"
+      },
+      {
+        "id": "D",
+        "text": "4.147"
+      }
+    ]
+  },
+  {
+    "id": "MT-2018-Q44",
+    "paperId": "GATE-MT-2018",
+    "year": 2018,
+    "number": 44,
+    "section": "MT",
+    "type": "MCQ",
+    "marks": 2,
+    "subject": "Thermodynamics & Rate Processes",
+    "topic": "Metallurgical Thermodynamics",
+    "content": {
+      "format": "latex",
+      "text": "What is the voltage required to electrolytically refine impure copper of activity aCu= 0.9\n(Raoultian standard state) to pure copper at 300 K\nGiven: Gas constant R = 8.314 J mol^{-1}K^{-1}, and Faraday’s constant F = 96500 C mol ^{-1}.",
+      "images": [
+        {
+          "src": "/questions/2018/images/q44_p16_clip1.png",
+          "alt": "GATE MT 2018 Question 44 (Page 16)",
+          "width": 1371,
+          "height": 1461
+        },
+        {
+          "src": "/questions/2018/images/q44_p17_clip2.png",
+          "alt": "GATE MT 2018 Question 44 (Page 17)",
+          "width": 1371,
+          "height": 96
+        }
+      ]
+    },
+    "answer": null,
+    "explanation": null,
+    "verificationStatus": "pending",
+    "verificationFlags": [
+      "missing_answer_key"
+    ],
+    "source": {
+      "pdf": "/papers/2018.pdf",
+      "page": 16
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": "1.36 mV"
+      },
+      {
+        "id": "B",
+        "text": "2.72 mV"
+      },
+      {
+        "id": "C",
+        "text": "0 mV"
+      },
+      {
+        "id": "D",
+        "text": "5.44 mV\nGATE 2018                                                                                                                                                                                    Metallurgical Engineering"
+      }
+    ]
+  },
+  {
+    "id": "MT-2018-Q45",
+    "paperId": "GATE-MT-2018",
+    "year": 2018,
+    "number": 45,
+    "section": "MT",
+    "type": "MCQ",
+    "marks": 2,
+    "subject": "Engineering Mathematics",
+    "topic": "Linear Algebra, Calculus & Numerical Methods",
+    "content": {
+      "format": "latex",
+      "text": "Consider the following Ordinary Differential Equation:\nd\ndx[cdc\ndx] = 0\nIn a domain 0 ≤x≤t, with boundary conditions c(0) = 0.5 and c(t) = 1.0, pick the\nappropriate choice for  c(x) from the following options:"
+    },
+    "answer": null,
+    "explanation": null,
+    "verificationStatus": "pending",
+    "verificationFlags": [
+      "missing_answer_key"
+    ],
+    "source": {
+      "pdf": "/papers/2018.pdf",
+      "page": 17
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": "P"
+      },
+      {
+        "id": "B",
+        "text": "Q"
+      },
+      {
+        "id": "C",
+        "text": "R"
+      },
+      {
+        "id": "D",
+        "text": "S\nGATE 2018                                                                                                                                                                                    Metallurgical Engineering"
+      }
+    ]
+  },
+  {
+    "id": "MT-2018-Q46",
+    "paperId": "GATE-MT-2018",
+    "year": 2018,
+    "number": 46,
+    "section": "MT",
+    "type": "MCQ",
+    "marks": 2,
+    "subject": "Manufacturing Processes",
+    "topic": "Casting, Welding, Forming & NDT",
+    "content": {
+      "format": "latex",
+      "text": "Match the manufacturing processes in Group 1, with the types of cracks in Group 2:\nGroup 1\nGroup 2\nP. Arc welding\n1. Edge crack\nQ. Extrusion\n2. Chevron crack\nR. Drawing\n3. Surface crack\nS. Rolling\n4. Liquation crack"
+    },
+    "answer": null,
+    "explanation": null,
+    "verificationStatus": "pending",
+    "verificationFlags": [
+      "missing_answer_key"
+    ],
+    "source": {
+      "pdf": "/papers/2018.pdf",
+      "page": 18
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": "P-1, Q-2, R-3, S-4"
+      },
+      {
+        "id": "B",
+        "text": "P-1, Q-3, R-4, S-2"
+      },
+      {
+        "id": "C",
+        "text": "P-4, Q-3, R-2, S-1"
+      },
+      {
+        "id": "D",
+        "text": "P-4, Q-2, R-1, S-3\nGATE 2018                                                                                                                                                                                    Metallurgical Engineering"
+      }
+    ]
+  },
+  {
+    "id": "MT-2018-Q47",
+    "paperId": "GATE-MT-2018",
+    "year": 2018,
+    "number": 47,
+    "section": "MT",
+    "type": "MCQ",
+    "marks": 2,
+    "subject": "Physical Metallurgy",
+    "topic": "Crystal Structures & Phase Diagrams",
+    "content": {
+      "format": "latex",
+      "text": "Consider a dilute substitutional solid solution of X in a metal A. The powder diffraction\npattern of this alloy reveals that all the peaks have shifted to the left when compared to\nthose for pure A (with no splitting of peaks). If such a solute interacts and segregates to an\nedge dislocation, which of the following positions around the dislocation will it\npreferentially occupy?",
+      "images": [
+        {
+          "src": "/questions/2018/images/q47_p19_clip1.png",
+          "alt": "GATE MT 2018 Question 47 (Page 19)",
+          "width": 1371,
+          "height": 1003
+        }
+      ]
+    },
+    "answer": null,
+    "explanation": null,
+    "verificationStatus": "pending",
+    "verificationFlags": [
+      "missing_answer_key"
+    ],
+    "source": {
+      "pdf": "/papers/2018.pdf",
+      "page": 19
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": "P"
+      },
+      {
+        "id": "B",
+        "text": "Q"
+      },
+      {
+        "id": "C",
+        "text": "R"
+      },
+      {
+        "id": "D",
+        "text": "S"
+      }
+    ]
+  },
+  {
+    "id": "MT-2018-Q48",
+    "paperId": "GATE-MT-2018",
+    "year": 2018,
+    "number": 48,
+    "section": "MT",
+    "type": "MCQ",
+    "marks": 2,
+    "subject": "Engineering Mathematics",
+    "topic": "Linear Algebra, Calculus & Numerical Methods",
+    "content": {
+      "format": "latex",
+      "text": "A classroom of 20 students can be categorized on the basis of blood-types: 5 students each\nwith “A”, “B”, “AB”, and “O” blood-types. If four students are selected at random from\nthis class, what is the probability that each student has a different blood-type?"
+    },
+    "answer": null,
+    "explanation": null,
+    "verificationStatus": "pending",
+    "verificationFlags": [
+      "missing_answer_key"
+    ],
+    "source": {
+      "pdf": "/papers/2018.pdf",
+      "page": 19
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": "0.2500"
+      },
+      {
+        "id": "B",
+        "text": "0.1289"
+      },
+      {
+        "id": "C",
+        "text": "0.0625"
+      },
+      {
+        "id": "D",
+        "text": "0.0156"
+      }
+    ]
+  },
+  {
+    "id": "MT-2018-Q49",
+    "paperId": "GATE-MT-2018",
+    "year": 2018,
+    "number": 49,
+    "section": "MT",
+    "type": "MCQ",
+    "marks": 2,
+    "subject": "Metallurgical Engineering",
+    "topic": "Core Metallurgy",
+    "content": {
+      "format": "latex",
+      "text": "If the solid-liquid interfacial energy increases by 10%, the energy barrier for homogeneous\nnucleation of a spherical solid from the liquid, will change by:"
+    },
+    "answer": null,
+    "explanation": null,
+    "verificationStatus": "pending",
+    "verificationFlags": [
+      "missing_answer_key"
+    ],
+    "source": {
+      "pdf": "/papers/2018.pdf",
+      "page": 19
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": "21%"
+      },
+      {
+        "id": "B",
+        "text": "33%"
+      },
+      {
+        "id": "C",
+        "text": "-10%"
+      },
+      {
+        "id": "D",
+        "text": "46%\nGATE 2018                                                                                                                                                                                    Metallurgical Engineering"
+      }
+    ]
+  },
+  {
+    "id": "MT-2018-Q50",
+    "paperId": "GATE-MT-2018",
+    "year": 2018,
+    "number": 50,
+    "section": "MT",
+    "type": "MCQ",
+    "marks": 2,
+    "subject": "Mechanical Metallurgy",
+    "topic": "Deformation, Fracture & Testing",
+    "content": {
+      "format": "latex",
+      "text": "Consider the following stress state imposed on a material:\n[Equation / expression shown in attached figure]\n] MPa.\n𝜎= [\nIf the material responds elastically with a volumetric strain  𝛥= 3.5 × 10^{-4}, what is its\nbulk modulus?",
+      "images": [
+        {
+          "src": "/questions/2018/images/q50_p20_clip1.png",
+          "alt": "GATE MT 2018 Question 50 (Page 20)",
+          "width": 1371,
+          "height": 459
+        }
+      ]
+    },
+    "answer": null,
+    "explanation": null,
+    "verificationStatus": "pending",
+    "verificationFlags": [
+      "missing_answer_key"
+    ],
+    "source": {
+      "pdf": "/papers/2018.pdf",
+      "page": 20
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": "150 GPa"
+      },
+      {
+        "id": "B",
+        "text": "350 GPa"
+      },
+      {
+        "id": "C",
+        "text": "200 GPa"
+      },
+      {
+        "id": "D",
+        "text": "400 GPa"
+      }
+    ]
+  },
+  {
+    "id": "MT-2018-Q51",
+    "paperId": "GATE-MT-2018",
+    "year": 2018,
+    "number": 51,
+    "section": "MT",
+    "type": "NAT",
+    "marks": 2,
+    "subject": "Mechanical Metallurgy",
+    "topic": "Deformation, Fracture & Testing",
+    "content": {
+      "format": "latex",
+      "text": "A continuous and aligned carbon-fiber composite consists of 25 vol. % of fibers in an\nepoxy matrix. The Young’s modulus of fiber and matrix, respectively are Ef= 250 GPa\nand Em= 2.5 GPa.\nIf the composite is subjected to longitudinal loading (iso-strain condition and assuming\nelastic response), the fraction of load borne by the reinforcement is ________ (to two\ndecimal places)"
+    },
+    "answer": null,
+    "explanation": null,
+    "verificationStatus": "pending",
+    "verificationFlags": [
+      "missing_answer_key"
+    ],
+    "source": {
+      "pdf": "/papers/2018.pdf",
+      "page": 20
+    }
+  },
+  {
+    "id": "MT-2018-Q52",
+    "paperId": "GATE-MT-2018",
+    "year": 2018,
+    "number": 52,
+    "section": "MT",
+    "type": "NAT",
+    "marks": 2,
+    "subject": "Physical Metallurgy",
+    "topic": "Crystal Structures & Phase Diagrams",
+    "content": {
+      "format": "latex",
+      "text": "Pure iron transforms from body centered cubic (BCC) to face centered cubic (FCC) crystal\nstructure at 912 °C. If the lattice parameter of the BCC phase is 0.293 nm and that of the\nFCC phase is 0.363 nm, the associated volume change is  _______ (in % to one decimal\nplace)\nGATE 2018                                                                                                                                                                                    Metallurgical Engineering",
+      "images": [
+        {
+          "src": "/questions/2018/images/q52_p21_1.jpeg",
+          "alt": "Diagram for GATE MT 2018 Question 52",
+          "width": 264,
+          "height": 229
+        }
+      ]
+    },
+    "answer": null,
+    "explanation": null,
+    "verificationStatus": "pending",
+    "verificationFlags": [
+      "missing_answer_key"
+    ],
+    "source": {
+      "pdf": "/papers/2018.pdf",
+      "page": 20
+    }
+  },
+  {
+    "id": "MT-2018-Q53",
+    "paperId": "GATE-MT-2018",
+    "year": 2018,
+    "number": 53,
+    "section": "MT",
+    "type": "NAT",
+    "marks": 2,
+    "subject": "Metallurgical Engineering",
+    "topic": "Core Metallurgy",
+    "content": {
+      "format": "latex",
+      "text": "As shown in schematic below, an alloy is cast as a rectangular slab between two thick\nmould walls that differ in their thermal conductivities. Shrinkage defects are found at a\ndistance L1 from Mould-1 with thermal conductivity k1 and distance L2 from Mould-2\nwith thermal conductivity k2. If the ratio L1:L2 = 3:2, and assuming 1-D heat transfer, the\nratio  (k^{1} k2\n⁄\n) is ________ (to two decimal places)"
+    },
+    "answer": null,
+    "explanation": null,
+    "verificationStatus": "pending",
+    "verificationFlags": [
+      "missing_answer_key"
+    ],
+    "source": {
+      "pdf": "/papers/2018.pdf",
+      "page": 21
+    }
+  },
+  {
+    "id": "MT-2018-Q54",
+    "paperId": "GATE-MT-2018",
+    "year": 2018,
+    "number": 54,
+    "section": "MT",
+    "type": "NAT",
+    "marks": 2,
+    "subject": "Manufacturing Processes",
+    "topic": "Casting, Welding, Forming & NDT",
+    "content": {
+      "format": "latex",
+      "text": "The temperature profile (T in Kelvin) of an arc weld across its width is given as\nT= 2000 exp(-0.3x^{2}) where x  (in mm) is the distance from the weld centre. The\nmelting point of the base material is 1500 K. The width of the fusion zone is _______ (in\nmm to two decimal places)."
+    },
+    "answer": null,
+    "explanation": null,
+    "verificationStatus": "pending",
+    "verificationFlags": [
+      "missing_answer_key"
+    ],
+    "source": {
+      "pdf": "/papers/2018.pdf",
+      "page": 21
+    }
+  },
+  {
+    "id": "MT-2018-Q55",
+    "paperId": "GATE-MT-2018",
+    "year": 2018,
+    "number": 55,
+    "section": "MT",
+    "type": "NAT",
+    "marks": 2,
+    "subject": "Metallurgical Engineering",
+    "topic": "Core Metallurgy",
+    "content": {
+      "format": "latex",
+      "text": "The terminal velocity (v) of a spherical inclusion of diameter D = 50 micrometers rising in\nliquid steel is __________ (in mm s^{-1}to two decimal places)\nAssume Stokes law; i.e., drag force Fd= 3𝜋𝜇Dv, where 𝜇 is the viscosity of steel.\nGiven: Density of liquid steel = 7900 kg m^{-3}; Viscosity of liquid steel = 0.0079 Pa s;\nDensity of the inclusion = 2500 kg m^{-3}; Acceleration due to gravity = 9.8 m s^{-2}\nGATE 2018                                                                                                                                                                                    Metallurgical Engineering"
+    },
+    "answer": null,
+    "explanation": null,
+    "verificationStatus": "pending",
+    "verificationFlags": [
+      "missing_answer_key"
+    ],
+    "source": {
+      "pdf": "/papers/2018.pdf",
+      "page": 21
+    }
+  },
+  {
+    "id": "MT-2018-Q56",
+    "paperId": "GATE-MT-2018",
+    "year": 2018,
+    "number": 56,
+    "section": "MT",
+    "type": "NAT",
+    "marks": 2,
+    "subject": "Mechanical Metallurgy",
+    "topic": "Deformation, Fracture & Testing",
+    "content": {
+      "format": "latex",
+      "text": "A single crystal of aluminium is subjected to 10 MPa tensile stress along the [321]\ncrystallographic direction. The resolved shear stress on the (111̅) [101] slip system is\n______ (in MPa  to two decimal places)"
+    },
+    "answer": null,
+    "explanation": null,
+    "verificationStatus": "pending",
+    "verificationFlags": [
+      "missing_answer_key"
+    ],
+    "source": {
+      "pdf": "/papers/2018.pdf",
+      "page": 22
+    }
+  },
+  {
+    "id": "MT-2018-Q57",
+    "paperId": "GATE-MT-2018",
+    "year": 2018,
+    "number": 57,
+    "section": "MT",
+    "type": "NAT",
+    "marks": 2,
+    "subject": "Physical Metallurgy",
+    "topic": "Crystal Structures & Phase Diagrams",
+    "content": {
+      "format": "latex",
+      "text": "If the net magnetic moment of an Fe atom in BCC structure is 2 𝜇B, then the saturation\nmagnetization of Fe is ___________ (kA m^{-1} to one decimal place)\nGiven: 𝜇B = 9.273 × 10^{-24} A m^{2}; Lattice parameter of BCC iron is 0.287 nm\nNote: kA is kiloAmperes"
+    },
+    "answer": null,
+    "explanation": null,
+    "verificationStatus": "pending",
+    "verificationFlags": [
+      "missing_answer_key"
+    ],
+    "source": {
+      "pdf": "/papers/2018.pdf",
+      "page": 22
+    }
+  },
+  {
+    "id": "MT-2018-Q58",
+    "paperId": "GATE-MT-2018",
+    "year": 2018,
+    "number": 58,
+    "section": "MT",
+    "type": "NAT",
+    "marks": 2,
+    "subject": "Physical Metallurgy",
+    "topic": "Crystal Structures & Phase Diagrams",
+    "content": {
+      "format": "latex",
+      "text": "If 2 moles of Au and 3 moles of Ag are mixed to form a single-phase ideal solid solution,\nthe total entropy of mixing is __________ (on J K^{-1} to one decimal place )\nGiven: Gas constant R = 8.314 J K^{-1} mol^{-1}"
+    },
+    "answer": null,
+    "explanation": null,
+    "verificationStatus": "pending",
+    "verificationFlags": [
+      "missing_answer_key"
+    ],
+    "source": {
+      "pdf": "/papers/2018.pdf",
+      "page": 22
+    }
+  },
+  {
+    "id": "MT-2018-Q59",
+    "paperId": "GATE-MT-2018",
+    "year": 2018,
+    "number": 59,
+    "section": "MT",
+    "type": "NAT",
+    "marks": 2,
+    "subject": "Thermodynamics & Rate Processes",
+    "topic": "Metallurgical Thermodynamics",
+    "content": {
+      "format": "latex",
+      "text": "A spherical liquid metal droplet of diameter 1 mm is solidified in a stream of gas at 300 K.\nAssuming that the metal droplet remains at its melting point of 900 K and neglecting\nradiative losses, the time to complete the solidification is __________ (in seconds to one\ndecimal place).\nGiven: The enthalpy of fusion for the metal is 4000 kJ kg^{-1}; The gas-droplet convective\nheat transfer coefficient is 200 W m^{-2} K^{-1}; Density of liquid metal is 2700 kg m^{-3}.\nGATE 2018                                                                                                                                                                                    Metallurgical Engineering"
+    },
+    "answer": null,
+    "explanation": null,
+    "verificationStatus": "pending",
+    "verificationFlags": [
+      "missing_answer_key"
+    ],
+    "source": {
+      "pdf": "/papers/2018.pdf",
+      "page": 22
+    }
+  },
+  {
+    "id": "MT-2018-Q60",
+    "paperId": "GATE-MT-2018",
+    "year": 2018,
+    "number": 60,
+    "section": "MT",
+    "type": "NAT",
+    "marks": 2,
+    "subject": "Thermodynamics & Rate Processes",
+    "topic": "Metallurgical Thermodynamics",
+    "content": {
+      "format": "latex",
+      "text": "At a temperature of 710 K, the vapour pressure of pure liquid Zn is given by:\npZn(Xzn= 1.0) = 3.6 × 10^{-4}atm.\nThe Raoultian activity coefficient (𝛾Zn) of Zn in Zn-Cd alloy liquid  at 710 K is\napproximated by:\nln(𝛾Zn) = 0.875(1 -XZn)^{2}\npZn(Xzn=0.7)\nThe ratio [\npZn(Xzn=1.0) ]   for a liquid alloy with  X^{zn}= 0.7 is __________ (^{to two}\ndecimal places)."
+    },
+    "answer": null,
+    "explanation": null,
+    "verificationStatus": "pending",
+    "verificationFlags": [
+      "missing_answer_key"
+    ],
+    "source": {
+      "pdf": "/papers/2018.pdf",
+      "page": 23
+    }
+  },
+  {
+    "id": "MT-2018-Q61",
+    "paperId": "GATE-MT-2018",
+    "year": 2018,
+    "number": 61,
+    "section": "MT",
+    "type": "NAT",
+    "marks": 2,
+    "subject": "Thermodynamics & Rate Processes",
+    "topic": "Metallurgical Thermodynamics",
+    "content": {
+      "format": "latex",
+      "text": "For the reaction: 4Ag(s, pure) + O2(g) ⟶2Ag2O(s, pure), the standard enthalpy change,\n∆H^{0} = - 61080  J, and the standard entropy change, ∆S^{0} = - 132.22 J K^{-1}, in the\ntemperature range from 298 K to 500 K.\nThe temperature above which Ag2O decomposes in an atmosphere containing oxygen at a\npartial pressure pO2 = 0.3 atm is __________ (in K to one decimal place).\nGiven: Gas constant R = 8.314 J K^{-1} mol^{-1}"
+    },
+    "answer": null,
+    "explanation": null,
+    "verificationStatus": "pending",
+    "verificationFlags": [
+      "missing_answer_key"
+    ],
+    "source": {
+      "pdf": "/papers/2018.pdf",
+      "page": 23
+    }
+  },
+  {
+    "id": "MT-2018-Q62",
+    "paperId": "GATE-MT-2018",
+    "year": 2018,
+    "number": 62,
+    "section": "MT",
+    "type": "NAT",
+    "marks": 2,
+    "subject": "Physical Metallurgy",
+    "topic": "Crystal Structures & Phase Diagrams",
+    "content": {
+      "format": "latex",
+      "text": "In a powder diffraction experiment on BCC iron, the first peak occurs at 2𝜃 = 68.7°. The\nwavelength of X-rays is  _________ (in nm to three decimal places).\nGiven: The lattice parameter of iron  = 0.287 nm"
+    },
+    "answer": null,
+    "explanation": null,
+    "verificationStatus": "pending",
+    "verificationFlags": [
+      "missing_answer_key"
+    ],
+    "source": {
+      "pdf": "/papers/2018.pdf",
+      "page": 23
+    }
+  },
+  {
+    "id": "MT-2018-Q63",
+    "paperId": "GATE-MT-2018",
+    "year": 2018,
+    "number": 63,
+    "section": "MT",
+    "type": "NAT",
+    "marks": 2,
+    "subject": "Thermodynamics & Rate Processes",
+    "topic": "Metallurgical Thermodynamics",
+    "content": {
+      "format": "latex",
+      "text": "A 1 mol piece of copper at 400 K is brought in contact with another 1 mol piece of copper\nat 300 K, and allowed to reach thermal equilibrium. The entropy change for this process is\n__________  (in J K^{-1} to three decimal places)\nGiven: Specific heat capacity of copper (between 250 K and 500 K) is 22.6 J K^{-1}mol^{-1}.\nAssume that the system containing the two pieces of copper remains isolated during this\nprocess.\nGATE 2018                                                                                                                                                                                    Metallurgical Engineering"
+    },
+    "answer": null,
+    "explanation": null,
+    "verificationStatus": "pending",
+    "verificationFlags": [
+      "missing_answer_key"
+    ],
+    "source": {
+      "pdf": "/papers/2018.pdf",
+      "page": 23
+    }
+  },
+  {
+    "id": "MT-2018-Q64",
+    "paperId": "GATE-MT-2018",
+    "year": 2018,
+    "number": 64,
+    "section": "MT",
+    "type": "NAT",
+    "marks": 2,
+    "subject": "Engineering Mathematics",
+    "topic": "Linear Algebra, Calculus & Numerical Methods",
+    "content": {
+      "format": "latex",
+      "text": "Using the trapezoidal rule with two equal intervals (n = 2, Δx= 1), the definite integral\n4\n2\n dx=______________ (to two decimal places).\n1\n∫\nln (x)"
+    },
+    "answer": null,
+    "explanation": null,
+    "verificationStatus": "pending",
+    "verificationFlags": [
+      "missing_answer_key"
+    ],
+    "source": {
+      "pdf": "/papers/2018.pdf",
+      "page": 24
+    }
+  },
+  {
+    "id": "MT-2018-Q65",
+    "paperId": "GATE-MT-2018",
+    "year": 2018,
+    "number": 65,
+    "section": "MT",
+    "type": "NAT",
+    "marks": 2,
+    "subject": "Mechanical Metallurgy",
+    "topic": "Deformation, Fracture & Testing",
+    "content": {
+      "format": "latex",
+      "text": "The ideal plastic work involved in extruding a cylindrical billet of length 100 mm, from an\ninitial diameter of 20 mm to a final diameter of 16 mm is __________ (in J to one decimal\nplace).\nThe flow stress in compression is 40 MPa, and remains constant throughout the process.\nEND OF THE QUESTION PAPER"
+    },
+    "answer": null,
+    "explanation": null,
+    "verificationStatus": "pending",
+    "verificationFlags": [
+      "missing_answer_key"
+    ],
+    "source": {
+      "pdf": "/papers/2018.pdf",
+      "page": 24
+    }
+  }
+]

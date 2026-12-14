@@ -1,0 +1,4 @@
+pymupdf>=1.24.0
+# Optional OCR fallback dependencies for scanned PDFs (2007-2011, 2021):
+# pytesseract>=0.3.10
+# pillow>=10.0.0

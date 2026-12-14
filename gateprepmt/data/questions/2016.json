@@ -1,0 +1,2575 @@
+[
+  {
+    "id": "MT-2016-Q01",
+    "paperId": "GATE-MT-2016",
+    "year": 2016,
+    "number": 1,
+    "section": "GA",
+    "type": "MCQ",
+    "marks": 1,
+    "subject": "General Aptitude",
+    "topic": "Quantitative & Analytical Aptitude",
+    "content": {
+      "format": "latex",
+      "text": "If I were you, I __________ that laptop. It’s much too expensive."
+    },
+    "answer": null,
+    "explanation": null,
+    "verificationStatus": "pending",
+    "verificationFlags": [
+      "missing_answer_key"
+    ],
+    "source": {
+      "pdf": "/papers/2016.pdf",
+      "page": 1
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": "won’t buy"
+      },
+      {
+        "id": "B",
+        "text": "shan’t buy"
+      },
+      {
+        "id": "C",
+        "text": "wouldn’t buy"
+      },
+      {
+        "id": "D",
+        "text": "would buy"
+      }
+    ]
+  },
+  {
+    "id": "MT-2016-Q02",
+    "paperId": "GATE-MT-2016",
+    "year": 2016,
+    "number": 2,
+    "section": "GA",
+    "type": "MCQ",
+    "marks": 1,
+    "subject": "General Aptitude",
+    "topic": "Quantitative & Analytical Aptitude",
+    "content": {
+      "format": "latex",
+      "text": "He turned a deaf ear to my request.\nWhat does the underlined phrasal verb mean?"
+    },
+    "answer": null,
+    "explanation": null,
+    "verificationStatus": "pending",
+    "verificationFlags": [
+      "missing_answer_key"
+    ],
+    "source": {
+      "pdf": "/papers/2016.pdf",
+      "page": 1
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": "ignored"
+      },
+      {
+        "id": "B",
+        "text": "appreciated"
+      },
+      {
+        "id": "C",
+        "text": "twisted"
+      },
+      {
+        "id": "D",
+        "text": "returned"
+      }
+    ]
+  },
+  {
+    "id": "MT-2016-Q03",
+    "paperId": "GATE-MT-2016",
+    "year": 2016,
+    "number": 3,
+    "section": "GA",
+    "type": "MCQ",
+    "marks": 1,
+    "subject": "General Aptitude",
+    "topic": "Verbal Aptitude",
+    "content": {
+      "format": "latex",
+      "text": "Choose the most appropriate set of words from the options given below to complete the following\nsentence.\n_________    ___________ is a will, _________ is a way.",
+      "images": [
+        {
+          "src": "/questions/2016/images/q03_p1_clip1.png",
+          "alt": "GATE MT 2016 Question 3 (Page 1)",
+          "width": 1371,
+          "height": 329
+        }
+      ]
+    },
+    "answer": null,
+    "explanation": null,
+    "verificationStatus": "pending",
+    "verificationFlags": [
+      "missing_answer_key"
+    ],
+    "source": {
+      "pdf": "/papers/2016.pdf",
+      "page": 1
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": "Wear, there, their"
+      },
+      {
+        "id": "B",
+        "text": "Were, their, there"
+      },
+      {
+        "id": "C",
+        "text": "Where, there, there"
+      },
+      {
+        "id": "D",
+        "text": "Where, their, their"
+      }
+    ]
+  },
+  {
+    "id": "MT-2016-Q04",
+    "paperId": "GATE-MT-2016",
+    "year": 2016,
+    "number": 4,
+    "section": "GA",
+    "type": "MCQ",
+    "marks": 1,
+    "subject": "General Aptitude",
+    "topic": "Quantitative & Analytical Aptitude",
+    "content": {
+      "format": "latex",
+      "text": "(x % of y) + (y % of x) is equivalent to            ."
+    },
+    "answer": null,
+    "explanation": null,
+    "verificationStatus": "pending",
+    "verificationFlags": [
+      "missing_answer_key"
+    ],
+    "source": {
+      "pdf": "/papers/2016.pdf",
+      "page": 1
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": "2 % of xy"
+      },
+      {
+        "id": "B",
+        "text": "2 % of (xy/100)"
+      },
+      {
+        "id": "C",
+        "text": "xy % of 100"
+      },
+      {
+        "id": "D",
+        "text": "100 % of xy"
+      }
+    ]
+  },
+  {
+    "id": "MT-2016-Q05",
+    "paperId": "GATE-MT-2016",
+    "year": 2016,
+    "number": 5,
+    "section": "GA",
+    "type": "MCQ",
+    "marks": 1,
+    "subject": "General Aptitude",
+    "topic": "Quantitative & Analytical Aptitude",
+    "content": {
+      "format": "latex",
+      "text": "The sum of the digits of a two digit number is 12. If the new number formed by reversing the digits\nis greater than the original number by 54, find the original number."
+    },
+    "answer": null,
+    "explanation": null,
+    "verificationStatus": "pending",
+    "verificationFlags": [
+      "missing_answer_key"
+    ],
+    "source": {
+      "pdf": "/papers/2016.pdf",
+      "page": 1
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": "39"
+      },
+      {
+        "id": "B",
+        "text": "57"
+      },
+      {
+        "id": "C",
+        "text": "66"
+      },
+      {
+        "id": "D",
+        "text": "93\nGeneral Aptitude - GA Set-7"
+      }
+    ]
+  },
+  {
+    "id": "MT-2016-Q06",
+    "paperId": "GATE-MT-2016",
+    "year": 2016,
+    "number": 6,
+    "section": "GA",
+    "type": "MCQ",
+    "marks": 2,
+    "subject": "General Aptitude",
+    "topic": "Quantitative & Analytical Aptitude",
+    "content": {
+      "format": "latex",
+      "text": "Two finance companies, P and Q, declared fixed annual rates of interest on the amounts invested\nwith them. The rates of interest offered by these companies may differ from year to year. Year-wise\nannual rates of interest offered by these companies are shown by the line graph provided below.\n[Equation / expression shown in attached figure]\nIf the amounts invested in the companies, P and Q, in 2006 are in the ratio 8:9, then the amounts\nreceived after one year as interests from companies P and Q would be in the ratio:",
+      "images": [
+        {
+          "src": "/questions/2016/images/q06_p2_clip1.png",
+          "alt": "GATE MT 2016 Question 6 (Page 2)",
+          "width": 1371,
+          "height": 923
+        }
+      ]
+    },
+    "answer": null,
+    "explanation": null,
+    "verificationStatus": "pending",
+    "verificationFlags": [
+      "missing_answer_key"
+    ],
+    "source": {
+      "pdf": "/papers/2016.pdf",
+      "page": 2
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": "2:3"
+      },
+      {
+        "id": "B",
+        "text": "3:4"
+      },
+      {
+        "id": "C",
+        "text": "6:7"
+      },
+      {
+        "id": "D",
+        "text": "4:3"
+      }
+    ]
+  },
+  {
+    "id": "MT-2016-Q07",
+    "paperId": "GATE-MT-2016",
+    "year": 2016,
+    "number": 7,
+    "section": "GA",
+    "type": "MCQ",
+    "marks": 2,
+    "subject": "General Aptitude",
+    "topic": "Verbal Aptitude",
+    "content": {
+      "format": "latex",
+      "text": "Today, we consider Ashoka as a great ruler because of the copious evidence he left behind in the\nform of stone carved edicts. Historians tend to correlate greatness of a king at his time with the\navailability of evidence today.\nWhich of the following can be logically inferred from the above sentences?"
+    },
+    "answer": null,
+    "explanation": null,
+    "verificationStatus": "pending",
+    "verificationFlags": [
+      "missing_answer_key"
+    ],
+    "source": {
+      "pdf": "/papers/2016.pdf",
+      "page": 2
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": "Emperors who do not leave significant sculpted evidence are completely forgotten."
+      },
+      {
+        "id": "B",
+        "text": "Ashoka produced stone carved edicts to ensure that later historians will respect him."
+      },
+      {
+        "id": "C",
+        "text": "Statues of kings are a reminder of their greatness."
+      },
+      {
+        "id": "D",
+        "text": "A king’s greatness, as we know him today, is interpreted by historians.\nGeneral Aptitude - GA Set-7"
+      }
+    ]
+  },
+  {
+    "id": "MT-2016-Q08",
+    "paperId": "GATE-MT-2016",
+    "year": 2016,
+    "number": 8,
+    "section": "GA",
+    "type": "MCQ",
+    "marks": 2,
+    "subject": "General Aptitude",
+    "topic": "Quantitative & Analytical Aptitude",
+    "content": {
+      "format": "latex",
+      "text": "Fact 1: Humans are mammals.\nFact 2: Some humans are engineers.\nFact 3: Engineers build houses.\nIf the above statements are facts, which of the following can be logically inferred?\nI.\nAll mammals build houses.\nII.\nEngineers are mammals.\nIII.\nSome humans are not engineers."
+    },
+    "answer": null,
+    "explanation": null,
+    "verificationStatus": "pending",
+    "verificationFlags": [
+      "missing_answer_key"
+    ],
+    "source": {
+      "pdf": "/papers/2016.pdf",
+      "page": 3
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": "II only."
+      },
+      {
+        "id": "B",
+        "text": "III only."
+      },
+      {
+        "id": "C",
+        "text": "I, II and III."
+      },
+      {
+        "id": "D",
+        "text": "I only."
+      }
+    ]
+  },
+  {
+    "id": "MT-2016-Q09",
+    "paperId": "GATE-MT-2016",
+    "year": 2016,
+    "number": 9,
+    "section": "GA",
+    "type": "MCQ",
+    "marks": 2,
+    "subject": "General Aptitude",
+    "topic": "Quantitative & Analytical Aptitude",
+    "content": {
+      "format": "latex",
+      "text": "A square pyramid has a base perimeter x, and the slant height is half of the perimeter. What is the\nlateral surface area of the pyramid?"
+    },
+    "answer": null,
+    "explanation": null,
+    "verificationStatus": "pending",
+    "verificationFlags": [
+      "missing_answer_key"
+    ],
+    "source": {
+      "pdf": "/papers/2016.pdf",
+      "page": 3
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": "x^{2}"
+      },
+      {
+        "id": "B",
+        "text": "0.75 x^{2}"
+      },
+      {
+        "id": "C",
+        "text": "0.50 x^{2}"
+      },
+      {
+        "id": "D",
+        "text": "0.25 x^{2}"
+      }
+    ]
+  },
+  {
+    "id": "MT-2016-Q10",
+    "paperId": "GATE-MT-2016",
+    "year": 2016,
+    "number": 10,
+    "section": "GA",
+    "type": "MCQ",
+    "marks": 2,
+    "subject": "General Aptitude",
+    "topic": "Quantitative & Analytical Aptitude",
+    "content": {
+      "format": "latex",
+      "text": "Ananth takes 6 hours and Bharath takes 4 hours to read a book. Both started reading copies of the\nbook at the same time. After how many hours is the number of pages to be read by Ananth, twice\nthat to be read by Bharath? Assume Ananth and Bharath read all the pages with constant pace."
+    },
+    "answer": null,
+    "explanation": null,
+    "verificationStatus": "pending",
+    "verificationFlags": [
+      "missing_answer_key"
+    ],
+    "source": {
+      "pdf": "/papers/2016.pdf",
+      "page": 3
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": "1"
+      },
+      {
+        "id": "B",
+        "text": "2"
+      },
+      {
+        "id": "C",
+        "text": "3"
+      },
+      {
+        "id": "D",
+        "text": "4\nEND OF THE QUESTION PAPER\nGATE 2016 MT\nUseful Data:\nGas constant (R)\n8.314 J.mol^{-1}K^{-1}\nAcceleration due to gravity (g)\n9.81 m^{2}.s^{-1}\nAtomic weight of oxygen\n16 g.mol^{-1}\nAtomic weight of silicon\n28 g.mol^{-1}\nAtomic weight of iron\n56 g.mol^{-1}"
+      }
+    ]
+  },
+  {
+    "id": "MT-2016-Q11",
+    "paperId": "GATE-MT-2016",
+    "year": 2016,
+    "number": 11,
+    "section": "MT",
+    "type": "NAT",
+    "marks": 1,
+    "subject": "Engineering Mathematics",
+    "topic": "Linear Algebra, Calculus & Numerical Methods",
+    "content": {
+      "format": "latex",
+      "text": "For the transformation shown below, if one of the eigenvalues is 6, the other eigenvalue of\nthe matrix is ______\n[Equation / expression shown in attached figure]",
+      "images": [
+        {
+          "src": "/questions/2016/images/q11_p4_clip1.png",
+          "alt": "GATE MT 2016 Question 11 (Page 4)",
+          "width": 1411,
+          "height": 199
+        }
+      ]
+    },
+    "answer": null,
+    "explanation": null,
+    "verificationStatus": "pending",
+    "verificationFlags": [
+      "missing_answer_key"
+    ],
+    "source": {
+      "pdf": "/papers/2016.pdf",
+      "page": 4
+    }
+  },
+  {
+    "id": "MT-2016-Q12",
+    "paperId": "GATE-MT-2016",
+    "year": 2016,
+    "number": 12,
+    "section": "MT",
+    "type": "MCQ",
+    "marks": 1,
+    "subject": "Engineering Mathematics",
+    "topic": "Linear Algebra, Calculus & Numerical Methods",
+    "content": {
+      "format": "latex",
+      "text": "The solution of the differential equation\n\n  is",
+      "images": [
+        {
+          "src": "/questions/2016/images/q12_p4_clip1.png",
+          "alt": "GATE MT 2016 Question 12 (Page 4)",
+          "width": 1411,
+          "height": 306
+        }
+      ]
+    },
+    "answer": null,
+    "explanation": null,
+    "verificationStatus": "pending",
+    "verificationFlags": [
+      "missing_answer_key"
+    ],
+    "source": {
+      "pdf": "/papers/2016.pdf",
+      "page": 4
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": "C"
+      },
+      {
+        "id": "B",
+        "text": "C"
+      },
+      {
+        "id": "C",
+        "text": "[where, C, C1 and C2 are constants]"
+      },
+      {
+        "id": "D",
+        "text": ""
+      }
+    ]
+  },
+  {
+    "id": "MT-2016-Q13",
+    "paperId": "GATE-MT-2016",
+    "year": 2016,
+    "number": 13,
+    "section": "MT",
+    "type": "MCQ",
+    "marks": 1,
+    "subject": "Engineering Mathematics",
+    "topic": "Linear Algebra, Calculus & Numerical Methods",
+    "content": {
+      "format": "latex",
+      "text": "If Ԧ      , the divergence of Ԧ is",
+      "images": [
+        {
+          "src": "/questions/2016/images/q13_p4_clip1.png",
+          "alt": "GATE MT 2016 Question 13 (Page 4)",
+          "width": 1411,
+          "height": 217
+        }
+      ]
+    },
+    "answer": null,
+    "explanation": null,
+    "verificationStatus": "pending",
+    "verificationFlags": [
+      "missing_answer_key"
+    ],
+    "source": {
+      "pdf": "/papers/2016.pdf",
+      "page": 4
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": ""
+      },
+      {
+        "id": "B",
+        "text": ""
+      },
+      {
+        "id": "C",
+        "text": "5"
+      },
+      {
+        "id": "D",
+        "text": "0"
+      }
+    ]
+  },
+  {
+    "id": "MT-2016-Q14",
+    "paperId": "GATE-MT-2016",
+    "year": 2016,
+    "number": 14,
+    "section": "MT",
+    "type": "MCQ",
+    "marks": 1,
+    "subject": "Metallurgical Engineering",
+    "topic": "Core Metallurgy",
+    "content": {
+      "format": "latex",
+      "text": "The first law of thermodynamics can be stated as"
+    },
+    "answer": null,
+    "explanation": null,
+    "verificationStatus": "pending",
+    "verificationFlags": [
+      "missing_answer_key"
+    ],
+    "source": {
+      "pdf": "/papers/2016.pdf",
+      "page": 4
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": "dE =  δQ - δW"
+      },
+      {
+        "id": "B",
+        "text": "dQ =  dE - δW"
+      },
+      {
+        "id": "C",
+        "text": "δW = dQ + dE"
+      },
+      {
+        "id": "D",
+        "text": "dW = δQ - δE\n[where, E, Q and W denote internal energy, heat and work, respectively]"
+      }
+    ]
+  },
+  {
+    "id": "MT-2016-Q15",
+    "paperId": "GATE-MT-2016",
+    "year": 2016,
+    "number": 15,
+    "section": "MT",
+    "type": "MCQ",
+    "marks": 1,
+    "subject": "Thermodynamics & Rate Processes",
+    "topic": "Metallurgical Thermodynamics",
+    "content": {
+      "format": "latex",
+      "text": "In a typical Ellingham diagram for the oxides, the C + O2 = CO2 line is nearly horizontal\nbecause",
+      "images": [
+        {
+          "src": "/questions/2016/images/q15_p4_clip1.png",
+          "alt": "GATE MT 2016 Question 15 (Page 4)",
+          "width": 1411,
+          "height": 427
+        },
+        {
+          "src": "/questions/2016/images/q15_p5_clip2.png",
+          "alt": "GATE MT 2016 Question 15 (Page 5)",
+          "width": 1411,
+          "height": 73
+        }
+      ]
+    },
+    "answer": null,
+    "explanation": null,
+    "verificationStatus": "pending",
+    "verificationFlags": [
+      "missing_answer_key"
+    ],
+    "source": {
+      "pdf": "/papers/2016.pdf",
+      "page": 4
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": "The slope of the line is equal to the enthalpy change at standard state, which is\napproximately zero in this case"
+      },
+      {
+        "id": "B",
+        "text": "The slope of the line is equal to the entropy change at standard state, which is\napproximately zero in this case"
+      },
+      {
+        "id": "C",
+        "text": "CO2 shows non-ideal behaviour"
+      },
+      {
+        "id": "D",
+        "text": "CO2 is a gaseous oxide\nGATE 2016 MT"
+      }
+    ]
+  },
+  {
+    "id": "MT-2016-Q16",
+    "paperId": "GATE-MT-2016",
+    "year": 2016,
+    "number": 16,
+    "section": "MT",
+    "type": "MCQ",
+    "marks": 1,
+    "subject": "Thermodynamics & Rate Processes",
+    "topic": "Metallurgical Thermodynamics",
+    "content": {
+      "format": "latex",
+      "text": "Activation energy of a chemical reaction, homogeneous or heterogeneous, is graphically\nestimated from a plot between",
+      "images": [
+        {
+          "src": "/questions/2016/images/q16_p5_clip1.png",
+          "alt": "GATE MT 2016 Question 16 (Page 5)",
+          "width": 1411,
+          "height": 239
+        }
+      ]
+    },
+    "answer": null,
+    "explanation": null,
+    "verificationStatus": "pending",
+    "verificationFlags": [
+      "missing_answer_key"
+    ],
+    "source": {
+      "pdf": "/papers/2016.pdf",
+      "page": 5
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": "k  versus  T"
+      },
+      {
+        "id": "B",
+        "text": "1/k  versus  T"
+      },
+      {
+        "id": "C",
+        "text": "1/k  versus  ln T"
+      },
+      {
+        "id": "D",
+        "text": "ln k  versus  1/T\n[where, k is the rate constant and T is the absolute temperature]"
+      }
+    ]
+  },
+  {
+    "id": "MT-2016-Q17",
+    "paperId": "GATE-MT-2016",
+    "year": 2016,
+    "number": 17,
+    "section": "MT",
+    "type": "MCQ",
+    "marks": 1,
+    "subject": "Metallurgical Engineering",
+    "topic": "Core Metallurgy",
+    "content": {
+      "format": "latex",
+      "text": "The passive film in stainless steel forms above the"
+    },
+    "answer": null,
+    "explanation": null,
+    "verificationStatus": "pending",
+    "verificationFlags": [
+      "missing_answer_key"
+    ],
+    "source": {
+      "pdf": "/papers/2016.pdf",
+      "page": 5
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": "Primary passive potential"
+      },
+      {
+        "id": "B",
+        "text": "Breakdown potential"
+      },
+      {
+        "id": "C",
+        "text": "Trans-passive potential"
+      },
+      {
+        "id": "D",
+        "text": "Pitting potential"
+      }
+    ]
+  },
+  {
+    "id": "MT-2016-Q18",
+    "paperId": "GATE-MT-2016",
+    "year": 2016,
+    "number": 18,
+    "section": "MT",
+    "type": "MCQ",
+    "marks": 1,
+    "subject": "Extractive Metallurgy",
+    "topic": "Iron, Steel & Non-Ferrous Extraction",
+    "content": {
+      "format": "latex",
+      "text": "During the roasting of a sulfide ore of a metal M, the possible solid phases are M, MS, MO\nand MSO4. Assuming that both SO2 and O2 are always present in the roaster, the solid\nphases that can co-exist at thermodynamic equilibrium are"
+    },
+    "answer": null,
+    "explanation": null,
+    "verificationStatus": "pending",
+    "verificationFlags": [
+      "missing_answer_key"
+    ],
+    "source": {
+      "pdf": "/papers/2016.pdf",
+      "page": 5
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": "M, MS, MO, MSO4"
+      },
+      {
+        "id": "B",
+        "text": "M, MO, MSO4"
+      },
+      {
+        "id": "C",
+        "text": "MS, MO, MSO4"
+      },
+      {
+        "id": "D",
+        "text": "M, MSO4"
+      }
+    ]
+  },
+  {
+    "id": "MT-2016-Q19",
+    "paperId": "GATE-MT-2016",
+    "year": 2016,
+    "number": 19,
+    "section": "MT",
+    "type": "MCQ",
+    "marks": 1,
+    "subject": "Extractive Metallurgy",
+    "topic": "Iron, Steel & Non-Ferrous Extraction",
+    "content": {
+      "format": "latex",
+      "text": "Match the entities in Column I with the corresponding processes in Column II.\nColumn I\nColumn II\n[P]  Xanthate salts\n[1] Extraction of Al\n[Q] Thiobacillus Ferrooxidans\n[2] Flotation\n[R]  Hydrocyclone\n[3] Classification\n[S]  Anode effect\n[4] Bacterial Leaching"
+    },
+    "answer": null,
+    "explanation": null,
+    "verificationStatus": "pending",
+    "verificationFlags": [
+      "missing_answer_key"
+    ],
+    "source": {
+      "pdf": "/papers/2016.pdf",
+      "page": 5
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": "P-4, Q-2, R-3, S-1"
+      },
+      {
+        "id": "B",
+        "text": "P-2, Q-4, R-3, S-1"
+      },
+      {
+        "id": "C",
+        "text": "P-3, Q-4, R-1, S-2"
+      },
+      {
+        "id": "D",
+        "text": "P-4, Q-1, R-2, S-3"
+      }
+    ]
+  },
+  {
+    "id": "MT-2016-Q20",
+    "paperId": "GATE-MT-2016",
+    "year": 2016,
+    "number": 20,
+    "section": "MT",
+    "type": "MCQ",
+    "marks": 1,
+    "subject": "Metallurgical Engineering",
+    "topic": "Core Metallurgy",
+    "content": {
+      "format": "latex",
+      "text": "A sub-lance is used to monitor composition and temperature in"
+    },
+    "answer": null,
+    "explanation": null,
+    "verificationStatus": "pending",
+    "verificationFlags": [
+      "missing_answer_key"
+    ],
+    "source": {
+      "pdf": "/papers/2016.pdf",
+      "page": 5
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": "BOF"
+      },
+      {
+        "id": "B",
+        "text": "Ladle refining furnace"
+      },
+      {
+        "id": "C",
+        "text": "Continuous casting mould"
+      },
+      {
+        "id": "D",
+        "text": "Blast furnace"
+      }
+    ]
+  },
+  {
+    "id": "MT-2016-Q21",
+    "paperId": "GATE-MT-2016",
+    "year": 2016,
+    "number": 21,
+    "section": "MT",
+    "type": "MCQ",
+    "marks": 1,
+    "subject": "Metallurgical Engineering",
+    "topic": "Core Metallurgy",
+    "content": {
+      "format": "latex",
+      "text": "The chemical formula of wüstite is"
+    },
+    "answer": null,
+    "explanation": null,
+    "verificationStatus": "pending",
+    "verificationFlags": [
+      "missing_answer_key"
+    ],
+    "source": {
+      "pdf": "/papers/2016.pdf",
+      "page": 5
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": "FeS2"
+      },
+      {
+        "id": "B",
+        "text": "Fe2O3"
+      },
+      {
+        "id": "C",
+        "text": "Fe3O4"
+      },
+      {
+        "id": "D",
+        "text": "Fe1-xO"
+      }
+    ]
+  },
+  {
+    "id": "MT-2016-Q22",
+    "paperId": "GATE-MT-2016",
+    "year": 2016,
+    "number": 22,
+    "section": "MT",
+    "type": "NAT",
+    "marks": 1,
+    "subject": "Metallurgical Engineering",
+    "topic": "Core Metallurgy",
+    "content": {
+      "format": "latex",
+      "text": "The lattice parameter of face-centered cubic iron (γ-Fe) is 0.3571 nm. The radius (in nm) of\nthe octahedral void in γ-Fe is ___________\nGATE 2016 MT"
+    },
+    "answer": null,
+    "explanation": null,
+    "verificationStatus": "pending",
+    "verificationFlags": [
+      "missing_answer_key"
+    ],
+    "source": {
+      "pdf": "/papers/2016.pdf",
+      "page": 5
+    }
+  },
+  {
+    "id": "MT-2016-Q23",
+    "paperId": "GATE-MT-2016",
+    "year": 2016,
+    "number": 23,
+    "section": "MT",
+    "type": "MCQ",
+    "marks": 1,
+    "subject": "Metallurgical Engineering",
+    "topic": "Core Metallurgy",
+    "content": {
+      "format": "latex",
+      "text": "For an ideal hexagonal-closed packed structure, the c/a ratio and packing efficiency\nrespectively are"
+    },
+    "answer": null,
+    "explanation": null,
+    "verificationStatus": "pending",
+    "verificationFlags": [
+      "missing_answer_key"
+    ],
+    "source": {
+      "pdf": "/papers/2016.pdf",
+      "page": 6
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": "1.633 and 52%"
+      },
+      {
+        "id": "B",
+        "text": "1.633 and 74%"
+      },
+      {
+        "id": "C",
+        "text": "1.733 and 68%"
+      },
+      {
+        "id": "D",
+        "text": "1.733 and 74%"
+      }
+    ]
+  },
+  {
+    "id": "MT-2016-Q24",
+    "paperId": "GATE-MT-2016",
+    "year": 2016,
+    "number": 24,
+    "section": "MT",
+    "type": "MCQ",
+    "marks": 1,
+    "subject": "Physical Metallurgy",
+    "topic": "Crystal Structures & Phase Diagrams",
+    "content": {
+      "format": "latex",
+      "text": "A schematic of X-ray diffraction pattern of a single phase cubic polycrystal is given below.\nThe miller indices of peak A is\n110\nIntensity (a.u.)\n[Equation / expression shown in attached figure]",
+      "images": [
+        {
+          "src": "/questions/2016/images/q24_p6_clip1.png",
+          "alt": "GATE MT 2016 Question 24 (Page 6)",
+          "width": 1411,
+          "height": 592
+        }
+      ]
+    },
+    "answer": null,
+    "explanation": null,
+    "verificationStatus": "pending",
+    "verificationFlags": [
+      "missing_answer_key"
+    ],
+    "source": {
+      "pdf": "/papers/2016.pdf",
+      "page": 6
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": "210"
+      },
+      {
+        "id": "B",
+        "text": "220"
+      },
+      {
+        "id": "C",
+        "text": "222"
+      },
+      {
+        "id": "D",
+        "text": "310"
+      }
+    ]
+  },
+  {
+    "id": "MT-2016-Q25",
+    "paperId": "GATE-MT-2016",
+    "year": 2016,
+    "number": 25,
+    "section": "MT",
+    "type": "MCQ",
+    "marks": 1,
+    "subject": "Metallurgical Engineering",
+    "topic": "Core Metallurgy",
+    "content": {
+      "format": "latex",
+      "text": "Which of the following cooling curves (shown in schematic) in an eutectoid steel will\nproduce 50% bainitic structure?\n[Equation / expression shown in attached figure]",
+      "images": [
+        {
+          "src": "/questions/2016/images/q25_p6_clip1.png",
+          "alt": "GATE MT 2016 Question 25 (Page 6)",
+          "width": 1411,
+          "height": 973
+        },
+        {
+          "src": "/questions/2016/images/q25_p7_clip2.png",
+          "alt": "GATE MT 2016 Question 25 (Page 7)",
+          "width": 1411,
+          "height": 73
+        }
+      ]
+    },
+    "answer": null,
+    "explanation": null,
+    "verificationStatus": "pending",
+    "verificationFlags": [
+      "missing_answer_key"
+    ],
+    "source": {
+      "pdf": "/papers/2016.pdf",
+      "page": 6
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": "P"
+      },
+      {
+        "id": "B",
+        "text": "Q"
+      },
+      {
+        "id": "C",
+        "text": "R"
+      },
+      {
+        "id": "D",
+        "text": "S\nGATE 2016 MT"
+      }
+    ]
+  },
+  {
+    "id": "MT-2016-Q26",
+    "paperId": "GATE-MT-2016",
+    "year": 2016,
+    "number": 26,
+    "section": "MT",
+    "type": "NAT",
+    "marks": 1,
+    "subject": "Physical Metallurgy",
+    "topic": "Crystal Structures & Phase Diagrams",
+    "content": {
+      "format": "latex",
+      "text": "The Burger’s vector of a dislocation in a cubic crystal (with lattice parameter a) is\n110\nand dislocation line is along [112] direction. The angle (in degrees) between the dislocation\nline and its Burger’s vector is_______",
+      "images": [
+        {
+          "src": "/questions/2016/images/q26_p7_clip1.png",
+          "alt": "GATE MT 2016 Question 26 (Page 7)",
+          "width": 1411,
+          "height": 156
+        }
+      ]
+    },
+    "answer": null,
+    "explanation": null,
+    "verificationStatus": "pending",
+    "verificationFlags": [
+      "missing_answer_key"
+    ],
+    "source": {
+      "pdf": "/papers/2016.pdf",
+      "page": 7
+    }
+  },
+  {
+    "id": "MT-2016-Q27",
+    "paperId": "GATE-MT-2016",
+    "year": 2016,
+    "number": 27,
+    "section": "MT",
+    "type": "NAT",
+    "marks": 1,
+    "subject": "Mechanical Metallurgy",
+    "topic": "Deformation, Fracture & Testing",
+    "content": {
+      "format": "latex",
+      "text": "For the tensile stress-strain curve of a material shown in the schematic, the resilience (in\nMPa) is _________\n[Equation / expression shown in attached figure]\nStress, MPa\n[Equation / expression shown in attached figure]",
+      "images": [
+        {
+          "src": "/questions/2016/images/q27_p7_clip1.png",
+          "alt": "GATE MT 2016 Question 27 (Page 7)",
+          "width": 1411,
+          "height": 588
+        }
+      ]
+    },
+    "answer": null,
+    "explanation": null,
+    "verificationStatus": "pending",
+    "verificationFlags": [
+      "missing_answer_key"
+    ],
+    "source": {
+      "pdf": "/papers/2016.pdf",
+      "page": 7
+    }
+  },
+  {
+    "id": "MT-2016-Q28",
+    "paperId": "GATE-MT-2016",
+    "year": 2016,
+    "number": 28,
+    "section": "MT",
+    "type": "MCQ",
+    "marks": 1,
+    "subject": "Physical Metallurgy",
+    "topic": "Crystal Structures & Phase Diagrams",
+    "content": {
+      "format": "latex",
+      "text": "A plastically deformed metal crystal at low temperature exhibits wavy slip line pattern due\nto"
+    },
+    "answer": null,
+    "explanation": null,
+    "verificationStatus": "pending",
+    "verificationFlags": [
+      "missing_answer_key"
+    ],
+    "source": {
+      "pdf": "/papers/2016.pdf",
+      "page": 7
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": "Dislocation pile-up"
+      },
+      {
+        "id": "B",
+        "text": "Large number of slip systems"
+      },
+      {
+        "id": "C",
+        "text": "Low stacking fault energy"
+      },
+      {
+        "id": "D",
+        "text": "Dislocation climb"
+      }
+    ]
+  },
+  {
+    "id": "MT-2016-Q29",
+    "paperId": "GATE-MT-2016",
+    "year": 2016,
+    "number": 29,
+    "section": "MT",
+    "type": "MCQ",
+    "marks": 1,
+    "subject": "Mechanical Metallurgy",
+    "topic": "Deformation, Fracture & Testing",
+    "content": {
+      "format": "latex",
+      "text": "Creep resistance decreases due to"
+    },
+    "answer": null,
+    "explanation": null,
+    "verificationStatus": "pending",
+    "verificationFlags": [
+      "missing_answer_key"
+    ],
+    "source": {
+      "pdf": "/papers/2016.pdf",
+      "page": 7
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": "Small grain size"
+      },
+      {
+        "id": "B",
+        "text": "Fine dispersoid size"
+      },
+      {
+        "id": "C",
+        "text": "Low stacking fault energy"
+      },
+      {
+        "id": "D",
+        "text": "High melting point"
+      }
+    ]
+  },
+  {
+    "id": "MT-2016-Q30",
+    "paperId": "GATE-MT-2016",
+    "year": 2016,
+    "number": 30,
+    "section": "MT",
+    "type": "MCQ",
+    "marks": 1,
+    "subject": "Manufacturing Processes",
+    "topic": "Casting, Welding, Forming & NDT",
+    "content": {
+      "format": "latex",
+      "text": "The operation NOT associated with casting is"
+    },
+    "answer": null,
+    "explanation": null,
+    "verificationStatus": "pending",
+    "verificationFlags": [
+      "missing_answer_key"
+    ],
+    "source": {
+      "pdf": "/papers/2016.pdf",
+      "page": 7
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": "Gating"
+      },
+      {
+        "id": "B",
+        "text": "Fettling"
+      },
+      {
+        "id": "C",
+        "text": "Stack Moulding"
+      },
+      {
+        "id": "D",
+        "text": "Calendaring\nGATE 2016 MT"
+      }
+    ]
+  },
+  {
+    "id": "MT-2016-Q31",
+    "paperId": "GATE-MT-2016",
+    "year": 2016,
+    "number": 31,
+    "section": "MT",
+    "type": "MCQ",
+    "marks": 1,
+    "subject": "Manufacturing Processes",
+    "topic": "Casting, Welding, Forming & NDT",
+    "content": {
+      "format": "latex",
+      "text": "Of the following welding processes\n[P]\nLaser Beam Welding\n[Q]\nSubmerged Arc Welding\n[R]\nMetal Inert Gas Welding\nthe width of the heat-affected zone in decreasing order is"
+    },
+    "answer": null,
+    "explanation": null,
+    "verificationStatus": "pending",
+    "verificationFlags": [
+      "missing_answer_key"
+    ],
+    "source": {
+      "pdf": "/papers/2016.pdf",
+      "page": 8
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": "P  >  Q  >  R"
+      },
+      {
+        "id": "B",
+        "text": "Q  >  R  >  P"
+      },
+      {
+        "id": "C",
+        "text": "R  >  P  >  Q"
+      },
+      {
+        "id": "D",
+        "text": "P  >  R  >  Q"
+      }
+    ]
+  },
+  {
+    "id": "MT-2016-Q32",
+    "paperId": "GATE-MT-2016",
+    "year": 2016,
+    "number": 32,
+    "section": "MT",
+    "type": "MCQ",
+    "marks": 1,
+    "subject": "Metallurgical Engineering",
+    "topic": "Core Metallurgy",
+    "content": {
+      "format": "latex",
+      "text": "Railway tracks are typically manufactured using"
+    },
+    "answer": null,
+    "explanation": null,
+    "verificationStatus": "pending",
+    "verificationFlags": [
+      "missing_answer_key"
+    ],
+    "source": {
+      "pdf": "/papers/2016.pdf",
+      "page": 8
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": "Forging"
+      },
+      {
+        "id": "B",
+        "text": "Extrusion"
+      },
+      {
+        "id": "C",
+        "text": "Deep Drawing"
+      },
+      {
+        "id": "D",
+        "text": "Rolling"
+      }
+    ]
+  },
+  {
+    "id": "MT-2016-Q33",
+    "paperId": "GATE-MT-2016",
+    "year": 2016,
+    "number": 33,
+    "section": "MT",
+    "type": "MCQ",
+    "marks": 1,
+    "subject": "Manufacturing Processes",
+    "topic": "Casting, Welding, Forming & NDT",
+    "content": {
+      "format": "latex",
+      "text": "For dye-penetrant test, identify the CORRECT statement"
+    },
+    "answer": null,
+    "explanation": null,
+    "verificationStatus": "pending",
+    "verificationFlags": [
+      "missing_answer_key"
+    ],
+    "source": {
+      "pdf": "/papers/2016.pdf",
+      "page": 8
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": "Pre- and post-cleaning of parts are not required"
+      },
+      {
+        "id": "B",
+        "text": "Internal defects can be detected"
+      },
+      {
+        "id": "C",
+        "text": "Surface oxides helps in crack identification"
+      },
+      {
+        "id": "D",
+        "text": "Dye with low contact angle is required"
+      }
+    ]
+  },
+  {
+    "id": "MT-2016-Q34",
+    "paperId": "GATE-MT-2016",
+    "year": 2016,
+    "number": 34,
+    "section": "MT",
+    "type": "NAT",
+    "marks": 1,
+    "subject": "Extractive Metallurgy",
+    "topic": "Iron, Steel & Non-Ferrous Extraction",
+    "content": {
+      "format": "latex",
+      "text": "Aluminium powder having an apparent density of 810 kg.m^{-3} is compacted in a cylindrical\ndie at 600 MPa. The density of the as-pressed aluminium compact is 1755 kg.m^{-3}. If the\nheight of the as-pressed compact is 12 mm, the fill height (in mm) required is\n___________"
+    },
+    "answer": null,
+    "explanation": null,
+    "verificationStatus": "pending",
+    "verificationFlags": [
+      "missing_answer_key"
+    ],
+    "source": {
+      "pdf": "/papers/2016.pdf",
+      "page": 8
+    }
+  },
+  {
+    "id": "MT-2016-Q35",
+    "paperId": "GATE-MT-2016",
+    "year": 2016,
+    "number": 35,
+    "section": "MT",
+    "type": "NAT",
+    "marks": 1,
+    "subject": "Extractive Metallurgy",
+    "topic": "Iron, Steel & Non-Ferrous Extraction",
+    "content": {
+      "format": "latex",
+      "text": "A rolling mill has a roll diameter of 200 mm. If coefficient of friction is 0.1, then the\nmaximum possible reduction (in mm) during rolling of a 250 mm thick plate is\n___________"
+    },
+    "answer": null,
+    "explanation": null,
+    "verificationStatus": "pending",
+    "verificationFlags": [
+      "missing_answer_key"
+    ],
+    "source": {
+      "pdf": "/papers/2016.pdf",
+      "page": 8
+    }
+  },
+  {
+    "id": "MT-2016-Q36",
+    "paperId": "GATE-MT-2016",
+    "year": 2016,
+    "number": 36,
+    "section": "MT",
+    "type": "NAT",
+    "marks": 2,
+    "subject": "Engineering Mathematics",
+    "topic": "Linear Algebra, Calculus & Numerical Methods",
+    "content": {
+      "format": "latex",
+      "text": "A hot body cools according to the following equation\n\nwhere, T is the instantaneous temperature at time t, and the constant c = 0.05 s^{-1}.  Reduce\nthe differential equation into its finite difference form using forward difference.  For\nmaintaining numerical stability, the maximum value of the time step Δt (in seconds) is\n________",
+      "images": [
+        {
+          "src": "/questions/2016/images/q36_p8_clip1.png",
+          "alt": "GATE MT 2016 Question 36 (Page 8)",
+          "width": 1411,
+          "height": 326
+        }
+      ]
+    },
+    "answer": null,
+    "explanation": null,
+    "verificationStatus": "pending",
+    "verificationFlags": [
+      "missing_answer_key"
+    ],
+    "source": {
+      "pdf": "/papers/2016.pdf",
+      "page": 8
+    }
+  },
+  {
+    "id": "MT-2016-Q37",
+    "paperId": "GATE-MT-2016",
+    "year": 2016,
+    "number": 37,
+    "section": "MT",
+    "type": "NAT",
+    "marks": 2,
+    "subject": "Engineering Mathematics",
+    "topic": "Linear Algebra, Calculus & Numerical Methods",
+    "content": {
+      "format": "latex",
+      "text": "Solve the equation e using Newton-Raphson method. Starting with an initial guess\nvalue x0 = 0, the value of x after the first iteration is ____________",
+      "images": [
+        {
+          "src": "/questions/2016/images/q37_p8_clip1.png",
+          "alt": "GATE MT 2016 Question 37 (Page 8)",
+          "width": 1411,
+          "height": 116
+        }
+      ]
+    },
+    "answer": null,
+    "explanation": null,
+    "verificationStatus": "pending",
+    "verificationFlags": [
+      "missing_answer_key"
+    ],
+    "source": {
+      "pdf": "/papers/2016.pdf",
+      "page": 8
+    }
+  },
+  {
+    "id": "MT-2016-Q38",
+    "paperId": "GATE-MT-2016",
+    "year": 2016,
+    "number": 38,
+    "section": "MT",
+    "type": "NAT",
+    "marks": 2,
+    "subject": "Engineering Mathematics",
+    "topic": "Linear Algebra, Calculus & Numerical Methods",
+    "content": {
+      "format": "latex",
+      "text": "A coin is tossed three times. It is known that out of the three tosses, one is a HEAD.  The\nprobability of the other two tosses also being HEADs is _____________\nGATE 2016 MT"
+    },
+    "answer": null,
+    "explanation": null,
+    "verificationStatus": "pending",
+    "verificationFlags": [
+      "missing_answer_key"
+    ],
+    "source": {
+      "pdf": "/papers/2016.pdf",
+      "page": 8
+    }
+  },
+  {
+    "id": "MT-2016-Q39",
+    "paperId": "GATE-MT-2016",
+    "year": 2016,
+    "number": 39,
+    "section": "MT",
+    "type": "MCQ",
+    "marks": 2,
+    "subject": "Metallurgical Engineering",
+    "topic": "Core Metallurgy",
+    "content": {
+      "format": "latex",
+      "text": "The vector parallel to the plane 3x - 2y + z = -1 is",
+      "images": [
+        {
+          "src": "/questions/2016/images/q39_p9_clip1.png",
+          "alt": "GATE MT 2016 Question 39 (Page 9)",
+          "width": 1411,
+          "height": 218
+        }
+      ]
+    },
+    "answer": null,
+    "explanation": null,
+    "verificationStatus": "pending",
+    "verificationFlags": [
+      "missing_answer_key"
+    ],
+    "source": {
+      "pdf": "/papers/2016.pdf",
+      "page": 9
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": "̂  ̂"
+      },
+      {
+        "id": "B",
+        "text": "3̂ 2̂"
+      },
+      {
+        "id": "C",
+        "text": "̂ ̂"
+      },
+      {
+        "id": "D",
+        "text": "3̂ 2̂ 2"
+      }
+    ]
+  },
+  {
+    "id": "MT-2016-Q40",
+    "paperId": "GATE-MT-2016",
+    "year": 2016,
+    "number": 40,
+    "section": "MT",
+    "type": "NAT",
+    "marks": 2,
+    "subject": "Engineering Mathematics",
+    "topic": "Linear Algebra, Calculus & Numerical Methods",
+    "content": {
+      "format": "latex",
+      "text": "The value of the integral\n[Equation / expression shown in attached figure]",
+      "images": [
+        {
+          "src": "/questions/2016/images/q40_p9_clip1.png",
+          "alt": "GATE MT 2016 Question 40 (Page 9)",
+          "width": 1411,
+          "height": 193
+        }
+      ]
+    },
+    "answer": null,
+    "explanation": null,
+    "verificationStatus": "pending",
+    "verificationFlags": [
+      "missing_answer_key"
+    ],
+    "source": {
+      "pdf": "/papers/2016.pdf",
+      "page": 9
+    }
+  },
+  {
+    "id": "MT-2016-Q41",
+    "paperId": "GATE-MT-2016",
+    "year": 2016,
+    "number": 41,
+    "section": "MT",
+    "type": "MCQ",
+    "marks": 2,
+    "subject": "Physical Metallurgy",
+    "topic": "Crystal Structures & Phase Diagrams",
+    "content": {
+      "format": "latex",
+      "text": "The grain sizes (in µm) measured at five locations in an alloy sample are: 16, 14, 18, 15\nand 13. The mean, median and standard deviation of grain sizes respectively are (in µm)"
+    },
+    "answer": null,
+    "explanation": null,
+    "verificationStatus": "pending",
+    "verificationFlags": [
+      "missing_answer_key"
+    ],
+    "source": {
+      "pdf": "/papers/2016.pdf",
+      "page": 9
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": "15.2, 15 and 1.7"
+      },
+      {
+        "id": "B",
+        "text": "15.2, 15 and 1.9"
+      },
+      {
+        "id": "C",
+        "text": "15.8, 15 and 1.9"
+      },
+      {
+        "id": "D",
+        "text": "15.2, 16 and 1.7"
+      }
+    ]
+  },
+  {
+    "id": "MT-2016-Q42",
+    "paperId": "GATE-MT-2016",
+    "year": 2016,
+    "number": 42,
+    "section": "MT",
+    "type": "NAT",
+    "marks": 2,
+    "subject": "Thermodynamics & Rate Processes",
+    "topic": "Metallurgical Thermodynamics",
+    "content": {
+      "format": "latex",
+      "text": "The change of standard state from pure liquid to 1 wt.% for Si dissolved in liquid Fe at\n1873 K is expressed as\nSi (liq.) = Si (1 wt.%)\nGiven that the activity coefficient of Si at infinite dilution in Fe is 10^{-3}, the standard Gibbs\nfree energy change (in kJ) for this equilibrium is_____________"
+    },
+    "answer": null,
+    "explanation": null,
+    "verificationStatus": "pending",
+    "verificationFlags": [
+      "missing_answer_key"
+    ],
+    "source": {
+      "pdf": "/papers/2016.pdf",
+      "page": 9
+    }
+  },
+  {
+    "id": "MT-2016-Q43",
+    "paperId": "GATE-MT-2016",
+    "year": 2016,
+    "number": 43,
+    "section": "MT",
+    "type": "NAT",
+    "marks": 2,
+    "subject": "Thermodynamics & Rate Processes",
+    "topic": "Metallurgical Thermodynamics",
+    "content": {
+      "format": "latex",
+      "text": "The following experimental data are available for a hypothetical binary liquid system A-B\nat 1073 K\nAtom fraction of A\n[Equation / expression shown in attached figure]\nPartial pressure of A (bar)\n[Equation / expression shown in attached figure]\nWhen the atom fraction of A is 0.4, the activity of A in the liquid is ______________\nGATE 2016 MT",
+      "images": [
+        {
+          "src": "/questions/2016/images/q43_p9_clip1.png",
+          "alt": "GATE MT 2016 Question 43 (Page 9)",
+          "width": 1411,
+          "height": 783
+        },
+        {
+          "src": "/questions/2016/images/q43_p10_clip2.png",
+          "alt": "GATE MT 2016 Question 43 (Page 10)",
+          "width": 1411,
+          "height": 73
+        }
+      ]
+    },
+    "answer": null,
+    "explanation": null,
+    "verificationStatus": "pending",
+    "verificationFlags": [
+      "missing_answer_key"
+    ],
+    "source": {
+      "pdf": "/papers/2016.pdf",
+      "page": 9
+    }
+  },
+  {
+    "id": "MT-2016-Q44",
+    "paperId": "GATE-MT-2016",
+    "year": 2016,
+    "number": 44,
+    "section": "MT",
+    "type": "NAT",
+    "marks": 2,
+    "subject": "Metallurgical Engineering",
+    "topic": "Core Metallurgy",
+    "content": {
+      "format": "latex",
+      "text": "The lining of a box-type furnace is made up of a refractory layer and steel plate as shown in\nthe figure. Steady state temperature at the surface of the refractory is 1273 K and that at the\nouter steel surface is 473 K. If the steady-state heat flux through the refractory-steel plate\ncomposite is 1600 W.m^{-2}, and heat flow is along x-direction, the thermal contact resistance\n(W^{-1}.m^{2}.K) between refractory and steel is _____________\nrefractory\nsteel plate\n1273 K\n473 K\nFurnace\nAmbient\nx\nGiven data:\nThermal conductivity of refractory  = 1.2 W.m^{-1}K^{-1}\nThickness of refractory lining\n= 80 mm\nThermal conductivity of steel\n= 32 W.m^{-1}K^{-1}\nThickness of steel plate\n= 4 mm",
+      "images": [
+        {
+          "src": "/questions/2016/images/q44_p10_clip1.png",
+          "alt": "GATE MT 2016 Question 44 (Page 10)",
+          "width": 1411,
+          "height": 680
+        }
+      ]
+    },
+    "answer": null,
+    "explanation": null,
+    "verificationStatus": "pending",
+    "verificationFlags": [
+      "missing_answer_key"
+    ],
+    "source": {
+      "pdf": "/papers/2016.pdf",
+      "page": 10
+    }
+  },
+  {
+    "id": "MT-2016-Q45",
+    "paperId": "GATE-MT-2016",
+    "year": 2016,
+    "number": 45,
+    "section": "MT",
+    "type": "NAT",
+    "marks": 2,
+    "subject": "Metallurgical Engineering",
+    "topic": "Core Metallurgy",
+    "content": {
+      "format": "latex",
+      "text": "The height of a liquid metal column in a cylindrical vessel is 3.2 m. At time t=0, liquid\nmetal is drained out from the vessel through a small nozzle located at the base of the vessel.\nNeglecting frictional losses, the initial mass flow rate (in kg.s^{-1}) through the\nnozzle is ________________\nGiven data:\nDensity of liquid metal\n=  7000 kg.m^{-3}\nNozzle diameter\n=  30 mm\nNozzle discharge coefficient\n=  0.80"
+    },
+    "answer": null,
+    "explanation": null,
+    "verificationStatus": "pending",
+    "verificationFlags": [
+      "missing_answer_key"
+    ],
+    "source": {
+      "pdf": "/papers/2016.pdf",
+      "page": 10
+    }
+  },
+  {
+    "id": "MT-2016-Q46",
+    "paperId": "GATE-MT-2016",
+    "year": 2016,
+    "number": 46,
+    "section": "MT",
+    "type": "MCQ",
+    "marks": 2,
+    "subject": "Metallurgical Engineering",
+    "topic": "Core Metallurgy",
+    "content": {
+      "format": "latex",
+      "text": "Match entities listed in Column I with their correct dimensions given in Column II:\nColumn I\nColumn II\n[P]  Drag coefficient\n[1]  ML^{-1}T^{-1}\n[Q]  Mass transfer coefficient\n[2]  ML^{-2}T^{-1}\n[R]  Viscosity\n[3]  M^{0} L^{0}T^{0}\n[S]  Mass flux\n[4]  M^{0}LT^{-1}"
+    },
+    "answer": null,
+    "explanation": null,
+    "verificationStatus": "pending",
+    "verificationFlags": [
+      "missing_answer_key"
+    ],
+    "source": {
+      "pdf": "/papers/2016.pdf",
+      "page": 10
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": "P-3, Q-4, R-1, S-2"
+      },
+      {
+        "id": "B",
+        "text": "P-3, Q-1, R-2, S-4"
+      },
+      {
+        "id": "C",
+        "text": "P-1, Q-4, R-2, S-3"
+      },
+      {
+        "id": "D",
+        "text": "P-4, Q-3, R-1, S-2"
+      }
+    ]
+  },
+  {
+    "id": "MT-2016-Q47",
+    "paperId": "GATE-MT-2016",
+    "year": 2016,
+    "number": 47,
+    "section": "MT",
+    "type": "NAT",
+    "marks": 2,
+    "subject": "Metallurgical Engineering",
+    "topic": "Core Metallurgy",
+    "content": {
+      "format": "latex",
+      "text": "Direct Reduced Iron (DRI) produced from a gas based process contains Fe, FeO, C and\nremainder being gangue. The chemical composition of DRI is: Total Fe = 92 wt.% and\nMetallic Fe = 84 wt.%.  The weight percent of FeO in DRI is  _________________\nGATE 2016 MT"
+    },
+    "answer": null,
+    "explanation": null,
+    "verificationStatus": "pending",
+    "verificationFlags": [
+      "missing_answer_key"
+    ],
+    "source": {
+      "pdf": "/papers/2016.pdf",
+      "page": 10
+    }
+  },
+  {
+    "id": "MT-2016-Q48",
+    "paperId": "GATE-MT-2016",
+    "year": 2016,
+    "number": 48,
+    "section": "MT",
+    "type": "NAT",
+    "marks": 2,
+    "subject": "Manufacturing Processes",
+    "topic": "Casting, Welding, Forming & NDT",
+    "content": {
+      "format": "latex",
+      "text": "Mould heat flux (qm) for billet casters is expressed (in SI unit) as a function of distance\nbelow the meniscus (z)\n[Equation / expression shown in attached figure]\nz ≤\n[Equation / expression shown in attached figure]\nIf mould length (Lm) is 0.8 m and casting speed (Uc) is 0.2 m.s^{-1}, the average mould flux\n(in MW.m^{-2}) is ________________",
+      "images": [
+        {
+          "src": "/questions/2016/images/q48_p11_clip1.png",
+          "alt": "GATE MT 2016 Question 48 (Page 11)",
+          "width": 1411,
+          "height": 357
+        }
+      ]
+    },
+    "answer": null,
+    "explanation": null,
+    "verificationStatus": "pending",
+    "verificationFlags": [
+      "missing_answer_key"
+    ],
+    "source": {
+      "pdf": "/papers/2016.pdf",
+      "page": 11
+    }
+  },
+  {
+    "id": "MT-2016-Q49",
+    "paperId": "GATE-MT-2016",
+    "year": 2016,
+    "number": 49,
+    "section": "MT",
+    "type": "NAT",
+    "marks": 2,
+    "subject": "Extractive Metallurgy",
+    "topic": "Iron, Steel & Non-Ferrous Extraction",
+    "content": {
+      "format": "latex",
+      "text": "In BOF steelmaking, 5 metric ton of lime containing 90 wt.% CaO is used to refine 100\nmetric ton of hot metal containing 93.2 wt.% Fe. The slag produced during refining\ncontains 40 wt.% CaO and 22 wt.% FeO. Neglecting material losses, the yield of Fe (in %)\nis _________________"
+    },
+    "answer": null,
+    "explanation": null,
+    "verificationStatus": "pending",
+    "verificationFlags": [
+      "missing_answer_key"
+    ],
+    "source": {
+      "pdf": "/papers/2016.pdf",
+      "page": 11
+    }
+  },
+  {
+    "id": "MT-2016-Q50",
+    "paperId": "GATE-MT-2016",
+    "year": 2016,
+    "number": 50,
+    "section": "MT",
+    "type": "NAT",
+    "marks": 2,
+    "subject": "Metallurgical Engineering",
+    "topic": "Core Metallurgy",
+    "content": {
+      "format": "latex",
+      "text": "In vacuum degassing of steel, 14 ppm of dissolved nitrogen is in equilibrium with 1 mbar\nof nitrogen gas at 1873 K. At the same temperature, if the pressure is lowered to 0.7 mbar,\nthe equilibrium nitrogen content (in ppm) is _____________"
+    },
+    "answer": null,
+    "explanation": null,
+    "verificationStatus": "pending",
+    "verificationFlags": [
+      "missing_answer_key"
+    ],
+    "source": {
+      "pdf": "/papers/2016.pdf",
+      "page": 11
+    }
+  },
+  {
+    "id": "MT-2016-Q51",
+    "paperId": "GATE-MT-2016",
+    "year": 2016,
+    "number": 51,
+    "section": "MT",
+    "type": "NAT",
+    "marks": 2,
+    "subject": "Metallurgical Engineering",
+    "topic": "Core Metallurgy",
+    "content": {
+      "format": "latex",
+      "text": "During isothermal phase transformation (in solid-state), fraction transformed is measured at\ntwo different transformation times:\n___________________________________________\nTransformation Time, t (s)\nFraction Transformed, f\n___________________________________________\n[Equation / expression shown in attached figure]\n                       ____________________________________________\nAssuming Avrami kinetics [f = 1 - exp (-kt^{n})], the fraction transformed in\n300 seconds is _______________",
+      "images": [
+        {
+          "src": "/questions/2016/images/q51_p11_clip1.png",
+          "alt": "GATE MT 2016 Question 51 (Page 11)",
+          "width": 1411,
+          "height": 428
+        }
+      ]
+    },
+    "answer": null,
+    "explanation": null,
+    "verificationStatus": "pending",
+    "verificationFlags": [
+      "missing_answer_key"
+    ],
+    "source": {
+      "pdf": "/papers/2016.pdf",
+      "page": 11
+    }
+  },
+  {
+    "id": "MT-2016-Q52",
+    "paperId": "GATE-MT-2016",
+    "year": 2016,
+    "number": 52,
+    "section": "MT",
+    "type": "MCQ",
+    "marks": 2,
+    "subject": "Extractive Metallurgy",
+    "topic": "Iron, Steel & Non-Ferrous Extraction",
+    "content": {
+      "format": "latex",
+      "text": "Zinc oxide is reduced at a constant temperature in a closed reactor using ZnO(s) and C(s)\nas the only starting materials. The following reactions are assumed to be at thermodynamic\nequilibrium:\nZnO(s) + C(s) = Zn(g) + CO(g)\n2CO(g)  = CO2(g) + C(s)\nAssume ideal gas behaviour. Based on mole balance, the relationship applicable to the\nsystem at equilibrium is",
+      "images": [
+        {
+          "src": "/questions/2016/images/q52_p11_clip1.png",
+          "alt": "GATE MT 2016 Question 52 (Page 11)",
+          "width": 1411,
+          "height": 623
+        },
+        {
+          "src": "/questions/2016/images/q52_p12_clip2.png",
+          "alt": "GATE MT 2016 Question 52 (Page 12)",
+          "width": 1411,
+          "height": 73
+        }
+      ]
+    },
+    "answer": null,
+    "explanation": null,
+    "verificationStatus": "pending",
+    "verificationFlags": [
+      "missing_answer_key"
+    ],
+    "source": {
+      "pdf": "/papers/2016.pdf",
+      "page": 11
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": "2"
+      },
+      {
+        "id": "B",
+        "text": "2"
+      },
+      {
+        "id": "C",
+        "text": ""
+      },
+      {
+        "id": "D",
+        "text": "0.5 2\nGATE 2016 MT"
+      }
+    ]
+  },
+  {
+    "id": "MT-2016-Q53",
+    "paperId": "GATE-MT-2016",
+    "year": 2016,
+    "number": 53,
+    "section": "MT",
+    "type": "MCQ",
+    "marks": 2,
+    "subject": "Extractive Metallurgy",
+    "topic": "Iron, Steel & Non-Ferrous Extraction",
+    "content": {
+      "format": "latex",
+      "text": "The critical nucleus size (in nm) when copper melt is under-cooled by 100 K is\nGiven data:\nMelting point:\n1356 K\nDensity:\n8900 kg.m^{-3}\nSolid-liquid interfacial energy:\n0.5  Jm^{-2}\nLatent heat of freezing:\n13000 J.mol^{-1}\nMolar volume:\n7×10^{-6} m^{-3}mol^{-1}"
+    },
+    "answer": null,
+    "explanation": null,
+    "verificationStatus": "pending",
+    "verificationFlags": [
+      "missing_answer_key"
+    ],
+    "source": {
+      "pdf": "/papers/2016.pdf",
+      "page": 12
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": "0.36"
+      },
+      {
+        "id": "B",
+        "text": "1.55"
+      },
+      {
+        "id": "C",
+        "text": "3.65"
+      },
+      {
+        "id": "D",
+        "text": "7.30"
+      }
+    ]
+  },
+  {
+    "id": "MT-2016-Q54",
+    "paperId": "GATE-MT-2016",
+    "year": 2016,
+    "number": 54,
+    "section": "MT",
+    "type": "MCQ",
+    "marks": 2,
+    "subject": "Physical Metallurgy",
+    "topic": "Crystal Structures & Phase Diagrams",
+    "content": {
+      "format": "latex",
+      "text": "The density and corresponding crystallinity of two poly-propylene material are given\nbelow\n________________________________________\nDensity, kg.m^{-3}\nCrystallinity, %\n________________________________________\n[Equation / expression shown in attached figure]\n_________________________________________\nThe density of totally amorphous poly-propylene (in kg.m^{-3}) is:",
+      "images": [
+        {
+          "src": "/questions/2016/images/q54_p12_clip1.png",
+          "alt": "GATE MT 2016 Question 54 (Page 12)",
+          "width": 1411,
+          "height": 1342
+        },
+        {
+          "src": "/questions/2016/images/q54_p13_clip2.png",
+          "alt": "GATE MT 2016 Question 54 (Page 13)",
+          "width": 1411,
+          "height": 73
+        }
+      ]
+    },
+    "answer": null,
+    "explanation": null,
+    "verificationStatus": "pending",
+    "verificationFlags": [
+      "missing_answer_key"
+    ],
+    "source": {
+      "pdf": "/papers/2016.pdf",
+      "page": 12
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": "723"
+      },
+      {
+        "id": "B",
+        "text": "841"
+      },
+      {
+        "id": "C",
+        "text": "905"
+      },
+      {
+        "id": "D",
+        "text": "956\nGATE 2016 MT"
+      }
+    ]
+  },
+  {
+    "id": "MT-2016-Q55",
+    "paperId": "GATE-MT-2016",
+    "year": 2016,
+    "number": 55,
+    "section": "MT",
+    "type": "MCQ",
+    "marks": 2,
+    "subject": "Metallurgical Engineering",
+    "topic": "Core Metallurgy",
+    "content": {
+      "format": "latex",
+      "text": "A simplified energy band-diagram of an intrinsic semiconductor at thermal equilibrium\n(300 K) is shown. In the accompanying table, which one of the four columns correctly\nrepresents the listed parameters? Assume same effective mass for electrons and holes.\nVacuum\nlevel\nElectron Energy(E)\nΔE2\nFermi\nlevel\nΔE1\nEnergy-difference\nColumn 1\nColumn 2\nColumn 3\nColumn 4\n[Equation / expression shown in attached figure]\nElectron affinity\nΔE1/2\nΔE2 - ΔE1\nΔE2/2\nΔE2 - (ΔE1/2)\nWork function\nΔE1 + ΔE2\nΔE2 - (ΔE1/2)\nΔE1 - ΔE2/2 ΔE2 + (ΔE1/2)\nParameter",
+      "images": [
+        {
+          "src": "/questions/2016/images/q55_p13_clip1.png",
+          "alt": "GATE MT 2016 Question 55 (Page 13)",
+          "width": 1411,
+          "height": 933
+        }
+      ]
+    },
+    "answer": null,
+    "explanation": null,
+    "verificationStatus": "pending",
+    "verificationFlags": [
+      "missing_answer_key"
+    ],
+    "source": {
+      "pdf": "/papers/2016.pdf",
+      "page": 13
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": "Column 1"
+      },
+      {
+        "id": "B",
+        "text": "Column 2"
+      },
+      {
+        "id": "C",
+        "text": "Column 3"
+      },
+      {
+        "id": "D",
+        "text": "Column 4"
+      }
+    ]
+  },
+  {
+    "id": "MT-2016-Q56",
+    "paperId": "GATE-MT-2016",
+    "year": 2016,
+    "number": 56,
+    "section": "MT",
+    "type": "NAT",
+    "marks": 2,
+    "subject": "Physical Metallurgy",
+    "topic": "Crystal Structures & Phase Diagrams",
+    "content": {
+      "format": "latex",
+      "text": "A binary phase diagram is shown in the schematic.\nL\nα+ L\nβ+ L\n[Equation / expression shown in attached figure]\nα+ β\nUpon complete solidification of a binary alloy system A-B, the fraction of pro-eutectic α-\nphase present is 0.50.  The alloy composition in terms of wt%. B is _________________\nA\nB\nWt% B\nGATE 2016 MT",
+      "images": [
+        {
+          "src": "/questions/2016/images/q56_p13_clip1.png",
+          "alt": "GATE MT 2016 Question 56 (Page 13)",
+          "width": 1411,
+          "height": 807
+        },
+        {
+          "src": "/questions/2016/images/q56_p14_clip2.png",
+          "alt": "GATE MT 2016 Question 56 (Page 14)",
+          "width": 1411,
+          "height": 73
+        }
+      ]
+    },
+    "answer": null,
+    "explanation": null,
+    "verificationStatus": "pending",
+    "verificationFlags": [
+      "missing_answer_key"
+    ],
+    "source": {
+      "pdf": "/papers/2016.pdf",
+      "page": 13
+    }
+  },
+  {
+    "id": "MT-2016-Q57",
+    "paperId": "GATE-MT-2016",
+    "year": 2016,
+    "number": 57,
+    "section": "MT",
+    "type": "NAT",
+    "marks": 2,
+    "subject": "Mechanical Metallurgy",
+    "topic": "Deformation, Fracture & Testing",
+    "content": {
+      "format": "latex",
+      "text": "Fatigue behaviour of an aluminium alloy is shown in the S-N plot. A piston rod made of\nthis material is subjected to: (i) 1000 cycles at 420 MPa, followed by (ii) 1000 cycles at\n300 MPa. Using Miner’s rule of cumulative damage, the remaining fatigue life (in terms of\nnumber of cycles) at stress of 250 MPa is _______________\n800\n600\n420 MPa\n400\n300 MPa\nS,  MPa\n250 MPa\n[Equation / expression shown in attached figure]",
+      "images": [
+        {
+          "src": "/questions/2016/images/q57_p14_clip1.png",
+          "alt": "GATE MT 2016 Question 57 (Page 14)",
+          "width": 1411,
+          "height": 937
+        }
+      ]
+    },
+    "answer": null,
+    "explanation": null,
+    "verificationStatus": "pending",
+    "verificationFlags": [
+      "missing_answer_key"
+    ],
+    "source": {
+      "pdf": "/papers/2016.pdf",
+      "page": 14
+    }
+  },
+  {
+    "id": "MT-2016-Q58",
+    "paperId": "GATE-MT-2016",
+    "year": 2016,
+    "number": 58,
+    "section": "MT",
+    "type": "NAT",
+    "marks": 2,
+    "subject": "Mechanical Metallurgy",
+    "topic": "Deformation, Fracture & Testing",
+    "content": {
+      "format": "latex",
+      "text": "A glass plate has two parallel cracks. One of them is an internal crack of length 5 μm and\nthe other is a surface crack of length 3 μm. A tensile stress is applied perpendicular to the\ncrack surfaces. The fracture stress (in MPa) is ___________\nGiven data (for glass plate):\nYoung’s Modulus\n= 70 GPa\nSurface energy per unit area  = 1 J.m^{-2}"
+    },
+    "answer": null,
+    "explanation": null,
+    "verificationStatus": "pending",
+    "verificationFlags": [
+      "missing_answer_key"
+    ],
+    "source": {
+      "pdf": "/papers/2016.pdf",
+      "page": 14
+    }
+  },
+  {
+    "id": "MT-2016-Q59",
+    "paperId": "GATE-MT-2016",
+    "year": 2016,
+    "number": 59,
+    "section": "MT",
+    "type": "NAT",
+    "marks": 2,
+    "subject": "Mechanical Metallurgy",
+    "topic": "Deformation, Fracture & Testing",
+    "content": {
+      "format": "latex",
+      "text": "A tensile stress is applied along the [100] direction in a FCC metal crystal. The critical\nresolved shear stress is 6 MPa. The tensile stress (in MPa) required for initiating slip on the\n(111) slip plane is_____________"
+    },
+    "answer": null,
+    "explanation": null,
+    "verificationStatus": "pending",
+    "verificationFlags": [
+      "missing_answer_key"
+    ],
+    "source": {
+      "pdf": "/papers/2016.pdf",
+      "page": 14
+    }
+  },
+  {
+    "id": "MT-2016-Q60",
+    "paperId": "GATE-MT-2016",
+    "year": 2016,
+    "number": 60,
+    "section": "MT",
+    "type": "NAT",
+    "marks": 2,
+    "subject": "Physical Metallurgy",
+    "topic": "Crystal Structures & Phase Diagrams",
+    "content": {
+      "format": "latex",
+      "text": "For a bcc metal the ratio of the surface energy per unit area of the (100) plane to that of the\n(110) plane is ______________"
+    },
+    "answer": null,
+    "explanation": null,
+    "verificationStatus": "pending",
+    "verificationFlags": [
+      "missing_answer_key"
+    ],
+    "source": {
+      "pdf": "/papers/2016.pdf",
+      "page": 14
+    }
+  },
+  {
+    "id": "MT-2016-Q61",
+    "paperId": "GATE-MT-2016",
+    "year": 2016,
+    "number": 61,
+    "section": "MT",
+    "type": "MCQ",
+    "marks": 2,
+    "subject": "Mechanical Metallurgy",
+    "topic": "Deformation, Fracture & Testing",
+    "content": {
+      "format": "latex",
+      "text": "For a polymer reinforced with 40 vol.% glass fiber, the elastic modulus (in GPa) along the\ntransverse direction is"
+    },
+    "answer": null,
+    "explanation": null,
+    "verificationStatus": "pending",
+    "verificationFlags": [
+      "missing_answer_key"
+    ],
+    "source": {
+      "pdf": "/papers/2016.pdf",
+      "page": 14
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": "5.6"
+      },
+      {
+        "id": "B",
+        "text": "8.1"
+      },
+      {
+        "id": "C",
+        "text": "30.1"
+      },
+      {
+        "id": "D",
+        "text": "43.4\n             [Eglass fiber = 70 GPa; Epolymer = 3.5 GPa]\nGATE 2016 MT"
+      }
+    ]
+  },
+  {
+    "id": "MT-2016-Q62",
+    "paperId": "GATE-MT-2016",
+    "year": 2016,
+    "number": 62,
+    "section": "MT",
+    "type": "NAT",
+    "marks": 2,
+    "subject": "Manufacturing Processes",
+    "topic": "Casting, Welding, Forming & NDT",
+    "content": {
+      "format": "latex",
+      "text": "In a sand-mould, a sprue of 0.25 m height and a top cross-section area of 2.2 m^{2} is provided\nto maintain the melt flow rate at 4 m^{3}.s^{-1}. To prevent aspiration of molten metal, the\nmaximum cross-section area (in m^{2}) at the base of the sprue is ____________"
+    },
+    "answer": null,
+    "explanation": null,
+    "verificationStatus": "pending",
+    "verificationFlags": [
+      "missing_answer_key"
+    ],
+    "source": {
+      "pdf": "/papers/2016.pdf",
+      "page": 15
+    }
+  },
+  {
+    "id": "MT-2016-Q63",
+    "paperId": "GATE-MT-2016",
+    "year": 2016,
+    "number": 63,
+    "section": "MT",
+    "type": "MCQ",
+    "marks": 2,
+    "subject": "Manufacturing Processes",
+    "topic": "Casting, Welding, Forming & NDT",
+    "content": {
+      "format": "latex",
+      "text": "For casting a cylindrical aluminum bloom having a length of 1000 mm and diameter of\n750 mm, the approximate solidification time (in minutes) estimated using Chvorinov’s rule\nis"
+    },
+    "answer": null,
+    "explanation": null,
+    "verificationStatus": "pending",
+    "verificationFlags": [
+      "missing_answer_key"
+    ],
+    "source": {
+      "pdf": "/papers/2016.pdf",
+      "page": 15
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": "45"
+      },
+      {
+        "id": "B",
+        "text": "316"
+      },
+      {
+        "id": "C",
+        "text": "440"
+      },
+      {
+        "id": "D",
+        "text": "620\n           [The mould constant is 2 s/mm^{2}]"
+      }
+    ]
+  },
+  {
+    "id": "MT-2016-Q64",
+    "paperId": "GATE-MT-2016",
+    "year": 2016,
+    "number": 64,
+    "section": "MT",
+    "type": "MCQ",
+    "marks": 2,
+    "subject": "Physical Metallurgy",
+    "topic": "Crystal Structures & Phase Diagrams",
+    "content": {
+      "format": "latex",
+      "text": "A liquid phase sintered SiC-Ni composite has a solid-solid grain boundary energy (γSiC-SiC)\nof 0.80 J.m^{-2} and a solid-liquid (γSiC-Ni) interfacial energy of 0.45 J.m^{-2}. For a SiC grain size\nof 20 µm, the average interparticle (SiC-SiC) neck size (in µm) is:"
+    },
+    "answer": null,
+    "explanation": null,
+    "verificationStatus": "pending",
+    "verificationFlags": [
+      "missing_answer_key"
+    ],
+    "source": {
+      "pdf": "/papers/2016.pdf",
+      "page": 15
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": "3.03"
+      },
+      {
+        "id": "B",
+        "text": "4.28"
+      },
+      {
+        "id": "C",
+        "text": "9.16"
+      },
+      {
+        "id": "D",
+        "text": "18.32"
+      }
+    ]
+  },
+  {
+    "id": "MT-2016-Q65",
+    "paperId": "GATE-MT-2016",
+    "year": 2016,
+    "number": 65,
+    "section": "MT",
+    "type": "MCQ",
+    "marks": 2,
+    "subject": "Manufacturing Processes",
+    "topic": "Casting, Welding, Forming & NDT",
+    "content": {
+      "format": "latex",
+      "text": "Match the deformation processes in Column I with the corresponding stress states listed in\nColumn II\nColumn I\nColumn II\n[P]   Wire Drawing\n[1]   Direct Compression\n[Q]   Forging\n[2]   Indirect Compression\n[R]   Stretch Forming\n[3]   Tension\n[S]   Cutting\n[4]   Shear"
+    },
+    "answer": null,
+    "explanation": null,
+    "verificationStatus": "pending",
+    "verificationFlags": [
+      "missing_answer_key"
+    ],
+    "source": {
+      "pdf": "/papers/2016.pdf",
+      "page": 15
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": "P-1; Q-2; R-3; S-4"
+      },
+      {
+        "id": "B",
+        "text": "P-1; Q-2; R-4; S-3"
+      },
+      {
+        "id": "C",
+        "text": "P-2; Q-1; R-3; S-4"
+      },
+      {
+        "id": "D",
+        "text": "P-2; Q-1; R-4; S-3\nEND OF THE QUESTION PAPER"
+      }
+    ]
+  }
+]

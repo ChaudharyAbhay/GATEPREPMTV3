@@ -1,0 +1,2622 @@
+[
+  {
+    "id": "MT-2023-Q01",
+    "paperId": "GATE-MT-2023",
+    "year": 2023,
+    "number": 1,
+    "section": "GA",
+    "type": "MCQ",
+    "marks": 1,
+    "subject": "General Aptitude",
+    "topic": "Quantitative & Analytical Aptitude",
+    "content": {
+      "format": "latex",
+      "text": "“You are delaying the completion of the task. Send  _______ contributions at the\nearliest.”"
+    },
+    "answer": null,
+    "explanation": null,
+    "verificationStatus": "pending",
+    "verificationFlags": [
+      "missing_answer_key"
+    ],
+    "source": {
+      "pdf": "/papers/2023.pdf",
+      "page": 1
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": "you are"
+      },
+      {
+        "id": "B",
+        "text": "your"
+      },
+      {
+        "id": "C",
+        "text": "you’re"
+      },
+      {
+        "id": "D",
+        "text": "yore"
+      }
+    ]
+  },
+  {
+    "id": "MT-2023-Q02",
+    "paperId": "GATE-MT-2023",
+    "year": 2023,
+    "number": 2,
+    "section": "GA",
+    "type": "MCQ",
+    "marks": 1,
+    "subject": "General Aptitude",
+    "topic": "Quantitative & Analytical Aptitude",
+    "content": {
+      "format": "latex",
+      "text": "References : ______ : : Guidelines : Implement\n(By word meaning)"
+    },
+    "answer": null,
+    "explanation": null,
+    "verificationStatus": "pending",
+    "verificationFlags": [
+      "missing_answer_key"
+    ],
+    "source": {
+      "pdf": "/papers/2023.pdf",
+      "page": 1
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": "Sight"
+      },
+      {
+        "id": "B",
+        "text": "Site"
+      },
+      {
+        "id": "C",
+        "text": "Cite"
+      },
+      {
+        "id": "D",
+        "text": "Plagiarise"
+      }
+    ]
+  },
+  {
+    "id": "MT-2023-Q03",
+    "paperId": "GATE-MT-2023",
+    "year": 2023,
+    "number": 3,
+    "section": "GA",
+    "type": "MCQ",
+    "marks": 1,
+    "subject": "General Aptitude",
+    "topic": "Quantitative & Analytical Aptitude",
+    "content": {
+      "format": "latex",
+      "text": "In the given figure, PQRS is a parallelogram with PS = 7 cm, PT = 4 cm and\nPV = 5 cm. What is the length of RS in cm? (The diagram is representative.)\n[Equation / expression shown in attached figure]",
+      "images": [
+        {
+          "src": "/questions/2023/images/q03_p2_clip1.png",
+          "alt": "GATE MT 2023 Question 3 (Page 2)",
+          "width": 1371,
+          "height": 1778
+        },
+        {
+          "src": "/questions/2023/images/q03_p3_clip2.png",
+          "alt": "GATE MT 2023 Question 3 (Page 3)",
+          "width": 1371,
+          "height": 124
+        }
+      ]
+    },
+    "answer": null,
+    "explanation": null,
+    "verificationStatus": "pending",
+    "verificationFlags": [
+      "missing_answer_key"
+    ],
+    "source": {
+      "pdf": "/papers/2023.pdf",
+      "page": 2
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": "20\n7"
+      },
+      {
+        "id": "B",
+        "text": "28\n5"
+      },
+      {
+        "id": "C",
+        "text": "9\n2"
+      },
+      {
+        "id": "D",
+        "text": "35\n4"
+      }
+    ]
+  },
+  {
+    "id": "MT-2023-Q04",
+    "paperId": "GATE-MT-2023",
+    "year": 2023,
+    "number": 4,
+    "section": "GA",
+    "type": "MCQ",
+    "marks": 1,
+    "subject": "General Aptitude",
+    "topic": "Quantitative & Analytical Aptitude",
+    "content": {
+      "format": "latex",
+      "text": "In 2022, June Huh was awarded the Fields medal, which is the highest prize in\nMathematics.\nWhen he was younger, he was also a poet. He did not win any medals in the\nInternational Mathematics Olympiads. He dropped out of college.\nBased only on the above information, which one of the following statements can be\nlogically inferred with certainty?"
+    },
+    "answer": null,
+    "explanation": null,
+    "verificationStatus": "pending",
+    "verificationFlags": [
+      "missing_answer_key"
+    ],
+    "source": {
+      "pdf": "/papers/2023.pdf",
+      "page": 3
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": "Every Fields medalist has won a medal in an International Mathematics Olympiad."
+      },
+      {
+        "id": "B",
+        "text": "Everyone who has dropped out of college has won the Fields medal."
+      },
+      {
+        "id": "C",
+        "text": "All Fields medalists are part-time poets."
+      },
+      {
+        "id": "D",
+        "text": "Some Fields medalists have dropped out of college."
+      }
+    ]
+  },
+  {
+    "id": "MT-2023-Q05",
+    "paperId": "GATE-MT-2023",
+    "year": 2023,
+    "number": 5,
+    "section": "GA",
+    "type": "MCQ",
+    "marks": 1,
+    "subject": "General Aptitude",
+    "topic": "Quantitative & Analytical Aptitude",
+    "content": {
+      "format": "latex",
+      "text": "A line of symmetry is defined as a line that divides a figure into two parts in a way\nsuch that each part is a mirror image of the other part about that line.\nThe given figure consists of 16 unit squares arranged as shown. In addition to the\nthree black squares, what is the minimum number of squares that must be coloured\nblack, such that both PQ and MN form lines of symmetry? (The figure is\nrepresentative)\n[Equation / expression shown in attached figure]",
+      "images": [
+        {
+          "src": "/questions/2023/images/q05_p4_clip1.png",
+          "alt": "GATE MT 2023 Question 5 (Page 4)",
+          "width": 1371,
+          "height": 1778
+        },
+        {
+          "src": "/questions/2023/images/q05_p5_clip2.png",
+          "alt": "GATE MT 2023 Question 5 (Page 5)",
+          "width": 1371,
+          "height": 180
+        }
+      ]
+    },
+    "answer": null,
+    "explanation": null,
+    "verificationStatus": "pending",
+    "verificationFlags": [
+      "missing_answer_key"
+    ],
+    "source": {
+      "pdf": "/papers/2023.pdf",
+      "page": 4
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": "3"
+      },
+      {
+        "id": "B",
+        "text": "4"
+      },
+      {
+        "id": "C",
+        "text": "5"
+      },
+      {
+        "id": "D",
+        "text": "6"
+      }
+    ]
+  },
+  {
+    "id": "MT-2023-Q06",
+    "paperId": "GATE-MT-2023",
+    "year": 2023,
+    "number": 6,
+    "section": "GA",
+    "type": "MCQ",
+    "marks": 2,
+    "subject": "General Aptitude",
+    "topic": "Quantitative & Analytical Aptitude",
+    "content": {
+      "format": "latex",
+      "text": "Human beings are one among many creatures that inhabit an imagined world. In\nthis imagined world, some creatures are cruel. If in this imagined world, it is given\nthat the statement “Some human beings are not cruel creatures” is FALSE, then\nwhich of the following set of statement(s) can be logically inferred with certainty?\n(i)\nAll human beings are cruel creatures.\n(ii)\nSome human beings are cruel creatures.\n(iii)\nSome creatures that are cruel are human beings.\n(iv)\nNo human beings are cruel creatures."
+    },
+    "answer": null,
+    "explanation": null,
+    "verificationStatus": "pending",
+    "verificationFlags": [
+      "missing_answer_key"
+    ],
+    "source": {
+      "pdf": "/papers/2023.pdf",
+      "page": 5
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": "only (i)"
+      },
+      {
+        "id": "B",
+        "text": "only (iii) and (iv)"
+      },
+      {
+        "id": "C",
+        "text": "only (i) and (ii)"
+      },
+      {
+        "id": "D",
+        "text": "(i), (ii) and (iii)"
+      }
+    ]
+  },
+  {
+    "id": "MT-2023-Q07",
+    "paperId": "GATE-MT-2023",
+    "year": 2023,
+    "number": 7,
+    "section": "GA",
+    "type": "MCQ",
+    "marks": 2,
+    "subject": "General Aptitude",
+    "topic": "Quantitative & Analytical Aptitude",
+    "content": {
+      "format": "latex",
+      "text": "To construct a wall, sand and cement are mixed in the ratio of 3:1. The cost of sand\nand that of cement are in the ratio of 1:2.\nIf the total cost of sand and cement to construct the wall is 1000 rupees, then what\nis the cost (in rupees) of cement used?"
+    },
+    "answer": null,
+    "explanation": null,
+    "verificationStatus": "pending",
+    "verificationFlags": [
+      "missing_answer_key"
+    ],
+    "source": {
+      "pdf": "/papers/2023.pdf",
+      "page": 5
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": "400"
+      },
+      {
+        "id": "B",
+        "text": "600"
+      },
+      {
+        "id": "C",
+        "text": "800"
+      },
+      {
+        "id": "D",
+        "text": "200\nThe World Bank has declared that it does not plan to offer new financing to Sri\nLanka, which is battling its worst economic crisis in decades, until the country has\nan adequate macroeconomic policy framework in place. In a statement, the World\nBank said Sri Lanka needed to adopt structural reforms that focus on economic\nstabilisation and tackle the root causes of its crisis. The latter has starved it of\nforeign exchange and led to shortages of food, fuel, and medicines. The bank is\nrepurposing resources under existing loans to help alleviate shortages of essential\nitems such as medicine, cooking gas, fertiliser, meals for children, and cash for\nvulnerable households.\nBased only on the above passage, which one of the following statements can be\ninferred with certainty?"
+      }
+    ]
+  },
+  {
+    "id": "MT-2023-Q08",
+    "paperId": "GATE-MT-2023",
+    "year": 2023,
+    "number": 8,
+    "section": "GA",
+    "type": "MCQ",
+    "marks": 2,
+    "subject": "General Aptitude",
+    "topic": "Quantitative & Analytical Aptitude",
+    "content": {
+      "format": "latex",
+      "text": "",
+      "images": [
+        {
+          "src": "/questions/2023/images/q08_p6_clip1.png",
+          "alt": "GATE MT 2023 Question 8 (Page 6)",
+          "width": 1371,
+          "height": 1106
+        }
+      ]
+    },
+    "answer": null,
+    "explanation": null,
+    "verificationStatus": "pending",
+    "verificationFlags": [
+      "empty_statement",
+      "missing_answer_key"
+    ],
+    "source": {
+      "pdf": "/papers/2023.pdf",
+      "page": 6
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": "According to the World Bank, the root cause of Sri Lanka’s economic crisis is that\nit does not have enough foreign exchange."
+      },
+      {
+        "id": "B",
+        "text": "The World Bank has stated that it will advise the Sri Lankan government about how\nto tackle the root causes of its economic crisis."
+      },
+      {
+        "id": "C",
+        "text": "According to the World Bank, Sri Lanka does not yet have an adequate\nmacroeconomic policy framework."
+      },
+      {
+        "id": "D",
+        "text": "The World Bank has stated that it will provide Sri Lanka with additional funds for\nessentials such as food, fuel, and medicines."
+      }
+    ]
+  },
+  {
+    "id": "MT-2023-Q09",
+    "paperId": "GATE-MT-2023",
+    "year": 2023,
+    "number": 9,
+    "section": "GA",
+    "type": "MCQ",
+    "marks": 2,
+    "subject": "General Aptitude",
+    "topic": "Quantitative & Analytical Aptitude",
+    "content": {
+      "format": "latex",
+      "text": "The coefficient of x^{4} in the polynomial (x-1)^{3}(x-2)^{3} is equal to _______."
+    },
+    "answer": null,
+    "explanation": null,
+    "verificationStatus": "pending",
+    "verificationFlags": [
+      "missing_answer_key"
+    ],
+    "source": {
+      "pdf": "/papers/2023.pdf",
+      "page": 6
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": "33"
+      },
+      {
+        "id": "B",
+        "text": "̶  3"
+      },
+      {
+        "id": "C",
+        "text": "30"
+      },
+      {
+        "id": "D",
+        "text": "21"
+      }
+    ]
+  },
+  {
+    "id": "MT-2023-Q10",
+    "paperId": "GATE-MT-2023",
+    "year": 2023,
+    "number": 10,
+    "section": "GA",
+    "type": "MCQ",
+    "marks": 2,
+    "subject": "General Aptitude",
+    "topic": "Quantitative & Analytical Aptitude",
+    "content": {
+      "format": "latex",
+      "text": "Which one of the following shapes can be used to tile (completely cover by\nrepeating) a flat plane, extending to infinity in all directions, without leaving any\nempty spaces in between them? The copies of the shape used to tile are identical\nand are not allowed to overlap."
+    },
+    "answer": null,
+    "explanation": null,
+    "verificationStatus": "pending",
+    "verificationFlags": [
+      "missing_answer_key"
+    ],
+    "source": {
+      "pdf": "/papers/2023.pdf",
+      "page": 7
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": "circle"
+      },
+      {
+        "id": "B",
+        "text": "regular octagon"
+      },
+      {
+        "id": "C",
+        "text": "regular pentagon"
+      },
+      {
+        "id": "D",
+        "text": "rhombus"
+      }
+    ]
+  },
+  {
+    "id": "MT-2023-Q11",
+    "paperId": "GATE-MT-2023",
+    "year": 2023,
+    "number": 11,
+    "section": "MT",
+    "type": "MCQ",
+    "marks": 1,
+    "subject": "Metallurgical Engineering",
+    "topic": "Core Metallurgy",
+    "content": {
+      "format": "latex",
+      "text": "At one atmosphere pressure, α-Fe transforms to γ-Fe above 912 ^{o}C. Density of\nγ-Fe is more than that of α-Fe. Choose the correct statement."
+    },
+    "answer": null,
+    "explanation": null,
+    "verificationStatus": "pending",
+    "verificationFlags": [
+      "missing_answer_key"
+    ],
+    "source": {
+      "pdf": "/papers/2023.pdf",
+      "page": 8
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": "Increasing the pressure above one atmosphere lowers the α-Fe to γ-Fe\ntransformation temperature."
+      },
+      {
+        "id": "B",
+        "text": "Increasing the pressure above one atmosphere raises the α-Fe to γ-Fe\ntransformation temperature."
+      },
+      {
+        "id": "C",
+        "text": "Molar volume of γ-Fe is higher than the molar volume of α-Fe."
+      },
+      {
+        "id": "D",
+        "text": "Pressure change will not have any effect on the α-Fe to γ-Fe transformation\ntemperature."
+      }
+    ]
+  },
+  {
+    "id": "MT-2023-Q12",
+    "paperId": "GATE-MT-2023",
+    "year": 2023,
+    "number": 12,
+    "section": "MT",
+    "type": "MCQ",
+    "marks": 1,
+    "subject": "Metallurgical Engineering",
+    "topic": "Core Metallurgy",
+    "content": {
+      "format": "latex",
+      "text": "Formation of an ideal solution leads to"
+    },
+    "answer": null,
+    "explanation": null,
+    "verificationStatus": "pending",
+    "verificationFlags": [
+      "missing_answer_key"
+    ],
+    "source": {
+      "pdf": "/papers/2023.pdf",
+      "page": 8
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": "increase in entropy"
+      },
+      {
+        "id": "B",
+        "text": "decrease in volume"
+      },
+      {
+        "id": "C",
+        "text": "increase in enthalpy"
+      },
+      {
+        "id": "D",
+        "text": "decrease in entropy"
+      }
+    ]
+  },
+  {
+    "id": "MT-2023-Q13",
+    "paperId": "GATE-MT-2023",
+    "year": 2023,
+    "number": 13,
+    "section": "MT",
+    "type": "MCQ",
+    "marks": 1,
+    "subject": "Engineering Mathematics",
+    "topic": "Linear Algebra, Calculus & Numerical Methods",
+    "content": {
+      "format": "latex",
+      "text": "Order (O) and degree (D) of the differential equation (\n3\n= √^{d2y}\ndy\ndx^{2} + 10  are\ndx)"
+    },
+    "answer": null,
+    "explanation": null,
+    "verificationStatus": "pending",
+    "verificationFlags": [
+      "missing_answer_key"
+    ],
+    "source": {
+      "pdf": "/papers/2023.pdf",
+      "page": 9
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": "O = 2 and D = 1"
+      },
+      {
+        "id": "B",
+        "text": "O = 1 and D = 2"
+      },
+      {
+        "id": "C",
+        "text": "O = 6 and D = 1"
+      },
+      {
+        "id": "D",
+        "text": "O = 2 and D = 6"
+      }
+    ]
+  },
+  {
+    "id": "MT-2023-Q14",
+    "paperId": "GATE-MT-2023",
+    "year": 2023,
+    "number": 14,
+    "section": "MT",
+    "type": "MCQ",
+    "marks": 1,
+    "subject": "Metallurgical Engineering",
+    "topic": "Core Metallurgy",
+    "content": {
+      "format": "latex",
+      "text": "At one atmosphere pressure, iron (Fe) and nickel (Ni) oxidize as\n2Fe+ O2 ↔2FeO              ∆G^{o}= -527400 + 128 T Joules\n2Ni+ O2 ↔2NiO              ∆G^{o}= -471200 + 172 T Joules\nIdentify the correct statement.\nGiven: Temperature, T is in Kelvin"
+    },
+    "answer": null,
+    "explanation": null,
+    "verificationStatus": "pending",
+    "verificationFlags": [
+      "missing_answer_key"
+    ],
+    "source": {
+      "pdf": "/papers/2023.pdf",
+      "page": 9
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": "Fe can reduce NiO at all temperatures"
+      },
+      {
+        "id": "B",
+        "text": "Fe can reduce NiO only above 1000 K"
+      },
+      {
+        "id": "C",
+        "text": "Ni can reduce FeO at all temperatures"
+      },
+      {
+        "id": "D",
+        "text": "Ni can reduce FeO only above 1000 K"
+      }
+    ]
+  },
+  {
+    "id": "MT-2023-Q15",
+    "paperId": "GATE-MT-2023",
+    "year": 2023,
+    "number": 15,
+    "section": "MT",
+    "type": "MCQ",
+    "marks": 1,
+    "subject": "Metallurgical Engineering",
+    "topic": "Core Metallurgy",
+    "content": {
+      "format": "latex",
+      "text": "For laminar fluid flow through a smooth circular tube, the relation between\nfriction factor ( f  ) and Reynolds number (Re) is"
+    },
+    "answer": null,
+    "explanation": null,
+    "verificationStatus": "pending",
+    "verificationFlags": [
+      "missing_answer_key"
+    ],
+    "source": {
+      "pdf": "/papers/2023.pdf",
+      "page": 10
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": "f= 16\nRe"
+      },
+      {
+        "id": "B",
+        "text": "f= 24\nRe"
+      },
+      {
+        "id": "C",
+        "text": "f= 16\n√Re"
+      },
+      {
+        "id": "D",
+        "text": "f= 24\n√Re"
+      }
+    ]
+  },
+  {
+    "id": "MT-2023-Q16",
+    "paperId": "GATE-MT-2023",
+    "year": 2023,
+    "number": 16,
+    "section": "MT",
+    "type": "MCQ",
+    "marks": 1,
+    "subject": "Metallurgical Engineering",
+    "topic": "Core Metallurgy",
+    "content": {
+      "format": "latex",
+      "text": "Among the following options, a process for liquid-liquid separation is"
+    },
+    "answer": null,
+    "explanation": null,
+    "verificationStatus": "pending",
+    "verificationFlags": [
+      "missing_answer_key"
+    ],
+    "source": {
+      "pdf": "/papers/2023.pdf",
+      "page": 10
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": "Smelting"
+      },
+      {
+        "id": "B",
+        "text": "Roasting"
+      },
+      {
+        "id": "C",
+        "text": "Sintering"
+      },
+      {
+        "id": "D",
+        "text": "Calcination"
+      }
+    ]
+  },
+  {
+    "id": "MT-2023-Q17",
+    "paperId": "GATE-MT-2023",
+    "year": 2023,
+    "number": 17,
+    "section": "MT",
+    "type": "MCQ",
+    "marks": 1,
+    "subject": "Metallurgical Engineering",
+    "topic": "Core Metallurgy",
+    "content": {
+      "format": "latex",
+      "text": "The most effective concentration step for sulfide ores is"
+    },
+    "answer": null,
+    "explanation": null,
+    "verificationStatus": "pending",
+    "verificationFlags": [
+      "missing_answer_key"
+    ],
+    "source": {
+      "pdf": "/papers/2023.pdf",
+      "page": 11
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": "Froth flotation"
+      },
+      {
+        "id": "B",
+        "text": "Magnetic separation"
+      },
+      {
+        "id": "C",
+        "text": "Gravity separation"
+      },
+      {
+        "id": "D",
+        "text": "Electrostatic separation"
+      }
+    ]
+  },
+  {
+    "id": "MT-2023-Q18",
+    "paperId": "GATE-MT-2023",
+    "year": 2023,
+    "number": 18,
+    "section": "MT",
+    "type": "MCQ",
+    "marks": 1,
+    "subject": "Extractive Metallurgy",
+    "topic": "Iron, Steel & Non-Ferrous Extraction",
+    "content": {
+      "format": "latex",
+      "text": "The gas distribution in a blast furnace is controlled by the shape of"
+    },
+    "answer": null,
+    "explanation": null,
+    "verificationStatus": "pending",
+    "verificationFlags": [
+      "missing_answer_key"
+    ],
+    "source": {
+      "pdf": "/papers/2023.pdf",
+      "page": 11
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": "Cohesive zone"
+      },
+      {
+        "id": "B",
+        "text": "Deadman zone"
+      },
+      {
+        "id": "C",
+        "text": "Raceway zone"
+      },
+      {
+        "id": "D",
+        "text": "Chemical reserve zone"
+      }
+    ]
+  },
+  {
+    "id": "MT-2023-Q19",
+    "paperId": "GATE-MT-2023",
+    "year": 2023,
+    "number": 19,
+    "section": "MT",
+    "type": "MCQ",
+    "marks": 1,
+    "subject": "Metallurgical Engineering",
+    "topic": "Core Metallurgy",
+    "content": {
+      "format": "latex",
+      "text": "Diamond has low"
+    },
+    "answer": null,
+    "explanation": null,
+    "verificationStatus": "pending",
+    "verificationFlags": [
+      "missing_answer_key"
+    ],
+    "source": {
+      "pdf": "/papers/2023.pdf",
+      "page": 12
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": "electrical conductivity"
+      },
+      {
+        "id": "B",
+        "text": "modulus of elasticity"
+      },
+      {
+        "id": "C",
+        "text": "hardness"
+      },
+      {
+        "id": "D",
+        "text": "thermal conductivity"
+      }
+    ]
+  },
+  {
+    "id": "MT-2023-Q20",
+    "paperId": "GATE-MT-2023",
+    "year": 2023,
+    "number": 20,
+    "section": "MT",
+    "type": "MCQ",
+    "marks": 1,
+    "subject": "Physical Metallurgy",
+    "topic": "Crystal Structures & Phase Diagrams",
+    "content": {
+      "format": "latex",
+      "text": "For self-diffusion in polycrystalline copper with a lattice diffusion coefficient DL ,\ngrain boundary diffusion coefficient DGB , and surface diffusion coefficient DS ,\nthe correct relationship is"
+    },
+    "answer": null,
+    "explanation": null,
+    "verificationStatus": "pending",
+    "verificationFlags": [
+      "missing_answer_key"
+    ],
+    "source": {
+      "pdf": "/papers/2023.pdf",
+      "page": 12
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": "DS  >  DGB  >  DL"
+      },
+      {
+        "id": "B",
+        "text": "DL  >  DS  >  DGB"
+      },
+      {
+        "id": "C",
+        "text": "DGB  >  DS  >  DL"
+      },
+      {
+        "id": "D",
+        "text": "DGB  =  DS  =  DL"
+      }
+    ]
+  },
+  {
+    "id": "MT-2023-Q21",
+    "paperId": "GATE-MT-2023",
+    "year": 2023,
+    "number": 21,
+    "section": "MT",
+    "type": "MCQ",
+    "marks": 1,
+    "subject": "Physical Metallurgy",
+    "topic": "Crystal Structures & Phase Diagrams",
+    "content": {
+      "format": "latex",
+      "text": "Magnitude of Burgers vector of the dislocation resulting from reaction of\ndislocations with Burgers vectors\na\n2 [101] and\na\n2 [01̅1̅] is"
+    },
+    "answer": null,
+    "explanation": null,
+    "verificationStatus": "pending",
+    "verificationFlags": [
+      "missing_answer_key"
+    ],
+    "source": {
+      "pdf": "/papers/2023.pdf",
+      "page": 13
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": "a\n√2"
+      },
+      {
+        "id": "B",
+        "text": "√2 a"
+      },
+      {
+        "id": "C",
+        "text": "a\n2"
+      },
+      {
+        "id": "D",
+        "text": "2 a"
+      }
+    ]
+  },
+  {
+    "id": "MT-2023-Q22",
+    "paperId": "GATE-MT-2023",
+    "year": 2023,
+    "number": 22,
+    "section": "MT",
+    "type": "MCQ",
+    "marks": 1,
+    "subject": "Physical Metallurgy",
+    "topic": "Crystal Structures & Phase Diagrams",
+    "content": {
+      "format": "latex",
+      "text": "The mechanism of creep for a single crystal as depicted in the schematic is",
+      "images": [
+        {
+          "src": "/questions/2023/images/q22_p14_clip1.png",
+          "alt": "GATE MT 2023 Question 22 (Page 14)",
+          "width": 1371,
+          "height": 1778
+        },
+        {
+          "src": "/questions/2023/images/q22_p15_clip2.png",
+          "alt": "GATE MT 2023 Question 22 (Page 15)",
+          "width": 1371,
+          "height": 124
+        }
+      ]
+    },
+    "answer": null,
+    "explanation": null,
+    "verificationStatus": "pending",
+    "verificationFlags": [
+      "missing_answer_key"
+    ],
+    "source": {
+      "pdf": "/papers/2023.pdf",
+      "page": 14
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": "Nabarro-Herring creep"
+      },
+      {
+        "id": "B",
+        "text": "Grain boundary sliding"
+      },
+      {
+        "id": "C",
+        "text": "Dislocation creep"
+      },
+      {
+        "id": "D",
+        "text": "Coble creep"
+      }
+    ]
+  },
+  {
+    "id": "MT-2023-Q23",
+    "paperId": "GATE-MT-2023",
+    "year": 2023,
+    "number": 23,
+    "section": "MT",
+    "type": "MCQ",
+    "marks": 1,
+    "subject": "Metallurgical Engineering",
+    "topic": "Core Metallurgy",
+    "content": {
+      "format": "latex",
+      "text": "The value of lim\n7x^{7}-20x^{5}+13x\n3x^{3}+x-4\n is\nx→1"
+    },
+    "answer": null,
+    "explanation": null,
+    "verificationStatus": "pending",
+    "verificationFlags": [
+      "missing_answer_key"
+    ],
+    "source": {
+      "pdf": "/papers/2023.pdf",
+      "page": 15
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": "-38\n10"
+      },
+      {
+        "id": "B",
+        "text": "-51\n10"
+      },
+      {
+        "id": "C",
+        "text": "38\n10"
+      },
+      {
+        "id": "D",
+        "text": "undefined"
+      }
+    ]
+  },
+  {
+    "id": "MT-2023-Q24",
+    "paperId": "GATE-MT-2023",
+    "year": 2023,
+    "number": 24,
+    "section": "MT",
+    "type": "MCQ",
+    "marks": 1,
+    "subject": "Manufacturing Processes",
+    "topic": "Casting, Welding, Forming & NDT",
+    "content": {
+      "format": "latex",
+      "text": "Match the defects in Column I with corresponding metal forming techniques in\nColumn II.\nColumn I\nColumn II\n(P) Cold shut\n(1) Rolling\n(Q) Zipper breaks\n(2) Sheet metal forming\n(R) Stretcher strains\n(3) Drawing\n(S) Center burst\n(4) Forging"
+    },
+    "answer": null,
+    "explanation": null,
+    "verificationStatus": "pending",
+    "verificationFlags": [
+      "missing_answer_key"
+    ],
+    "source": {
+      "pdf": "/papers/2023.pdf",
+      "page": 15
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": "P - 4, Q - 1, R - 2, S - 3"
+      },
+      {
+        "id": "B",
+        "text": "P - 4, Q - 2, R - 3, S - 1"
+      },
+      {
+        "id": "C",
+        "text": "P - 1, Q - 4, R - 2, S - 3"
+      },
+      {
+        "id": "D",
+        "text": "P - 3, Q - 1, R - 4, S - 2"
+      }
+    ]
+  },
+  {
+    "id": "MT-2023-Q25",
+    "paperId": "GATE-MT-2023",
+    "year": 2023,
+    "number": 25,
+    "section": "MT",
+    "type": "MCQ",
+    "marks": 1,
+    "subject": "Manufacturing Processes",
+    "topic": "Casting, Welding, Forming & NDT",
+    "content": {
+      "format": "latex",
+      "text": "In rolling, the point on the surface of contact between roll and sheet where surface\nvelocity of the roll is equal to velocity of the sheet is referred as"
+    },
+    "answer": null,
+    "explanation": null,
+    "verificationStatus": "pending",
+    "verificationFlags": [
+      "missing_answer_key"
+    ],
+    "source": {
+      "pdf": "/papers/2023.pdf",
+      "page": 16
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": "no-slip point"
+      },
+      {
+        "id": "B",
+        "text": "no-stick point"
+      },
+      {
+        "id": "C",
+        "text": "maximum slip point"
+      },
+      {
+        "id": "D",
+        "text": "maximum stick point"
+      }
+    ]
+  },
+  {
+    "id": "MT-2023-Q26",
+    "paperId": "GATE-MT-2023",
+    "year": 2023,
+    "number": 26,
+    "section": "MT",
+    "type": "MCQ",
+    "marks": 1,
+    "subject": "Metallurgical Engineering",
+    "topic": "Core Metallurgy",
+    "content": {
+      "format": "latex",
+      "text": "When cracks propagate in a brittle material, the following option(s) is/are correct"
+    },
+    "answer": null,
+    "explanation": null,
+    "verificationStatus": "pending",
+    "verificationFlags": [
+      "missing_answer_key"
+    ],
+    "source": {
+      "pdf": "/papers/2023.pdf",
+      "page": 16
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": "elastic strain energy decreases"
+      },
+      {
+        "id": "B",
+        "text": "surface energy increases"
+      },
+      {
+        "id": "C",
+        "text": "surface energy decreases"
+      },
+      {
+        "id": "D",
+        "text": "elastic strain energy increases"
+      }
+    ]
+  },
+  {
+    "id": "MT-2023-Q27",
+    "paperId": "GATE-MT-2023",
+    "year": 2023,
+    "number": 27,
+    "section": "MT",
+    "type": "MCQ",
+    "marks": 1,
+    "subject": "Mechanical Metallurgy",
+    "topic": "Deformation, Fracture & Testing",
+    "content": {
+      "format": "latex",
+      "text": "Which of the following is/are responsible for reducing the high cycle fatigue life\nof a component?"
+    },
+    "answer": null,
+    "explanation": null,
+    "verificationStatus": "pending",
+    "verificationFlags": [
+      "missing_answer_key"
+    ],
+    "source": {
+      "pdf": "/papers/2023.pdf",
+      "page": 17
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": "increasing the mean stress at constant amplitude"
+      },
+      {
+        "id": "B",
+        "text": "increasing the surface roughness"
+      },
+      {
+        "id": "C",
+        "text": "employing shot peening"
+      },
+      {
+        "id": "D",
+        "text": "absence of sharp corners in the component"
+      }
+    ]
+  },
+  {
+    "id": "MT-2023-Q28",
+    "paperId": "GATE-MT-2023",
+    "year": 2023,
+    "number": 28,
+    "section": "MT",
+    "type": "MCQ",
+    "marks": 1,
+    "subject": "Metallurgical Engineering",
+    "topic": "Core Metallurgy",
+    "content": {
+      "format": "latex",
+      "text": "The non-destructive testing technique(s) for detecting internal defects in a steel\ncomponent is/are"
+    },
+    "answer": null,
+    "explanation": null,
+    "verificationStatus": "pending",
+    "verificationFlags": [
+      "missing_answer_key"
+    ],
+    "source": {
+      "pdf": "/papers/2023.pdf",
+      "page": 17
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": "X-ray tomography"
+      },
+      {
+        "id": "B",
+        "text": "Ultrasonic technique"
+      },
+      {
+        "id": "C",
+        "text": "Gamma radiography"
+      },
+      {
+        "id": "D",
+        "text": "Dye penetrant technique"
+      }
+    ]
+  },
+  {
+    "id": "MT-2023-Q29",
+    "paperId": "GATE-MT-2023",
+    "year": 2023,
+    "number": 29,
+    "section": "MT",
+    "type": "MCQ",
+    "marks": 1,
+    "subject": "Metallurgical Engineering",
+    "topic": "Core Metallurgy",
+    "content": {
+      "format": "latex",
+      "text": "The condition(s) for high degree of mutual substitutional solid solubility for two\nmetals is/are"
+    },
+    "answer": null,
+    "explanation": null,
+    "verificationStatus": "pending",
+    "verificationFlags": [
+      "missing_answer_key"
+    ],
+    "source": {
+      "pdf": "/papers/2023.pdf",
+      "page": 18
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": "metals should have same valence"
+      },
+      {
+        "id": "B",
+        "text": "metals should have same crystal structure"
+      },
+      {
+        "id": "C",
+        "text": "the difference in atomic size of metals should be less than 15%"
+      },
+      {
+        "id": "D",
+        "text": "the difference in electronegativity of metals should be large"
+      }
+    ]
+  },
+  {
+    "id": "MT-2023-Q30",
+    "paperId": "GATE-MT-2023",
+    "year": 2023,
+    "number": 30,
+    "section": "MT",
+    "type": "NAT",
+    "marks": 1,
+    "subject": "Engineering Mathematics",
+    "topic": "Linear Algebra, Calculus & Numerical Methods",
+    "content": {
+      "format": "latex",
+      "text": "The sum of eigen values of the matrix\n[Equation / expression shown in attached figure]\n] is__________ (in integer).",
+      "images": [
+        {
+          "src": "/questions/2023/images/q30_p18_clip1.png",
+          "alt": "GATE MT 2023 Question 30 (Page 18)",
+          "width": 1371,
+          "height": 406
+        }
+      ]
+    },
+    "answer": null,
+    "explanation": null,
+    "verificationStatus": "pending",
+    "verificationFlags": [
+      "missing_answer_key"
+    ],
+    "source": {
+      "pdf": "/papers/2023.pdf",
+      "page": 18
+    }
+  },
+  {
+    "id": "MT-2023-Q31",
+    "paperId": "GATE-MT-2023",
+    "year": 2023,
+    "number": 31,
+    "section": "MT",
+    "type": "NAT",
+    "marks": 1,
+    "subject": "Engineering Mathematics",
+    "topic": "Linear Algebra, Calculus & Numerical Methods",
+    "content": {
+      "format": "latex",
+      "text": "The probability of setting an easy exam paper by three setters are\n1\n2 ,\n1\n3 , and\n1\n4 .\nIf all three are setting one paper each, then the probability that at least one of the\npapers will be easy is __________  (round off to 2 decimal places)."
+    },
+    "answer": null,
+    "explanation": null,
+    "verificationStatus": "pending",
+    "verificationFlags": [
+      "missing_answer_key"
+    ],
+    "source": {
+      "pdf": "/papers/2023.pdf",
+      "page": 18
+    }
+  },
+  {
+    "id": "MT-2023-Q32",
+    "paperId": "GATE-MT-2023",
+    "year": 2023,
+    "number": 32,
+    "section": "MT",
+    "type": "NAT",
+    "marks": 1,
+    "subject": "Metallurgical Engineering",
+    "topic": "Core Metallurgy",
+    "content": {
+      "format": "latex",
+      "text": "Maximum number of phases that can be in equilibrium for a 5-component system\nat constant temperature and pressure is _________ (in integer)."
+    },
+    "answer": null,
+    "explanation": null,
+    "verificationStatus": "pending",
+    "verificationFlags": [
+      "missing_answer_key"
+    ],
+    "source": {
+      "pdf": "/papers/2023.pdf",
+      "page": 18
+    }
+  },
+  {
+    "id": "MT-2023-Q33",
+    "paperId": "GATE-MT-2023",
+    "year": 2023,
+    "number": 33,
+    "section": "MT",
+    "type": "NAT",
+    "marks": 1,
+    "subject": "Metallurgical Engineering",
+    "topic": "Core Metallurgy",
+    "content": {
+      "format": "latex",
+      "text": "A liquid of density 900 kg m^{-3} is flowing over a flat plate with a free stream\nvelocity of 0.1 m s^{-1}. The laminar boundary layer thickness at a distance of 0.2 m\nfrom the leading edge of the plate is 0.007 m. The viscosity of the liquid in\ncentipoise is __________ (round off to 2 decimal places).\nGiven: 1 centipoise = 10^{-3} kg m^{-1}s^{-1}"
+    },
+    "answer": null,
+    "explanation": null,
+    "verificationStatus": "pending",
+    "verificationFlags": [
+      "missing_answer_key"
+    ],
+    "source": {
+      "pdf": "/papers/2023.pdf",
+      "page": 19
+    }
+  },
+  {
+    "id": "MT-2023-Q34",
+    "paperId": "GATE-MT-2023",
+    "year": 2023,
+    "number": 34,
+    "section": "MT",
+    "type": "NAT",
+    "marks": 1,
+    "subject": "Thermodynamics & Rate Processes",
+    "topic": "Metallurgical Thermodynamics",
+    "content": {
+      "format": "latex",
+      "text": "The rate constant of a reaction at 400 K is three times the value at 300 K. The\nactivation energy of the reaction in kJ mol^{-1} is __________\n(round off to 1 decimal place).\nGiven: Universal gas constant, R = 8.314 J mol^{-1}K^{-1}"
+    },
+    "answer": null,
+    "explanation": null,
+    "verificationStatus": "pending",
+    "verificationFlags": [
+      "missing_answer_key"
+    ],
+    "source": {
+      "pdf": "/papers/2023.pdf",
+      "page": 19
+    }
+  },
+  {
+    "id": "MT-2023-Q35",
+    "paperId": "GATE-MT-2023",
+    "year": 2023,
+    "number": 35,
+    "section": "MT",
+    "type": "NAT",
+    "marks": 1,
+    "subject": "Metallurgical Engineering",
+    "topic": "Core Metallurgy",
+    "content": {
+      "format": "latex",
+      "text": "The maximum value of function f(x) = 4x^{3} -24x^{2} + 36  in the domain [-1, 5]\nis __________   (round off to nearest integer)."
+    },
+    "answer": null,
+    "explanation": null,
+    "verificationStatus": "pending",
+    "verificationFlags": [
+      "missing_answer_key"
+    ],
+    "source": {
+      "pdf": "/papers/2023.pdf",
+      "page": 19
+    }
+  },
+  {
+    "id": "MT-2023-Q36",
+    "paperId": "GATE-MT-2023",
+    "year": 2023,
+    "number": 36,
+    "section": "MT",
+    "type": "MCQ",
+    "marks": 2,
+    "subject": "Thermodynamics & Rate Processes",
+    "topic": "Metallurgical Thermodynamics",
+    "content": {
+      "format": "latex",
+      "text": "Taking S as entropy, T as temperature, P as pressure, and V as volume,\nmatch Column I with Column II.\nColumn I\nColumn II"
+    },
+    "answer": null,
+    "explanation": null,
+    "verificationStatus": "pending",
+    "verificationFlags": [
+      "missing_answer_key"
+    ],
+    "source": {
+      "pdf": "/papers/2023.pdf",
+      "page": 20
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": "Gibbs Free Energy\n(1) depends on T, V and composition"
+      },
+      {
+        "id": "B",
+        "text": "Helmholtz Free Energy\n(2) depends on T, P and composition"
+      },
+      {
+        "id": "C",
+        "text": "Enthalpy\n(3) depends on S, P and composition"
+      },
+      {
+        "id": "D",
+        "text": "Internal Energy\n(4) depends on S, V and composition"
+      }
+    ]
+  },
+  {
+    "id": "MT-2023-Q37",
+    "paperId": "GATE-MT-2023",
+    "year": 2023,
+    "number": 37,
+    "section": "MT",
+    "type": "MCQ",
+    "marks": 2,
+    "subject": "Physical Metallurgy",
+    "topic": "Crystal Structures & Phase Diagrams",
+    "content": {
+      "format": "latex",
+      "text": "Match the transport processes in Column I with the relationships in Column II.\nColumn I\nColumn II\n(P) Molecular momentum transport\n(1) Stefan-Boltzmann law\n(Q) Molecular mass transport\n(2) Newton’s law of viscosity\n(R) Molecular energy transport              (3) Fick’s law\n(S) Radiation energy transport\n(4) Fourier law"
+    },
+    "answer": null,
+    "explanation": null,
+    "verificationStatus": "pending",
+    "verificationFlags": [
+      "missing_answer_key"
+    ],
+    "source": {
+      "pdf": "/papers/2023.pdf",
+      "page": 21
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": "P - 2, Q - 3, R - 4, S - 1"
+      },
+      {
+        "id": "B",
+        "text": "P - 4, Q - 3, R - 2, S - 1"
+      },
+      {
+        "id": "C",
+        "text": "P - 3, Q - 1, R - 4, S - 2"
+      },
+      {
+        "id": "D",
+        "text": "P - 2, Q - 1, R - 4, S - 3"
+      }
+    ]
+  },
+  {
+    "id": "MT-2023-Q38",
+    "paperId": "GATE-MT-2023",
+    "year": 2023,
+    "number": 38,
+    "section": "MT",
+    "type": "MCQ",
+    "marks": 2,
+    "subject": "Extractive Metallurgy",
+    "topic": "Iron, Steel & Non-Ferrous Extraction",
+    "content": {
+      "format": "latex",
+      "text": "For supersonic O2 jet in basic oxygen furnace steelmaking, choose the correct\ncombination from the following:\n(1) Converging-diverging nozzle\n(2) Diverging-converging nozzle\n(3) O2 velocity greater than sound velocity at nozzle throat (Mach number > 1)\n(4) O2 velocity equal to sound velocity at nozzle throat (Mach number = 1)\n(5) Exit O2 jet pressure ≥ atmospheric pressure\n(6) Exit O2 jet pressure < atmospheric pressure"
+    },
+    "answer": null,
+    "explanation": null,
+    "verificationStatus": "pending",
+    "verificationFlags": [
+      "missing_answer_key"
+    ],
+    "source": {
+      "pdf": "/papers/2023.pdf",
+      "page": 22
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": "(1), (4), (5)"
+      },
+      {
+        "id": "B",
+        "text": "(1), (3), (6)"
+      },
+      {
+        "id": "C",
+        "text": "(2), (3), (5)"
+      },
+      {
+        "id": "D",
+        "text": "(2), (4), (5)"
+      }
+    ]
+  },
+  {
+    "id": "MT-2023-Q39",
+    "paperId": "GATE-MT-2023",
+    "year": 2023,
+    "number": 39,
+    "section": "MT",
+    "type": "MCQ",
+    "marks": 2,
+    "subject": "Metallurgical Engineering",
+    "topic": "Core Metallurgy",
+    "content": {
+      "format": "latex",
+      "text": "Elutriator is used to separate particles based on their sizes in flowing air as shown in\nthe figure.\nAssuming spherical particles, the diameter (D50) of the suspended particles which\nhave 50% chance to report to overflow by turbulent air flow is expressed as",
+      "images": [
+        {
+          "src": "/questions/2023/images/q39_p23_clip1.png",
+          "alt": "GATE MT 2023 Question 39 (Page 23)",
+          "width": 1371,
+          "height": 1778
+        },
+        {
+          "src": "/questions/2023/images/q39_p24_clip2.png",
+          "alt": "GATE MT 2023 Question 39 (Page 24)",
+          "width": 1371,
+          "height": 124
+        }
+      ]
+    },
+    "answer": null,
+    "explanation": null,
+    "verificationStatus": "pending",
+    "verificationFlags": [
+      "missing_answer_key"
+    ],
+    "source": {
+      "pdf": "/papers/2023.pdf",
+      "page": 23
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": "D50 =\n3fv^{2}ρa\n4g(ρs -ρa)"
+      },
+      {
+        "id": "B",
+        "text": "[Equation / expression shown in attached figure]"
+      },
+      {
+        "id": "C",
+        "text": "D50 = (\n9𝜇v\n2g( ρs -ρa))"
+      },
+      {
+        "id": "D",
+        "text": "D50 =\n3fvρa\n8g(ρs -ρa)"
+      }
+    ]
+  },
+  {
+    "id": "MT-2023-Q40",
+    "paperId": "GATE-MT-2023",
+    "year": 2023,
+    "number": 40,
+    "section": "MT",
+    "type": "MCQ",
+    "marks": 2,
+    "subject": "Engineering Mathematics",
+    "topic": "Linear Algebra, Calculus & Numerical Methods",
+    "content": {
+      "format": "latex",
+      "text": "A fluid flow field is given by the velocity vector V⃗ = e^{xyz}(xî + zk̂). The curl of\nvelocity at (1, 2, 3) is"
+    },
+    "answer": null,
+    "explanation": null,
+    "verificationStatus": "pending",
+    "verificationFlags": [
+      "missing_answer_key"
+    ],
+    "source": {
+      "pdf": "/papers/2023.pdf",
+      "page": 24
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": "e^{6}(9î -16ĵ -3k̂)"
+      },
+      {
+        "id": "B",
+        "text": "e^{6}(9î -3k̂)"
+      },
+      {
+        "id": "C",
+        "text": "e^{6}(9î + 16ĵ -3k̂)"
+      },
+      {
+        "id": "D",
+        "text": "e^{6}(-16î + 9ĵ -3k̂)"
+      }
+    ]
+  },
+  {
+    "id": "MT-2023-Q41",
+    "paperId": "GATE-MT-2023",
+    "year": 2023,
+    "number": 41,
+    "section": "MT",
+    "type": "MCQ",
+    "marks": 2,
+    "subject": "Metallurgical Engineering",
+    "topic": "Core Metallurgy",
+    "content": {
+      "format": "latex",
+      "text": "Given, 𝜑̅ = xy î + yz ĵ + xz k̂ . S is a surface bounded by the planes x= 0 ,\ny= 0 , z= 0 , x= 3 , y= 2 , and z= 1 . If  n̂ is the unit vector normal to S, then\n∬\n𝜑̅\nS\n. n̂ dS  is"
+    },
+    "answer": null,
+    "explanation": null,
+    "verificationStatus": "pending",
+    "verificationFlags": [
+      "missing_answer_key"
+    ],
+    "source": {
+      "pdf": "/papers/2023.pdf",
+      "page": 24
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": "18"
+      },
+      {
+        "id": "B",
+        "text": "9"
+      },
+      {
+        "id": "C",
+        "text": "36"
+      },
+      {
+        "id": "D",
+        "text": "3"
+      }
+    ]
+  },
+  {
+    "id": "MT-2023-Q42",
+    "paperId": "GATE-MT-2023",
+    "year": 2023,
+    "number": 42,
+    "section": "MT",
+    "type": "MCQ",
+    "marks": 2,
+    "subject": "Extractive Metallurgy",
+    "topic": "Iron, Steel & Non-Ferrous Extraction",
+    "content": {
+      "format": "latex",
+      "text": "Match the processes in Column I with the corresponding applications in\nColumn II.\nColumn I\nColumn II\n(P) Fused salt electrolysis\n(1) Ironmaking\n(Q) Carbothermal reduction\n(2) Aluminium extraction\n(R) Oxidation-refining\n(3) Copper extraction\n(S) Matte converting                               (4) Steelmaking"
+    },
+    "answer": null,
+    "explanation": null,
+    "verificationStatus": "pending",
+    "verificationFlags": [
+      "missing_answer_key"
+    ],
+    "source": {
+      "pdf": "/papers/2023.pdf",
+      "page": 25
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": "P - 2, Q - 1, R - 4, S - 3"
+      },
+      {
+        "id": "B",
+        "text": "P - 4, Q - 3, R - 2, S - 1"
+      },
+      {
+        "id": "C",
+        "text": "P - 3, Q - 1, R - 4, S - 2"
+      },
+      {
+        "id": "D",
+        "text": "P - 2, Q - 4, R - 1, S - 3"
+      }
+    ]
+  },
+  {
+    "id": "MT-2023-Q43",
+    "paperId": "GATE-MT-2023",
+    "year": 2023,
+    "number": 43,
+    "section": "MT",
+    "type": "MCQ",
+    "marks": 2,
+    "subject": "Extractive Metallurgy",
+    "topic": "Iron, Steel & Non-Ferrous Extraction",
+    "content": {
+      "format": "latex",
+      "text": "Match Column I with Column II.\nColumn I\nColumn II\n(P) Gallium arsenide\n(1) Superconductor\n(Q) Barium titanate\n(2) Soft magnetic material\n(R) Iron - 4 wt.% silicon\n(3) Semiconductor\n(S) Yttrium-barium-copper oxide\n(4) Piezoelectric material"
+    },
+    "answer": null,
+    "explanation": null,
+    "verificationStatus": "pending",
+    "verificationFlags": [
+      "missing_answer_key"
+    ],
+    "source": {
+      "pdf": "/papers/2023.pdf",
+      "page": 26
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": "P - 3, Q - 4, R - 2, S - 1"
+      },
+      {
+        "id": "B",
+        "text": "P - 2, Q - 4, R - 3, S - 1"
+      },
+      {
+        "id": "C",
+        "text": "P - 3, Q - 2, R - 1, S - 4"
+      },
+      {
+        "id": "D",
+        "text": "P - 4, Q - 2, R - 1, S - 3\nMatch the plots in Section I with the corresponding functions in Section II."
+      }
+    ]
+  },
+  {
+    "id": "MT-2023-Q44",
+    "paperId": "GATE-MT-2023",
+    "year": 2023,
+    "number": 44,
+    "section": "MT",
+    "type": "MCQ",
+    "marks": 2,
+    "subject": "Metallurgical Engineering",
+    "topic": "Core Metallurgy",
+    "content": {
+      "format": "latex",
+      "text": "Section I\nSection II\n(1) y= ^{sin2x}\nx                                             (2) y= x sin^{2}x\n(3) y= ^{sinx}\nx                                               (4) y= x sinx",
+      "images": [
+        {
+          "src": "/questions/2023/images/q44_p27_clip1.png",
+          "alt": "GATE MT 2023 Question 44 (Page 27)",
+          "width": 1371,
+          "height": 1778
+        },
+        {
+          "src": "/questions/2023/images/q44_p28_clip2.png",
+          "alt": "GATE MT 2023 Question 44 (Page 28)",
+          "width": 1371,
+          "height": 124
+        }
+      ]
+    },
+    "answer": null,
+    "explanation": null,
+    "verificationStatus": "pending",
+    "verificationFlags": [
+      "missing_answer_key"
+    ],
+    "source": {
+      "pdf": "/papers/2023.pdf",
+      "page": 27
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": "P - 3, Q - 2, R - 4, S - 1"
+      },
+      {
+        "id": "B",
+        "text": "P - 2, Q - 3, R - 4, S - 1"
+      },
+      {
+        "id": "C",
+        "text": "P - 1, Q - 4, R - 3, S - 2"
+      },
+      {
+        "id": "D",
+        "text": "P - 2, Q - 3, R - 1, S - 4"
+      }
+    ]
+  },
+  {
+    "id": "MT-2023-Q45",
+    "paperId": "GATE-MT-2023",
+    "year": 2023,
+    "number": 45,
+    "section": "MT",
+    "type": "MCQ",
+    "marks": 2,
+    "subject": "Manufacturing Processes",
+    "topic": "Casting, Welding, Forming & NDT",
+    "content": {
+      "format": "latex",
+      "text": "Match the components in Column I with corresponding manufacturing processes in\nColumn II.\nColumn I\nColumn II\n(P) Crank shaft\n(1) Sheet metal forming\n(Q) Machine bed\n(2) Forging\n(R) Automobile brake pad\n(3) Casting\n(S) Beverage can\n(4) Powder metallurgy"
+    },
+    "answer": null,
+    "explanation": null,
+    "verificationStatus": "pending",
+    "verificationFlags": [
+      "missing_answer_key"
+    ],
+    "source": {
+      "pdf": "/papers/2023.pdf",
+      "page": 28
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": "P - 2, Q - 3, R - 4, S - 1"
+      },
+      {
+        "id": "B",
+        "text": "P - 3, Q - 4, R - 1, S - 2"
+      },
+      {
+        "id": "C",
+        "text": "P - 4, Q - 1, R - 3, S - 2"
+      },
+      {
+        "id": "D",
+        "text": "P - 2, Q - 3, R - 1, S - 4"
+      }
+    ]
+  },
+  {
+    "id": "MT-2023-Q46",
+    "paperId": "GATE-MT-2023",
+    "year": 2023,
+    "number": 46,
+    "section": "MT",
+    "type": "MCQ",
+    "marks": 2,
+    "subject": "Manufacturing Processes",
+    "topic": "Casting, Welding, Forming & NDT",
+    "content": {
+      "format": "latex",
+      "text": "Match the welding techniques in Column I with the most appropriate applications\nin Column II.\nColumn I\nColumn II\n(P) Submerged arc welding\n(1) Thick sections\n(Q) Electroslag welding\n(2) Surfacing and repair\n(R) Shielded metal arc welding\n(3) Thin sheets\n(S) Resistance spot welding\n(4) Flat position"
+    },
+    "answer": null,
+    "explanation": null,
+    "verificationStatus": "pending",
+    "verificationFlags": [
+      "missing_answer_key"
+    ],
+    "source": {
+      "pdf": "/papers/2023.pdf",
+      "page": 29
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": "P - 4, Q - 1, R - 2, S - 3"
+      },
+      {
+        "id": "B",
+        "text": "P - 3, Q - 2, R - 1, S - 4"
+      },
+      {
+        "id": "C",
+        "text": "P - 1, Q - 3, R - 4, S - 2"
+      },
+      {
+        "id": "D",
+        "text": "P - 2, Q - 4, R - 3, S - 1"
+      }
+    ]
+  },
+  {
+    "id": "MT-2023-Q47",
+    "paperId": "GATE-MT-2023",
+    "year": 2023,
+    "number": 47,
+    "section": "MT",
+    "type": "MCQ",
+    "marks": 2,
+    "subject": "Thermodynamics & Rate Processes",
+    "topic": "Metallurgical Thermodynamics",
+    "content": {
+      "format": "latex",
+      "text": "Concerning the chemical potentials of components in a binary system at constant\npressure, the correct statement(s) is/are"
+    },
+    "answer": null,
+    "explanation": null,
+    "verificationStatus": "pending",
+    "verificationFlags": [
+      "missing_answer_key"
+    ],
+    "source": {
+      "pdf": "/papers/2023.pdf",
+      "page": 29
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": "For single-phase equilibrium at a given temperature, chemical potentials of the\ncomponents change with alloy composition."
+      },
+      {
+        "id": "B",
+        "text": "For two-phase equilibrium at a given temperature, chemical potential of any\ncomponent in both phases is same."
+      },
+      {
+        "id": "C",
+        "text": "For two-phase equilibrium at a given temperature, chemical potentials of the\ncomponents change with alloy composition."
+      },
+      {
+        "id": "D",
+        "text": "For single-phase equilibrium of a given composition, chemical potentials of the\ncomponents do not change with temperature."
+      }
+    ]
+  },
+  {
+    "id": "MT-2023-Q48",
+    "paperId": "GATE-MT-2023",
+    "year": 2023,
+    "number": 48,
+    "section": "MT",
+    "type": "MCQ",
+    "marks": 2,
+    "subject": "Extractive Metallurgy",
+    "topic": "Iron, Steel & Non-Ferrous Extraction",
+    "content": {
+      "format": "latex",
+      "text": "Which of the following is/are the role(s) of coke in a blast furnace?"
+    },
+    "answer": null,
+    "explanation": null,
+    "verificationStatus": "pending",
+    "verificationFlags": [
+      "missing_answer_key"
+    ],
+    "source": {
+      "pdf": "/papers/2023.pdf",
+      "page": 30
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": "reducing agent"
+      },
+      {
+        "id": "B",
+        "text": "heat source"
+      },
+      {
+        "id": "C",
+        "text": "gas permeable medium"
+      },
+      {
+        "id": "D",
+        "text": "flux"
+      }
+    ]
+  },
+  {
+    "id": "MT-2023-Q49",
+    "paperId": "GATE-MT-2023",
+    "year": 2023,
+    "number": 49,
+    "section": "MT",
+    "type": "MCQ",
+    "marks": 2,
+    "subject": "Metallurgical Engineering",
+    "topic": "Core Metallurgy",
+    "content": {
+      "format": "latex",
+      "text": "Identify the INCORRECT statement(s)"
+    },
+    "answer": null,
+    "explanation": null,
+    "verificationStatus": "pending",
+    "verificationFlags": [
+      "missing_answer_key"
+    ],
+    "source": {
+      "pdf": "/papers/2023.pdf",
+      "page": 30
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": "Calcination is typically exothermic and roasting is usually endothermic."
+      },
+      {
+        "id": "B",
+        "text": "Coking of coal is carried out in a shaft furnace."
+      },
+      {
+        "id": "C",
+        "text": "The aims of extractive metallurgy processing are separation, compound formation,\nmetal production, and metal purification."
+      },
+      {
+        "id": "D",
+        "text": "The secondary steelmaking offers steel cleanliness, composition adjustments, and\ntemperature adjustments."
+      }
+    ]
+  },
+  {
+    "id": "MT-2023-Q50",
+    "paperId": "GATE-MT-2023",
+    "year": 2023,
+    "number": 50,
+    "section": "MT",
+    "type": "MCQ",
+    "marks": 2,
+    "subject": "Metallurgical Engineering",
+    "topic": "Core Metallurgy",
+    "content": {
+      "format": "latex",
+      "text": "For the given schematic TTT diagram of an eutectoid steel, the following\nstatement(s) is/are true for the heat treatment schedules HT-1, HT-2, and HT-3.",
+      "images": [
+        {
+          "src": "/questions/2023/images/q50_p31_1.jpeg",
+          "alt": "Diagram for GATE MT 2023 Question 50",
+          "width": 769,
+          "height": 771
+        }
+      ]
+    },
+    "answer": null,
+    "explanation": null,
+    "verificationStatus": "pending",
+    "verificationFlags": [
+      "missing_answer_key"
+    ],
+    "source": {
+      "pdf": "/papers/2023.pdf",
+      "page": 31
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": "HT-3 leads to the formation of a pearlite microstructure"
+      },
+      {
+        "id": "B",
+        "text": "HT-1 leads to a predominantly martensite microstructure"
+      },
+      {
+        "id": "C",
+        "text": "HT-2 leads to a bainite microstructure"
+      },
+      {
+        "id": "D",
+        "text": "HT-3 leads to a mixture of pearlite and bainite microstructure"
+      }
+    ]
+  },
+  {
+    "id": "MT-2023-Q51",
+    "paperId": "GATE-MT-2023",
+    "year": 2023,
+    "number": 51,
+    "section": "MT",
+    "type": "MCQ",
+    "marks": 2,
+    "subject": "Physical Metallurgy",
+    "topic": "Crystal Structures & Phase Diagrams",
+    "content": {
+      "format": "latex",
+      "text": "A dislocation loop PQRSTU is on the (111) plane of a cubic single crystal with\n1\n6 [1̅21̅]. The dislocation segments 𝐏𝐔⃗⃗⃗⃗⃗  and 𝐏𝐐⃗⃗⃗⃗⃗  are parallel to [01̅1]\nBurgers vector\nand [11̅0] directions, respectively.\nThe correct statement(s) is/are\nDislocation segment PQ is mixed in character.",
+      "images": [
+        {
+          "src": "/questions/2023/images/q51_p32_1.jpeg",
+          "alt": "Diagram for GATE MT 2023 Question 51",
+          "width": 993,
+          "height": 362
+        }
+      ]
+    },
+    "answer": null,
+    "explanation": null,
+    "verificationStatus": "pending",
+    "verificationFlags": [
+      "missing_answer_key"
+    ],
+    "source": {
+      "pdf": "/papers/2023.pdf",
+      "page": 32
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": "Dislocation segment UT is screw in character."
+      },
+      {
+        "id": "B",
+        "text": "Dislocation segment PU is mixed in character."
+      },
+      {
+        "id": "C",
+        "text": "Dislocation segment QR is edge in character."
+      },
+      {
+        "id": "D",
+        "text": ""
+      }
+    ]
+  },
+  {
+    "id": "MT-2023-Q52",
+    "paperId": "GATE-MT-2023",
+    "year": 2023,
+    "number": 52,
+    "section": "MT",
+    "type": "MCQ",
+    "marks": 2,
+    "subject": "Manufacturing Processes",
+    "topic": "Casting, Welding, Forming & NDT",
+    "content": {
+      "format": "latex",
+      "text": "Compared to top gating, the effect(s) of bottom gating in sand mold casting is/are"
+    },
+    "answer": null,
+    "explanation": null,
+    "verificationStatus": "pending",
+    "verificationFlags": [
+      "missing_answer_key"
+    ],
+    "source": {
+      "pdf": "/papers/2023.pdf",
+      "page": 33
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": "reduced melt oxidation"
+      },
+      {
+        "id": "B",
+        "text": "reduced mold erosion"
+      },
+      {
+        "id": "C",
+        "text": "enhanced melt oxidation"
+      },
+      {
+        "id": "D",
+        "text": "enhanced mold erosion"
+      }
+    ]
+  },
+  {
+    "id": "MT-2023-Q53",
+    "paperId": "GATE-MT-2023",
+    "year": 2023,
+    "number": 53,
+    "section": "MT",
+    "type": "MCQ",
+    "marks": 2,
+    "subject": "Manufacturing Processes",
+    "topic": "Casting, Welding, Forming & NDT",
+    "content": {
+      "format": "latex",
+      "text": "Choose the correct statement(s) in the context of fusion welding of austenitic\nstainless steel containing about 0.06 wt.% carbon."
+    },
+    "answer": null,
+    "explanation": null,
+    "verificationStatus": "pending",
+    "verificationFlags": [
+      "missing_answer_key"
+    ],
+    "source": {
+      "pdf": "/papers/2023.pdf",
+      "page": 33
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": "Corrosion resistance of heat affected zone is poorer than base material."
+      },
+      {
+        "id": "B",
+        "text": "Corrosion resistance of heat affected zone is superior than fusion zone."
+      },
+      {
+        "id": "C",
+        "text": "Corrosion resistance of heat affected zone is same as fusion zone."
+      },
+      {
+        "id": "D",
+        "text": "Corrosion resistance is same for fusion zone, heat affected zone, and base material."
+      }
+    ]
+  },
+  {
+    "id": "MT-2023-Q54",
+    "paperId": "GATE-MT-2023",
+    "year": 2023,
+    "number": 54,
+    "section": "MT",
+    "type": "NAT",
+    "marks": 2,
+    "subject": "Metallurgical Engineering",
+    "topic": "Core Metallurgy",
+    "content": {
+      "format": "latex",
+      "text": "For the equation\nx+ 3\n3x+ 4\n4x+ 5\n[Equation / expression shown in attached figure]\nthe value of x is____________(in integer).",
+      "images": [
+        {
+          "src": "/questions/2023/images/q54_p34_clip1.png",
+          "alt": "GATE MT 2023 Question 54 (Page 34)",
+          "width": 1371,
+          "height": 476
+        }
+      ]
+    },
+    "answer": null,
+    "explanation": null,
+    "verificationStatus": "pending",
+    "verificationFlags": [
+      "missing_answer_key"
+    ],
+    "source": {
+      "pdf": "/papers/2023.pdf",
+      "page": 34
+    }
+  },
+  {
+    "id": "MT-2023-Q55",
+    "paperId": "GATE-MT-2023",
+    "year": 2023,
+    "number": 55,
+    "section": "MT",
+    "type": "NAT",
+    "marks": 2,
+    "subject": "Thermodynamics & Rate Processes",
+    "topic": "Metallurgical Thermodynamics",
+    "content": {
+      "format": "latex",
+      "text": "Enthalpy of formation of an A-B regular solution containing 80 atomic percent A is\n3.36 kJ mol^{-1}. The activity coefficient of A at 500 K for the solution containing\n40 atomic percent A is ____________(round off to 1 decimal place).\nGiven: Universal gas constant, R = 8.314 J mol^{-1}K^{-1}"
+    },
+    "answer": null,
+    "explanation": null,
+    "verificationStatus": "pending",
+    "verificationFlags": [
+      "missing_answer_key"
+    ],
+    "source": {
+      "pdf": "/papers/2023.pdf",
+      "page": 34
+    }
+  },
+  {
+    "id": "MT-2023-Q56",
+    "paperId": "GATE-MT-2023",
+    "year": 2023,
+    "number": 56,
+    "section": "MT",
+    "type": "NAT",
+    "marks": 2,
+    "subject": "Mechanical Metallurgy",
+    "topic": "Deformation, Fracture & Testing",
+    "content": {
+      "format": "latex",
+      "text": "A thin plate is loaded in plane stress condition with\n𝜎xx = 110 MPa,  𝜎yy = -50 MPa,  𝜏xy= -70 MPa\nThe maximum principal stress in MPa is ____________\n(round off to nearest integer)."
+    },
+    "answer": null,
+    "explanation": null,
+    "verificationStatus": "pending",
+    "verificationFlags": [
+      "missing_answer_key"
+    ],
+    "source": {
+      "pdf": "/papers/2023.pdf",
+      "page": 34
+    }
+  },
+  {
+    "id": "MT-2023-Q57",
+    "paperId": "GATE-MT-2023",
+    "year": 2023,
+    "number": 57,
+    "section": "MT",
+    "type": "NAT",
+    "marks": 2,
+    "subject": "Metallurgical Engineering",
+    "topic": "Core Metallurgy",
+    "content": {
+      "format": "latex",
+      "text": "A chimney as shown in the figure requires to have natural draft (pressure difference\nbetween the furnace and the bottom of chimney, P0 - P1) of 1.0133 × 10^{3} Pa.\nGiven: acceleration due to gravity, g = 9.81 m s^{-2}\nAssume densities of air and flue do not change along the chimney height. Neglect\nfrictional energy loss and kinetic energy difference at the bottom and top of the\nchimney.\nIf the density difference between the air and flue is 0.5 kg m^{-3}, the minimum\nheight (h) of the chimney in meters is____________ (round off to nearest integer).",
+      "images": [
+        {
+          "src": "/questions/2023/images/q57_p35_clip1.png",
+          "alt": "GATE MT 2023 Question 57 (Page 35)",
+          "width": 1371,
+          "height": 1778
+        },
+        {
+          "src": "/questions/2023/images/q57_p36_clip2.png",
+          "alt": "GATE MT 2023 Question 57 (Page 36)",
+          "width": 1371,
+          "height": 123
+        }
+      ]
+    },
+    "answer": null,
+    "explanation": null,
+    "verificationStatus": "pending",
+    "verificationFlags": [
+      "missing_answer_key"
+    ],
+    "source": {
+      "pdf": "/papers/2023.pdf",
+      "page": 35
+    }
+  },
+  {
+    "id": "MT-2023-Q58",
+    "paperId": "GATE-MT-2023",
+    "year": 2023,
+    "number": 58,
+    "section": "MT",
+    "type": "NAT",
+    "marks": 2,
+    "subject": "Metallurgical Engineering",
+    "topic": "Core Metallurgy",
+    "content": {
+      "format": "latex",
+      "text": "Two circular surfaces A and B with the values of emissivity ε, temperature T, and\nrespective view factors are shown in the figure. Consider heat radiation only\nbetween surfaces A and B.\nGiven: Stefan-Boltzmann constant, 𝜎= 5.67 × 10^{-8} Wm^{-2}K^{-4}\nNet heat flow rate by radiation from surface A in kW is____________\n(round off to 1 decimal place).",
+      "images": [
+        {
+          "src": "/questions/2023/images/q58_p36_clip1.png",
+          "alt": "GATE MT 2023 Question 58 (Page 36)",
+          "width": 1371,
+          "height": 957
+        }
+      ]
+    },
+    "answer": null,
+    "explanation": null,
+    "verificationStatus": "pending",
+    "verificationFlags": [
+      "missing_answer_key"
+    ],
+    "source": {
+      "pdf": "/papers/2023.pdf",
+      "page": 36
+    }
+  },
+  {
+    "id": "MT-2023-Q59",
+    "paperId": "GATE-MT-2023",
+    "year": 2023,
+    "number": 59,
+    "section": "MT",
+    "type": "NAT",
+    "marks": 2,
+    "subject": "Extractive Metallurgy",
+    "topic": "Iron, Steel & Non-Ferrous Extraction",
+    "content": {
+      "format": "latex",
+      "text": "Copper ore assaying 10 wt.% Cu is fed to a concentration plant at the rate of\n100 tons/h. If the grades of concentrate and tailing are 30 wt.% Cu and 1 wt.% Cu,\nrespectively, the percentage recovery of copper in concentrate is ____________\n(round off to nearest integer).\nGiven:1 ton = 1000 kg"
+    },
+    "answer": null,
+    "explanation": null,
+    "verificationStatus": "pending",
+    "verificationFlags": [
+      "missing_answer_key"
+    ],
+    "source": {
+      "pdf": "/papers/2023.pdf",
+      "page": 36
+    }
+  },
+  {
+    "id": "MT-2023-Q60",
+    "paperId": "GATE-MT-2023",
+    "year": 2023,
+    "number": 60,
+    "section": "MT",
+    "type": "NAT",
+    "marks": 2,
+    "subject": "Physical Metallurgy",
+    "topic": "Crystal Structures & Phase Diagrams",
+    "content": {
+      "format": "latex",
+      "text": "Diffraction pattern of a polycrystalline BCC metal is obtained using monochromatic\nX-rays of wavelength 0.25 nm. If the first peak occurs at Bragg angle ( θ ) of 30°,\nthen the radius of the metal atom in nm is ____________\n(round off to 2 decimal places)."
+    },
+    "answer": null,
+    "explanation": null,
+    "verificationStatus": "pending",
+    "verificationFlags": [
+      "missing_answer_key"
+    ],
+    "source": {
+      "pdf": "/papers/2023.pdf",
+      "page": 36
+    }
+  },
+  {
+    "id": "MT-2023-Q61",
+    "paperId": "GATE-MT-2023",
+    "year": 2023,
+    "number": 61,
+    "section": "MT",
+    "type": "NAT",
+    "marks": 2,
+    "subject": "Physical Metallurgy",
+    "topic": "Crystal Structures & Phase Diagrams",
+    "content": {
+      "format": "latex",
+      "text": "The alloy A (given in the phase diagram) is cooled slowly from the liquid state to\njust below the eutectic temperature. The ratio of weight fractions of pro-eutectic α\nto eutectic α is ____________ (round off to 1 decimal place).",
+      "images": [
+        {
+          "src": "/questions/2023/images/q61_p37_1.jpeg",
+          "alt": "Diagram for GATE MT 2023 Question 61",
+          "width": 842,
+          "height": 745
+        }
+      ]
+    },
+    "answer": null,
+    "explanation": null,
+    "verificationStatus": "pending",
+    "verificationFlags": [
+      "missing_answer_key"
+    ],
+    "source": {
+      "pdf": "/papers/2023.pdf",
+      "page": 37
+    }
+  },
+  {
+    "id": "MT-2023-Q62",
+    "paperId": "GATE-MT-2023",
+    "year": 2023,
+    "number": 62,
+    "section": "MT",
+    "type": "NAT",
+    "marks": 2,
+    "subject": "Extractive Metallurgy",
+    "topic": "Iron, Steel & Non-Ferrous Extraction",
+    "content": {
+      "format": "latex",
+      "text": "In an aqueous solution of Fe^{2+} ions with concentration of 10^{-4} M at 298 K and\natmospheric pressure, the reduction potential of Fe in volt is ____________\n(round off to 2 decimal places).\n°\n= -0.44 V\n            Faraday’s constant, F = 96500 C per mole of electrons\n            Universal gas constant, R = 8.314 J mol^{-1}K^{-1}\nGiven: Standard reduction potential, EFe2+/Fe"
+    },
+    "answer": null,
+    "explanation": null,
+    "verificationStatus": "pending",
+    "verificationFlags": [
+      "missing_answer_key"
+    ],
+    "source": {
+      "pdf": "/papers/2023.pdf",
+      "page": 37
+    }
+  },
+  {
+    "id": "MT-2023-Q63",
+    "paperId": "GATE-MT-2023",
+    "year": 2023,
+    "number": 63,
+    "section": "MT",
+    "type": "NAT",
+    "marks": 2,
+    "subject": "Mechanical Metallurgy",
+    "topic": "Deformation, Fracture & Testing",
+    "content": {
+      "format": "latex",
+      "text": "Strain hardening behavior of an alloy is given by 𝜎 = 1100 𝜀^{0.3} , where 𝜎 and 𝜀\nare true stress and true strain, respectively. The alloy is cold drawn to an unknown\namount of strain, followed by tensile testing. If the tensile test showed\n10 % reduction in area at maximum load, then the unknown amount of strain from\nprior cold work is ____________ (round off to 2 decimal places)."
+    },
+    "answer": null,
+    "explanation": null,
+    "verificationStatus": "pending",
+    "verificationFlags": [
+      "missing_answer_key"
+    ],
+    "source": {
+      "pdf": "/papers/2023.pdf",
+      "page": 37
+    }
+  },
+  {
+    "id": "MT-2023-Q64",
+    "paperId": "GATE-MT-2023",
+    "year": 2023,
+    "number": 64,
+    "section": "MT",
+    "type": "NAT",
+    "marks": 2,
+    "subject": "Mechanical Metallurgy",
+    "topic": "Deformation, Fracture & Testing",
+    "content": {
+      "format": "latex",
+      "text": "A specimen containing maximum initial surface crack of size 1.5 mm is subjected to\ncyclic loading with 𝜎max= 300 MPa and 𝜎min= 0 MPa. Assuming specimen\ngeometric factor of 1, and referring to the given figure, the crack growth rate\nin µm cycle^{-1} is ____________ (round off to nearest integer).\nGiven: N = number of cycles\n            a = crack length\n            R = stress ratio\n           ΔK = stress intensity range",
+      "images": [
+        {
+          "src": "/questions/2023/images/q64_p38_1.jpeg",
+          "alt": "Diagram for GATE MT 2023 Question 64",
+          "width": 918,
+          "height": 676
+        }
+      ]
+    },
+    "answer": null,
+    "explanation": null,
+    "verificationStatus": "pending",
+    "verificationFlags": [
+      "missing_answer_key"
+    ],
+    "source": {
+      "pdf": "/papers/2023.pdf",
+      "page": 38
+    }
+  },
+  {
+    "id": "MT-2023-Q65",
+    "paperId": "GATE-MT-2023",
+    "year": 2023,
+    "number": 65,
+    "section": "MT",
+    "type": "NAT",
+    "marks": 2,
+    "subject": "Extractive Metallurgy",
+    "topic": "Iron, Steel & Non-Ferrous Extraction",
+    "content": {
+      "format": "latex",
+      "text": "A 200 mm thick slab is rolled using 500 mm diameter rolls under cold rolling and\nhot rolling conditions, separately. The coefficient of friction is 0.04 in cold rolling\nand 0.4 in hot rolling. The ratio of maximum possible thickness reduction in cold\nrolling to that in hot rolling is ____________ (round off to 2 decimal places).\nEND OF QUESTION PAPER"
+    },
+    "answer": null,
+    "explanation": null,
+    "verificationStatus": "pending",
+    "verificationFlags": [
+      "missing_answer_key"
+    ],
+    "source": {
+      "pdf": "/papers/2023.pdf",
+      "page": 38
+    }
+  }
+]
