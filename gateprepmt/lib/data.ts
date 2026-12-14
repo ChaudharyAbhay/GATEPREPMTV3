@@ -63,8 +63,14 @@ export function getPaperCatalog(): PaperMetadata[] {
     if (rawMeta) {
       const meta = validatePaperMetadata(rawMeta);
       if (meta) {
+        const questions = getQuestionsForYear(year);
+        const verifiedKeysCount =
+          questions.length > 0
+            ? questions.filter((q) => q.answer !== null).length
+            : null;
         catalog.push({
           ...meta,
+          verifiedKeysCount,
           pdfUrl: meta.pdfUrl ?? pdfUrl,
         });
         continue;
@@ -79,6 +85,7 @@ export function getPaperCatalog(): PaperMetadata[] {
       durationMinutes: 180,
       totalQuestions: null,
       totalMarks: null,
+      verifiedKeysCount: null,
       pdfUrl,
       availabilityStatus: "unavailable",
       markingScheme: DEFAULT_MARKING_SCHEME,

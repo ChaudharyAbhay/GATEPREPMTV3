@@ -8,6 +8,7 @@ import { QuestionPalette } from "@/components/cbt/question-palette";
 import { ExamControls } from "@/components/cbt/exam-controls";
 import { SubmitDialog } from "@/components/cbt/submit-dialog";
 import { ScientificCalculator } from "@/components/cbt/scientific-calculator";
+import { QuestionPaperModal } from "@/components/cbt/question-paper-modal";
 import {
   Sheet,
   SheetContent,
@@ -99,6 +100,7 @@ function CBTExamSession({ paper }: CBTExamProps) {
   const [submitting, setSubmitting] = useState(false);
   const [mobilePaletteOpen, setMobilePaletteOpen] = useState(false);
   const [calcOpen, setCalcOpen] = useState(false);
+  const [paperModalOpen, setPaperModalOpen] = useState(false);
   const [fontSize, setFontSize] = useState<ExamFontSize>("base");
   const submittingRef = useRef(false);
 
@@ -334,7 +336,7 @@ function CBTExamSession({ paper }: CBTExamProps) {
   }, [attempt, finalizeAndRedirect]);
 
   useEffect(() => {
-    if (attempt.submitted || submitting || submitOpen || calcOpen) return;
+    if (attempt.submitted || submitting || submitOpen || calcOpen || paperModalOpen) return;
 
     const handleKeyDown = (e: KeyboardEvent) => {
       const target = e.target as HTMLElement | null;
@@ -369,6 +371,7 @@ function CBTExamSession({ paper }: CBTExamProps) {
     submitting,
     submitOpen,
     calcOpen,
+    paperModalOpen,
     handleSaveAndNext,
     handleMarkForReviewAndNext,
     navigateToIndex,
@@ -416,6 +419,7 @@ function CBTExamSession({ paper }: CBTExamProps) {
         fontSize={fontSize}
         onChangeFontSize={setFontSize}
         onOpenCalculator={() => setCalcOpen(true)}
+        onOpenQuestionPaper={() => setPaperModalOpen(true)}
         onTimeout={handleTimeout}
         onToggleMobilePalette={() => setMobilePaletteOpen(true)}
       />
@@ -482,6 +486,15 @@ function CBTExamSession({ paper }: CBTExamProps) {
       </Sheet>
 
       <ScientificCalculator open={calcOpen} onOpenChange={setCalcOpen} />
+
+      <QuestionPaperModal
+        open={paperModalOpen}
+        onOpenChange={setPaperModalOpen}
+        year={paper.year}
+        questions={paper.questions}
+        statuses={attempt.statuses}
+        onSelectQuestion={navigateToIndex}
+      />
 
       <SubmitDialog
         open={submitOpen}

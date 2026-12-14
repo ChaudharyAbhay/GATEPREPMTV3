@@ -84,6 +84,7 @@ export interface PaperMetadata {
   durationMinutes: number;
   totalQuestions: number | null;
   totalMarks: number | null;
+  verifiedKeysCount?: number | null;
   pdfUrl: string | null;
   availabilityStatus: PaperAvailability;
   isSampleFixture?: boolean;

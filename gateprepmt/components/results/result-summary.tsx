@@ -1,4 +1,4 @@
-import React from "react";
+import React, { useMemo } from "react";
 import Link from "next/link";
 import {
   Award,
@@ -9,6 +9,7 @@ import {
   RotateCcw,
   FileText,
   HelpCircle,
+  TrendingDown,
 } from "lucide-react";
 import {
   Card,
@@ -21,7 +22,7 @@ import { Badge } from "@/components/ui/badge";
 import { Button } from "@/components/ui/button";
 import { Progress } from "@/components/ui/progress";
 import { formatMarks } from "@/lib/utils";
-import type { ExamResultSummary } from "@/types/exam";
+import type { ExamResultSummary, QuestionType } from "@/types/exam";
 
 interface ResultSummaryProps {
   result: ExamResultSummary;
@@ -34,6 +35,47 @@ export function ResultSummary({ result }: ResultSummaryProps) {
     effectiveMax > 0
       ? Math.max(0, Math.min(100, (result.marksObtained / effectiveMax) * 100))
       : 0;
+
+  const breakdown = useMemo(() => {
+    const byType: Record<
+      QuestionType,
+      { total: number; correct: number; incorrect: number; marks: number; maxMarks: number }
+    > = {
+      MCQ: { total: 0, correct: 0, incorrect: 0, marks: 0, maxMarks: 0 },
+      MSQ: { total: 0, correct: 0, incorrect: 0, marks: 0, maxMarks: 0 },
+      NAT: { total: 0, correct: 0, incorrect: 0, marks: 0, maxMarks: 0 },
+    };
+
+    const bySection = {
+      GA: { label: "General Aptitude (GA)", total: 0, correct: 0, marks: 0, maxMarks: 0 },
+      MT: { label: "Metallurgical Engg. (MT)", total: 0, correct: 0, marks: 0, maxMarks: 0 },
+    };
+
+    let negativeLost = 0;
+
+    for (const ev of result.evaluations) {
+      const t = byType[ev.question.type];
+      t.total += 1;
+      t.maxMarks += ev.maxMarks;
+      t.marks += ev.marksAwarded;
+      if (ev.status === "correct") t.correct += 1;
+      if (ev.status === "incorrect") t.incorrect += 1;
+
+      if (ev.marksAwarded < 0) {
+        negativeLost += Math.abs(ev.marksAwarded);
+      }
+
+      const secKey =
+        ev.question.section === "GA" || ev.question.number <= 10 ? "GA" : "MT";
+      const sec = bySection[secKey];
+      sec.total += 1;
+      sec.maxMarks += ev.maxMarks;
+      sec.marks += ev.marksAwarded;
+      if (ev.status === "correct") sec.correct += 1;
+    }
+
+    return { byType, bySection, negativeLost };
+  }, [result.evaluations]);
 
   return (
     <Card>
@@ -79,7 +121,7 @@ export function ResultSummary({ result }: ResultSummaryProps) {
         </div>
       </CardHeader>
 
-      <CardContent className="space-y-5 pt-6">
+      <CardContent className="space-y-6 pt-6">
         <div className="grid grid-cols-2 gap-3 sm:grid-cols-3 lg:grid-cols-6">
           <div className="rounded-lg border border-border bg-muted/40 p-3">
             <p className="flex items-center gap-1 text-xs text-muted-foreground">
@@ -136,11 +178,22 @@ export function ResultSummary({ result }: ResultSummaryProps) {
 
           <div className="rounded-lg border border-border bg-muted/40 p-3">
             <p className="flex items-center gap-1 text-xs text-muted-foreground">
-              <MinusCircle className="h-3.5 w-3.5" />
-              Unanswered
+              {breakdown.negativeLost > 0 ? (
+                <>
+                  <TrendingDown className="h-3.5 w-3.5 text-red-500" />
+                  Negative Lost
+                </>
+              ) : (
+                <>
+                  <MinusCircle className="h-3.5 w-3.5" />
+                  Unanswered
+                </>
+              )}
             </p>
             <p className="mt-1 font-mono text-lg font-semibold">
-              {result.unansweredCount}
+              {breakdown.negativeLost > 0
+                ? `-${formatMarks(breakdown.negativeLost)}`
+                : result.unansweredCount}
             </p>
           </div>
         </div>
@@ -157,6 +210,68 @@ export function ResultSummary({ result }: ResultSummaryProps) {
             </span>
           </div>
           <Progress value={scorePct} />
+        </div>
+
+        <div className="grid gap-4 md:grid-cols-2">
+          <div className="rounded-lg border border-border bg-muted/25 p-4 space-y-2.5">
+            <h3 className="text-xs font-semibold uppercase tracking-wider text-muted-foreground">
+              Breakdown by Question Type
+            </h3>
+            <div className="grid grid-cols-3 gap-2 text-xs">
+              {(["MCQ", "MSQ", "NAT"] as const).map((qt) => {
+                const row = breakdown.byType[qt];
+                if (row.total === 0) return null;
+                return (
+                  <div
+                    key={qt}
+                    className="rounded-md border border-border bg-card p-2.5"
+                  >
+                    <p className="font-semibold text-foreground">{qt}</p>
+                    <p className="mt-1 font-mono text-sm font-semibold">
+                      {formatMarks(row.marks)}
+                      <span className="text-[11px] font-normal text-muted-foreground">
+                        /{row.maxMarks}
+                      </span>
+                    </p>
+                    <p className="mt-0.5 text-[11px] text-muted-foreground">
+                      {row.correct}✓ · {row.incorrect}✗
+                    </p>
+                  </div>
+                );
+              })}
+            </div>
+          </div>
+
+          <div className="rounded-lg border border-border bg-muted/25 p-4 space-y-2.5">
+            <h3 className="text-xs font-semibold uppercase tracking-wider text-muted-foreground">
+              Breakdown by Section
+            </h3>
+            <div className="grid grid-cols-2 gap-2 text-xs">
+              {(["GA", "MT"] as const).map((sk) => {
+                const sec = breakdown.bySection[sk];
+                if (sec.total === 0) return null;
+                return (
+                  <div
+                    key={sk}
+                    className="rounded-md border border-border bg-card p-2.5"
+                  >
+                    <p className="font-semibold text-foreground truncate">
+                      {sec.label}
+                    </p>
+                    <p className="mt-1 font-mono text-sm font-semibold">
+                      {formatMarks(sec.marks)}
+                      <span className="text-[11px] font-normal text-muted-foreground">
+                        /{sec.maxMarks}
+                      </span>
+                    </p>
+                    <p className="mt-0.5 text-[11px] text-muted-foreground">
+                      {sec.correct}/{sec.total} correct
+                    </p>
+                  </div>
+                );
+              })}
+            </div>
+          </div>
         </div>
 
         {result.unverifiedCount > 0 && (

@@ -1,5 +1,13 @@
 import Link from "next/link";
-import { Clock, FileQuestion, Award, Play, Info } from "lucide-react";
+import {
+  Clock,
+  FileQuestion,
+  Award,
+  Play,
+  Info,
+  KeyRound,
+  RotateCw,
+} from "lucide-react";
 import {
   Card,
   CardContent,
@@ -15,15 +23,19 @@ import type { PaperMetadata } from "@/types/exam";
 
 interface PaperCardProps {
   paper: PaperMetadata;
+  hasActiveAttempt?: boolean;
 }
 
-export function PaperCard({ paper }: PaperCardProps) {
+export function PaperCard({ paper, hasActiveAttempt = false }: PaperCardProps) {
   const isCbtAvailable =
     paper.availabilityStatus === "available" ||
     paper.availabilityStatus === "sample";
 
+  const keysCount = paper.verifiedKeysCount ?? 0;
+  const totalQs = paper.totalQuestions ?? 0;
+
   return (
-    <Card className="flex flex-col justify-between transition-shadow hover:shadow-sm">
+    <Card className="flex flex-col justify-between transition-all duration-150 hover:-translate-y-0.5 hover:border-primary/50 hover:shadow-md">
       <CardHeader className="pb-3">
         <div className="flex items-start justify-between gap-2">
           <div>
@@ -34,17 +46,25 @@ export function PaperCard({ paper }: PaperCardProps) {
               {paper.subject}
             </CardDescription>
           </div>
-          {paper.availabilityStatus === "available" ? (
-            <Badge variant="success">CBT Ready</Badge>
-          ) : paper.availabilityStatus === "sample" ? (
-            <Badge variant="warning">Sample Fixture</Badge>
-          ) : (
-            <Badge variant="secondary">CBT Pending</Badge>
-          )}
+          <div className="flex flex-wrap items-center justify-end gap-1.5">
+            {hasActiveAttempt && (
+              <Badge variant="info" className="gap-1">
+                <RotateCw className="h-3 w-3" />
+                In Progress
+              </Badge>
+            )}
+            {paper.availabilityStatus === "available" ? (
+              <Badge variant="success">CBT Ready</Badge>
+            ) : paper.availabilityStatus === "sample" ? (
+              <Badge variant="warning">Sample Fixture</Badge>
+            ) : (
+              <Badge variant="secondary">CBT Pending</Badge>
+            )}
+          </div>
         </div>
       </CardHeader>
 
-      <CardContent className="space-y-2 pb-4 text-xs">
+      <CardContent className="space-y-2.5 pb-4 text-xs">
         <div className="grid grid-cols-3 gap-2 rounded-md border border-border bg-muted/40 p-2.5">
           <div>
             <span className="flex items-center gap-1 text-muted-foreground">
@@ -75,7 +95,21 @@ export function PaperCard({ paper }: PaperCardProps) {
           </div>
         </div>
 
-        {!isCbtAvailable && (
+        {isCbtAvailable ? (
+          <div className="flex items-center gap-1.5 text-[11px] text-muted-foreground">
+            <KeyRound className="h-3.5 w-3.5 shrink-0 text-primary" />
+            {keysCount > 0 ? (
+              <span>
+                <strong className="font-mono text-foreground">
+                  {keysCount}/{totalQs}
+                </strong>{" "}
+                answer keys verified
+              </span>
+            ) : (
+              <span>Practice Mode · Answer keys pending</span>
+            )}
+          </div>
+        ) : (
           <p className="flex items-start gap-1.5 text-muted-foreground">
             <Info className="h-3.5 w-3.5 mt-0.5 shrink-0" />
             <span>
@@ -89,10 +123,20 @@ export function PaperCard({ paper }: PaperCardProps) {
       <CardFooter className="flex flex-wrap items-center justify-between gap-2 pt-0">
         <div className="flex items-center gap-2">
           {isCbtAvailable ? (
-            <Button asChild size="sm">
-              <Link href={`/papers/${paper.year}/instructions`}>
+            <Button
+              asChild
+              size="sm"
+              variant={hasActiveAttempt ? "success" : "default"}
+            >
+              <Link
+                href={
+                  hasActiveAttempt
+                    ? `/papers/${paper.year}/test`
+                    : `/papers/${paper.year}/instructions`
+                }
+              >
                 <Play className="h-3.5 w-3.5" />
-                Start Test
+                {hasActiveAttempt ? "Resume Test" : "Start Test"}
               </Link>
             </Button>
           ) : (

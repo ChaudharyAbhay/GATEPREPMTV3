@@ -2,9 +2,9 @@
 
 import React, { useEffect, useRef, useState, useSyncExternalStore } from "react";
 import Link from "next/link";
+import Image from "next/image";
 import { usePathname, useRouter } from "next/navigation";
 import {
-  Atom,
   Check,
   LogIn,
   LogOut,
@@ -147,11 +147,16 @@ export function Navbar() {
           <div className="flex items-center gap-4 lg:gap-6">
             <Link
               href="/"
-              className="flex items-center gap-2 rounded-full pr-1 font-semibold tracking-tight text-foreground"
+              className="flex items-center gap-2.5 rounded-full pr-1 font-semibold tracking-tight text-foreground"
             >
-              <span className="flex h-8 w-8 items-center justify-center rounded-full bg-primary text-primary-foreground shadow-xs">
-                <Atom className="h-4 w-4" />
-              </span>
+              <Image
+                src="/logo-mark.png"
+                alt="GATE MT Logo"
+                width={36}
+                height={36}
+                priority
+                className="h-8 w-8 shrink-0 rounded-lg object-cover shadow-xs ring-1 ring-border/50"
+              />
               <span className="text-sm sm:text-base">GATE MT</span>
             </Link>
 
@@ -316,8 +321,14 @@ export function Navbar() {
               </SheetTrigger>
               <SheetContent side="right" className="w-72">
                 <SheetHeader>
-                  <SheetTitle className="flex items-center gap-2">
-                    <Atom className="h-4 w-4 text-primary" />
+                  <SheetTitle className="flex items-center gap-2.5">
+                    <Image
+                      src="/logo-mark.png"
+                      alt="GATE MT Logo"
+                      width={28}
+                      height={28}
+                      className="h-7 w-7 shrink-0 rounded-md object-cover shadow-xs ring-1 ring-border/50"
+                    />
                     GATE MT
                   </SheetTitle>
                 </SheetHeader>

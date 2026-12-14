@@ -3,10 +3,11 @@
 import React, { useMemo, useState } from "react";
 import Link from "next/link";
 import { useSearchParams, useRouter } from "next/navigation";
-import { ArrowLeft, Bookmark, Trash2 } from "lucide-react";
+import { ArrowLeft, Bookmark, Trash2, X } from "lucide-react";
 import { toast } from "sonner";
 import { Button } from "@/components/ui/button";
 import { Badge } from "@/components/ui/badge";
+import { BackToTop } from "@/components/ui/back-to-top";
 import { Progress } from "@/components/ui/progress";
 import { ProgressRing } from "@/components/ui/progress-ring";
 import {
@@ -75,7 +76,7 @@ const SUBJECT_DESCRIPTIONS: Record<string, string> = {
   "General Aptitude":
     "Verbal aptitude, quantitative reasoning, analytical puzzles, and data interpretation.",
   "Metallurgical Engineering":
-    "General core metallurgy questions from visually archived GATE MT papers.",
+    "Core metallurgy questions from visually archived GATE MT papers (2015, 2017, 2020).",
 };
 
 const SUBJECT_ORDER = [
@@ -502,6 +503,83 @@ export function QuestionBankClient({ questions }: QuestionBankClientProps) {
         }}
       />
 
+      {(filters.year !== "all" ||
+        filters.topic !== "all" ||
+        filters.type !== "all" ||
+        filters.marks !== "all" ||
+        filters.progress !== "all" ||
+        effectiveSearch !== "") && (
+        <div className="flex flex-wrap items-center gap-2">
+          {effectiveSearch !== "" && (
+            <button
+              type="button"
+              onClick={() => {
+                handleFiltersChange({ ...filters, search: "" });
+                if (urlQuery) {
+                  router.replace(`/questions?subject=${encodeURIComponent(selectedSubject)}`);
+                }
+              }}
+              className="inline-flex items-center gap-1 rounded-full border border-border bg-card px-2.5 py-1 text-xs text-foreground hover:bg-muted cursor-pointer"
+            >
+              Search: &ldquo;{effectiveSearch}&rdquo;
+              <X className="h-3 w-3 text-muted-foreground" />
+            </button>
+          )}
+          {filters.year !== "all" && (
+            <button
+              type="button"
+              onClick={() => handleFiltersChange({ ...filters, year: "all" })}
+              className="inline-flex items-center gap-1 rounded-full border border-border bg-card px-2.5 py-1 text-xs text-foreground hover:bg-muted cursor-pointer"
+            >
+              Year: {filters.year}
+              <X className="h-3 w-3 text-muted-foreground" />
+            </button>
+          )}
+          {filters.topic !== "all" && (
+            <button
+              type="button"
+              onClick={() => handleFiltersChange({ ...filters, topic: "all" })}
+              className="inline-flex items-center gap-1 rounded-full border border-border bg-card px-2.5 py-1 text-xs text-foreground hover:bg-muted cursor-pointer"
+            >
+              Topic: {filters.topic}
+              <X className="h-3 w-3 text-muted-foreground" />
+            </button>
+          )}
+          {filters.type !== "all" && (
+            <button
+              type="button"
+              onClick={() => handleFiltersChange({ ...filters, type: "all" })}
+              className="inline-flex items-center gap-1 rounded-full border border-border bg-card px-2.5 py-1 text-xs text-foreground hover:bg-muted cursor-pointer"
+            >
+              Type: {filters.type}
+              <X className="h-3 w-3 text-muted-foreground" />
+            </button>
+          )}
+          {filters.marks !== "all" && (
+            <button
+              type="button"
+              onClick={() => handleFiltersChange({ ...filters, marks: "all" })}
+              className="inline-flex items-center gap-1 rounded-full border border-border bg-card px-2.5 py-1 text-xs text-foreground hover:bg-muted cursor-pointer"
+            >
+              {filters.marks} Mark{filters.marks === "2" ? "s" : ""}
+              <X className="h-3 w-3 text-muted-foreground" />
+            </button>
+          )}
+          {filters.progress !== "all" && (
+            <button
+              type="button"
+              onClick={() =>
+                handleFiltersChange({ ...filters, progress: "all" })
+              }
+              className="inline-flex items-center gap-1 rounded-full border border-border bg-card px-2.5 py-1 text-xs text-foreground hover:bg-muted cursor-pointer capitalize"
+            >
+              Status: {filters.progress}
+              <X className="h-3 w-3 text-muted-foreground" />
+            </button>
+          )}
+        </div>
+      )}
+
       <div className="flex items-center justify-between text-xs text-muted-foreground">
         <span>
           Showing{" "}
@@ -559,6 +637,8 @@ export function QuestionBankClient({ questions }: QuestionBankClientProps) {
           </Button>
         </div>
       )}
+
+      <BackToTop />
     </div>
   );
 }

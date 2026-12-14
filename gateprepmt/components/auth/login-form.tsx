@@ -2,11 +2,11 @@
 
 import React, { useState } from "react";
 import Link from "next/link";
+import Image from "next/image";
 import { useRouter, useSearchParams } from "next/navigation";
 import {
   AlertTriangle,
   ArrowRight,
-  Atom,
   BarChart3,
   CheckCircle2,
   Eye,
@@ -67,6 +67,7 @@ export function LoginForm() {
   const urlError = searchParams.get("error");
 
   const [tab, setTab] = useState<"signin" | "signup">("signin");
+  const [resetMode, setResetMode] = useState(false);
   const [fullName, setFullName] = useState("");
   const [email, setEmail] = useState("");
   const [password, setPassword] = useState("");
@@ -183,15 +184,47 @@ export function LoginForm() {
     }
   };
 
+  const handlePasswordReset = async (e: React.FormEvent) => {
+    e.preventDefault();
+    setErrorMsg(null);
+    setInfoMsg(null);
+    const supabase = createSupabaseBrowserClient();
+    if (!supabase) {
+      setErrorMsg("Supabase environment variables are not configured yet.");
+      return;
+    }
+
+    setBusy(true);
+    const redirectTo = `${window.location.origin}/auth/callback?next=/profile`;
+    const { error } = await supabase.auth.resetPasswordForEmail(email.trim(), {
+      redirectTo,
+    });
+    setBusy(false);
+
+    if (error) {
+      setErrorMsg(error.message);
+      return;
+    }
+
+    setInfoMsg(
+      "Password reset link sent! Check your email inbox to set a new password."
+    );
+  };
+
   return (
     <div className="mx-auto grid w-full max-w-4xl overflow-hidden rounded-xl border border-border bg-card shadow-sm md:grid-cols-12">
       {/* Left Context Panel */}
       <div className="flex flex-col justify-between border-b border-border bg-muted/35 p-6 sm:p-8 md:col-span-5 md:border-b-0 md:border-r">
         <div className="space-y-6">
-          <div className="flex items-center gap-2.5">
-            <span className="flex h-9 w-9 items-center justify-center rounded-lg bg-primary text-primary-foreground">
-              <Atom className="h-5 w-5" />
-            </span>
+          <div className="flex items-center gap-3">
+            <Image
+              src="/logo-mark.png"
+              alt="GATE MT Logo"
+              width={44}
+              height={44}
+              priority
+              className="h-11 w-11 shrink-0 rounded-xl object-cover shadow-xs ring-1 ring-border/50"
+            />
             <div>
               <p className="text-sm font-semibold tracking-tight text-foreground">
                 GATE MT
@@ -321,6 +354,7 @@ export function LoginForm() {
             value={tab}
             onValueChange={(v) => {
               setTab(v as "signin" | "signup");
+              setResetMode(false);
               setErrorMsg(null);
               setInfoMsg(null);
             }}
@@ -331,65 +365,129 @@ export function LoginForm() {
             </TabsList>
 
             <TabsContent value="signin" className="pt-4">
-              <form onSubmit={handleEmailSignIn} className="space-y-4">
-                <div className="space-y-1.5">
-                  <Label htmlFor="signin-email">Email address</Label>
-                  <div className="relative">
-                    <Mail className="pointer-events-none absolute left-3 top-3 h-4 w-4 text-muted-foreground" />
-                    <Input
-                      id="signin-email"
-                      type="email"
-                      required
-                      autoComplete="email"
-                      value={email}
-                      onChange={(e) => setEmail(e.target.value)}
-                      placeholder="you@example.com"
-                      className="h-10 pl-9"
-                      disabled={!configured || busy}
-                    />
+              {resetMode ? (
+                <form onSubmit={handlePasswordReset} className="space-y-4">
+                  <div className="space-y-1">
+                    <p className="text-sm font-medium text-foreground">
+                      Reset your password
+                    </p>
+                    <p className="text-xs text-muted-foreground">
+                      Enter your account email and we will send you a password reset link.
+                    </p>
                   </div>
-                </div>
 
-                <div className="space-y-1.5">
-                  <Label htmlFor="signin-password">Password</Label>
-                  <div className="relative">
-                    <Lock className="pointer-events-none absolute left-3 top-3 h-4 w-4 text-muted-foreground" />
-                    <Input
-                      id="signin-password"
-                      type={showPassword ? "text" : "password"}
-                      required
-                      minLength={6}
-                      autoComplete="current-password"
-                      value={password}
-                      onChange={(e) => setPassword(e.target.value)}
-                      placeholder="Enter your password"
-                      className="h-10 pl-9 pr-10"
-                      disabled={!configured || busy}
-                    />
-                    <button
-                      type="button"
-                      onClick={() => setShowPassword((prev) => !prev)}
-                      className="absolute right-3 top-3 text-muted-foreground hover:text-foreground cursor-pointer"
-                      aria-label={showPassword ? "Hide password" : "Show password"}
-                    >
-                      {showPassword ? (
-                        <EyeOff className="h-4 w-4" />
-                      ) : (
-                        <Eye className="h-4 w-4" />
-                      )}
-                    </button>
+                  <div className="space-y-1.5">
+                    <Label htmlFor="reset-email">Email address</Label>
+                    <div className="relative">
+                      <Mail className="pointer-events-none absolute left-3 top-3 h-4 w-4 text-muted-foreground" />
+                      <Input
+                        id="reset-email"
+                        type="email"
+                        required
+                        autoComplete="email"
+                        value={email}
+                        onChange={(e) => setEmail(e.target.value)}
+                        placeholder="you@example.com"
+                        className="h-10 pl-9"
+                        disabled={!configured || busy}
+                      />
+                    </div>
                   </div>
-                </div>
 
-                <Button
-                  type="submit"
-                  className="h-10 w-full"
-                  disabled={!configured || busy}
-                >
-                  <LogIn className="h-4 w-4" />
-                  {busy ? "Signing in..." : "Sign In"}
-                </Button>
-              </form>
+                  <Button
+                    type="submit"
+                    className="h-10 w-full"
+                    disabled={!configured || busy}
+                  >
+                    {busy ? "Sending reset link..." : "Send Reset Link"}
+                  </Button>
+
+                  <button
+                    type="button"
+                    onClick={() => {
+                      setResetMode(false);
+                      setErrorMsg(null);
+                      setInfoMsg(null);
+                    }}
+                    className="w-full text-center text-xs font-medium text-primary hover:underline cursor-pointer"
+                  >
+                    Back to Sign In
+                  </button>
+                </form>
+              ) : (
+                <form onSubmit={handleEmailSignIn} className="space-y-4">
+                  <div className="space-y-1.5">
+                    <Label htmlFor="signin-email">Email address</Label>
+                    <div className="relative">
+                      <Mail className="pointer-events-none absolute left-3 top-3 h-4 w-4 text-muted-foreground" />
+                      <Input
+                        id="signin-email"
+                        type="email"
+                        required
+                        autoComplete="email"
+                        value={email}
+                        onChange={(e) => setEmail(e.target.value)}
+                        placeholder="you@example.com"
+                        className="h-10 pl-9"
+                        disabled={!configured || busy}
+                      />
+                    </div>
+                  </div>
+
+                  <div className="space-y-1.5">
+                    <div className="flex items-center justify-between">
+                      <Label htmlFor="signin-password">Password</Label>
+                      <button
+                        type="button"
+                        onClick={() => {
+                          setResetMode(true);
+                          setErrorMsg(null);
+                          setInfoMsg(null);
+                        }}
+                        className="text-xs font-medium text-primary hover:underline cursor-pointer"
+                      >
+                        Forgot password?
+                      </button>
+                    </div>
+                    <div className="relative">
+                      <Lock className="pointer-events-none absolute left-3 top-3 h-4 w-4 text-muted-foreground" />
+                      <Input
+                        id="signin-password"
+                        type={showPassword ? "text" : "password"}
+                        required
+                        minLength={6}
+                        autoComplete="current-password"
+                        value={password}
+                        onChange={(e) => setPassword(e.target.value)}
+                        placeholder="Enter your password"
+                        className="h-10 pl-9 pr-10"
+                        disabled={!configured || busy}
+                      />
+                      <button
+                        type="button"
+                        onClick={() => setShowPassword((prev) => !prev)}
+                        className="absolute right-3 top-3 text-muted-foreground hover:text-foreground cursor-pointer"
+                        aria-label={showPassword ? "Hide password" : "Show password"}
+                      >
+                        {showPassword ? (
+                          <EyeOff className="h-4 w-4" />
+                        ) : (
+                          <Eye className="h-4 w-4" />
+                        )}
+                      </button>
+                    </div>
+                  </div>
+
+                  <Button
+                    type="submit"
+                    className="h-10 w-full"
+                    disabled={!configured || busy}
+                  >
+                    <LogIn className="h-4 w-4" />
+                    {busy ? "Signing in..." : "Sign In"}
+                  </Button>
+                </form>
+              )}
             </TabsContent>
 
             <TabsContent value="signup" className="pt-4">

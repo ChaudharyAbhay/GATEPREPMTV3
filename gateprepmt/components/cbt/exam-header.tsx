@@ -1,8 +1,10 @@
 "use client";
 
 import React, { useEffect, useState } from "react";
+import Image from "next/image";
 import {
   Calculator,
+  FileText,
   Keyboard,
   LayoutGrid,
   Maximize2,
@@ -30,6 +32,7 @@ interface ExamHeaderProps {
   fontSize: ExamFontSize;
   onChangeFontSize: (next: ExamFontSize) => void;
   onOpenCalculator: () => void;
+  onOpenQuestionPaper: () => void;
   onTimeout: () => void;
   onToggleMobilePalette: () => void;
 }
@@ -44,6 +47,7 @@ export function ExamHeader({
   fontSize,
   onChangeFontSize,
   onOpenCalculator,
+  onOpenQuestionPaper,
   onTimeout,
   onToggleMobilePalette,
 }: ExamHeaderProps) {
@@ -74,6 +78,13 @@ export function ExamHeader({
       <div className="mx-auto flex h-14 max-w-[1600px] items-center justify-between gap-2 px-3 sm:px-5">
         <div className="flex items-center gap-2.5 min-w-0">
           <div className="flex items-center gap-2 min-w-0">
+            <Image
+              src="/logo-mark.png"
+              alt="GATE MT Logo"
+              width={28}
+              height={28}
+              className="h-7 w-7 shrink-0 rounded-md object-cover shadow-xs ring-1 ring-border/50"
+            />
             <span className="truncate text-sm font-semibold text-foreground sm:text-base">
               GATE MT Examination
             </span>
@@ -113,6 +124,19 @@ export function ExamHeader({
               </button>
             ))}
           </div>
+
+          <Button
+            type="button"
+            variant="outline"
+            size="sm"
+            onClick={onOpenQuestionPaper}
+            title="View full question paper overview"
+            aria-label="Question Paper overview"
+            className="hidden sm:inline-flex"
+          >
+            <FileText className="h-4 w-4" />
+            <span className="hidden xl:inline">Question Paper</span>
+          </Button>
 
           <Button
             type="button"

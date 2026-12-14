@@ -1,3 +1,4 @@
+import { useSyncExternalStore } from "react";
 import type {
   ExamAttemptState,
   ExamQuestionPayload,
@@ -5,12 +6,41 @@ import type {
   QuestionStatus,
 } from "@/types/exam";
 
-const ACTIVE_ATTEMPT_KEY = (year: number) => `gate_mt_active_attempt_${year}`;
+const ACTIVE_ATTEMPT_PREFIX = "gate_mt_active_attempt_";
+const ACTIVE_ATTEMPT_KEY = (year: number) => `${ACTIVE_ATTEMPT_PREFIX}${year}`;
 const ATTEMPT_KEY = (attemptId: string) => `gate_mt_attempt_${attemptId}`;
-const RESULT_KEY = (attemptId: string) => `gate_mt_result_${attemptId}`;
+const RESULT_PREFIX = "gate_mt_result_";
+const RESULT_KEY = (attemptId: string) => `${RESULT_PREFIX}${attemptId}`;
+const EXAM_STORAGE_EVENT = "gate-mt-exam-storage-change";
+
+const EMPTY_YEARS: number[] = [];
+const EMPTY_RESULTS: ExamResultSummary[] = [];
+
+let cachedYearsRaw: string | null = null;
+let cachedYearsList: number[] = EMPTY_YEARS;
+
+let cachedResultsRaw: string | null = null;
+let cachedResultsList: ExamResultSummary[] = EMPTY_RESULTS;
 
 function isBrowser(): boolean {
   return typeof window !== "undefined" && typeof window.localStorage !== "undefined";
+}
+
+function notifyExamStorageChanged(): void {
+  if (!isBrowser()) return;
+  cachedYearsRaw = null;
+  cachedResultsRaw = null;
+  window.dispatchEvent(new Event(EXAM_STORAGE_EVENT));
+}
+
+function subscribeExamStorage(callback: () => void): () => void {
+  if (!isBrowser()) return () => {};
+  window.addEventListener("storage", callback);
+  window.addEventListener(EXAM_STORAGE_EVENT, callback);
+  return () => {
+    window.removeEventListener("storage", callback);
+    window.removeEventListener(EXAM_STORAGE_EVENT, callback);
+  };
 }
 
 export function generateAttemptId(year: number): string {
@@ -83,6 +113,7 @@ export function saveActiveAttempt(attempt: ExamAttemptState): void {
         JSON.stringify(attempt)
       );
     }
+    notifyExamStorageChanged();
   } catch {
     // Ignore quota errors gracefully
   }
@@ -92,6 +123,7 @@ export function clearActiveAttempt(year: number): void {
   if (!isBrowser()) return;
   try {
     window.localStorage.removeItem(ACTIVE_ATTEMPT_KEY(year));
+    notifyExamStorageChanged();
   } catch {
     // Ignore
   }
@@ -112,6 +144,7 @@ export function saveEvaluatedResult(result: ExamResultSummary): void {
   if (!isBrowser()) return;
   try {
     window.localStorage.setItem(RESULT_KEY(result.attemptId), JSON.stringify(result));
+    notifyExamStorageChanged();
   } catch {
     // Ignore
   }
@@ -126,4 +159,85 @@ export function loadEvaluatedResult(attemptId: string): ExamResultSummary | null
   } catch {
     return null;
   }
+}
+
+export function deleteSubmittedResult(attemptId: string): void {
+  if (!isBrowser()) return;
+  try {
+    window.localStorage.removeItem(RESULT_KEY(attemptId));
+    window.localStorage.removeItem(ATTEMPT_KEY(attemptId));
+    notifyExamStorageChanged();
+  } catch {
+    // Ignore
+  }
+}
+
+function readActiveAttemptYearsSnapshot(): number[] {
+  if (!isBrowser()) return EMPTY_YEARS;
+  try {
+    const years: number[] = [];
+    for (let i = 0; i < window.localStorage.length; i++) {
+      const k = window.localStorage.key(i);
+      if (k && k.startsWith(ACTIVE_ATTEMPT_PREFIX)) {
+        const yr = Number(k.slice(ACTIVE_ATTEMPT_PREFIX.length));
+        if (Number.isInteger(yr) && loadActiveAttempt(yr)) {
+          years.push(yr);
+        }
+      }
+    }
+    years.sort((a, b) => b - a);
+    const sig = years.join(",");
+    if (sig === cachedYearsRaw) return cachedYearsList;
+    cachedYearsRaw = sig;
+    cachedYearsList = years.length === 0 ? EMPTY_YEARS : years;
+    return cachedYearsList;
+  } catch {
+    return EMPTY_YEARS;
+  }
+}
+
+function readSubmittedResultsSnapshot(): ExamResultSummary[] {
+  if (!isBrowser()) return EMPTY_RESULTS;
+  try {
+    const list: ExamResultSummary[] = [];
+    const sigParts: string[] = [];
+    for (let i = 0; i < window.localStorage.length; i++) {
+      const k = window.localStorage.key(i);
+      if (k && k.startsWith(RESULT_PREFIX)) {
+        const raw = window.localStorage.getItem(k);
+        if (!raw) continue;
+        sigParts.push(`${k}=${raw}`);
+        const parsed = JSON.parse(raw) as ExamResultSummary;
+        if (parsed && typeof parsed.attemptId === "string" && parsed.paper) {
+          list.push(parsed);
+        }
+      }
+    }
+    sigParts.sort();
+    const sig = sigParts.join("|");
+    if (sig === cachedResultsRaw) return cachedResultsList;
+    list.sort((a, b) => (b.submittedAt ?? 0) - (a.submittedAt ?? 0));
+    cachedResultsRaw = sig;
+    cachedResultsList = list.length === 0 ? EMPTY_RESULTS : list;
+    return cachedResultsList;
+  } catch {
+    return EMPTY_RESULTS;
+  }
+}
+
+export function useActiveAttemptYears(): Set<number> {
+  const list = useSyncExternalStore(
+    subscribeExamStorage,
+    readActiveAttemptYearsSnapshot,
+    () => EMPTY_YEARS
+  );
+  return new Set(list);
+}
+
+export function useSubmittedResults(): ExamResultSummary[] {
+  return useSyncExternalStore(
+    subscribeExamStorage,
+    readSubmittedResultsSnapshot,
+    () => EMPTY_RESULTS
+  );
 }

@@ -4,7 +4,10 @@ import React, { useMemo, useState } from "react";
 import Link from "next/link";
 import { useRouter } from "next/navigation";
 import {
+  ArrowRight,
   CheckCircle2,
+  History,
+  KeyRound,
   LogIn,
   LogOut,
   RefreshCw,
@@ -33,7 +36,8 @@ import { Progress } from "@/components/ui/progress";
 import { ProgressRing } from "@/components/ui/progress-ring";
 import { Badge } from "@/components/ui/badge";
 import { getSubjectStyle } from "@/lib/subject-theme";
-import { cn } from "@/lib/utils";
+import { cn, formatMarks } from "@/lib/utils";
+import { useSubmittedResults } from "@/lib/exam-storage";
 import { useAuth } from "@/components/auth/auth-provider";
 import { createSupabaseBrowserClient } from "@/lib/supabase/client";
 import {
@@ -52,9 +56,12 @@ export function ProfileClient({ questions }: ProfileClientProps) {
   const { configured, loading, user, profile, refreshProfile, signOut } =
     useAuth();
   const progress = useQuestionProgress();
+  const submittedResults = useSubmittedResults();
 
   const [draftName, setDraftName] = useState<string | null>(null);
   const [draftYear, setDraftYear] = useState<string | null>(null);
+  const [newPassword, setNewPassword] = useState("");
+  const [updatingPassword, setUpdatingPassword] = useState(false);
   const [saving, setSaving] = useState(false);
   const [syncing, setSyncing] = useState(false);
   const [statusMsg, setStatusMsg] = useState<string | null>(null);
@@ -145,6 +152,30 @@ export function ProfileClient({ questions }: ProfileClientProps) {
     await signOut();
     router.push("/");
     router.refresh();
+  };
+
+  const handleUpdatePassword = async (e: React.FormEvent) => {
+    e.preventDefault();
+    if (newPassword.length < 6) {
+      toast.error("Password must be at least 6 characters.");
+      return;
+    }
+    const supabase = createSupabaseBrowserClient();
+    if (!supabase) return;
+
+    setUpdatingPassword(true);
+    const { error } = await supabase.auth.updateUser({
+      password: newPassword,
+    });
+    setUpdatingPassword(false);
+
+    if (error) {
+      toast.error(error.message);
+      return;
+    }
+
+    setNewPassword("");
+    toast.success("Password updated successfully");
   };
 
   return (
@@ -286,6 +317,82 @@ export function ProfileClient({ questions }: ProfileClientProps) {
           </div>
         </CardContent>
       </Card>
+
+      <div className="grid gap-6 md:grid-cols-2">
+        <Card>
+          <CardHeader className="border-b border-border pb-4">
+            <CardTitle className="flex items-center gap-2 text-base">
+              <KeyRound className="h-4 w-4 text-primary" />
+              Update Password
+            </CardTitle>
+            <CardDescription className="text-xs">
+              Set or change your email login password.
+            </CardDescription>
+          </CardHeader>
+          <CardContent className="pt-5">
+            <form onSubmit={handleUpdatePassword} className="space-y-3">
+              <div className="space-y-1.5">
+                <Label htmlFor="new-password">New Password</Label>
+                <Input
+                  id="new-password"
+                  type="password"
+                  required
+                  minLength={6}
+                  value={newPassword}
+                  onChange={(e) => setNewPassword(e.target.value)}
+                  placeholder="Minimum 6 characters"
+                />
+              </div>
+              <Button type="submit" size="sm" variant="outline" disabled={updatingPassword}>
+                {updatingPassword ? "Updating..." : "Update Password"}
+              </Button>
+            </form>
+          </CardContent>
+        </Card>
+
+        <Card>
+          <CardHeader className="border-b border-border pb-4">
+            <CardTitle className="flex items-center gap-2 text-base">
+              <History className="h-4 w-4 text-primary" />
+              Recent CBT Attempts
+            </CardTitle>
+            <CardDescription className="text-xs">
+              Submitted full-length paper simulations in this browser.
+            </CardDescription>
+          </CardHeader>
+          <CardContent className="pt-5">
+            {submittedResults.length === 0 ? (
+              <p className="text-xs text-muted-foreground">
+                No completed CBT attempts yet.{" "}
+                <Link href="/papers" className="text-primary hover:underline">
+                  Start a paper
+                </Link>
+              </p>
+            ) : (
+              <div className="space-y-2">
+                {submittedResults.slice(0, 4).map((res) => (
+                  <Link
+                    key={res.attemptId}
+                    href={`/results/${res.attemptId}`}
+                    className="flex items-center justify-between rounded-md border border-border px-3 py-2 text-xs hover:border-primary/60 transition-colors"
+                  >
+                    <span className="font-medium text-foreground">
+                      GATE MT {res.paper.year} ·{" "}
+                      <span className="font-mono">
+                        {formatMarks(res.marksObtained)}/{res.maxMarks}
+                      </span>
+                    </span>
+                    <span className="inline-flex items-center gap-1 text-primary">
+                      Review
+                      <ArrowRight className="h-3 w-3" />
+                    </span>
+                  </Link>
+                ))}
+              </div>
+            )}
+          </CardContent>
+        </Card>
+      </div>
     </div>
   );
 }
