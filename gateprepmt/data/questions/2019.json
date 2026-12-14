@@ -433,7 +433,7 @@
       },
       {
         "id": "D",
-        "text": "the number of heads he could gather\nEND OF THE QUESTION PAPER\nGATE 2019                                                                                                                                                                                     Metallurgical Engineering"
+        "text": "the number of heads he could gather"
       }
     ]
   },
@@ -569,7 +569,7 @@
     "topic": "Core Metallurgy",
     "content": {
       "format": "latex",
-      "text": "The smallest period of function f(x) = sin(^{nx}\nk )  is ______________.\nk",
+      "text": "The smallest period of function $f(x) = \\sin\\left(\\dfrac{nx}{k}\\right)$ is ______________.",
       "images": [
         {
           "src": "/questions/2019/images/q13_p5_1.png",
@@ -592,19 +592,19 @@
     "options": [
       {
         "id": "A",
-        "text": "2𝜋"
+        "text": "$2\\pi$"
       },
       {
         "id": "B",
-        "text": "n\n2𝜋n\n2𝜋k"
+        "text": "$\\dfrac{k}{n}$"
       },
       {
         "id": "C",
-        "text": "k\nn"
+        "text": "$\\dfrac{2\\pi k}{n}$"
       },
       {
         "id": "D",
-        "text": "GATE 2019                                                                                                                                                                                     Metallurgical Engineering\n1"
+        "text": "$\\dfrac{2\\pi n}{k}$"
       }
     ]
   },
@@ -709,16 +709,10 @@
       "text": "The variation of standard free energies for two oxides AO and BO with temperature are\nshown below.\nThe correct statement with reference to the above figure is ___________.",
       "images": [
         {
-          "src": "/questions/2019/images/q16_p5_clip1.png",
-          "alt": "GATE MT 2019 Question 16 (Page 5)",
-          "width": 1371,
-          "height": 1066
-        },
-        {
-          "src": "/questions/2019/images/q16_p6_clip2.png",
-          "alt": "GATE MT 2019 Question 16 (Page 6)",
-          "width": 1371,
-          "height": 183
+          "src": "/questions/2019/images/q16_fig.png",
+          "alt": "Diagram for GATE MT 2019 Question 16",
+          "width": 863,
+          "height": 567
         }
       ]
     },
@@ -747,7 +741,7 @@
       },
       {
         "id": "D",
-        "text": "B will reduce AO below temperature T1\nGATE 2019                                                                                                                                                                                     Metallurgical Engineering"
+        "text": "B will reduce AO below temperature T1"
       }
     ]
   },
@@ -841,7 +835,7 @@
       },
       {
         "id": "D",
-        "text": "38.60\nGATE 2019                                                                                                                                                                                     Metallurgical Engineering"
+        "text": "38.60"
       }
     ]
   },
@@ -946,16 +940,10 @@
       "text": "Coarse suspended particles are to be separated from a flowing gas in a dust catcher. All\nfactors remaining same, maximum gas-solid separation is expected from the dust catcher\n_____________ shown below.\nGATE 2019                                                                                                                                                                                     Metallurgical Engineering",
       "images": [
         {
-          "src": "/questions/2019/images/q21_p7_clip1.png",
-          "alt": "GATE MT 2019 Question 21 (Page 7)",
-          "width": 1371,
-          "height": 945
-        },
-        {
-          "src": "/questions/2019/images/q21_p8_clip2.png",
-          "alt": "GATE MT 2019 Question 21 (Page 8)",
-          "width": 1371,
-          "height": 73
+          "src": "/questions/2019/images/q21_fig.png",
+          "alt": "Diagram for GATE MT 2019 Question 21",
+          "width": 1278,
+          "height": 795
         }
       ]
     },
@@ -1189,7 +1177,7 @@
       },
       {
         "id": "D",
-        "text": "Ni\nGATE 2019                                                                                                                                                                                     Metallurgical Engineering"
+        "text": "Ni"
       }
     ]
   },
@@ -1344,7 +1332,7 @@
       },
       {
         "id": "D",
-        "text": "4.0\nGATE 2019                                                                                                                                                                                     Metallurgical Engineering"
+        "text": "4.0"
       }
     ]
   },
@@ -1473,7 +1461,7 @@
       },
       {
         "id": "D",
-        "text": "Rolling\nGATE 2019                                                                                                                                                                                     Metallurgical Engineering"
+        "text": "Rolling"
       }
     ]
   },
@@ -1564,7 +1552,7 @@
     "topic": "Iron, Steel & Non-Ferrous Extraction",
     "content": {
       "format": "latex",
-      "text": "Match the reactors / refining sites in Column I with the corresponding refining processes\nin Column II.\nColumn I: Reactors / refining sites\nColumn II: Refining processes\n(P) Blast furnace runner\n1. De-carburization\n(Q) AOD\n2. External De-sulfurization\n(R) Torpedo car\n3. De-phosphorization\n(S) BOF\n4. External De-siliconization"
+      "text": "Match the reactors / refining sites in Column I with the corresponding refining processes\nin Column II.\n\nColumn I: Reactors / refining sites | Column II: Refining processes\n(P) Blast furnace runner | (1) De-carburization\n(Q) AOD | (2) External De-sulfurization\n(R) Torpedo car | (3) De-phosphorization\n(S) BOF | (4) External De-siliconization"
     },
     "answer": null,
     "explanation": null,
@@ -1607,7 +1595,7 @@
     "topic": "Iron, Steel & Non-Ferrous Extraction",
     "content": {
       "format": "latex",
-      "text": "Match the injection metallurgy techniques in Column I with the corresponding objectives\nin Column II.\nColumn I: Injection metallurgy techniques\nColumn II: Objectives\n(P) Aluminium wire feeding\n1. Inclusion modification\n(Q) Calcium treatment\n2. Mixing of liquid steel\n(R) Argon rinsing\n3. De-sulphurization\n(S) Lime powder injection\n4. Deoxidation"
+      "text": "Match the injection metallurgy techniques in Column I with the corresponding objectives\nin Column II.\n\nColumn I: Injection metallurgy techniques | Column II: Objectives\n(P) Aluminium wire feeding | (1) Inclusion modification\n(Q) Calcium treatment | (2) Mixing of liquid steel\n(R) Argon rinsing | (3) De-sulphurization\n(S) Lime powder injection | (4) Deoxidation"
     },
     "answer": null,
     "explanation": null,
@@ -1634,7 +1622,7 @@
       },
       {
         "id": "D",
-        "text": "P-4, Q-1, R-2, S-3\nGATE 2019                                                                                                                                                                                     Metallurgical Engineering"
+        "text": "P-4, Q-1, R-2, S-3"
       }
     ]
   },
@@ -1650,21 +1638,7 @@
     "topic": "Crystal Structures & Phase Diagrams",
     "content": {
       "format": "latex",
-      "text": "The table (see options below) providing correct information about crystal structure, co-\nordination number and packing fraction is ________________.\n[Note: FCC: Face centered cubic; BCC: Body centered cubic; DC: Diamond cubic.\nCN: Coordination number; PF: Packing fraction]",
-      "images": [
-        {
-          "src": "/questions/2019/images/q38_p13_clip1.png",
-          "alt": "GATE MT 2019 Question 38 (Page 13)",
-          "width": 1371,
-          "height": 1852
-        },
-        {
-          "src": "/questions/2019/images/q38_p14_clip2.png",
-          "alt": "GATE MT 2019 Question 38 (Page 14)",
-          "width": 1371,
-          "height": 73
-        }
-      ]
+      "text": "The table *(see options below)* providing correct information about crystal structure, coordination number and packing fraction is ______________.\n\n[Note: FCC: Face centered cubic; BCC: Body centered cubic; DC: Diamond cubic. CN: Coordination number; PF: Packing fraction]"
     },
     "answer": null,
     "explanation": null,
@@ -1679,19 +1653,19 @@
     "options": [
       {
         "id": "A",
-        "text": ""
+        "text": "Structure | CN | PF\nFCC | 12 | 0.74\nBCC | 8 | 0.68\nDC | 4 | 0.34"
       },
       {
         "id": "B",
-        "text": "Crystal structure\nCN\nPF\nCrystal structure\n[Equation / expression shown in attached figure]"
+        "text": "Structure | CN | PF\nFCC | 8 | 0.74\nBCC | 4 | 0.68\nDC | 6 | 0.34"
       },
       {
         "id": "C",
-        "text": ""
+        "text": "Structure | CN | PF\nFCC | 8 | 0.52\nBCC | 12 | 0.68\nDC | 12 | 0.74"
       },
       {
         "id": "D",
-        "text": "Crystal structure\nCN\nPF\nCrystal structure\n[Equation / expression shown in attached figure]\nGATE 2019                                                                                                                                                                                     Metallurgical Engineering"
+        "text": "Structure | CN | PF\nFCC | 12 | 0.74\nBCC | 8 | 0.68\nDC | 4 | 0.74"
       }
     ]
   },
@@ -1707,7 +1681,7 @@
     "topic": "Crystal Structures & Phase Diagrams",
     "content": {
       "format": "latex",
-      "text": "Match the phase transformation in Column I with the corresponding reaction in\nColumn II.\n[Note: α, β, γ are solid phases; L, L1, L2 are liquid phases.]\nColumn I: Phase transformation\nColumn II: Reaction\n(P) Peritectic\n1.  γ → α + β\n(Q) Monotectic\n2.  L1 + L2  → α\n(R) Eutectoid\n3.  L1 → L2 + α\n(S)  Syntectic\n4.  L + α → β"
+      "text": "Match the phase transformation in Column I with the corresponding reaction in\nColumn II.\n[Note: α, β, γ are solid phases; L, L1, L2 are liquid phases.]\n\nColumn I: Phase transformation | Column II: Reaction\n(P) Peritectic | (1) γ → α + β\n(Q) Monotectic | (2) L1 + L2  → α\n(R) Eutectoid | (3) L1 → L2 + α\n(S) Syntectic | (4) L + α → β"
     },
     "answer": null,
     "explanation": null,
@@ -1777,7 +1751,7 @@
       },
       {
         "id": "D",
-        "text": "back-scatter electron and auger electron, respectively.\nGATE 2019                                                                                                                                                                                     Metallurgical Engineering"
+        "text": "back-scatter electron and auger electron, respectively."
       }
     ]
   },
@@ -1793,7 +1767,7 @@
     "topic": "Core Metallurgy",
     "content": {
       "format": "latex",
-      "text": "Match the ceramics in Column I with corresponding application in Column II.\nColumn I: Ceramics\n       Column II: Application\n(P)         Mullite\n       1.    Cutting tools\n(Q)        Spinel ferrites\n       2.    Refractories\n(R)        Tungsten carbide\n       3.    Piezoelectric\n(S)         Barium titanate\n       4.    Soft magnet"
+      "text": "Match the ceramics in Column I with corresponding application in Column II.\n\nColumn I: Ceramics | Column II: Application\n(P) Mullite | (1) Cutting tools\n(Q) Spinel ferrites | (2) Refractories\n(R) Tungsten carbide | (3) Piezoelectric\n(S) Barium titanate | (4) Soft magnet"
     },
     "answer": null,
     "explanation": null,
@@ -1836,21 +1810,7 @@
     "topic": "Crystal Structures & Phase Diagrams",
     "content": {
       "format": "latex",
-      "text": "An aluminium single crystal is loaded in tension along [110] axis. Among the following\nslip systems, the one that will be activated first is__________________.",
-      "images": [
-        {
-          "src": "/questions/2019/images/q42_p15_clip1.png",
-          "alt": "GATE MT 2019 Question 42 (Page 15)",
-          "width": 1371,
-          "height": 1164
-        },
-        {
-          "src": "/questions/2019/images/q42_p16_clip2.png",
-          "alt": "GATE MT 2019 Question 42 (Page 16)",
-          "width": 1371,
-          "height": 73
-        }
-      ]
+      "text": "An aluminium single crystal is loaded in tension along $[1\\bar{1}0]$ axis. Among the following slip systems, the one that will be activated first is ___________________."
     },
     "answer": null,
     "explanation": null,
@@ -1865,19 +1825,19 @@
     "options": [
       {
         "id": "A",
-        "text": "(111)[011]"
+        "text": "$(1\\bar{1}\\bar{1})[0\\bar{1}1]$"
       },
       {
         "id": "B",
-        "text": "(111)[011]"
+        "text": "$(\\bar{1}\\bar{1}1)[011]$"
       },
       {
         "id": "C",
-        "text": "(111)[110]"
+        "text": "$(\\bar{1}\\bar{1}1)[1\\bar{1}0]$"
       },
       {
         "id": "D",
-        "text": "(111)[101]\nGATE 2019                                                                                                                                                                                     Metallurgical Engineering"
+        "text": "$(\\bar{1}\\bar{1}1)[101]$"
       }
     ]
   },
@@ -1896,16 +1856,16 @@
       "text": "The correct Mohr’s circle construction for the stress state given below is ______________.\nGATE 2019                                                                                                                                                                                     Metallurgical Engineering",
       "images": [
         {
-          "src": "/questions/2019/images/q43_p16_clip1.png",
-          "alt": "GATE MT 2019 Question 43 (Page 16)",
-          "width": 1371,
-          "height": 1852
+          "src": "/questions/2019/images/q43_fig1.png",
+          "alt": "Figure 1 for GATE MT 2019 Question 43",
+          "width": 681,
+          "height": 603
         },
         {
-          "src": "/questions/2019/images/q43_p17_clip2.png",
-          "alt": "GATE MT 2019 Question 43 (Page 17)",
-          "width": 1371,
-          "height": 73
+          "src": "/questions/2019/images/q43_fig2.png",
+          "alt": "Figure 2 for GATE MT 2019 Question 43",
+          "width": 1446,
+          "height": 1204
         }
       ]
     },
@@ -1932,7 +1892,7 @@
     "topic": "Casting, Welding, Forming & NDT",
     "content": {
       "format": "latex",
-      "text": "Match the automobile components in Column I with the corresponding manufacturing\nprocesses in Column II.\nColumn I: Automobile components\nColumn II: Manufacturing process\n(P) Engine block\n1. Forging\n(Q) Brake pad\n2. Sheet metal forming\n(R) Connecting rod\n3. Casting\n(S) Door panel\n4. Powder metallurgy"
+      "text": "Match the automobile components in Column I with the corresponding manufacturing\nprocesses in Column II.\n\nColumn I: Automobile components | Column II: Manufacturing process\n(P) Engine block | (1) Forging\n(Q) Brake pad | (2) Sheet metal forming\n(R) Connecting rod | (3) Casting\n(S) Door panel | (4) Powder metallurgy"
     },
     "answer": null,
     "explanation": null,
@@ -1975,7 +1935,7 @@
     "topic": "Metallurgical Thermodynamics",
     "content": {
       "format": "latex",
-      "text": "The equilibrium constant for the following reaction at 300 K is ___________.\n[Equation / expression shown in attached figure]\nC graphite\n[Equation / expression shown in attached figure]\nGiven: At 300 K,  ∆H^{°} = -74,900 J. mol^{-1}; ∆S^{°} = -80  J. mol^{-1}. K^{-1};\nR= 8.314  J. mol^{-1}K^{-1}.",
+      "text": "The equilibrium constant for the following reaction at $300\\text{ K}$ is ____________.\n\n$$\\text{C (graphite)} + 2\\text{H}_2\\text{(g)} \\rightarrow \\text{CH}_4\\text{(g)}$$\n\nGiven: At $300\\text{ K}$, $\\Delta H^\\circ = -74,900\\text{ J}\\cdot\\text{mol}^{-1}$; $\\Delta S^\\circ = -80\\text{ J}\\cdot\\text{mol}^{-1}\\cdot\\text{K}^{-1}$; $R = 8.314\\text{ J}\\cdot\\text{mol}^{-1}\\text{K}^{-1}$.",
       "images": [
         {
           "src": "/questions/2019/images/q45_p17_clip1.png",
@@ -2087,10 +2047,10 @@
       "text": "Numerical value of work done (rounded off to the nearest integer) by a position-\ndependent force\n[Equation / expression shown in attached figure]\n(where ˆi and ˆj are unit vectors) along the path,\n[Equation / expression shown in attached figure]\n, from (0,0) to (2,2) in the xy plane is _______________.",
       "images": [
         {
-          "src": "/questions/2019/images/q48_p18_clip1.png",
-          "alt": "GATE MT 2019 Question 48 (Page 18)",
-          "width": 1371,
-          "height": 1169
+          "src": "/questions/2019/images/q48_fig.png",
+          "alt": "Diagram for GATE MT 2019 Question 48",
+          "width": 913,
+          "height": 935
         }
       ]
     },
@@ -2167,21 +2127,7 @@
     "topic": "Linear Algebra, Calculus & Numerical Methods",
     "content": {
       "format": "latex",
-      "text": "Steady state radial heat conduction through a hollow, infinitely long zirconia cylinder is\ngoverned by the following ordinary differential equation:\n[Equation / expression shown in attached figure]\nr k\nr dr\ndr\n\n=\n\nWhere, T is the temperature and r is the radial distance. The inner surface of the hollow\ncylinder is maintained at 1473 K and the outer surface at 973 K. The rate of heat loss per\nunit length through the outer surface of the hollow cylinder (in W. m^{-1}, rounded off to the\nnearest integer) is_______________.\nGiven: Inner radius of cylinder = 0.05 m; outer radius of cylinder = 0.07 m and thermal\nconductivity of zirconia (k) = 2 W. m^{-1}. K^{-1}.\nGATE 2019                                                                                                                                                                                     Metallurgical Engineering",
-      "images": [
-        {
-          "src": "/questions/2019/images/q51_p19_clip1.png",
-          "alt": "GATE MT 2019 Question 51 (Page 19)",
-          "width": 1371,
-          "height": 1234
-        },
-        {
-          "src": "/questions/2019/images/q51_p20_clip2.png",
-          "alt": "GATE MT 2019 Question 51 (Page 20)",
-          "width": 1371,
-          "height": 73
-        }
-      ]
+      "text": "Steady state radial heat conduction through a hollow, infinitely long zirconia cylinder is governed by the following ordinary differential equation:\n\n$$\\frac{1}{r}\\frac{d}{dr}\\left(r\\,k\\frac{dT}{dr}\\right) = 0$$\n\nWhere, $T$ is the temperature and $r$ is the radial distance. The inner surface of the hollow cylinder is maintained at $1473\\text{ K}$ and the outer surface at $973\\text{ K}$. The rate of heat loss per unit length through the outer surface of the hollow cylinder (in $\\text{W}\\cdot\\text{m}^{-1}$, rounded off to the nearest integer) is _______________.\n\n**Given:** Inner radius of cylinder $= 0.05\\text{ m}$; outer radius of cylinder $= 0.07\\text{ m}$ and thermal conductivity of zirconia ($k$) $= 2\\text{ W}\\cdot\\text{m}^{-1}\\cdot\\text{K}^{-1}$."
     },
     "answer": null,
     "explanation": null,
@@ -2231,7 +2177,7 @@
     "topic": "Metallurgical Thermodynamics",
     "content": {
       "format": "latex",
-      "text": "Equilibrium concentration of dissolved nitrogen (in wt.%, rounded off to three decimal\nplaces) in pure liquid iron, exposed to atmospheric air at  1873 K, is __________.\nGiven: Sieverts’ law constant as a function of temperature (T; in Kelvin) is\n[Equation / expression shown in attached figure]\n, where K[N] has the dimension of atm^{-(1/2)}.\n[Equation / expression shown in attached figure]\nis the activity of nitrogen with respect to 1 wt.%\nHenrian standard state.",
+      "text": "Equilibrium concentration of dissolved nitrogen (in $\\text{wt.}\\%$, rounded off to **three** decimal places) in pure liquid iron, exposed to atmospheric air at $1873\\text{ K}$, is ___________.\n\n**Given:** Sieverts’ law constant as a function of temperature ($T$; in Kelvin) is\n\n$$\\log_{10} K_{[\\text{N}]} = \\left[-\\frac{518}{T} - 1.063\\right], \\quad \\text{where } K_{[\\text{N}]} \\text{ has the dimension of } \\text{atm}^{-1/2}.$$\n\nAssume $[h_{\\text{N}}] = [\\text{wt.}\\%\\ \\text{N}]$, where $[h_{\\text{N}}]$ is the activity of nitrogen with respect to $1\\text{ wt.}\\%$ Henrian standard state.",
       "images": [
         {
           "src": "/questions/2019/images/q53_p20_clip1.png",
@@ -2346,12 +2292,6 @@
           "alt": "GATE MT 2019 Question 57 (Page 21)",
           "width": 1371,
           "height": 544
-        },
-        {
-          "src": "/questions/2019/images/q57_p22_clip2.png",
-          "alt": "GATE MT 2019 Question 57 (Page 22)",
-          "width": 1371,
-          "height": 73
         }
       ]
     },
@@ -2406,16 +2346,10 @@
       "text": "A material, made up of alternating layers of metals A and B, is loaded as shown below. If\nthe volume % of B is 25%, the elastic modulus (in GPa, rounded off to one decimal place)\nof the material is __________________.\nGiven: Elastic moduli of A and B are 200 GPa and 100 GPa, respectively.\nGATE 2019                                                                                                                                                                                     Metallurgical Engineering",
       "images": [
         {
-          "src": "/questions/2019/images/q59_p22_clip1.png",
-          "alt": "GATE MT 2019 Question 59 (Page 22)",
-          "width": 1371,
-          "height": 1395
-        },
-        {
-          "src": "/questions/2019/images/q59_p23_clip2.png",
-          "alt": "GATE MT 2019 Question 59 (Page 23)",
-          "width": 1371,
-          "height": 73
+          "src": "/questions/2019/images/q59_fig.png",
+          "alt": "Diagram for GATE MT 2019 Question 59",
+          "width": 965,
+          "height": 598
         }
       ]
     },
@@ -2445,10 +2379,10 @@
       "text": "The S-N curve for a steel is shown below. If the stress ratio, (𝜎min/𝜎max) = -0.8, the\nmaximum stress (in MPa, rounded off to the nearest integer) that the steel can withstand for\ninfinite fatigue life is ____________.",
       "images": [
         {
-          "src": "/questions/2019/images/q60_p23_clip1.png",
-          "alt": "GATE MT 2019 Question 60 (Page 23)",
-          "width": 1371,
-          "height": 895
+          "src": "/questions/2019/images/q60_fig.png",
+          "alt": "Diagram for GATE MT 2019 Question 60",
+          "width": 1266,
+          "height": 813
         }
       ]
     },
@@ -2591,7 +2525,7 @@
     "topic": "Casting, Welding, Forming & NDT",
     "content": {
       "format": "latex",
-      "text": "An arc welding is performed at 400 Amperes, 20 V at a traverse speed of 5 mm. s^{-1}. If the\nheat transfer efficiency is 0.6, the energy input per unit length (in J. mm^{-1}, rounded off to\nthe nearest integer) during the process is ______________________.\nEND OF THE QUESTION PAPER"
+      "text": "An arc welding is performed at 400 Amperes, 20 V at a traverse speed of 5 mm. s^{-1}. If the\nheat transfer efficiency is 0.6, the energy input per unit length (in J. mm^{-1}, rounded off to\nthe nearest integer) during the process is ______________________."
     },
     "answer": null,
     "explanation": null,

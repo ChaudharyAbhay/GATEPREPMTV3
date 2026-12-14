@@ -23,7 +23,7 @@ const SUBJECTS = [
   "General Aptitude",
 ];
 
-const CBT_YEARS = [2025, 2023, 2022, 2020, 2019, 2018, 2017, 2016, 2015, 2014, 2013, 2012];
+const CBT_YEARS = [2026, 2025, 2024, 2023, 2022, 2021, 2020, 2019, 2018, 2017, 2016, 2015, 2014, 2013, 2012];
 
 interface CommandPaletteProps {
   open: boolean;
@@ -96,7 +96,7 @@ export function CommandPalette({ open, onOpenChange }: CommandPaletteProps) {
                 className="flex cursor-pointer items-center gap-2 rounded-md px-2.5 py-2 text-sm text-foreground aria-selected:bg-accent aria-selected:text-accent-foreground"
               >
                 <FileText className="h-4 w-4 text-primary" />
-                Previous Year Papers (2007–2025)
+                Previous Year Papers (2007–2026)
               </Command.Item>
               <Command.Item
                 onSelect={() => navigate("/questions")}

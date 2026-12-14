@@ -1,0 +1,2476 @@
+[
+  {
+    "id": "MT-2026-Q01",
+    "paperId": "GATE-MT-2026",
+    "year": 2026,
+    "number": 1,
+    "section": "GA",
+    "type": "MCQ",
+    "marks": 1,
+    "subject": "General Aptitude",
+    "topic": "English Grammar",
+    "content": {
+      "format": "latex",
+      "text": "‘The team ______ more than 300 runs in 20 overs ___________ rains.\nHowever, some players needed to improve their batting skills.’\nChoose the option with the correct sequence of words to fill the blanks."
+    },
+    "answer": [
+      "C"
+    ],
+    "explanation": "The second sentence is in the simple past tense ('needed'), so the finite past-tense verb 'scored' fits the first blank. 'Despite' means 'in spite of / regardless of' and takes a noun phrase ('rains') directly without a preposition.",
+    "verificationStatus": "verified",
+    "verificationFlags": [],
+    "source": {
+      "pdf": "/papers/2026.pdf",
+      "page": 1
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": "score; despite"
+      },
+      {
+        "id": "B",
+        "text": "scoring; instead of"
+      },
+      {
+        "id": "C",
+        "text": "scored; despite"
+      },
+      {
+        "id": "D",
+        "text": "scoring; in spite of"
+      }
+    ]
+  },
+  {
+    "id": "MT-2026-Q02",
+    "paperId": "GATE-MT-2026",
+    "year": 2026,
+    "number": 2,
+    "section": "GA",
+    "type": "MCQ",
+    "marks": 1,
+    "subject": "General Aptitude",
+    "topic": "Quantitative Aptitude",
+    "content": {
+      "format": "latex",
+      "text": "If a positive real $x$ satisfies the following equation\n$$\\log_2 x + \\log_{\\sqrt{2}} x = 48,$$\nthen the value of $x$ is _________________"
+    },
+    "answer": [
+      "A"
+    ],
+    "explanation": "Using the change-of-base identity, $\\log_{\\sqrt{2}} x = \\log_{2^{1/2}} x = 2\\log_2 x$. Thus $\\log_2 x + 2\\log_2 x = 3\\log_2 x = 48 \\implies \\log_2 x = 16 \\implies x = 2^{16}$.",
+    "verificationStatus": "verified",
+    "verificationFlags": [],
+    "source": {
+      "pdf": "/papers/2026.pdf",
+      "page": 2
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": "$2^{16}$"
+      },
+      {
+        "id": "B",
+        "text": "$4^{16}$"
+      },
+      {
+        "id": "C",
+        "text": "$2^{14}$"
+      },
+      {
+        "id": "D",
+        "text": "$4^{14}$"
+      }
+    ]
+  },
+  {
+    "id": "MT-2026-Q03",
+    "paperId": "GATE-MT-2026",
+    "year": 2026,
+    "number": 3,
+    "section": "GA",
+    "type": "MCQ",
+    "marks": 1,
+    "subject": "General Aptitude",
+    "topic": "Spatial Aptitude",
+    "content": {
+      "format": "latex",
+      "text": "The next figure (indicated by ‘?’) in the sequence is",
+      "images": [
+        {
+          "alt": "Sequence of 4x3 grids with moving circle and triangle",
+          "src": "/questions/2026/images/q03_seq.png",
+          "width": 979,
+          "height": 295
+        }
+      ]
+    },
+    "answer": [
+      "A"
+    ],
+    "explanation": "In the 4x3 grid: the solid black circle moves downward one row per step along Column 1 (wrapping from Row 4 back to Row 1): Row 3 -> Row 4 -> Row 1 -> Row 2. Simultaneously, the solid black triangle moves downward one row per step along Column 3: Row 1 -> Row 2 -> Row 3 -> Row 4. Only Option (A) has the circle in Row 2, Column 1 and the triangle in Row 4, Column 3.",
+    "verificationStatus": "verified",
+    "verificationFlags": [],
+    "source": {
+      "pdf": "/papers/2026.pdf",
+      "page": 3
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": "Option A",
+        "image": "/questions/2026/images/q03_optA.png"
+      },
+      {
+        "id": "B",
+        "text": "Option B",
+        "image": "/questions/2026/images/q03_optB.png"
+      },
+      {
+        "id": "C",
+        "text": "Option C",
+        "image": "/questions/2026/images/q03_optC.png"
+      },
+      {
+        "id": "D",
+        "text": "Option D",
+        "image": "/questions/2026/images/q03_optD.png"
+      }
+    ]
+  },
+  {
+    "id": "MT-2026-Q04",
+    "paperId": "GATE-MT-2026",
+    "year": 2026,
+    "number": 4,
+    "section": "GA",
+    "type": "MCQ",
+    "marks": 1,
+    "subject": "General Aptitude",
+    "topic": "Logical Deduction",
+    "content": {
+      "format": "latex",
+      "text": "‘All the mangoes in the basket are good.’\nIf the above statement is false, then which one of the following statements is necessarily true?"
+    },
+    "answer": [
+      "D"
+    ],
+    "explanation": "The logical negation of a universal affirmative statement ('All M are G') is an existential negative statement ('There exists at least one M that is not G'). Note that 'none are good' could also make the original false, so (C) is not necessarily true, whereas (D) is always necessarily true.",
+    "verificationStatus": "verified",
+    "verificationFlags": [],
+    "source": {
+      "pdf": "/papers/2026.pdf",
+      "page": 4
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": "All the mangoes in the basket are not good."
+      },
+      {
+        "id": "B",
+        "text": "No mango in the basket is good."
+      },
+      {
+        "id": "C",
+        "text": "In the basket, some of the mangoes are good and some are not good."
+      },
+      {
+        "id": "D",
+        "text": "There exists at least one mango in the basket that is not good."
+      }
+    ]
+  },
+  {
+    "id": "MT-2026-Q05",
+    "paperId": "GATE-MT-2026",
+    "year": 2026,
+    "number": 5,
+    "section": "GA",
+    "type": "MCQ",
+    "marks": 1,
+    "subject": "General Aptitude",
+    "topic": "Analytical Reasoning",
+    "content": {
+      "format": "latex",
+      "text": "Consider the following statements about four numbers:\n(S1) The average of the four numbers is 25\n(S2) Each number is at most 40\n(S3) Each number is at least 20\nChoose the option that is necessarily correct."
+    },
+    "answer": [
+      "C"
+    ],
+    "explanation": "From (S1), the sum of the four numbers is $4 \\times 25 = 100$. From (S3), each number is at least 20, so the sum of any three numbers is at least $3 \\times 20 = 60$. Hence the remaining fourth number is at most $100 - 60 = 40$, which guarantees (S2). Counterexamples disprove the other implications (e.g., for (A), take $40, 40, 20, 0$).",
+    "verificationStatus": "verified",
+    "verificationFlags": [],
+    "source": {
+      "pdf": "/papers/2026.pdf",
+      "page": 5
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": "(S1) and (S2) together imply (S3)"
+      },
+      {
+        "id": "B",
+        "text": "(S2) and (S3) together imply (S1)"
+      },
+      {
+        "id": "C",
+        "text": "(S1) and (S3) together imply (S2)"
+      },
+      {
+        "id": "D",
+        "text": "(S1) implies (S3)"
+      }
+    ]
+  },
+  {
+    "id": "MT-2026-Q06",
+    "paperId": "GATE-MT-2026",
+    "year": 2026,
+    "number": 6,
+    "section": "GA",
+    "type": "MCQ",
+    "marks": 2,
+    "subject": "General Aptitude",
+    "topic": "English Grammar",
+    "content": {
+      "format": "latex",
+      "text": "‘People are crowding around ___ pit into which ___ elephant has fallen. I have never seen an elephant looking more bewildered ___ miserable. Here it is in a most undignified position, thrust into a pit and made to look up ___ a vast, curiosity-stricken crowd.’\nChoose the option with the correct sequence of words to fill the blanks."
+    },
+    "answer": [
+      "B"
+    ],
+    "explanation": "Blank 1 requires indefinite article 'a' before consonant sound 'pit'; Blank 2 requires 'an' before vowel sound 'elephant'; Blank 3 joins coordinate adjectives ('bewildered and miserable'); Blank 4 uses the phrasal preposition 'look up at'. Thus 'a; an; and; at' is correct.",
+    "verificationStatus": "verified",
+    "verificationFlags": [],
+    "source": {
+      "pdf": "/papers/2026.pdf",
+      "page": 6
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": "an; a; at; and"
+      },
+      {
+        "id": "B",
+        "text": "a; an; and; at"
+      },
+      {
+        "id": "C",
+        "text": "and; a; an; at"
+      },
+      {
+        "id": "D",
+        "text": "at; a; an; and"
+      }
+    ]
+  },
+  {
+    "id": "MT-2026-Q07",
+    "paperId": "GATE-MT-2026",
+    "year": 2026,
+    "number": 7,
+    "section": "GA",
+    "type": "MCQ",
+    "marks": 2,
+    "subject": "General Aptitude",
+    "topic": "Quantitative Aptitude",
+    "content": {
+      "format": "latex",
+      "text": "The table lists the unit selling price of five products P, Q, R, S, and T. On a particular day, 250 items were sold with the average selling price of Rs. 60. The following observations were made:\n\n(i) The quantity of S sold was twice that of T.\n(ii) The quantity of R sold was thrice that of T.\n(iii) The quantity of Q sold was four times that of T.\n\n$$\\begin{array}{|l|c|c|c|c|c|} \\hline \\text{Product} & \\text{P} & \\text{Q} & \\text{R} & \\text{S} & \\text{T} \\\\ \\hline \\text{Unit selling price (Rs.)} & 100 & 50 & 40 & 60 & 60 \\\\ \\hline \\end{array}$$\n\nWhat is the quantity of product P sold on that day?"
+    },
+    "answer": [
+      "B"
+    ],
+    "explanation": "Let the quantity of T be $t$. Then $S = 2t$, $R = 3t$, $Q = 4t$, so $Q + R + S + T = 10t$, leaving $P = 250 - 10t$. Total revenue is $250 \\times 60 = 15000\\text{ Rs}$. Equating revenue: $100(250 - 10t) + 50(4t) + 40(3t) + 60(2t) + 60(t) = 25000 - 500t = 15000 \\implies 500t = 10000 \\implies t = 20$. Therefore, quantity of $P = 250 - 10(20) = 50$.",
+    "verificationStatus": "verified",
+    "verificationFlags": [],
+    "source": {
+      "pdf": "/papers/2026.pdf",
+      "page": 7
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": "40"
+      },
+      {
+        "id": "B",
+        "text": "50"
+      },
+      {
+        "id": "C",
+        "text": "60"
+      },
+      {
+        "id": "D",
+        "text": "70"
+      }
+    ]
+  },
+  {
+    "id": "MT-2026-Q08",
+    "paperId": "GATE-MT-2026",
+    "year": 2026,
+    "number": 8,
+    "section": "GA",
+    "type": "MCQ",
+    "marks": 2,
+    "subject": "General Aptitude",
+    "topic": "Mensuration",
+    "content": {
+      "format": "latex",
+      "text": "Consider a string P of length $l$ that is laid out as a straight-line segment. Another string K is laid out as a semicircular arc with string P as its diameter, as represented in Figure (i). When both the strings are shortened by a length $x$ they can be re-arranged such that the shortened string K forms a full circle with the shortened string P as its diameter, as represented in Figure (ii). The value of $x/l$ is __________",
+      "images": [
+        {
+          "alt": "String P and String K in Figure (i) semicircle and Figure (ii) full circle",
+          "src": "/questions/2026/images/q08_fig.png",
+          "width": 1110,
+          "height": 566
+        }
+      ]
+    },
+    "answer": [
+      "C"
+    ],
+    "explanation": "Initially, length of $P$ is $l$, so the semicircular arc length of $K$ is $\\frac{\\pi l}{2}$. After shortening each by $x$, shortened $K$ has length $\\frac{\\pi l}{2} - x$ and forms a full circle of diameter $(l - x)$, giving $\\frac{\\pi l}{2} - x = \\pi(l - x) = \\pi l - \\pi x$. Rearranging yields $(\\pi - 1)x = \\frac{\\pi l}{2} \\implies \\frac{x}{l} = \\frac{\\pi}{2(\\pi - 1)}$.",
+    "verificationStatus": "verified",
+    "verificationFlags": [],
+    "source": {
+      "pdf": "/papers/2026.pdf",
+      "page": 8
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\pi$"
+      },
+      {
+        "id": "B",
+        "text": "$\\dfrac{\\pi - 1}{2\\pi}$"
+      },
+      {
+        "id": "C",
+        "text": "$\\dfrac{\\pi}{2(\\pi - 1)}$"
+      },
+      {
+        "id": "D",
+        "text": "$\\dfrac{\\pi}{\\pi - 1}$"
+      }
+    ]
+  },
+  {
+    "id": "MT-2026-Q09",
+    "paperId": "GATE-MT-2026",
+    "year": 2026,
+    "number": 9,
+    "section": "GA",
+    "type": "MCQ",
+    "marks": 2,
+    "subject": "General Aptitude",
+    "topic": "Logical Reasoning",
+    "content": {
+      "format": "latex",
+      "text": "The Roman senator Meritorius, his brother, his son, and his daughter have varying oratory skill levels. They are seated in rows and columns as shown in the figure with exactly one person sitting in each box. It is known that\n\n(i) Meritorius’ daughter and his brother are seated in the same column.\n(ii) His son is seated diagonally across the sibling of the worst orator.\n(iii) The best and worst orators are seated in the same row.\n\nWho is the best orator?",
+      "images": [
+        {
+          "alt": "2x2 Seating Arrangement grid with Row 1, Row 2, Column 1, Column 2",
+          "src": "/questions/2026/images/q09_grid.png",
+          "width": 669,
+          "height": 623
+        }
+      ]
+    },
+    "answer": [
+      "B"
+    ],
+    "explanation": "From (i), Daughter and Brother sit in one column, so Meritorius and Son sit in the other column. From (ii), the person diagonally across from Son is in Daughter/Brother's column and Meritorius' row; that person is the sibling of the worst orator. Case 1: Brother is diagonal to Son (in Meritorius' row), so Brother is the sibling of the worst orator -> Meritorius is the worst orator -> by (iii), the best orator is in Meritorius' row, which is Brother. Case 2: Daughter is diagonal to Son (in Meritorius' row), so Daughter is the sibling of the worst orator -> Son is the worst orator -> by (iii), the best orator is in Son's row, which is Brother (since Daughter is in Meritorius' row). In every possible arrangement, Meritorius' brother is the best orator.",
+    "verificationStatus": "verified",
+    "verificationFlags": [],
+    "source": {
+      "pdf": "/papers/2026.pdf",
+      "page": 9
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": "Meritorius"
+      },
+      {
+        "id": "B",
+        "text": "Meritorius’ brother"
+      },
+      {
+        "id": "C",
+        "text": "Meritorius’ son"
+      },
+      {
+        "id": "D",
+        "text": "Meritorius’ daughter"
+      }
+    ]
+  },
+  {
+    "id": "MT-2026-Q10",
+    "paperId": "GATE-MT-2026",
+    "year": 2026,
+    "number": 10,
+    "section": "GA",
+    "type": "MCQ",
+    "marks": 2,
+    "subject": "General Aptitude",
+    "topic": "Spatial Aptitude",
+    "content": {
+      "format": "latex",
+      "text": "Which one of the patterns labelled P, Q, R, and S is used to generate the following figure?",
+      "images": [
+        {
+          "alt": "Tiled black-and-white geometric pattern generated from one base tile",
+          "src": "/questions/2026/images/q10_target.png",
+          "width": 908,
+          "height": 324
+        }
+      ]
+    },
+    "answer": [
+      "B"
+    ],
+    "explanation": "Comparing the central vertical pillar and middle block of the repeating 12x12 tile directly with the given composite pattern shows that tile Q matches every column and row identically without mismatch.",
+    "verificationStatus": "verified",
+    "verificationFlags": [],
+    "source": {
+      "pdf": "/papers/2026.pdf",
+      "page": 10
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": "P",
+        "image": "/questions/2026/images/q10_P.png"
+      },
+      {
+        "id": "B",
+        "text": "Q",
+        "image": "/questions/2026/images/q10_Q.png"
+      },
+      {
+        "id": "C",
+        "text": "R",
+        "image": "/questions/2026/images/q10_R.png"
+      },
+      {
+        "id": "D",
+        "text": "S",
+        "image": "/questions/2026/images/q10_S.png"
+      }
+    ]
+  },
+  {
+    "id": "MT-2026-Q11",
+    "paperId": "GATE-MT-2026",
+    "year": 2026,
+    "number": 11,
+    "section": "MT",
+    "type": "MCQ",
+    "marks": 1,
+    "subject": "Engineering Mathematics",
+    "topic": "Laplace Transforms",
+    "content": {
+      "format": "latex",
+      "text": "Given a function $f(t) = e^{-at}$, where $a$ is a constant. The Laplace transform of the function is $\\mathcal{L}[f(t)] = F(s)$. Which one of the following options is correct?"
+    },
+    "answer": [
+      "D"
+    ],
+    "explanation": "By definition, $\\mathcal{L}[e^{-at}] = \\int_0^\\infty e^{-at} e^{-st}\\,dt = \\int_0^\\infty e^{-(s+a)t}\\,dt = \\dfrac{1}{s+a}$ for $s > -a$.",
+    "verificationStatus": "verified",
+    "verificationFlags": [],
+    "source": {
+      "pdf": "/papers/2026.pdf",
+      "page": 11
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": "$F(s) = \\dfrac{1}{(s - a)}$"
+      },
+      {
+        "id": "B",
+        "text": "$F(s) = \\dfrac{s}{(s^2 - a^2)}$"
+      },
+      {
+        "id": "C",
+        "text": "$F(s) = \\dfrac{a}{(s^2 - a^2)}$"
+      },
+      {
+        "id": "D",
+        "text": "$F(s) = \\dfrac{1}{(s + a)}$"
+      }
+    ]
+  },
+  {
+    "id": "MT-2026-Q12",
+    "paperId": "GATE-MT-2026",
+    "year": 2026,
+    "number": 12,
+    "section": "MT",
+    "type": "MCQ",
+    "marks": 1,
+    "subject": "Engineering Mathematics",
+    "topic": "Linear Algebra",
+    "content": {
+      "format": "latex",
+      "text": "Select the correct pair of eigen vectors for the following symmetric matrix.\n$$\\begin{bmatrix} 1 & 2 \\\\ 2 & 4 \\end{bmatrix}$$"
+    },
+    "answer": [
+      "A"
+    ],
+    "explanation": "For $A = \\begin{bmatrix} 1 & 2 \\\\ 2 & 4 \\end{bmatrix}$, $\\det(A) = 0$ and $\\operatorname{tr}(A) = 5$, so eigenvalues are $\\lambda_1 = 5$ and $\\lambda_2 = 0$. Solving $(A - 5I)v = 0$ gives $v_1 = \\begin{bmatrix} 1 \\\\ 2 \\end{bmatrix}$, and solving $Av = 0$ gives $v_2 = \\begin{bmatrix} -2 \\\\ 1 \\end{bmatrix}$ (which are mutually orthogonal).",
+    "verificationStatus": "verified",
+    "verificationFlags": [],
+    "source": {
+      "pdf": "/papers/2026.pdf",
+      "page": 12
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\begin{bmatrix} 1 \\\\ 2 \\end{bmatrix}$ and $\\begin{bmatrix} -2 \\\\ 1 \\end{bmatrix}$"
+      },
+      {
+        "id": "B",
+        "text": "$\\begin{bmatrix} 1 \\\\ 2 \\end{bmatrix}$ and $\\begin{bmatrix} 2 \\\\ 1 \\end{bmatrix}$"
+      },
+      {
+        "id": "C",
+        "text": "$\\begin{bmatrix} -1 \\\\ -2 \\end{bmatrix}$ and $\\begin{bmatrix} 2 \\\\ 1 \\end{bmatrix}$"
+      },
+      {
+        "id": "D",
+        "text": "$\\begin{bmatrix} -1 \\\\ 2 \\end{bmatrix}$ and $\\begin{bmatrix} 2 \\\\ -1 \\end{bmatrix}$"
+      }
+    ]
+  },
+  {
+    "id": "MT-2026-Q13",
+    "paperId": "GATE-MT-2026",
+    "year": 2026,
+    "number": 13,
+    "section": "MT",
+    "type": "MCQ",
+    "marks": 1,
+    "subject": "Engineering Mathematics",
+    "topic": "Partial Derivatives",
+    "content": {
+      "format": "latex",
+      "text": "Choose one correct option.\n\nGiven $w = f(ax + by)$ where $a$ and $b$ are constants. The value of $\\left(b\\dfrac{\\partial w}{\\partial x} - a\\dfrac{\\partial w}{\\partial y}\\right)$ is:"
+    },
+    "answer": [
+      "D"
+    ],
+    "explanation": "By the chain rule, $\\dfrac{\\partial w}{\\partial x} = a f'(ax+by)$ and $\\dfrac{\\partial w}{\\partial y} = b f'(ax+by)$. Therefore, $b\\dfrac{\\partial w}{\\partial x} - a\\dfrac{\\partial w}{\\partial y} = ba f'(ax+by) - ab f'(ax+by) = 0$.",
+    "verificationStatus": "verified",
+    "verificationFlags": [],
+    "source": {
+      "pdf": "/papers/2026.pdf",
+      "page": 13
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": "$-a$"
+      },
+      {
+        "id": "B",
+        "text": "$b$"
+      },
+      {
+        "id": "C",
+        "text": "$b - a$"
+      },
+      {
+        "id": "D",
+        "text": "$0$"
+      }
+    ]
+  },
+  {
+    "id": "MT-2026-Q14",
+    "paperId": "GATE-MT-2026",
+    "year": 2026,
+    "number": 14,
+    "section": "MT",
+    "type": "MCQ",
+    "marks": 1,
+    "subject": "Manufacturing Processes",
+    "topic": "Welding Processes",
+    "content": {
+      "format": "latex",
+      "text": "Which one of the following fusion welding techniques results in least Heat-Affected Zone (HAZ)?"
+    },
+    "answer": [
+      "C"
+    ],
+    "explanation": "Electron Beam Welding (EBW) utilizes a tightly focused high-velocity electron beam with extremely high power density ($\\sim 10^6\\text{ W/cm}^2$) and very low total heat input, creating a deep, narrow fusion zone with the smallest Heat-Affected Zone (HAZ).",
+    "verificationStatus": "verified",
+    "verificationFlags": [],
+    "source": {
+      "pdf": "/papers/2026.pdf",
+      "page": 14
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": "Submerged Arc Welding (SAW)"
+      },
+      {
+        "id": "B",
+        "text": "Tungsten Inert Gas Welding (TIG)"
+      },
+      {
+        "id": "C",
+        "text": "Electron Beam Welding (EBW)"
+      },
+      {
+        "id": "D",
+        "text": "Oxy-Acetylene Welding (OAW)"
+      }
+    ]
+  },
+  {
+    "id": "MT-2026-Q15",
+    "paperId": "GATE-MT-2026",
+    "year": 2026,
+    "number": 15,
+    "section": "MT",
+    "type": "MCQ",
+    "marks": 1,
+    "subject": "Physical Metallurgy",
+    "topic": "Metallography",
+    "content": {
+      "format": "latex",
+      "text": "During metallography, Nital is the most commonly used for etching _____________."
+    },
+    "answer": [
+      "C"
+    ],
+    "explanation": "Nital (typically 1–5% nitric acid in ethanol or methanol) is the standard metallographic etchant used to reveal ferrite grain boundaries, pearlite, and carbide phases in mild steel and plain carbon/low-alloy steels.",
+    "verificationStatus": "verified",
+    "verificationFlags": [],
+    "source": {
+      "pdf": "/papers/2026.pdf",
+      "page": 15
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": "Bronze"
+      },
+      {
+        "id": "B",
+        "text": "Brass"
+      },
+      {
+        "id": "C",
+        "text": "Mild Steel"
+      },
+      {
+        "id": "D",
+        "text": "Aluminium"
+      }
+    ]
+  },
+  {
+    "id": "MT-2026-Q16",
+    "paperId": "GATE-MT-2026",
+    "year": 2026,
+    "number": 16,
+    "section": "MT",
+    "type": "MCQ",
+    "marks": 1,
+    "subject": "Physical Metallurgy",
+    "topic": "Crystal Defects & Dislocations",
+    "content": {
+      "format": "latex",
+      "text": "Which one of the following options is correct?\n\nIn a face-centered cubic metal, Shockley partial is:"
+    },
+    "answer": [
+      "D"
+    ],
+    "explanation": "In FCC crystals, a Shockley partial dislocation has Burgers vector $\\vec{b} = \\frac{a}{6}\\langle 11\\bar{2}\\rangle$, which is not a lattice translation vector (hence an imperfect/partial dislocation producing a stacking fault), and lies in the $\\{111\\}$ slip plane (hence glissile/mobile).",
+    "verificationStatus": "verified",
+    "verificationFlags": [],
+    "source": {
+      "pdf": "/papers/2026.pdf",
+      "page": 16
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": "Perfect and mobile dislocation"
+      },
+      {
+        "id": "B",
+        "text": "Perfect and immobile dislocation"
+      },
+      {
+        "id": "C",
+        "text": "Imperfect and immobile dislocation"
+      },
+      {
+        "id": "D",
+        "text": "Imperfect and mobile dislocation"
+      }
+    ]
+  },
+  {
+    "id": "MT-2026-Q17",
+    "paperId": "GATE-MT-2026",
+    "year": 2026,
+    "number": 17,
+    "section": "MT",
+    "type": "MCQ",
+    "marks": 1,
+    "subject": "Mechanical Metallurgy",
+    "topic": "Creep & Deformation Maps",
+    "content": {
+      "format": "latex",
+      "text": "Deformation mechanism map of a given material is used for determining which one of the following properties?"
+    },
+    "answer": [
+      "B"
+    ],
+    "explanation": "Ashby deformation mechanism maps plot normalized shear stress ($\\tau/G$) against homologous temperature ($T/T_m$) overlaid with contours of constant steady-state strain rate (creep rate) to identify dominant deformation/creep regimes and creep rate.",
+    "verificationStatus": "verified",
+    "verificationFlags": [],
+    "source": {
+      "pdf": "/papers/2026.pdf",
+      "page": 17
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": "Fatigue strength"
+      },
+      {
+        "id": "B",
+        "text": "Creep rate"
+      },
+      {
+        "id": "C",
+        "text": "Tensile strength"
+      },
+      {
+        "id": "D",
+        "text": "Impact toughness"
+      }
+    ]
+  },
+  {
+    "id": "MT-2026-Q18",
+    "paperId": "GATE-MT-2026",
+    "year": 2026,
+    "number": 18,
+    "section": "MT",
+    "type": "MCQ",
+    "marks": 1,
+    "subject": "Physical Metallurgy",
+    "topic": "Crystal Defects & Dislocations",
+    "content": {
+      "format": "latex",
+      "text": "Which one of the following dislocation dissociation reactions is feasible in face-centered cubic metals?"
+    },
+    "answer": [
+      "A"
+    ],
+    "explanation": "Both Burgers vector conservation and Frank's energy criterion must hold. In (A), $\\frac{a}{6}[1\\bar{2}1] + \\frac{a}{6}[\\bar{1}\\bar{1}2] = \\frac{a}{6}[0\\bar{3}3] = \\frac{a}{2}[0\\bar{1}1]$, and $b_1^2 + b_2^2 = \\frac{6a^2}{36} + \\frac{6a^2}{36} = \\frac{a^2}{3} < \\frac{a^2}{2} = b_0^2$, so the dissociation is energetically favorable.",
+    "verificationStatus": "verified",
+    "verificationFlags": [],
+    "source": {
+      "pdf": "/papers/2026.pdf",
+      "page": 18
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\frac{a}{2}[0\\bar{1}1] \\rightarrow \\frac{a}{6}[1\\bar{2}1] + \\frac{a}{6}[\\bar{1}\\bar{1}2]$"
+      },
+      {
+        "id": "B",
+        "text": "$\\frac{a}{2}[0\\bar{1}1] \\rightarrow \\frac{a}{6}[112] + \\frac{a}{6}[21\\bar{1}]$"
+      },
+      {
+        "id": "C",
+        "text": "$\\frac{a}{2}[0\\bar{1}1] \\rightarrow \\frac{a}{6}[1\\bar{1}2] + \\frac{a}{6}[\\bar{1}\\bar{2}\\bar{1}]$"
+      },
+      {
+        "id": "D",
+        "text": "$\\frac{a}{2}[0\\bar{1}1] \\rightarrow \\frac{a}{6}[1\\bar{2}1] + \\frac{a}{6}[2\\bar{1}\\bar{1}]$"
+      }
+    ]
+  },
+  {
+    "id": "MT-2026-Q19",
+    "paperId": "GATE-MT-2026",
+    "year": 2026,
+    "number": 19,
+    "section": "MT",
+    "type": "MCQ",
+    "marks": 1,
+    "subject": "Physical Metallurgy",
+    "topic": "Precipitation Hardening",
+    "content": {
+      "format": "latex",
+      "text": "Which one of the following options is correct?\n\nFor Al - 4 % Ag alloy (composition in atom %), the correct sequence of operations involved in precipitation hardening is:"
+    },
+    "answer": [
+      "D"
+    ],
+    "explanation": "Precipitation (age) hardening always consists of three sequential steps: (1) Solutionizing/solution treatment to form a homogeneous single-phase solid solution, (2) Rapid quenching to retain a supersaturated solid solution, and (3) Aging to nucleate fine dispersed precipitates.",
+    "verificationStatus": "verified",
+    "verificationFlags": [],
+    "source": {
+      "pdf": "/papers/2026.pdf",
+      "page": 19
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": "Quenching $\\rightarrow$ Aging $\\rightarrow$ Solution treatment"
+      },
+      {
+        "id": "B",
+        "text": "Solution treatment $\\rightarrow$ Aging $\\rightarrow$ Quenching"
+      },
+      {
+        "id": "C",
+        "text": "Aging $\\rightarrow$ Solution treatment $\\rightarrow$ Quenching"
+      },
+      {
+        "id": "D",
+        "text": "Solution treatment $\\rightarrow$ Quenching $\\rightarrow$ Aging"
+      }
+    ]
+  },
+  {
+    "id": "MT-2026-Q20",
+    "paperId": "GATE-MT-2026",
+    "year": 2026,
+    "number": 20,
+    "section": "MT",
+    "type": "MCQ",
+    "marks": 1,
+    "subject": "Thermodynamics & Rate Processes",
+    "topic": "Laws of Thermodynamics",
+    "content": {
+      "format": "latex",
+      "text": "Which one of the following is NOT a state function?"
+    },
+    "answer": [
+      "C"
+    ],
+    "explanation": "Enthalpy ($H$), Entropy ($S$), and Internal Energy ($U$) depend only on the thermodynamic state of the system, whereas Work ($W$) and Heat ($Q$) are path functions that depend on the process path.",
+    "verificationStatus": "verified",
+    "verificationFlags": [],
+    "source": {
+      "pdf": "/papers/2026.pdf",
+      "page": 20
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": "Enthalpy"
+      },
+      {
+        "id": "B",
+        "text": "Entropy"
+      },
+      {
+        "id": "C",
+        "text": "Work"
+      },
+      {
+        "id": "D",
+        "text": "Internal Energy"
+      }
+    ]
+  },
+  {
+    "id": "MT-2026-Q21",
+    "paperId": "GATE-MT-2026",
+    "year": 2026,
+    "number": 21,
+    "section": "MT",
+    "type": "MCQ",
+    "marks": 1,
+    "subject": "Thermodynamics & Rate Processes",
+    "topic": "Solution Thermodynamics",
+    "content": {
+      "format": "latex",
+      "text": "For a regular solution, which one of the following statements is correct?\n($\\Delta H_{\\text{mix}}$ is the enthalpy of mixing and $\\Delta S_{\\text{mix}}$ is the entropy of mixing)"
+    },
+    "answer": [
+      "A"
+    ],
+    "explanation": "By Hildebrand's definition, a regular solution has an ideal configurational entropy of mixing ($\\Delta S_{\\text{mix}} = \\Delta S_{\\text{mix}}^{\\text{ideal}} = -R\\sum X_i \\ln X_i \\neq 0$) along with a non-zero (finite) enthalpy of mixing ($\\Delta H_{\\text{mix}} = \\Omega X_1 X_2 \\neq 0$).",
+    "verificationStatus": "verified",
+    "verificationFlags": [],
+    "source": {
+      "pdf": "/papers/2026.pdf",
+      "page": 21
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": "Both $\\Delta H_{\\text{mix}}$ and $\\Delta S_{\\text{mix}}$ are finite"
+      },
+      {
+        "id": "B",
+        "text": "$\\Delta H_{\\text{mix}}$ is zero and $\\Delta S_{\\text{mix}}$ is finite"
+      },
+      {
+        "id": "C",
+        "text": "$\\Delta H_{\\text{mix}}$ is finite and $\\Delta S_{\\text{mix}}$ is zero"
+      },
+      {
+        "id": "D",
+        "text": "Both $\\Delta H_{\\text{mix}}$ and $\\Delta S_{\\text{mix}}$ are zero"
+      }
+    ]
+  },
+  {
+    "id": "MT-2026-Q22",
+    "paperId": "GATE-MT-2026",
+    "year": 2026,
+    "number": 22,
+    "section": "MT",
+    "type": "MCQ",
+    "marks": 1,
+    "subject": "Physical Metallurgy",
+    "topic": "Phase Transformations",
+    "content": {
+      "format": "latex",
+      "text": "Which one of the following options is correct?\n\nIn a binary alloy system, during spinodal decomposition, uphill diffusion occurs:"
+    },
+    "answer": [
+      "D"
+    ],
+    "explanation": "Inside the spinodal region ($\\partial^2 G / \\partial X^2 < 0$), solute atoms diffuse against the concentration gradient ('uphill' from lower to higher concentration) while still flowing spontaneously down the chemical potential gradient (from higher to lower chemical potential) so free energy decreases.",
+    "verificationStatus": "verified",
+    "verificationFlags": [],
+    "source": {
+      "pdf": "/papers/2026.pdf",
+      "page": 22
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": "From higher to lower concentration and from higher to lower chemical potential"
+      },
+      {
+        "id": "B",
+        "text": "From higher to lower concentration and from lower to higher chemical potential"
+      },
+      {
+        "id": "C",
+        "text": "From lower to higher concentration and from lower to higher chemical potential"
+      },
+      {
+        "id": "D",
+        "text": "From lower to higher concentration and from higher to lower chemical potential"
+      }
+    ]
+  },
+  {
+    "id": "MT-2026-Q23",
+    "paperId": "GATE-MT-2026",
+    "year": 2026,
+    "number": 23,
+    "section": "MT",
+    "type": "MCQ",
+    "marks": 1,
+    "subject": "Physical Metallurgy",
+    "topic": "Precipitation Hardening",
+    "content": {
+      "format": "latex",
+      "text": "Which one of the following options is correct?\n\nIn Al - 4 wt.% Cu alloy during isothermal aging, the correct precipitation sequence is:"
+    },
+    "answer": [
+      "D"
+    ],
+    "explanation": "In Al–4 wt.% Cu alloy, aging of the supersaturated $\\alpha$ solid solution proceeds in the sequence of decreasing interfacial energy / increasing thermodynamic stability: $\\text{GP zones} \\rightarrow \\theta'' \\rightarrow \\theta' \\rightarrow \\theta\\ (\\text{CuAl}_2)$.",
+    "verificationStatus": "verified",
+    "verificationFlags": [],
+    "source": {
+      "pdf": "/papers/2026.pdf",
+      "page": 23
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\theta'' \\rightarrow \\theta' \\rightarrow \\theta \\rightarrow \\text{GP zone}$"
+      },
+      {
+        "id": "B",
+        "text": "$\\text{GP zone} \\rightarrow \\theta \\rightarrow \\theta' \\rightarrow \\theta''$"
+      },
+      {
+        "id": "C",
+        "text": "$\\theta \\rightarrow \\theta' \\rightarrow \\theta'' \\rightarrow \\text{GP zone}$"
+      },
+      {
+        "id": "D",
+        "text": "$\\text{GP zone} \\rightarrow \\theta'' \\rightarrow \\theta' \\rightarrow \\theta$"
+      }
+    ]
+  },
+  {
+    "id": "MT-2026-Q24",
+    "paperId": "GATE-MT-2026",
+    "year": 2026,
+    "number": 24,
+    "section": "MT",
+    "type": "MCQ",
+    "marks": 1,
+    "subject": "Physical Metallurgy",
+    "topic": "Recovery, Recrystallization & Grain Growth",
+    "content": {
+      "format": "latex",
+      "text": "Which one of the following options is correct?\n\nAfter cold-working of a metallic specimen, during the recovery stage, its electrical conductivity:"
+    },
+    "answer": [
+      "A"
+    ],
+    "explanation": "Cold working introduces point defects and high dislocation densities that scatter conduction electrons and lower electrical conductivity. During annealing recovery, annihilation of point defects and rearrangement/reduction of dislocations decrease electron scattering, so electrical conductivity increases.",
+    "verificationStatus": "verified",
+    "verificationFlags": [],
+    "source": {
+      "pdf": "/papers/2026.pdf",
+      "page": 24
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": "Always increases"
+      },
+      {
+        "id": "B",
+        "text": "Always decreases"
+      },
+      {
+        "id": "C",
+        "text": "Can increase or decrease"
+      },
+      {
+        "id": "D",
+        "text": "Remains unaffected"
+      }
+    ]
+  },
+  {
+    "id": "MT-2026-Q25",
+    "paperId": "GATE-MT-2026",
+    "year": 2026,
+    "number": 25,
+    "section": "MT",
+    "type": "MCQ",
+    "marks": 1,
+    "subject": "Extractive Metallurgy",
+    "topic": "Non-Ferrous Extraction",
+    "content": {
+      "format": "latex",
+      "text": "Which one of the following options is correct?\n\nRed mud is generated in the production of:"
+    },
+    "answer": [
+      "A"
+    ],
+    "explanation": "Red mud (bauxite residue) is the alkaline solid waste rich in $\\text{Fe}_2\\text{O}_3$, $\\text{SiO}_2$, and $\\text{TiO}_2$ generated during the Bayer process for refining bauxite into alumina ($\\text{Al}_2\\text{O}_3$) in primary aluminium production.",
+    "verificationStatus": "verified",
+    "verificationFlags": [],
+    "source": {
+      "pdf": "/papers/2026.pdf",
+      "page": 25
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": "Aluminium"
+      },
+      {
+        "id": "B",
+        "text": "Iron"
+      },
+      {
+        "id": "C",
+        "text": "Titanium"
+      },
+      {
+        "id": "D",
+        "text": "Copper"
+      }
+    ]
+  },
+  {
+    "id": "MT-2026-Q26",
+    "paperId": "GATE-MT-2026",
+    "year": 2026,
+    "number": 26,
+    "section": "MT",
+    "type": "MCQ",
+    "marks": 1,
+    "subject": "Physical Metallurgy",
+    "topic": "X-ray Diffraction & Characterization",
+    "content": {
+      "format": "latex",
+      "text": "Residual stress present in a material can be determined by which one of the following techniques:"
+    },
+    "answer": [
+      "A"
+    ],
+    "explanation": "Macroscopic residual stresses cause uniform shifts in interplanar spacing ($d_{hkl}$), which appear as angular shifts ($\\Delta 2\\theta$) in X-ray Diffraction (XRD) peaks (commonly measured using the $\\sin^2\\psi$ method).",
+    "verificationStatus": "verified",
+    "verificationFlags": [],
+    "source": {
+      "pdf": "/papers/2026.pdf",
+      "page": 26
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": "X-ray Diffraction (XRD)"
+      },
+      {
+        "id": "B",
+        "text": "Tensile Testing"
+      },
+      {
+        "id": "C",
+        "text": "Thermo-Gravimetric Analysis (TGA)"
+      },
+      {
+        "id": "D",
+        "text": "Optical Microscopy"
+      }
+    ]
+  },
+  {
+    "id": "MT-2026-Q27",
+    "paperId": "GATE-MT-2026",
+    "year": 2026,
+    "number": 27,
+    "section": "MT",
+    "type": "MCQ",
+    "marks": 1,
+    "subject": "Thermodynamics & Rate Processes",
+    "topic": "Transport Phenomena",
+    "content": {
+      "format": "latex",
+      "text": "Which one of the following options is correct?\n\nIn a convective heat transfer for laminar flow over a flat plate, Nusselt number is a function of Reynolds number and Prandtl number. Similarly, in a convective mass transfer for laminar flow over a flat plate, Sherwood number is a function of:"
+    },
+    "answer": [
+      "A"
+    ],
+    "explanation": "By the heat–mass transfer analogy, Nusselt number ($\\text{Nu}$) corresponds to Sherwood number ($\\text{Sh}$) and Prandtl number ($\\text{Pr} = \\nu/\\alpha$) corresponds to Schmidt number ($\\text{Sc} = \\nu/D$). Hence $\\text{Sh} = f(\\text{Re}, \\text{Sc})$.",
+    "verificationStatus": "verified",
+    "verificationFlags": [],
+    "source": {
+      "pdf": "/papers/2026.pdf",
+      "page": 27
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": "Schmidt number and Reynolds number"
+      },
+      {
+        "id": "B",
+        "text": "Weber number and Reynolds number"
+      },
+      {
+        "id": "C",
+        "text": "Schmidt number and Weber number"
+      },
+      {
+        "id": "D",
+        "text": "Weber number and Prandtl number"
+      }
+    ]
+  },
+  {
+    "id": "MT-2026-Q28",
+    "paperId": "GATE-MT-2026",
+    "year": 2026,
+    "number": 28,
+    "section": "MT",
+    "type": "MCQ",
+    "marks": 1,
+    "subject": "Thermodynamics & Rate Processes",
+    "topic": "Heat Transfer",
+    "content": {
+      "format": "latex",
+      "text": "Which one of the following options is correct?\n\nFor a solid immersed in a fluid, the convective heat transfer coefficient across the solid-fluid interface is NOT dependent on:"
+    },
+    "answer": [
+      "B"
+    ],
+    "explanation": "The convective heat transfer coefficient ($h$) depends on fluid thermophysical properties (viscosity, density, specific heat, fluid thermal conductivity), flow geometry/characteristic dimensions (interfacial area), and surface roughness, but NOT on the thermal conductivity of the solid.",
+    "verificationStatus": "verified",
+    "verificationFlags": [],
+    "source": {
+      "pdf": "/papers/2026.pdf",
+      "page": 28
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": "Solid-fluid interfacial area"
+      },
+      {
+        "id": "B",
+        "text": "Thermal conductivity of solid"
+      },
+      {
+        "id": "C",
+        "text": "Roughness of solid surface"
+      },
+      {
+        "id": "D",
+        "text": "Viscosity of fluid"
+      }
+    ]
+  },
+  {
+    "id": "MT-2026-Q29",
+    "paperId": "GATE-MT-2026",
+    "year": 2026,
+    "number": 29,
+    "section": "MT",
+    "type": "MCQ",
+    "marks": 1,
+    "subject": "Thermodynamics & Rate Processes",
+    "topic": "Fluid Flow & Packed Beds",
+    "content": {
+      "format": "latex",
+      "text": "Ergun equation is NOT applied in which one of the following unit operations to analyze gas flow behavior:"
+    },
+    "answer": [
+      "D"
+    ],
+    "explanation": "The Ergun equation calculates pressure drop for fluid flow through packed beds (applicable to blast furnace shaft burden, sintering beds, and fixed/packed-bed roasting). An LD converter uses supersonic oxygen jetting onto a molten bath rather than flow through a packed solid bed.",
+    "verificationStatus": "verified",
+    "verificationFlags": [],
+    "source": {
+      "pdf": "/papers/2026.pdf",
+      "page": 29
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": "Blast Furnace"
+      },
+      {
+        "id": "B",
+        "text": "Sintering"
+      },
+      {
+        "id": "C",
+        "text": "Roasting"
+      },
+      {
+        "id": "D",
+        "text": "LD Converter"
+      }
+    ]
+  },
+  {
+    "id": "MT-2026-Q30",
+    "paperId": "GATE-MT-2026",
+    "year": 2026,
+    "number": 30,
+    "section": "MT",
+    "type": "MSQ",
+    "marks": 1,
+    "subject": "Thermodynamics & Rate Processes",
+    "topic": "Thermodynamic Equilibrium",
+    "content": {
+      "format": "latex",
+      "text": "Choose the correct option(s).\n\nHere ‘A’ is the Helmholtz free energy and ‘G’ is the Gibbs free energy."
+    },
+    "answer": [
+      "B",
+      "C"
+    ],
+    "explanation": "From combined first and second laws, $dA = -S\\,dT - P\\,dV \\le 0$ at constant $(T, V)$, and $dG = -S\\,dT + V\\,dP \\le 0$ at constant $(T, P)$. Hence Gibbs free energy ($G$) governs equilibrium at constant $T, P$, while Helmholtz free energy ($A$) governs equilibrium at constant $T, V$.",
+    "verificationStatus": "verified",
+    "verificationFlags": [],
+    "source": {
+      "pdf": "/papers/2026.pdf",
+      "page": 30
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": "‘A’ provides a criterion for equilibrium in a system with constant temperature and constant pressure"
+      },
+      {
+        "id": "B",
+        "text": "‘G’ provides a criterion for equilibrium in a system with constant temperature and constant pressure"
+      },
+      {
+        "id": "C",
+        "text": "‘A’ provides a criterion for equilibrium in a system with constant temperature and constant volume"
+      },
+      {
+        "id": "D",
+        "text": "‘G’ provides a criterion for equilibrium in a system with constant temperature and constant volume"
+      }
+    ]
+  },
+  {
+    "id": "MT-2026-Q31",
+    "paperId": "GATE-MT-2026",
+    "year": 2026,
+    "number": 31,
+    "section": "MT",
+    "type": "MSQ",
+    "marks": 1,
+    "subject": "Physical Metallurgy",
+    "topic": "Corrosion & Oxidation",
+    "content": {
+      "format": "latex",
+      "text": "Which of the following elements, when present in iron, enhance(s) its corrosion resistance?"
+    },
+    "answer": [
+      "B"
+    ],
+    "explanation": "Chromium ($\\text{Cr}$, typically $\\ge 10.5\\%$) forms a thin, adherent, self-healing passive $\\text{Cr}_2\\text{O}_3$ surface film on iron (stainless steels), strongly enhancing corrosion resistance. Hydrogen causes embrittlement, while sulfur (MnS inclusions) and high carbon (carbide precipitation) generally degrade localized corrosion resistance.",
+    "verificationStatus": "verified",
+    "verificationFlags": [],
+    "source": {
+      "pdf": "/papers/2026.pdf",
+      "page": 31
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": "H"
+      },
+      {
+        "id": "B",
+        "text": "Cr"
+      },
+      {
+        "id": "C",
+        "text": "S"
+      },
+      {
+        "id": "D",
+        "text": "C"
+      }
+    ]
+  },
+  {
+    "id": "MT-2026-Q32",
+    "paperId": "GATE-MT-2026",
+    "year": 2026,
+    "number": 32,
+    "section": "MT",
+    "type": "NAT",
+    "marks": 1,
+    "subject": "Engineering Mathematics",
+    "topic": "Vector Calculus",
+    "content": {
+      "format": "latex",
+      "text": "Value of scalar triple product $\\vec{a} \\cdot (\\vec{b} \\times \\vec{c})$ is (answer in integer) _____________.\n\n$$\\vec{a} = 2\\hat{i} - 3\\hat{j} + 4\\hat{k}$$\n$$\\vec{b} = \\hat{i} + 2\\hat{j} - 3\\hat{k}$$\n$$\\vec{c} = 3\\hat{i} + 4\\hat{j} - \\hat{k}$$\n\nHere, $\\hat{i}$, $\\hat{j}$ and $\\hat{k}$ are mutually orthogonal unit vectors."
+    },
+    "answer": {
+      "min": 36,
+      "max": 36,
+      "exact": 36
+    },
+    "explanation": "$\\vec{a} \\cdot (\\vec{b} \\times \\vec{c}) = \\begin{vmatrix} 2 & -3 & 4 \\\\ 1 & 2 & -3 \\\\ 3 & 4 & -1 \\end{vmatrix} = 2(-2 + 12) - (-3)(-1 + 9) + 4(4 - 6) = 20 + 24 - 8 = 36$.",
+    "verificationStatus": "verified",
+    "verificationFlags": [],
+    "source": {
+      "pdf": "/papers/2026.pdf",
+      "page": 32
+    }
+  },
+  {
+    "id": "MT-2026-Q33",
+    "paperId": "GATE-MT-2026",
+    "year": 2026,
+    "number": 33,
+    "section": "MT",
+    "type": "NAT",
+    "marks": 1,
+    "subject": "Engineering Mathematics",
+    "topic": "Probability & Statistics",
+    "content": {
+      "format": "latex",
+      "text": "A box contains 20 thermometers, 3 of which are defective. One person randomly draws 2 thermometers from the box, one-by-one, without replacement. The probability in percent (rounded-off to two decimal places) that none of these TWO thermometers is defective, is ________________ %."
+    },
+    "answer": {
+      "min": 71.0,
+      "max": 72.0,
+      "exact": 71.58,
+      "unit": "%"
+    },
+    "explanation": "There are $20 - 3 = 17$ non-defective thermometers. Drawing 2 without replacement gives $P = \\frac{17}{20} \\times \\frac{16}{19} = \\frac{272}{380} \\approx 0.7158 = 71.58\\%$.",
+    "verificationStatus": "verified",
+    "verificationFlags": [],
+    "source": {
+      "pdf": "/papers/2026.pdf",
+      "page": 33
+    }
+  },
+  {
+    "id": "MT-2026-Q34",
+    "paperId": "GATE-MT-2026",
+    "year": 2026,
+    "number": 34,
+    "section": "MT",
+    "type": "NAT",
+    "marks": 1,
+    "subject": "Physical Metallurgy",
+    "topic": "Phase Diagrams",
+    "content": {
+      "format": "latex",
+      "text": "For an equilibrium phase diagram of a binary A-B alloy at a constant pressure as shown in the figure, the degree of freedom at ‘$X$’ is (answer in integer) _______________.",
+      "images": [
+        {
+          "alt": "Isomorphous binary A-B phase diagram with point X inside the Liquid + Solid two-phase region",
+          "src": "/questions/2026/images/q34_phase_diagram.png",
+          "width": 546,
+          "height": 420
+        }
+      ]
+    },
+    "answer": {
+      "min": 1,
+      "max": 1,
+      "exact": 1
+    },
+    "explanation": "At constant pressure, the condensed Gibbs phase rule is $F' = C - P + 1$. Point $X$ lies inside the two-phase ($\\text{Liquid} + \\text{Solid}$) lens region, so $C = 2$ and $P = 2$, yielding $F' = 2 - 2 + 1 = 1$.",
+    "verificationStatus": "verified",
+    "verificationFlags": [],
+    "source": {
+      "pdf": "/papers/2026.pdf",
+      "page": 34
+    }
+  },
+  {
+    "id": "MT-2026-Q35",
+    "paperId": "GATE-MT-2026",
+    "year": 2026,
+    "number": 35,
+    "section": "MT",
+    "type": "NAT",
+    "marks": 1,
+    "subject": "Thermodynamics & Rate Processes",
+    "topic": "Fluid Mechanics",
+    "content": {
+      "format": "latex",
+      "text": "Two parallel plates, with Newtonian incompressible liquid in between, are $2\\text{ mm}$ apart. The upper plate is stationary and the lower plate moves with a velocity of $4\\text{ m/s}$. A force per unit area of $5\\text{ N/m}^2$ is applied parallel to the lower plate to maintain its motion. The viscosity of the liquid (rounded off to two decimal places) is _______ $\\times 10^{-3}\\text{ N}\\cdot\\text{s/m}^2$"
+    },
+    "answer": {
+      "min": 2.4,
+      "max": 2.6,
+      "exact": 2.5,
+      "unit": "10^-3 N.s/m^2"
+    },
+    "explanation": "By Newton's law of viscosity for linear Couette velocity profile between parallel plates, $\\tau = \\mu \\frac{du}{dy} = \\mu \\frac{\\Delta v}{h}$. Thus $5 = \\mu \\frac{4}{2 \\times 10^{-3}} \\implies \\mu = \\frac{10 \\times 10^{-3}}{4} = 2.50 \\times 10^{-3}\\text{ N}\\cdot\\text{s/m}^2$.",
+    "verificationStatus": "verified",
+    "verificationFlags": [],
+    "source": {
+      "pdf": "/papers/2026.pdf",
+      "page": 35
+    }
+  },
+  {
+    "id": "MT-2026-Q36",
+    "paperId": "GATE-MT-2026",
+    "year": 2026,
+    "number": 36,
+    "section": "MT",
+    "type": "MCQ",
+    "marks": 2,
+    "subject": "Physical Metallurgy",
+    "topic": "Crystallography",
+    "content": {
+      "format": "latex",
+      "text": "Match the crystal systems in Column I with the corresponding axial lengths ($a, b, c$) and interaxial angles ($\\alpha, \\beta, \\gamma$) provided in Column II\n\nColumn I | Column II\n(P) Tetragonal | (1) $a \\neq b \\neq c,\\ \\alpha = \\beta = \\gamma = 90^\\circ$\n(Q) Rhombohedral | (2) $a = b \\neq c,\\ \\alpha = \\beta = \\gamma = 90^\\circ$\n(R) Orthorhombic | (3) $a \\neq b \\neq c,\\ \\alpha = \\gamma = 90^\\circ \\neq \\beta$\n(S) Monoclinic | (4) $a = b = c,\\ \\alpha = \\beta = \\gamma \\neq 90^\\circ$"
+    },
+    "answer": [
+      "D"
+    ],
+    "explanation": "Tetragonal: $a = b \\neq c,\\ \\alpha=\\beta=\\gamma=90^\\circ$ (P-2). Rhombohedral: $a=b=c,\\ \\alpha=\\beta=\\gamma\\neq 90^\\circ$ (Q-4). Orthorhombic: $a\\neq b\\neq c,\\ \\alpha=\\beta=\\gamma=90^\\circ$ (R-1). Monoclinic: $a\\neq b\\neq c,\\ \\alpha=\\gamma=90^\\circ \\neq \\beta$ (S-3).",
+    "verificationStatus": "verified",
+    "verificationFlags": [],
+    "source": {
+      "pdf": "/papers/2026.pdf",
+      "page": 36
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": "P-3, Q-1, R-2, S-4"
+      },
+      {
+        "id": "B",
+        "text": "P-2, Q-3, R-4, S-1"
+      },
+      {
+        "id": "C",
+        "text": "P-4, Q-3, R-2, S-1"
+      },
+      {
+        "id": "D",
+        "text": "P-2, Q-4, R-1, S-3"
+      }
+    ]
+  },
+  {
+    "id": "MT-2026-Q37",
+    "paperId": "GATE-MT-2026",
+    "year": 2026,
+    "number": 37,
+    "section": "MT",
+    "type": "MCQ",
+    "marks": 2,
+    "subject": "Mechanical Metallurgy",
+    "topic": "Mechanical Testing & Deformation",
+    "content": {
+      "format": "latex",
+      "text": "Match the concepts listed in Column I with the associated terms listed in Column II\n\nColumn I | Column II\n(P) Paris Law | (1) Creep\n(Q) Schmid Factor | (2) Fatigue\n(R) Larson - Miller Parameter | (3) Dynamic Strain Aging\n(S) Portevin - Le Chatelier Effect | (4) Critical Resolved Shear Stress"
+    },
+    "answer": [
+      "B"
+    ],
+    "explanation": "Paris law ($da/dN = C(\\Delta K)^m$) governs Fatigue crack growth (P-2); Schmid factor relates axial yield stress to Critical Resolved Shear Stress (Q-4); Larson-Miller parameter correlates Creep rupture time and temperature (R-1); Portevin-Le Chatelier (serrated yielding) arises from Dynamic Strain Aging (S-3).",
+    "verificationStatus": "verified",
+    "verificationFlags": [],
+    "source": {
+      "pdf": "/papers/2026.pdf",
+      "page": 37
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": "P-3, Q-1, R-2, S-4"
+      },
+      {
+        "id": "B",
+        "text": "P-2, Q-4, R-1, S-3"
+      },
+      {
+        "id": "C",
+        "text": "P-2, Q-4, R-3, S-1"
+      },
+      {
+        "id": "D",
+        "text": "P-1, Q-3, R-2, S-4"
+      }
+    ]
+  },
+  {
+    "id": "MT-2026-Q38",
+    "paperId": "GATE-MT-2026",
+    "year": 2026,
+    "number": 38,
+    "section": "MT",
+    "type": "MCQ",
+    "marks": 2,
+    "subject": "Manufacturing Processes",
+    "topic": "Metal Forming & Casting Defects",
+    "content": {
+      "format": "latex",
+      "text": "Match the type of defects in Column I with the corresponding metal manufacturing processes listed in Column II:\n\nColumn I | Column II\n(P) Edge Cracking | (1) Casting\n(Q) Flashline Cracking | (2) Forging\n(R) Chevron Cracking | (3) Rolling\n(S) Cracked Core | (4) Extrusion"
+    },
+    "answer": [
+      "D"
+    ],
+    "explanation": "Edge cracking occurs due to inhomogeneous barrelled edge tensile stresses during Rolling (P-3); Flashline cracking occurs along trimmed flash in closed-die Forging (Q-2); Chevron (centerburst) cracking occurs due to hydrostatic tension in Extrusion/drawing (R-4); Cracked core / hot tearing occurs in Casting (S-1).",
+    "verificationStatus": "verified",
+    "verificationFlags": [],
+    "source": {
+      "pdf": "/papers/2026.pdf",
+      "page": 38
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": "P-3, Q-4, R-2, S-1"
+      },
+      {
+        "id": "B",
+        "text": "P-4, Q-3, R-1, S-2"
+      },
+      {
+        "id": "C",
+        "text": "P-4, Q-2, R-3, S-1"
+      },
+      {
+        "id": "D",
+        "text": "P-3, Q-2, R-4, S-1"
+      }
+    ]
+  },
+  {
+    "id": "MT-2026-Q39",
+    "paperId": "GATE-MT-2026",
+    "year": 2026,
+    "number": 39,
+    "section": "MT",
+    "type": "MCQ",
+    "marks": 2,
+    "subject": "Manufacturing Processes",
+    "topic": "Non-Destructive Testing",
+    "content": {
+      "format": "latex",
+      "text": "Match the descriptions listed in Column I with the corresponding non-destructive testing methods listed in Column II:\n\nColumn I | Column II\n(P) Internal flaws in railroad wheel | (1) Ultrasonic\n(Q) In-service monitoring of crack | (2) Radiography\n(R) Inclusion in mild steel | (3) Dye Penetrant\n(S) Surface crack in Al-based alloy | (4) Acoustic Emission"
+    },
+    "answer": [
+      "A"
+    ],
+    "explanation": "Ultrasonic testing detects deep internal flaws in thick sections such as railroad wheels (P-1); Acoustic emission detects stress waves from growing cracks during active in-service loading (Q-4); Radiography images internal inclusions by X-ray/gamma attenuation differences (R-2); Dye penetrant testing reveals surface-breaking cracks in non-ferromagnetic Al alloys (S-3).",
+    "verificationStatus": "verified",
+    "verificationFlags": [],
+    "source": {
+      "pdf": "/papers/2026.pdf",
+      "page": 39
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": "P-1, Q-4, R-2, S-3"
+      },
+      {
+        "id": "B",
+        "text": "P-3, Q-2, R-4, S-1"
+      },
+      {
+        "id": "C",
+        "text": "P-3, Q-2, R-1, S-4"
+      },
+      {
+        "id": "D",
+        "text": "P-1, Q-3, R-4, S-2"
+      }
+    ]
+  },
+  {
+    "id": "MT-2026-Q40",
+    "paperId": "GATE-MT-2026",
+    "year": 2026,
+    "number": 40,
+    "section": "MT",
+    "type": "MCQ",
+    "marks": 2,
+    "subject": "Thermodynamics & Rate Processes",
+    "topic": "Fluid Mechanics",
+    "content": {
+      "format": "latex",
+      "text": "The equation below represents a steady-state laminar flow of a fluid through a horizontal tube:\n\n$$\\eta \\frac{1}{r} \\frac{d}{dr}\\left(r\\frac{dv_z}{dr}\\right) - \\frac{dP}{dz} = 0$$\n\n$P$ is fluid pressure\n$\\eta$ is dynamic viscosity\n$(r, z)$: coordinates of cylindrical polar system, and\n$v_z$ is axial velocity in $z$-direction\n\nWhich one of the following statements related to the above case is NOT correct?",
+      "images": [
+        {
+          "alt": "Cylindrical horizontal tube showing r, z coordinates and Fluid Flow Direction",
+          "src": "/questions/2026/images/q40_tube_flow.png",
+          "width": 342,
+          "height": 157
+        }
+      ]
+    },
+    "answer": [
+      "B"
+    ],
+    "explanation": "For fully developed steady laminar flow in a pipe (Hagen–Poiseuille flow), $\\tau_{rz} = -\\eta \\frac{dv_z}{dr} = -\\frac{r}{2}\\frac{dP}{dz}$, so shear stress is ZERO at the centerline ($r = 0$) and maximum at the tube wall ($r = R$). Hence (B) is NOT correct.",
+    "verificationStatus": "verified",
+    "verificationFlags": [],
+    "source": {
+      "pdf": "/papers/2026.pdf",
+      "page": 40
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": "The fluid is Newtonian"
+      },
+      {
+        "id": "B",
+        "text": "Shear stress is maximum at the center ($r = 0$)"
+      },
+      {
+        "id": "C",
+        "text": "Radial velocity is zero"
+      },
+      {
+        "id": "D",
+        "text": "There is no variation of $v_z$ in $z$-direction"
+      }
+    ]
+  },
+  {
+    "id": "MT-2026-Q41",
+    "paperId": "GATE-MT-2026",
+    "year": 2026,
+    "number": 41,
+    "section": "MT",
+    "type": "MCQ",
+    "marks": 2,
+    "subject": "Extractive Metallurgy",
+    "topic": "Ferrous & Non-Ferrous Extraction",
+    "content": {
+      "format": "latex",
+      "text": "Match the unit operation in Column I with the resulting product in Column II:\n\nColumn I | Column II\n(P) COREX Process | (1) Direct Reduced Iron\n(Q) Bayer Process | (2) Pig Iron\n(R) Matte Smelting | (3) Alumina\n(S) MIDREX Process | (4) Copper"
+    },
+    "answer": [
+      "B"
+    ],
+    "explanation": "COREX produces hot metal / pig iron without metallurgical coke (P-2); Bayer process produces alumina from bauxite (Q-3); Matte smelting is used in copper extraction (R-4); MIDREX is a gas-based shaft furnace process producing Direct Reduced Iron (S-1).",
+    "verificationStatus": "verified",
+    "verificationFlags": [],
+    "source": {
+      "pdf": "/papers/2026.pdf",
+      "page": 41
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": "P-4, Q-3, R-2, S-1"
+      },
+      {
+        "id": "B",
+        "text": "P-2, Q-3, R-4, S-1"
+      },
+      {
+        "id": "C",
+        "text": "P-1, Q-3, R-4, S-2"
+      },
+      {
+        "id": "D",
+        "text": "P-2, Q-4, R-3, S-1"
+      }
+    ]
+  },
+  {
+    "id": "MT-2026-Q42",
+    "paperId": "GATE-MT-2026",
+    "year": 2026,
+    "number": 42,
+    "section": "MT",
+    "type": "MCQ",
+    "marks": 2,
+    "subject": "Physical Metallurgy",
+    "topic": "Electrical & Magnetic Properties",
+    "content": {
+      "format": "latex",
+      "text": "Match the terms in Column I with the corresponding attributes in Column II:\n\nColumn I | Column II\n(P) Wiedemann-Franz law | (1) Charge carrier concentration\n(Q) Neel temperature | (2) Paramagnetism\n(R) Hall voltage | (3) Ratio between thermal conductivity and electrical conductivity of metals\n(S) Curie law | (4) Diamagnetism\n | (5) Anti-ferromagnetism"
+    },
+    "answer": [
+      "C"
+    ],
+    "explanation": "Wiedemann–Franz law gives $\\kappa/(\\sigma T) = L$ (P-3); Néel temperature ($T_N$) marks the anti-ferromagnetic to paramagnetic transition (Q-5); Hall voltage measures charge carrier concentration and polarity (R-1); Curie law ($\\chi = C/T$) describes paramagnetism (S-2).",
+    "verificationStatus": "verified",
+    "verificationFlags": [],
+    "source": {
+      "pdf": "/papers/2026.pdf",
+      "page": 42
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": "P-4, Q-3, R-2, S-1"
+      },
+      {
+        "id": "B",
+        "text": "P-2, Q-5, R-1, S-3"
+      },
+      {
+        "id": "C",
+        "text": "P-3, Q-5, R-1, S-2"
+      },
+      {
+        "id": "D",
+        "text": "P-3, Q-4, R-5, S-2"
+      }
+    ]
+  },
+  {
+    "id": "MT-2026-Q43",
+    "paperId": "GATE-MT-2026",
+    "year": 2026,
+    "number": 43,
+    "section": "MT",
+    "type": "MSQ",
+    "marks": 2,
+    "subject": "Thermodynamics & Rate Processes",
+    "topic": "Fluid Flow & Packed Beds",
+    "content": {
+      "format": "latex",
+      "text": "Choose the correct option(s).\n\nPermeability of a porous bed made of spherical particles is/are:"
+    },
+    "answer": [
+      "B",
+      "D"
+    ],
+    "explanation": "From the Kozeny–Carman relation for a packed bed, permeability $k = \\frac{d_p^2 \\varepsilon^3}{180(1 - \\varepsilon)^2}$, so $k$ increases with particle diameter $d_p$ (B). A broad particle size distribution allows finer particles to fill voids between coarser spheres, altering bed voidage $\\varepsilon$ and thus affecting permeability (D).",
+    "verificationStatus": "verified",
+    "verificationFlags": [],
+    "source": {
+      "pdf": "/papers/2026.pdf",
+      "page": 43
+    },
+    "options": [
+      {
+        "id": "A",
+        "text": "Independent of particle size"
+      },
+      {
+        "id": "B",
+        "text": "Increases with increase in particle size"
+      },
+      {
+        "id": "C",
+        "text": "Decreases with increase in particle size"
+      },
+      {
+        "id": "D",
+        "text": "Affected by particle size distribution"
+      }
+    ]
+  },
+  {
+    "id": "MT-2026-Q44",
+    "paperId": "GATE-MT-2026",
+    "year": 2026,
+    "number": 44,
+    "section": "MT",
+    "type": "NAT",
+    "marks": 2,
+    "subject": "Engineering Mathematics",
+    "topic": "Probability & Statistics",
+    "content": {
+      "format": "latex",
+      "text": "Consider a distribution with the following probability density function\n$$f(x) = \\begin{cases} 0.5, & 0 < x < 2 \\\\ 0.0, & \\text{Otherwise} \\end{cases}$$\nGiven that the mean of the above probability distribution is $1$, the variance (rounded off to two decimal places) is _______________."
+    },
+    "answer": {
+      "min": 0.32,
+      "max": 0.34,
+      "exact": 0.33
+    },
+    "explanation": "For a continuous uniform distribution on $(0, 2)$, $\\operatorname{Var}(X) = \\int_0^2 (x - 1)^2 (0.5)\\,dx = \\frac{(b-a)^2}{12} = \\frac{2^2}{12} = \\frac{1}{3} \\approx 0.33$.",
+    "verificationStatus": "verified",
+    "verificationFlags": [],
+    "source": {
+      "pdf": "/papers/2026.pdf",
+      "page": 44
+    }
+  },
+  {
+    "id": "MT-2026-Q45",
+    "paperId": "GATE-MT-2026",
+    "year": 2026,
+    "number": 45,
+    "section": "MT",
+    "type": "NAT",
+    "marks": 2,
+    "subject": "Engineering Mathematics",
+    "topic": "Numerical Methods",
+    "content": {
+      "format": "latex",
+      "text": "Taking number of intervals $n = 3$, the value of the integral $\\displaystyle \\int_0^{0.3} e^{-x^2}\\,dx$ using Trapezoidal method, is ________________ (rounded off to two decimal places)."
+    },
+    "answer": {
+      "min": 0.27,
+      "max": 0.31,
+      "exact": 0.29
+    },
+    "explanation": "Step size $h = \\frac{0.3 - 0}{3} = 0.1$, nodes $x = 0, 0.1, 0.2, 0.3$. Values: $f(0) = 1$, $f(0.1) = e^{-0.01} = 0.99005$, $f(0.2) = e^{-0.04} = 0.96079$, $f(0.3) = e^{-0.09} = 0.91393$. Trapezoidal rule: $I \\approx \\frac{0.1}{2}[1 + 2(0.99005 + 0.96079) + 0.91393] = 0.05 \\times 5.8156 = 0.2908 \\approx 0.29$.",
+    "verificationStatus": "verified",
+    "verificationFlags": [],
+    "source": {
+      "pdf": "/papers/2026.pdf",
+      "page": 45
+    }
+  },
+  {
+    "id": "MT-2026-Q46",
+    "paperId": "GATE-MT-2026",
+    "year": 2026,
+    "number": 46,
+    "section": "MT",
+    "type": "NAT",
+    "marks": 2,
+    "subject": "Engineering Mathematics",
+    "topic": "Differential Equations",
+    "content": {
+      "format": "latex",
+      "text": "Solution of the differential equation $10x^2\\dfrac{d^2y}{dx^2} - 20x\\dfrac{dy}{dx} + 22.4y = 0$ is\n$$y = c_1 x^{m_1} + c_2 x^{m_2} \\quad \\text{where } m_1 \\neq m_2.$$\nThe value of $m_1 + m_2$ (answer in integer) is _____________"
+    },
+    "answer": {
+      "min": 3,
+      "max": 3,
+      "exact": 3
+    },
+    "explanation": "For the Cauchy–Euler equation, substituting $y = x^m$ gives the auxiliary equation $10m(m - 1) - 20m + 22.4 = 0 \\implies 10m^2 - 30m + 22.4 = 0$. By Vieta's formulas, the sum of roots is $m_1 + m_2 = \\frac{30}{10} = 3$ (specifically $m_1 = 1.4, m_2 = 1.6$).",
+    "verificationStatus": "verified",
+    "verificationFlags": [],
+    "source": {
+      "pdf": "/papers/2026.pdf",
+      "page": 46
+    }
+  },
+  {
+    "id": "MT-2026-Q47",
+    "paperId": "GATE-MT-2026",
+    "year": 2026,
+    "number": 47,
+    "section": "MT",
+    "type": "NAT",
+    "marks": 2,
+    "subject": "Manufacturing Processes",
+    "topic": "Powder Metallurgy",
+    "content": {
+      "format": "latex",
+      "text": "Iron powder is compacted at room temperature to $75\\%$ of its theoretical density. The as-pressed iron compact is sintered in inert-gas atmosphere at $1200\\ ^\\circ\\text{C}$ to $90\\%$ of its theoretical density. Assuming isotropic shrinkage, the linear shrinkage (in percent) undergone by the iron compact during sintering (rounded off to one decimal place) is ________________ %"
+    },
+    "answer": {
+      "min": 5.8,
+      "max": 6.1,
+      "exact": 5.9,
+      "unit": "%"
+    },
+    "explanation": "With constant mass and isotropic shrinkage, $\\rho_0 L_0^3 = \\rho_f L_f^3 \\implies \\frac{L_f}{L_0} = \\left(\\frac{0.75}{0.90}\\right)^{1/3} = 0.94104$. Hence linear shrinkage $= (1 - 0.94104) \\times 100\\% = 5.9\\%$.",
+    "verificationStatus": "verified",
+    "verificationFlags": [],
+    "source": {
+      "pdf": "/papers/2026.pdf",
+      "page": 47
+    }
+  },
+  {
+    "id": "MT-2026-Q48",
+    "paperId": "GATE-MT-2026",
+    "year": 2026,
+    "number": 48,
+    "section": "MT",
+    "type": "NAT",
+    "marks": 2,
+    "subject": "Manufacturing Processes",
+    "topic": "Powder Metallurgy",
+    "content": {
+      "format": "latex",
+      "text": "An alloy having composition W-20 wt.% Ni is prepared by mixing elemental powders. The resulting powder mixture is liquid phase sintered at $1550\\ ^\\circ\\text{C}$ for 1 hour. The liquid phase sintered microstructure consists of interconnected, spherical tungsten grains dispersed in nickel. The tungsten grain size is $70\\ \\mu\\text{m}$ and the W-W interparticle neck diameter is $35\\ \\mu\\text{m}$. If W-Ni interfacial energy is $0.30\\text{ J/m}^2$, the W-W interfacial energy (in $\\text{J/m}^2$), rounded off to two decimal places is ___________________\n(Given: melting point of W: $3410\\ ^\\circ\\text{C}$ and melting point of Ni: $1455\\ ^\\circ\\text{C}$)"
+    },
+    "answer": {
+      "min": 0.5,
+      "max": 0.54,
+      "exact": 0.52,
+      "unit": "J/m^2"
+    },
+    "explanation": "At $1550\\ ^\\circ\\text{C}$, Ni is molten and forms the liquid matrix. Neck radius $x = 35/2 = 17.5\\ \\mu\\text{m}$ and grain radius $R = 70/2 = 35\\ \\mu\\text{m}$. From neck equilibrium geometry, $\\sin(\\phi/2) = x/R = 17.5/35 = 0.5 \\implies \\phi/2 = 30^\\circ$ (dihedral angle $\\phi = 60^\\circ$). Force balance gives $\\gamma_{\\text{W-W}} = 2\\gamma_{\\text{W-Ni}} \\cos(\\phi/2) = 2(0.30)\\cos 30^\\circ = 0.52\\text{ J/m}^2$.",
+    "verificationStatus": "verified",
+    "verificationFlags": [],
+    "source": {
+      "pdf": "/papers/2026.pdf",
+      "page": 48
+    }
+  },
+  {
+    "id": "MT-2026-Q49",
+    "paperId": "GATE-MT-2026",
+    "year": 2026,
+    "number": 49,
+    "section": "MT",
+    "type": "NAT",
+    "marks": 2,
+    "subject": "Physical Metallurgy",
+    "topic": "X-ray Diffraction & Crystallography",
+    "content": {
+      "format": "latex",
+      "text": "A metal having body-centered cubic structure is analyzed through X-ray diffraction using monochromatic X-ray of wavelength $0.154\\text{ nm}$. The diffraction angle ($2\\theta$) corresponding to $\\{2\\ 0\\ 0\\}$ plane is $60^\\circ$ (for first order reflection).\n\nThe atomic radius of this element (rounded off to three decimal places) is _______________ $\\text{nm}$."
+    },
+    "answer": {
+      "min": 0.132,
+      "max": 0.134,
+      "exact": 0.133,
+      "unit": "nm"
+    },
+    "explanation": "Using Bragg's law with $\\theta = 60^\\circ/2 = 30^\\circ$ and $n = 1$: $d_{200} = \\frac{\\lambda}{2\\sin\\theta} = \\frac{0.154}{2\\sin 30^\\circ} = 0.154\\text{ nm}$. For cubic $\\{200\\}$, $d_{200} = \\frac{a}{\\sqrt{2^2+0^2+0^2}} = \\frac{a}{2} \\implies a = 0.308\\text{ nm}$. For BCC, $r = \\frac{\\sqrt{3}a}{4} = \\frac{\\sqrt{3}\\times 0.308}{4} = 0.133\\text{ nm}$.",
+    "verificationStatus": "verified",
+    "verificationFlags": [],
+    "source": {
+      "pdf": "/papers/2026.pdf",
+      "page": 49
+    }
+  },
+  {
+    "id": "MT-2026-Q50",
+    "paperId": "GATE-MT-2026",
+    "year": 2026,
+    "number": 50,
+    "section": "MT",
+    "type": "NAT",
+    "marks": 2,
+    "subject": "Mechanical Metallurgy",
+    "topic": "Dislocations & Plastic Deformation",
+    "content": {
+      "format": "latex",
+      "text": "A cylindrical single crystal of copper having $10\\text{ mm}$ diameter is deformed under a uniaxial tensile load of $2200\\text{ N}$. The angle between the normal to the slip plane and the tensile loading axis is $\\alpha$, whereas, the angle between slip direction and the tensile axis is $\\beta$. The slip direction is in the plane defined by the stress axis and the normal to the slip plane.\n\nIf $\\alpha = \\beta$, the critical resolved shear stress (CRSS), rounded off to one decimal place, is ________ $\\text{MPa}$."
+    },
+    "answer": {
+      "min": 12.8,
+      "max": 14.1,
+      "exact": 14.0,
+      "unit": "MPa"
+    },
+    "explanation": "Since the slip direction, slip plane normal, and tensile axis are coplanar, $\\alpha + \\beta = 90^\\circ$; with $\\alpha = \\beta$, $\\alpha = \\beta = 45^\\circ$ and Schmid factor $\\cos 45^\\circ \\cos 45^\\circ = 0.5$. Cross-sectional area $A = \\frac{\\pi}{4}(10)^2 = 78.54\\text{ mm}^2$, so $\\sigma = \\frac{2200}{78.54} = 28.01\\text{ MPa}$ and $\\tau_{\\text{CRSS}} = 28.01 \\times 0.5 = 14.0\\text{ MPa}$.",
+    "verificationStatus": "verified",
+    "verificationFlags": [],
+    "source": {
+      "pdf": "/papers/2026.pdf",
+      "page": 50
+    }
+  },
+  {
+    "id": "MT-2026-Q51",
+    "paperId": "GATE-MT-2026",
+    "year": 2026,
+    "number": 51,
+    "section": "MT",
+    "type": "NAT",
+    "marks": 2,
+    "subject": "Mechanical Metallurgy",
+    "topic": "Fracture Mechanics",
+    "content": {
+      "format": "latex",
+      "text": "For plane strain fracture toughness ($K_{Ic}$) testing of Maraging steel, the minimum thickness to achieve valid $K_{Ic}$ is (answer in integer) ______________ $\\text{mm}$.\n(Given: $K_{Ic} = 90\\text{ MPa}\\sqrt{\\text{m}}$ and yield stress $= 900\\text{ MPa}$)"
+    },
+    "answer": {
+      "min": 25,
+      "max": 25,
+      "exact": 25,
+      "unit": "mm"
+    },
+    "explanation": "By ASTM E399 plane-strain criterion, minimum specimen thickness $B_{\\min} = 2.5\\left(\\frac{K_{Ic}}{\\sigma_y}\\right)^2 = 2.5\\left(\\frac{90}{900}\\right)^2 = 2.5(0.01) = 0.025\\text{ m} = 25\\text{ mm}$.",
+    "verificationStatus": "verified",
+    "verificationFlags": [],
+    "source": {
+      "pdf": "/papers/2026.pdf",
+      "page": 51
+    }
+  },
+  {
+    "id": "MT-2026-Q52",
+    "paperId": "GATE-MT-2026",
+    "year": 2026,
+    "number": 52,
+    "section": "MT",
+    "type": "NAT",
+    "marks": 2,
+    "subject": "Physical Metallurgy",
+    "topic": "Crystal Defects & Dislocations",
+    "content": {
+      "format": "latex",
+      "text": "The lattice parameter of Ni (face-centered cubic) is $0.35\\text{ nm}$ and its shear modulus is $76\\text{ GPa}$. The strain energy per unit length of a screw dislocation in Ni crystal (rounded off to two decimal places) is _________ $\\times 10^{-9}\\text{ J/m}$."
+    },
+    "answer": {
+      "min": 2.3,
+      "max": 2.38,
+      "exact": 2.33,
+      "unit": "10^-9 J/m"
+    },
+    "explanation": "For an FCC metal, the Burgers vector magnitude is $b = \\frac{a}{\\sqrt{2}} \\implies b^2 = \\frac{a^2}{2} = \\frac{(0.35 \\times 10^{-9})^2}{2} = 0.06125 \\times 10^{-18}\\text{ m}^2$. Strain energy per unit length $E \\approx \\frac{1}{2} G b^2 = 0.5 \\times (76 \\times 10^9) \\times (0.06125 \\times 10^{-18}) = 2.33 \\times 10^{-9}\\text{ J/m}$.",
+    "verificationStatus": "verified",
+    "verificationFlags": [],
+    "source": {
+      "pdf": "/papers/2026.pdf",
+      "page": 52
+    }
+  },
+  {
+    "id": "MT-2026-Q53",
+    "paperId": "GATE-MT-2026",
+    "year": 2026,
+    "number": 53,
+    "section": "MT",
+    "type": "NAT",
+    "marks": 2,
+    "subject": "Thermodynamics & Rate Processes",
+    "topic": "Solution Thermodynamics",
+    "content": {
+      "format": "latex",
+      "text": "$20\\text{ g}$ of gold (Au) and $20\\text{ g}$ of silver (Ag) are mixed to form a single-phase solid solution (assume ideal mixing). The atomic weight of Au is $197\\text{ g/mol}$ and the atomic weight of Ag is $108\\text{ g/mol}$. The value of universal gas constant $R$ is $8.314\\text{ J/mol-K}$. The total entropy of mixing (rounded off to two decimal places) is ___________ $\\text{J/K}$."
+    },
+    "answer": {
+      "min": 1.5,
+      "max": 1.6,
+      "exact": 1.56,
+      "unit": "J/K"
+    },
+    "explanation": "$n_{\\text{Au}} = 20/197 = 0.10152\\text{ mol}$, $n_{\\text{Ag}} = 20/108 = 0.18519\\text{ mol}$, total moles $n = 0.28671\\text{ mol}$, $X_{\\text{Au}} = 0.3541$, $X_{\\text{Ag}} = 0.6459$. Total entropy of mixing $\\Delta S_{\\text{mix}} = -R(n_{\\text{Au}}\\ln X_{\\text{Au}} + n_{\\text{Ag}}\\ln X_{\\text{Ag}}) = -8.314(0.10152\\ln 0.3541 + 0.18519\\ln 0.6459) = 1.56\\text{ J/K}$.",
+    "verificationStatus": "verified",
+    "verificationFlags": [],
+    "source": {
+      "pdf": "/papers/2026.pdf",
+      "page": 53
+    }
+  },
+  {
+    "id": "MT-2026-Q54",
+    "paperId": "GATE-MT-2026",
+    "year": 2026,
+    "number": 54,
+    "section": "MT",
+    "type": "NAT",
+    "marks": 2,
+    "subject": "Thermodynamics & Rate Processes",
+    "topic": "Laws of Thermodynamics",
+    "content": {
+      "format": "latex",
+      "text": "2 moles of an ideal gas is reversibly expanded from 10 liter to 20 liter at isothermal condition. The value of universal gas constant $R$ is $8.314\\text{ J/mol-K}$. If the temperature of the gas is $27\\ ^\\circ\\text{C}$, the magnitude of work done in the process (rounded off to two decimal places) is ______________ Joules."
+    },
+    "answer": {
+      "min": 3440.0,
+      "max": 3492.0,
+      "exact": 3457.8,
+      "unit": "J"
+    },
+    "explanation": "Reversible isothermal work magnitude: $|W| = nRT\\ln(V_2/V_1)$. With $n = 2\\text{ mol}$, $R = 8.314\\text{ J/(mol}\\cdot\\text{K)}$, $T = 27 + 273 = 300\\text{ K}$ (or $300.15\\text{ K}$), and $V_2/V_1 = 20/10 = 2$: $|W| = 2 \\times 8.314 \\times 300 \\times \\ln 2 = 3456.67\\text{ J}$ (or $3458.40\\text{ J}$ with $273.15$).",
+    "verificationStatus": "verified",
+    "verificationFlags": [],
+    "source": {
+      "pdf": "/papers/2026.pdf",
+      "page": 54
+    }
+  },
+  {
+    "id": "MT-2026-Q55",
+    "paperId": "GATE-MT-2026",
+    "year": 2026,
+    "number": 55,
+    "section": "MT",
+    "type": "NAT",
+    "marks": 2,
+    "subject": "Thermodynamics & Rate Processes",
+    "topic": "Thermochemistry",
+    "content": {
+      "format": "latex",
+      "text": "Specific heat capacity at constant pressure ($C_p$) of a solid metal is given by the following expression:\n$$C_p\\ (\\text{in J/mol-K}) = 20 + (5 \\times 10^{-3}) \\cdot T \\qquad (\\text{for } T = 298\\text{ K to } 1000\\text{ K})$$\nAt constant pressure, if the temperature ($T$ in K) of 2 moles of metal is increased from $300\\text{ K}$ to $600\\text{ K}$, the change in enthalpy of the metal (answer in integer) is ___________ Joules."
+    },
+    "answer": {
+      "min": 13340,
+      "max": 13360,
+      "exact": 13350,
+      "unit": "J"
+    },
+    "explanation": "$\\Delta H = n \\int_{300}^{600} (20 + 5\\times 10^{-3} T)\\,dT = 2\\left[20(600 - 300) + \\frac{5\\times 10^{-3}}{2}(600^2 - 300^2)\\right] = 2[6000 + 675] = 13350\\text{ J}$.",
+    "verificationStatus": "verified",
+    "verificationFlags": [],
+    "source": {
+      "pdf": "/papers/2026.pdf",
+      "page": 55
+    }
+  },
+  {
+    "id": "MT-2026-Q56",
+    "paperId": "GATE-MT-2026",
+    "year": 2026,
+    "number": 56,
+    "section": "MT",
+    "type": "NAT",
+    "marks": 2,
+    "subject": "Thermodynamics & Rate Processes",
+    "topic": "Ellingham Diagrams",
+    "content": {
+      "format": "latex",
+      "text": "With reference to the Ellingham diagram, the standard Gibbs free energy change for the oxidation of solid metal M (s) and liquid metal M (l) is given below:\n\nReaction I:\n$\\text{M (s)} + \\text{O}_2\\text{ (g)} \\rightarrow \\text{MO}_2\\text{ (s)}$\n$\\Delta G^\\circ = (-338900 - 15.2 T\\ln T + 247T)\\text{ Joules}$; from $T = 300\\text{ K}$ to melting point.\n\nReaction II:\n$\\text{M (l)} + \\text{O}_2\\text{ (g)} \\rightarrow \\text{MO}_2\\text{ (s)}$\n$\\Delta G^\\circ = (-390800 - 15.2 T\\ln T + 285.3T)\\text{ Joules}$; from melting point to $T = 1800\\text{ K}$\n\nThe melting point of the metal M (rounded off to one decimal place) is _______________ Kelvin."
+    },
+    "answer": {
+      "min": 1353.9,
+      "max": 1356.3,
+      "exact": 1355.1,
+      "unit": "K"
+    },
+    "explanation": "At the melting point $T_m$, $\\text{M(s)} \\rightleftharpoons \\text{M(l)}$ ($\\Delta G_{\\text{fus}} = 0$), so both Ellingham lines intersect ($\\Delta G^\\circ_{\\text{I}} = \\Delta G^\\circ_{\\text{II}}$): $-338900 + 247 T_m = -390800 + 285.3 T_m \\implies 38.3 T_m = 51900 \\implies T_m = 1355.1\\text{ K}$.",
+    "verificationStatus": "verified",
+    "verificationFlags": [],
+    "source": {
+      "pdf": "/papers/2026.pdf",
+      "page": 56
+    }
+  },
+  {
+    "id": "MT-2026-Q57",
+    "paperId": "GATE-MT-2026",
+    "year": 2026,
+    "number": 57,
+    "section": "MT",
+    "type": "NAT",
+    "marks": 2,
+    "subject": "Physical Metallurgy",
+    "topic": "Solidification & Nucleation",
+    "content": {
+      "format": "latex",
+      "text": "A given volume of liquid is undercooled just below the melting temperature to form a spherical solid nucleus (consider homogeneous nucleation). The Gibbs free energy of solidification ($\\Delta G_v$) is $(-0.5 \\times 10^8)\\text{ J/m}^3$. The solid-liquid interfacial energy ($\\gamma$) is isotropic and its value is $0.1\\text{ J/m}^2$.\n\nThe critical nucleus size for a stable nucleus is __________ $\\text{nm}$ (answer in integer)."
+    },
+    "answer": {
+      "min": 4,
+      "max": 4,
+      "exact": 4,
+      "unit": "nm",
+      "acceptedRanges": [
+        {
+          "min": 4,
+          "max": 4
+        },
+        {
+          "min": 8,
+          "max": 8
+        }
+      ]
+    },
+    "explanation": "For homogeneous spherical nucleation, the critical nucleus radius is $r^* = -\\frac{2\\gamma}{\\Delta G_v} = \\frac{2(0.1)}{0.5 \\times 10^8} = 4 \\times 10^{-9}\\text{ m} = 4\\text{ nm}$ (corresponding to critical diameter $2r^* = 8\\text{ nm}$; both $4$ and $8$ are accepted in the official key).",
+    "verificationStatus": "verified",
+    "verificationFlags": [],
+    "source": {
+      "pdf": "/papers/2026.pdf",
+      "page": 57
+    }
+  },
+  {
+    "id": "MT-2026-Q58",
+    "paperId": "GATE-MT-2026",
+    "year": 2026,
+    "number": 58,
+    "section": "MT",
+    "type": "NAT",
+    "marks": 2,
+    "subject": "Manufacturing Processes",
+    "topic": "Rolling & Metal Forming",
+    "content": {
+      "format": "latex",
+      "text": "A $50\\text{ mm}$ flat aluminium plate is reduced in thickness to $25\\text{ mm}$ in a single pass cold-rolling operation with the rolling diameter of $1250\\text{ mm}$. For this case, the minimum required coefficient of friction between the plate and the roll (rounded off to two decimal places) is ___________."
+    },
+    "answer": {
+      "min": 0.19,
+      "max": 0.21,
+      "exact": 0.2
+    },
+    "explanation": "Roll radius $R = 1250/2 = 625\\text{ mm}$ and draft $\\Delta h = 50 - 25 = 25\\text{ mm}$. Maximum possible draft condition: $\\Delta h_{\\max} = \\mu^2 R \\implies \\mu_{\\min} = \\sqrt{\\frac{\\Delta h}{R}} = \\sqrt{\\frac{25}{625}} = \\frac{5}{25} = 0.20$.",
+    "verificationStatus": "verified",
+    "verificationFlags": [],
+    "source": {
+      "pdf": "/papers/2026.pdf",
+      "page": 58
+    }
+  },
+  {
+    "id": "MT-2026-Q59",
+    "paperId": "GATE-MT-2026",
+    "year": 2026,
+    "number": 59,
+    "section": "MT",
+    "type": "NAT",
+    "marks": 2,
+    "subject": "Thermodynamics & Rate Processes",
+    "topic": "Radiation Heat Transfer",
+    "content": {
+      "format": "latex",
+      "text": "A cylindrical furnace has $0.1\\text{ m}$ inner diameter and $0.2\\text{ m}$ height. Walls $A_1$ (inner section of cylindrical surface area) and $A_2$ (inner section of bottom surface area) are maintained at $1873\\text{ K}$. The sides and bottom are assumed to be black bodies, well insulated and heated electrically. The top area ($A_3$) is open to atmosphere maintained at $300\\text{ K}$, resulting in loss of heat ‘$q$’.\n\nGiven:\nView factors $F_{13} = 0.1175$ and $F_{23} = 0.06$, where $F_{ij}$ is the fraction of radiation leaving surface ‘$i$’ that is intercepted by surface ‘$j$’.\nStefan-Boltzmann constant $= 5.67 \\times 10^{-8}\\text{ W/m}^2\\text{-K}^4$.\n\nThe power needed to maintain the furnace at $1873\\text{ K}$, is (approximate to the nearest integer) __________________ W.",
+      "images": [
+        {
+          "alt": "Cylindrical furnace schematic showing Surfaces 1, 2, 3, dimensions 0.1 m x 0.2 m, and heat loss q",
+          "src": "/questions/2026/images/q59_furnace.png",
+          "width": 314,
+          "height": 387
+        }
+      ]
+    },
+    "answer": {
+      "min": 5450,
+      "max": 5510,
+      "exact": 5476,
+      "unit": "W"
+    },
+    "explanation": "$A_1 = \\pi D H = \\pi(0.1)(0.2) = 0.02\\pi\\text{ m}^2$ and $A_2 = \\frac{\\pi D^2}{4} = 0.0025\\pi\\text{ m}^2$. Net radiative heat loss through open top $A_3$ at $300\\text{ K}$: $q = \\sigma(T_1^4 - T_3^4)(A_1 F_{13} + A_2 F_{23}) = 5.67\\times 10^{-8}(1873^4 - 300^4)\\pi(0.02\\times 0.1175 + 0.0025\\times 0.06) = 697207 \\times 0.007854 \\approx 5476\\text{ W}$.",
+    "verificationStatus": "verified",
+    "verificationFlags": [],
+    "source": {
+      "pdf": "/papers/2026.pdf",
+      "page": 59
+    }
+  },
+  {
+    "id": "MT-2026-Q60",
+    "paperId": "GATE-MT-2026",
+    "year": 2026,
+    "number": 60,
+    "section": "MT",
+    "type": "NAT",
+    "marks": 2,
+    "subject": "Physical Metallurgy",
+    "topic": "Diffusion in Solids",
+    "content": {
+      "format": "latex",
+      "text": "During carburizing of a steel, the surface concentration is kept constant at $1.4\\text{ wt.}\\%$ carbon. Diffusivity of carbon for the steel at $950\\ ^\\circ\\text{C}$ is $6.25 \\times 10^{-11}\\text{ m}^2/\\text{s}$. At $950\\ ^\\circ\\text{C}$, the time required to carburize the steel with an initial composition of $0.2\\text{ wt.}\\%$ carbon to $0.8859\\text{ wt.}\\%$ carbon at a depth of $0.2\\text{ mm}$ is ______________ seconds (approximate to the nearest integer).\n\nUse the nearest value of the error function from the table given below for your calculation.\n\n$$\\begin{array}{|c|c|} \\hline z & \\operatorname{erf}(z) \\\\ \\hline 0.3 & 0.3268 \\\\ \\hline 0.4 & 0.4284 \\\\ \\hline 0.5 & 0.5205 \\\\ \\hline \\end{array}$$"
+    },
+    "answer": {
+      "min": 990,
+      "max": 1010,
+      "exact": 1000,
+      "unit": "s"
+    },
+    "explanation": "From Fick's second law for semi-infinite solid, $\\frac{C_s - C(x,t)}{C_s - C_0} = \\operatorname{erf}\\left(\\frac{x}{2\\sqrt{Dt}}\\right)$. Here $\\frac{1.4 - 0.8859}{1.4 - 0.2} = \\frac{0.5141}{1.2} = 0.42842$, which matches $z = 0.4$ in the table. Solving $\\frac{x}{2\\sqrt{Dt}} = 0.4$ with $x = 0.2 \\times 10^{-3}\\text{ m}$ and $D = 6.25 \\times 10^{-11}\\text{ m}^2/\\text{s}$ gives $t = \\frac{(2 \\times 10^{-4})^2}{4(6.25 \\times 10^{-11})(0.4)^2} = 1000\\text{ s}$.",
+    "verificationStatus": "verified",
+    "verificationFlags": [],
+    "source": {
+      "pdf": "/papers/2026.pdf",
+      "page": 60
+    }
+  },
+  {
+    "id": "MT-2026-Q61",
+    "paperId": "GATE-MT-2026",
+    "year": 2026,
+    "number": 61,
+    "section": "MT",
+    "type": "NAT",
+    "marks": 2,
+    "subject": "Thermodynamics & Rate Processes",
+    "topic": "Fuels & Combustion Thermodynamics",
+    "content": {
+      "format": "latex",
+      "text": "For the following reaction between methane and stochiometric air having composition $20\\text{ vol.}\\%\\ \\text{O}_2$ and $80\\text{ vol.}\\%\\ \\text{N}_2$, the estimated adiabatic flame temperature (rounded off to one decimal place) is ________________ Kelvin.\n\n$$\\text{CH}_4\\text{ (g)} + 2\\text{ O}_2\\text{ (g)} \\rightarrow \\text{CO}_2\\text{ (g)} + 2\\text{ H}_2\\text{O (g)}$$\n\nGiven: $\\Delta H = -850\\text{ kJ/mol}$ at $298\\text{ K}$\nAssume specific heat at constant pressure ($C_p$) for each reactant and product is $50\\text{ J/mol-K}$ and is independent of temperature."
+    },
+    "answer": {
+      "min": 1842.5,
+      "max": 1844.5,
+      "exact": 1843.5,
+      "unit": "K"
+    },
+    "explanation": "For $2\\text{ mol O}_2$ from stoichiometric air ($20\\%\\ \\text{O}_2, 80\\%\\ \\text{N}_2$), accompanying nitrogen is $2 \\times \\frac{80}{20} = 8\\text{ mol N}_2$. Total product moles $= 1\\ \\text{CO}_2 + 2\\ \\text{H}_2\\text{O} + 8\\ \\text{N}_2 = 11\\text{ mol}$. Energy balance: $850000 = 11 \\times 50 \\times (T_{\\text{ad}} - 298) \\implies T_{\\text{ad}} = 298 + \\frac{850000}{550} = 1843.5\\text{ K}$.",
+    "verificationStatus": "verified",
+    "verificationFlags": [],
+    "source": {
+      "pdf": "/papers/2026.pdf",
+      "page": 61
+    }
+  },
+  {
+    "id": "MT-2026-Q62",
+    "paperId": "GATE-MT-2026",
+    "year": 2026,
+    "number": 62,
+    "section": "MT",
+    "type": "NAT",
+    "marks": 2,
+    "subject": "Extractive Metallurgy",
+    "topic": "Pyrometallurgy & Process Calculations",
+    "content": {
+      "format": "latex",
+      "text": "A copper ore contains $30\\text{ wt.}\\%$ chalcopyrite ($\\text{CuFeS}_2$) and remaining gangue material. Assuming no copper in gangue material, the amount of copper in the ore (rounded off to one decimal place) is ______________ $\\text{wt.}\\%$.\nGiven: Atomic weights of Fe, Cu and S are $56$, $63.5$, and $32\\text{ g/mol}$, respectively."
+    },
+    "answer": {
+      "min": 10.3,
+      "max": 10.5,
+      "exact": 10.4,
+      "unit": "wt.%"
+    },
+    "explanation": "Molar mass of $\\text{CuFeS}_2 = 63.5 + 56 + 2(32) = 183.5\\text{ g/mol}$. Copper weight fraction in chalcopyrite $= \\frac{63.5}{183.5}$. Since ore contains $30\\text{ wt.}\\%$ $\\text{CuFeS}_2$, $\\text{wt.}\\%\\ \\text{Cu} = 30 \\times \\frac{63.5}{183.5} = 10.38 \\approx 10.4\\text{ wt.}\\%$.",
+    "verificationStatus": "verified",
+    "verificationFlags": [],
+    "source": {
+      "pdf": "/papers/2026.pdf",
+      "page": 62
+    }
+  },
+  {
+    "id": "MT-2026-Q63",
+    "paperId": "GATE-MT-2026",
+    "year": 2026,
+    "number": 63,
+    "section": "MT",
+    "type": "NAT",
+    "marks": 2,
+    "subject": "Extractive Metallurgy",
+    "topic": "Ironmaking & Material Balance",
+    "content": {
+      "format": "latex",
+      "text": "A blast furnace produces hot metal with the following composition:\n$4\\text{ wt.}\\%\\ \\text{C}$, $1.5\\text{ wt.}\\%\\ \\text{Si}$, and rest Fe.\nOnly input of iron is through iron ore containing $85\\text{ wt.}\\%\\ \\text{Fe}_2\\text{O}_3$ and $15\\text{ wt.}\\%$ gangue consisting of $\\text{SiO}_2$ and $\\text{Al}_2\\text{O}_3$.\n$2\\%$ of all iron (by weight) is lost in slag.\nThe amount of ore used to produce $1000\\text{ kg}$ of hot metal (rounded off to one decimal place) is _________________ $\\text{kg}$.\nGiven: Atomic weights of Fe and O are $56\\text{ g/mol}$ and $16\\text{ g/mol}$, respectively."
+    },
+    "answer": {
+      "min": 1615.5,
+      "max": 1625.5,
+      "exact": 1620.6,
+      "unit": "kg"
+    },
+    "explanation": "Iron in $1000\\text{ kg}$ hot metal $= (100 - 4 - 1.5)\\% = 945\\text{ kg}$. Accounting for $2\\%$ slag loss, required Fe input $= \\frac{945}{0.98} = 964.286\\text{ kg}$. Since Fe mass fraction in $\\text{Fe}_2\\text{O}_3$ is $\\frac{112}{160} = 0.70$ and ore is $85\\%$ $\\text{Fe}_2\\text{O}_3$, required ore $= \\frac{964.286}{0.70 \\times 0.85} = 1620.6\\text{ kg}$.",
+    "verificationStatus": "verified",
+    "verificationFlags": [],
+    "source": {
+      "pdf": "/papers/2026.pdf",
+      "page": 63
+    }
+  },
+  {
+    "id": "MT-2026-Q64",
+    "paperId": "GATE-MT-2026",
+    "year": 2026,
+    "number": 64,
+    "section": "MT",
+    "type": "NAT",
+    "marks": 2,
+    "subject": "Extractive Metallurgy",
+    "topic": "Electrometallurgy",
+    "content": {
+      "format": "latex",
+      "text": "$\\text{Al}_2\\text{O}_3$ can be electrolyzed with an inert anode or a carbon anode.\n\nOverall reactions are as follows:\n\nReaction I: For inert anode,\n$$\\frac{2}{3}\\text{Al}_2\\text{O}_3\\text{ (s)} \\rightarrow \\frac{4}{3}\\text{Al (l)} + \\text{O}_2\\text{ (g)}; \\qquad \\Delta G^\\circ\\text{ (in Joules)} = 1124800 - 218 T$$\n\nReaction II: For carbon anode,\n$$\\frac{2}{3}\\text{Al}_2\\text{O}_3\\text{ (s)} + \\text{C (s)} \\rightarrow \\frac{4}{3}\\text{Al (l)} + \\text{CO}_2\\text{ (g)}; \\qquad \\Delta G^\\circ\\text{ (in Joules)} = 730700 - 218 T$$\n\n$T$ denotes temperature in Kelvin\nGiven: Faraday constant $= 96500\\text{ Coulomb}$\n\nIf inert anode is replaced by carbon anode during electrolysis of $\\text{Al}_2\\text{O}_3$ at temperature $1300\\text{ K}$, the decrease in the magnitude of decomposition potential between the two reactions (rounded off to two decimal places) is _________________ Volts."
+    },
+    "answer": {
+      "min": 1.0,
+      "max": 1.05,
+      "exact": 1.02,
+      "unit": "V"
+    },
+    "explanation": "Both reactions involve $n = 4$ electrons per mole of $\\text{O}_2$ / $\\text{CO}_2$ ($\\frac{4}{3}\\text{Al}^{3+} + 4e^- \\rightarrow \\frac{4}{3}\\text{Al}$). Since $|E_d| = \\frac{\\Delta G^\\circ}{nF}$, the decrease in decomposition potential is $\\Delta |E_d| = \\frac{\\Delta G^\\circ_{\\text{I}} - \\Delta G^\\circ_{\\text{II}}}{nF} = \\frac{1124800 - 730700}{4 \\times 96500} = \\frac{394100}{386000} = 1.02\\text{ V}$.",
+    "verificationStatus": "verified",
+    "verificationFlags": [],
+    "source": {
+      "pdf": "/papers/2026.pdf",
+      "page": 64
+    }
+  },
+  {
+    "id": "MT-2026-Q65",
+    "paperId": "GATE-MT-2026",
+    "year": 2026,
+    "number": 65,
+    "section": "MT",
+    "type": "NAT",
+    "marks": 2,
+    "subject": "Engineering Mathematics",
+    "topic": "Vector Calculus",
+    "content": {
+      "format": "latex",
+      "text": "Given a scalar field $\\phi(x, y, z) = x^2 - yz$\n\nMagnitude of a vector in the direction of the most rapid increase of $\\phi$ at a point $P(3, 4, 1)$, rounded-off to two decimal places, is _______________"
+    },
+    "answer": {
+      "min": 7.08,
+      "max": 7.48,
+      "exact": 7.28
+    },
+    "explanation": "The direction of most rapid increase of $\\phi$ is along its gradient $\\nabla \\phi = \\left(2x, -z, -y\\right)$. At $P(3, 4, 1)$, $\\nabla \\phi = (6, -1, -4)$, whose magnitude is $|\\nabla \\phi| = \\sqrt{6^2 + (-1)^2 + (-4)^2} = \\sqrt{53} \\approx 7.28$.",
+    "verificationStatus": "verified",
+    "verificationFlags": [],
+    "source": {
+      "pdf": "/papers/2026.pdf",
+      "page": 65
+    }
+  }
+]

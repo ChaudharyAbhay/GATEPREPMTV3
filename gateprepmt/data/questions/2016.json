@@ -218,7 +218,7 @@
       },
       {
         "id": "D",
-        "text": "93\nGeneral Aptitude - GA Set-7"
+        "text": "93"
       }
     ]
   },
@@ -234,13 +234,13 @@
     "topic": "Quantitative & Analytical Aptitude",
     "content": {
       "format": "latex",
-      "text": "Two finance companies, P and Q, declared fixed annual rates of interest on the amounts invested\nwith them. The rates of interest offered by these companies may differ from year to year. Year-wise\nannual rates of interest offered by these companies are shown by the line graph provided below.\n[Equation / expression shown in attached figure]\nIf the amounts invested in the companies, P and Q, in 2006 are in the ratio 8:9, then the amounts\nreceived after one year as interests from companies P and Q would be in the ratio:",
+      "text": "Two finance companies, P and Q, declared fixed annual rates of interest on the amounts invested with them. The rates of interest offered by these companies may differ from year to year. Year-wise annual rates of interest offered by these companies are shown by the line graph provided below.\n\nIf the amounts invested in the companies, P and Q, in 2006 are in the ratio $8:9$, then the amounts received after one year as interests from companies P and Q would be in the ratio:",
       "images": [
         {
-          "src": "/questions/2016/images/q06_p2_clip1.png",
-          "alt": "GATE MT 2016 Question 6 (Page 2)",
-          "width": 1371,
-          "height": 923
+          "src": "/questions/2016/images/q06_graph.png",
+          "alt": "Year-wise annual interest rate line graph for companies P and Q (2000-2006)",
+          "width": 1335,
+          "height": 641
         }
       ]
     },
@@ -312,7 +312,7 @@
       },
       {
         "id": "D",
-        "text": "A king’s greatness, as we know him today, is interpreted by historians.\nGeneral Aptitude - GA Set-7"
+        "text": "A king’s greatness, as we know him today, is interpreted by historians."
       }
     ]
   },
@@ -441,7 +441,7 @@
       },
       {
         "id": "D",
-        "text": "4\nEND OF THE QUESTION PAPER\nGATE 2016 MT\nUseful Data:\nGas constant (R)\n8.314 J.mol^{-1}K^{-1}\nAcceleration due to gravity (g)\n9.81 m^{2}.s^{-1}\nAtomic weight of oxygen\n16 g.mol^{-1}\nAtomic weight of silicon\n28 g.mol^{-1}\nAtomic weight of iron\n56 g.mol^{-1}"
+        "text": "4"
       }
     ]
   },
@@ -642,12 +642,6 @@
           "alt": "GATE MT 2016 Question 15 (Page 4)",
           "width": 1411,
           "height": 427
-        },
-        {
-          "src": "/questions/2016/images/q15_p5_clip2.png",
-          "alt": "GATE MT 2016 Question 15 (Page 5)",
-          "width": 1411,
-          "height": 73
         }
       ]
     },
@@ -676,7 +670,7 @@
       },
       {
         "id": "D",
-        "text": "CO2 is a gaseous oxide\nGATE 2016 MT"
+        "text": "CO2 is a gaseous oxide"
       }
     ]
   },
@@ -829,7 +823,7 @@
     "topic": "Iron, Steel & Non-Ferrous Extraction",
     "content": {
       "format": "latex",
-      "text": "Match the entities in Column I with the corresponding processes in Column II.\nColumn I\nColumn II\n[P]  Xanthate salts\n[1] Extraction of Al\n[Q] Thiobacillus Ferrooxidans\n[2] Flotation\n[R]  Hydrocyclone\n[3] Classification\n[S]  Anode effect\n[4] Bacterial Leaching"
+      "text": "Match the entities in Column I with the corresponding processes in Column II.\n\nColumn I | Column II\n(P) Xanthate salts | (1) Extraction of Al\n(Q) Thiobacillus Ferrooxidans | (2) Flotation\n(R) Hydrocyclone | (3) Classification\n(S) Anode effect | (4) Bacterial Leaching"
     },
     "answer": null,
     "explanation": null,
@@ -958,7 +952,7 @@
     "topic": "Core Metallurgy",
     "content": {
       "format": "latex",
-      "text": "The lattice parameter of face-centered cubic iron (γ-Fe) is 0.3571 nm. The radius (in nm) of\nthe octahedral void in γ-Fe is ___________\nGATE 2016 MT"
+      "text": "The lattice parameter of face-centered cubic iron (γ-Fe) is 0.3571 nm. The radius (in nm) of\nthe octahedral void in γ-Fe is ___________"
     },
     "answer": null,
     "explanation": null,
@@ -1077,19 +1071,13 @@
     "topic": "Core Metallurgy",
     "content": {
       "format": "latex",
-      "text": "Which of the following cooling curves (shown in schematic) in an eutectoid steel will\nproduce 50% bainitic structure?\n[Equation / expression shown in attached figure]",
+      "text": "Which of the following cooling curves *(shown in schematic)* in an eutectoid steel will produce $50\\%$ bainitic structure?",
       "images": [
         {
-          "src": "/questions/2016/images/q25_p6_clip1.png",
-          "alt": "GATE MT 2016 Question 25 (Page 6)",
-          "width": 1411,
-          "height": 973
-        },
-        {
-          "src": "/questions/2016/images/q25_p7_clip2.png",
-          "alt": "GATE MT 2016 Question 25 (Page 7)",
-          "width": 1411,
-          "height": 73
+          "src": "/questions/2016/images/q25_ttt.png",
+          "alt": "Eutectoid steel isothermal/cooling transformation schematic with curves P, Q, R, and S",
+          "width": 1302,
+          "height": 896
         }
       ]
     },
@@ -1118,7 +1106,7 @@
       },
       {
         "id": "D",
-        "text": "S\nGATE 2016 MT"
+        "text": "S"
       }
     ]
   },
@@ -1313,7 +1301,7 @@
       },
       {
         "id": "D",
-        "text": "Calendaring\nGATE 2016 MT"
+        "text": "Calendaring"
       }
     ]
   },
@@ -1574,7 +1562,7 @@
     "topic": "Linear Algebra, Calculus & Numerical Methods",
     "content": {
       "format": "latex",
-      "text": "A coin is tossed three times. It is known that out of the three tosses, one is a HEAD.  The\nprobability of the other two tosses also being HEADs is _____________\nGATE 2016 MT"
+      "text": "A coin is tossed three times. It is known that out of the three tosses, one is a HEAD.  The\nprobability of the other two tosses also being HEADs is _____________"
     },
     "answer": null,
     "explanation": null,
@@ -1751,19 +1739,13 @@
     "topic": "Metallurgical Thermodynamics",
     "content": {
       "format": "latex",
-      "text": "The following experimental data are available for a hypothetical binary liquid system A-B\nat 1073 K\nAtom fraction of A\n[Equation / expression shown in attached figure]\nPartial pressure of A (bar)\n[Equation / expression shown in attached figure]\nWhen the atom fraction of A is 0.4, the activity of A in the liquid is ______________\nGATE 2016 MT",
+      "text": "The following experimental data are available for a hypothetical binary liquid system A-B\nat 1073 K\nAtom fraction of A\n[Equation / expression shown in attached figure]\nPartial pressure of A (bar)\n[Equation / expression shown in attached figure]\nWhen the atom fraction of A is 0.4, the activity of A in the liquid is ______________",
       "images": [
         {
           "src": "/questions/2016/images/q43_p9_clip1.png",
           "alt": "GATE MT 2016 Question 43 (Page 9)",
           "width": 1411,
           "height": 783
-        },
-        {
-          "src": "/questions/2016/images/q43_p10_clip2.png",
-          "alt": "GATE MT 2016 Question 43 (Page 10)",
-          "width": 1411,
-          "height": 73
         }
       ]
     },
@@ -1848,7 +1830,7 @@
     "topic": "Core Metallurgy",
     "content": {
       "format": "latex",
-      "text": "Match entities listed in Column I with their correct dimensions given in Column II:\nColumn I\nColumn II\n[P]  Drag coefficient\n[1]  ML^{-1}T^{-1}\n[Q]  Mass transfer coefficient\n[2]  ML^{-2}T^{-1}\n[R]  Viscosity\n[3]  M^{0} L^{0}T^{0}\n[S]  Mass flux\n[4]  M^{0}LT^{-1}"
+      "text": "Match entities listed in Column I with their correct dimensions given in Column II:\n\nColumn I | Column II\n(P) Drag coefficient | (1) ML^{-1}T^{-1}\n(Q) Mass transfer coefficient | (2) ML^{-2}T^{-1}\n(R) Viscosity | (3) M^{0} L^{0}T^{0}\n(S) Mass flux | (4) M^{0}LT^{-1}"
     },
     "answer": null,
     "explanation": null,
@@ -1891,7 +1873,7 @@
     "topic": "Core Metallurgy",
     "content": {
       "format": "latex",
-      "text": "Direct Reduced Iron (DRI) produced from a gas based process contains Fe, FeO, C and\nremainder being gangue. The chemical composition of DRI is: Total Fe = 92 wt.% and\nMetallic Fe = 84 wt.%.  The weight percent of FeO in DRI is  _________________\nGATE 2016 MT"
+      "text": "Direct Reduced Iron (DRI) produced from a gas based process contains Fe, FeO, C and\nremainder being gangue. The chemical composition of DRI is: Total Fe = 92 wt.% and\nMetallic Fe = 84 wt.%.  The weight percent of FeO in DRI is  _________________"
     },
     "answer": null,
     "explanation": null,
@@ -2039,12 +2021,6 @@
           "alt": "GATE MT 2016 Question 52 (Page 11)",
           "width": 1411,
           "height": 623
-        },
-        {
-          "src": "/questions/2016/images/q52_p12_clip2.png",
-          "alt": "GATE MT 2016 Question 52 (Page 12)",
-          "width": 1411,
-          "height": 73
         }
       ]
     },
@@ -2073,7 +2049,7 @@
       },
       {
         "id": "D",
-        "text": "0.5 2\nGATE 2016 MT"
+        "text": "0.5 2"
       }
     ]
   },
@@ -2132,21 +2108,7 @@
     "topic": "Crystal Structures & Phase Diagrams",
     "content": {
       "format": "latex",
-      "text": "The density and corresponding crystallinity of two poly-propylene material are given\nbelow\n________________________________________\nDensity, kg.m^{-3}\nCrystallinity, %\n________________________________________\n[Equation / expression shown in attached figure]\n_________________________________________\nThe density of totally amorphous poly-propylene (in kg.m^{-3}) is:",
-      "images": [
-        {
-          "src": "/questions/2016/images/q54_p12_clip1.png",
-          "alt": "GATE MT 2016 Question 54 (Page 12)",
-          "width": 1411,
-          "height": 1342
-        },
-        {
-          "src": "/questions/2016/images/q54_p13_clip2.png",
-          "alt": "GATE MT 2016 Question 54 (Page 13)",
-          "width": 1411,
-          "height": 73
-        }
-      ]
+      "text": "The density and corresponding crystallinity of two poly-propylene material are given below\n\nDensity, $\\text{kg}\\cdot\\text{m}^{-3}$ | Crystallinity, $\\%$\n904 | 62.8\n895 | 54.4\n\nThe density of totally amorphous poly-propylene (in $\\text{kg}\\cdot\\text{m}^{-3}$) is:"
     },
     "answer": null,
     "explanation": null,
@@ -2173,7 +2135,7 @@
       },
       {
         "id": "D",
-        "text": "956\nGATE 2016 MT"
+        "text": "956"
       }
     ]
   },
@@ -2189,13 +2151,13 @@
     "topic": "Core Metallurgy",
     "content": {
       "format": "latex",
-      "text": "A simplified energy band-diagram of an intrinsic semiconductor at thermal equilibrium\n(300 K) is shown. In the accompanying table, which one of the four columns correctly\nrepresents the listed parameters? Assume same effective mass for electrons and holes.\nVacuum\nlevel\nElectron Energy(E)\nΔE2\nFermi\nlevel\nΔE1\nEnergy-difference\nColumn 1\nColumn 2\nColumn 3\nColumn 4\n[Equation / expression shown in attached figure]\nElectron affinity\nΔE1/2\nΔE2 - ΔE1\nΔE2/2\nΔE2 - (ΔE1/2)\nWork function\nΔE1 + ΔE2\nΔE2 - (ΔE1/2)\nΔE1 - ΔE2/2 ΔE2 + (ΔE1/2)\nParameter",
+      "text": "A simplified energy band-diagram of an intrinsic semiconductor at thermal equilibrium ($300\\text{ K}$) is shown. In the accompanying table, which one of the four columns correctly represents the listed parameters? Assume same effective mass for electrons and holes.\n\nParameter | Column 1 | Column 2 | Column 3 | Column 4\nBand-gap | $\\Delta E_2$ | $\\Delta E_1$ | $\\Delta E_2$ | $\\Delta E_1$\nElectron affinity | $\\Delta E_1 / 2$ | $\\Delta E_2 - \\Delta E_1$ | $\\Delta E_2 / 2$ | $\\Delta E_2 - (\\Delta E_1 / 2)$\nWork function | $\\Delta E_1 + \\Delta E_2$ | $\\Delta E_2 - (\\Delta E_1 / 2)$ | $\\Delta E_1 - \\Delta E_2 / 2$ | $\\Delta E_2 + (\\Delta E_1 / 2)$",
       "images": [
         {
-          "src": "/questions/2016/images/q55_p13_clip1.png",
-          "alt": "GATE MT 2016 Question 55 (Page 13)",
-          "width": 1411,
-          "height": 933
+          "src": "/questions/2016/images/q55_band.png",
+          "alt": "Simplified energy band diagram showing vacuum level, Fermi level, Delta E1, and Delta E2",
+          "width": 861,
+          "height": 731
         }
       ]
     },
@@ -2240,19 +2202,13 @@
     "topic": "Crystal Structures & Phase Diagrams",
     "content": {
       "format": "latex",
-      "text": "A binary phase diagram is shown in the schematic.\nL\nα+ L\nβ+ L\n[Equation / expression shown in attached figure]\nα+ β\nUpon complete solidification of a binary alloy system A-B, the fraction of pro-eutectic α-\nphase present is 0.50.  The alloy composition in terms of wt%. B is _________________\nA\nB\nWt% B\nGATE 2016 MT",
+      "text": "A binary phase diagram is shown in the schematic.\nL\nα+ L\nβ+ L\n[Equation / expression shown in attached figure]\nα+ β\nUpon complete solidification of a binary alloy system A-B, the fraction of pro-eutectic α-\nphase present is 0.50.  The alloy composition in terms of wt%. B is _________________\nA\nB\nWt% B",
       "images": [
         {
           "src": "/questions/2016/images/q56_p13_clip1.png",
           "alt": "GATE MT 2016 Question 56 (Page 13)",
           "width": 1411,
           "height": 807
-        },
-        {
-          "src": "/questions/2016/images/q56_p14_clip2.png",
-          "alt": "GATE MT 2016 Question 56 (Page 14)",
-          "width": 1411,
-          "height": 73
         }
       ]
     },
@@ -2279,13 +2235,13 @@
     "topic": "Deformation, Fracture & Testing",
     "content": {
       "format": "latex",
-      "text": "Fatigue behaviour of an aluminium alloy is shown in the S-N plot. A piston rod made of\nthis material is subjected to: (i) 1000 cycles at 420 MPa, followed by (ii) 1000 cycles at\n300 MPa. Using Miner’s rule of cumulative damage, the remaining fatigue life (in terms of\nnumber of cycles) at stress of 250 MPa is _______________\n800\n600\n420 MPa\n400\n300 MPa\nS,  MPa\n250 MPa\n[Equation / expression shown in attached figure]",
+      "text": "Fatigue behaviour of an aluminium alloy is shown in the S-N plot. A piston rod made of this material is subjected to: (i) $1000$ cycles at $420\\text{ MPa}$, followed by (ii) $1000$ cycles at $300\\text{ MPa}$. Using Miner’s rule of cumulative damage, the remaining fatigue life (in terms of number of cycles) at stress of $250\\text{ MPa}$ is ________________",
       "images": [
         {
-          "src": "/questions/2016/images/q57_p14_clip1.png",
-          "alt": "GATE MT 2016 Question 57 (Page 14)",
-          "width": 1411,
-          "height": 937
+          "src": "/questions/2016/images/q57_sn.png",
+          "alt": "S-N fatigue curve showing 420 MPa at 2000 cycles, 300 MPa at 5000 cycles, and 250 MPa at 8800 cycles",
+          "width": 1333,
+          "height": 980
         }
       ]
     },
@@ -2414,7 +2370,7 @@
       },
       {
         "id": "D",
-        "text": "43.4\n             [Eglass fiber = 70 GPa; Epolymer = 3.5 GPa]\nGATE 2016 MT"
+        "text": "43.4\n             [Eglass fiber = 70 GPa; Epolymer = 3.5 GPa]"
       }
     ]
   },
@@ -2455,7 +2411,7 @@
     "topic": "Casting, Welding, Forming & NDT",
     "content": {
       "format": "latex",
-      "text": "For casting a cylindrical aluminum bloom having a length of 1000 mm and diameter of\n750 mm, the approximate solidification time (in minutes) estimated using Chvorinov’s rule\nis"
+      "text": "For casting a cylindrical aluminum bloom having a length of 1000 mm and diameter of\n750 mm, the approximate solidification time (in minutes) estimated using Chvorinov’s rule\nis\n[The mould constant is 2 s/mm^{2}]"
     },
     "answer": null,
     "explanation": null,
@@ -2482,7 +2438,7 @@
       },
       {
         "id": "D",
-        "text": "620\n           [The mould constant is 2 s/mm^{2}]"
+        "text": "620"
       }
     ]
   },
@@ -2541,7 +2497,7 @@
     "topic": "Casting, Welding, Forming & NDT",
     "content": {
       "format": "latex",
-      "text": "Match the deformation processes in Column I with the corresponding stress states listed in\nColumn II\nColumn I\nColumn II\n[P]   Wire Drawing\n[1]   Direct Compression\n[Q]   Forging\n[2]   Indirect Compression\n[R]   Stretch Forming\n[3]   Tension\n[S]   Cutting\n[4]   Shear"
+      "text": "Match the deformation processes in Column I with the corresponding stress states listed in Column II\n\nColumn I | Column II\n(P) Wire Drawing | (1) Direct Compression\n(Q) Forging | (2) Indirect Compression\n(R) Stretch Forming | (3) Tension\n(S) Cutting | (4) Shear"
     },
     "answer": null,
     "explanation": null,
@@ -2568,7 +2524,7 @@
       },
       {
         "id": "D",
-        "text": "P-2; Q-1; R-4; S-3\nEND OF THE QUESTION PAPER"
+        "text": "P-2; Q-1; R-4; S-3"
       }
     ]
   }

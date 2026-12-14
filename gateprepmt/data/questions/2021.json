@@ -1424,13 +1424,13 @@
     "topic": "Metal Forming Processes Classification",
     "content": {
       "format": "latex",
-      "text": "Match the forming process (in Column I) with its name (in Column II) [Figures on PDF page 16]:\n\nColumn I\n(P) Punch forcing sheet metal into a cup-shaped die cavity [Figure (P) on PDF page 16]\n(Q) Ram pushing billet inside a container through a die opening [Figure (Q) on PDF page 16]\n(R) Flat platens compressing a cylindrical workpiece [Figure (R) on PDF page 16]\n(S) Workpiece passing between two counter-rotating rolls [Figure (S) on PDF page 16]\n\nColumn II\n1. Extrusion\n2. Rolling\n3. Deep Drawing\n4. Open Die Forging",
+      "text": "Match the forming process (in Column I) with its name (in Column II):\n\nColumn I | Column II\n(P) Punch forcing sheet metal into a cup-shaped die cavity *(see figure)* | (1) Extrusion\n(Q) Ram pushing billet inside a container through a die opening *(see figure)* | (2) Rolling\n(R) Flat platens compressing a cylindrical workpiece *(see figure)* | (3) Deep Drawing\n(S) Workpiece passing between two counter-rotating rolls *(see figure)* | (4) Open Die Forging",
       "images": [
         {
-          "src": "/questions/2021/images/q37_p16.png",
-          "alt": "GATE MT 2021 Question 37 Forming Processes Match",
-          "width": 1012,
-          "height": 1199
+          "src": "/questions/2021/images/q37_p16_clean.png",
+          "alt": "Forming process schematics P, Q, R, S matched to Column II",
+          "width": 1229,
+          "height": 1486
         }
       ]
     },
@@ -1476,7 +1476,7 @@
     "topic": "Non-Destructive Testing (NDT) Physical Principles",
     "content": {
       "format": "latex",
-      "text": "Match the nondestructive technique (in Column I) with its underlying phenomenon (in Column II):\n\nColumn I\n(P) Dye penetrant test\n(Q) Radiography\n(R) Eddy current test\n(S) Ultrasonic inspection\n\nColumn II\n1. X-ray absorption\n2. Capillary action\n3. Elastic waves reflection\n4. Electromagnetic induction"
+      "text": "Match the nondestructive technique (in Column I) with its underlying phenomenon (in Column II):\n\nColumn I | Column II\n(P) Dye penetrant test | (1) X-ray absorption\n(Q) Radiography | (2) Capillary action\n(R) Eddy current test | (3) Elastic waves reflection\n(S) Ultrasonic inspection | (4) Electromagnetic induction"
     },
     "options": [
       {
@@ -1808,7 +1808,7 @@
     "topic": "Ironmaking & Steelmaking Unit Operations",
     "content": {
       "format": "latex",
-      "text": "Match the terms (in Column I) with the unit process (in Column II)\n\nColumn I\n(P) Submerged Entry Nozzle\n(Q) Electric Heating\n(R) Raceway Zone\n(S) Oxygen Lancing\n\nColumn II\n1. Ladle Furnace\n2. Continuous Casting\n3. LD Converter\n4. Blast Furnace"
+      "text": "Match the terms (in Column I) with the unit process (in Column II)\n\nColumn I | Column II\n(P) Submerged Entry Nozzle | (1) Ladle Furnace\n(Q) Electric Heating | (2) Continuous Casting\n(R) Raceway Zone | (3) LD Converter\n(S) Oxygen Lancing | (4) Blast Furnace"
     },
     "options": [
       {

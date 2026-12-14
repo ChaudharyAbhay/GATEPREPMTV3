@@ -33,11 +33,11 @@ export const metadata: Metadata = {
     template: "%s",
   },
   description:
-    "Authentic GATE Metallurgical Engineering (MT) Computer Based Test (CBT) practice platform with previous-year papers (2007–2025) and searchable question bank.",
+    "Authentic GATE Metallurgical Engineering (MT) Computer Based Test (CBT) practice platform with previous-year papers (2007–2026) and searchable question bank.",
   openGraph: {
     title: "GATE MT — Previous Year Papers & CBT Practice Platform",
     description:
-      "Practice GATE Metallurgical Engineering (MT) papers (2007–2025) in an authentic CBT simulator and track subject-wise PYQ progress.",
+      "Practice GATE Metallurgical Engineering (MT) papers (2007–2026) in an authentic CBT simulator and track subject-wise PYQ progress.",
     type: "website",
     images: ["/logo-mark.png"],
   },

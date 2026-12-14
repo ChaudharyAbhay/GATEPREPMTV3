@@ -1310,7 +1310,7 @@
     "topic": "Core Metallurgy",
     "content": {
       "format": "latex",
-      "text": "Match the metal in Group I with its corresponding ore in Group II\nGroup I\n     Group II\n           (P)   Ni\n(1)  Monazite\n           (Q)  Th\n(2)  Cassiterite\n           (R)  Pb\n(3)  Penlandite\n           (S)  Sn\n(4)  Galena"
+      "text": "Match the metal in Group I with its corresponding ore in Group II\n\nGroup I | Group II\n(P) Ni | (1) Monazite\n(Q) Th | (2) Cassiterite\n(R) Pb | (3) Penlandite\n(S) Sn | (4) Galena"
     },
     "answer": null,
     "explanation": null,
@@ -1525,7 +1525,7 @@
     "topic": "Casting, Welding, Forming & NDT",
     "content": {
       "format": "latex",
-      "text": "Match the defects listed in Group I with the corresponding manufacturing process listed in\nGroup II\nGroup I\n     Group II\n(P) Orange-peel effect\n(1) Extrusion\n(Q) Chevron cracking\n(2) Deep drawing\n(R) Flash\n(3) Arc welding\n(S) Undercut\n(4) Forging"
+      "text": "Match the defects listed in Group I with the corresponding manufacturing process listed in Group II\n\nGroup I | Group II\n(P) Orange-peel effect | (1) Extrusion\n(Q) Chevron cracking | (2) Deep drawing\n(R) Flash | (3) Arc welding\n(S) Undercut | (4) Forging"
     },
     "answer": null,
     "explanation": null,
@@ -1568,7 +1568,7 @@
     "topic": "Iron, Steel & Non-Ferrous Extraction",
     "content": {
       "format": "latex",
-      "text": "Match the powder production technique given in Group I with the corresponding shape listed in\nGroup II\nGroup I\n    Group II\n(P) Reduction                         (1) Flaky\n(Q) Gas Atomization\n             (2) Spongy\n(R) Milling\n             (3) Dendritic\n(S) Electrolysis\n             (4) Spherical"
+      "text": "Match the powder production technique given in Group I with the corresponding shape listed in Group II\n\nGroup I | Group II\n(P) Reduction | (1) Flaky\n(Q) Gas Atomization | (2) Spongy\n(R) Milling | (3) Dendritic\n(S) Electrolysis | (4) Spherical"
     },
     "answer": null,
     "explanation": null,
@@ -1611,7 +1611,7 @@
     "topic": "Casting, Welding, Forming & NDT",
     "content": {
       "format": "latex",
-      "text": "Match the suitability of non-destructive testing method in Group I for the detection of defects\nlisted in Group II\nGroup I\nGroup II\n(P) Magnetic particle inspection        (1) Surface crack in martensitic stainless steels\n(Q) X-ray radiography\n       (2) Surface crack in austenitic stainless steels\n(R) Dye penetrant test\n       (3) Hairline crack in aluminium\n(S) Ultrasonic testing\n       (4) Inclusions in steels"
+      "text": "Match the suitability of non-destructive testing method in Group I for the detection of defects\nlisted in Group II\n\nGroup I | Group II\n(P) Magnetic particle inspection        (1) Surface crack in martensitic stainless steels | (2) Surface crack in austenitic stainless steels\n(Q) X-ray radiography | (3) Hairline crack in aluminium\n(R) Dye penetrant test | (4) Inclusions in steels\n(S) Ultrasonic testing |"
     },
     "answer": null,
     "explanation": null,
@@ -1705,7 +1705,7 @@
     "topic": "Iron, Steel & Non-Ferrous Extraction",
     "content": {
       "format": "latex",
-      "text": "Match the unit operation in Group I with its corresponding principle in Group II:\nGroup I\nGroup II\n(P) Jigging\n(1) Modification of surface tension\n(Q) Tabling\n(2) Difference in density\n(R) Heavy media separation\n(3) Differential initial acceleration\n(S) Flotation\n(4) Differential lateral movement"
+      "text": "Match the unit operation in Group I with its corresponding principle in Group II:\n\nGroup I | Group II\n(P) Jigging | (1) Modification of surface tension\n(Q) Tabling | (2) Difference in density\n(R) Heavy media separation | (3) Differential initial acceleration\n(S) Flotation | (4) Differential lateral movement"
     },
     "answer": null,
     "explanation": null,
@@ -2603,12 +2603,6 @@
           "alt": "GATE MT 2013 Question 62 (Page 11)",
           "width": 1411,
           "height": 307
-        },
-        {
-          "src": "/questions/2013/images/q62_p12_clip2.png",
-          "alt": "GATE MT 2013 Question 62 (Page 12)",
-          "width": 1411,
-          "height": 73
         }
       ]
     },
@@ -2766,7 +2760,7 @@
       },
       {
         "id": "D",
-        "text": "No conclusion follows\nEND OF THE QUESTION PAPER"
+        "text": "No conclusion follows"
       }
     ]
   }

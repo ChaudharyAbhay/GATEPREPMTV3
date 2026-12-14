@@ -1346,7 +1346,7 @@
     "topic": "Mechanical Testing & Deformation Phenomena",
     "content": {
       "format": "latex",
-      "text": "Match the mechanical behaviour in Group 1 with the terms in Group 2\n\nGroup 1\n(P) Low cycle fatigue\n(Q) Creep\n(R) Impact toughness\n(S) Stretcher strain\n\nGroup 2\n(1) Charpy test\n(2) Portevin-LeChatelier effect\n(3) Coffin-Manson equation\n(4) Larson-Miller parameter\n(5) Jominy test"
+      "text": "Match the mechanical behaviour in Group 1 with the terms in Group 2\n\nGroup 1 | Group 2\n(P) Low cycle fatigue | (1) Charpy test\n(Q) Creep | (2) Portevin-LeChatelier effect\n(R) Impact toughness | (3) Coffin-Manson equation\n(S) Stretcher strain | (4) Larson-Miller parameter\n | (5) Jominy test"
     },
     "options": [
       {
@@ -1392,7 +1392,7 @@
     "topic": "Mineral Processing & Separation Principles",
     "content": {
       "format": "latex",
-      "text": "Match the processes in Group 1 with the physical principles in Group 2\n\nGroup 1\n(P) Flotation\n(Q) Jigging\n(R) Tabling\n(S) Heavy media separation\n\nGroup 2\n(1) Differential initial acceleration\n(2) Differential lateral movement\n(3) Difference in density\n(4) Modification of surface tension"
+      "text": "Match the processes in Group 1 with the physical principles in Group 2\n\nGroup 1 | Group 2\n(P) Flotation | (1) Differential initial acceleration\n(Q) Jigging | (2) Differential lateral movement\n(R) Tabling | (3) Difference in density\n(S) Heavy media separation | (4) Modification of surface tension"
     },
     "options": [
       {
@@ -1484,7 +1484,7 @@
     "topic": "Hydrometallurgical & Pyrometallurgical Unit Processes",
     "content": {
       "format": "latex",
-      "text": "Match the unit processes in Group 1 with the objectives in Group 2\n\nGroup 1\n(P) Leaching\n(Q) Cementation\n(R) Roasting\n(S) Converting\n\nGroup 2\n(1) Precipitation of metal in aqueous solution\n(2) Selective dissolution of metal\n(3) Conversion of matte to metal\n(4) Conversion of sulphide to oxide\n(5) Separation of metal from slag"
+      "text": "Match the unit processes in Group 1 with the objectives in Group 2\n\nGroup 1 | Group 2\n(P) Leaching | (1) Precipitation of metal in aqueous solution\n(Q) Cementation | (2) Selective dissolution of metal\n(R) Roasting | (3) Conversion of matte to metal\n(S) Converting | (4) Conversion of sulphide to oxide\n | (5) Separation of metal from slag"
     },
     "options": [
       {
@@ -1530,7 +1530,7 @@
     "topic": "Non-Ferrous Metal Extraction Processes",
     "content": {
       "format": "latex",
-      "text": "Match the following metals in Group 1 with their production methods in Group 2\n\nGroup 1\n(P) Titanium\n(Q) Nickel\n(R) Magnesium\n(S) Zinc\n\nGroup 2\n(1) Mond's process\n(2) Pidgeon's process\n(3) Imperial smelting\n(4) Kroll's process\n(5) Cyanidation"
+      "text": "Match the following metals in Group 1 with their production methods in Group 2\n\nGroup 1 | Group 2\n(P) Titanium | (1) Mond's process\n(Q) Nickel | (2) Pidgeon's process\n(R) Magnesium | (3) Imperial smelting\n(S) Zinc | (4) Kroll's process\n | (5) Cyanidation"
     },
     "options": [
       {
@@ -1760,7 +1760,7 @@
     "topic": "Corrosion Protection Methods",
     "content": {
       "format": "latex",
-      "text": "Match applications in Group 1 with the commonly used corrosion protection methods in Group 2\n\nGroup 1\n(P) Seagoing vessel\n(Q) Underground pipeline\n(R) Electric traction tower\n(S) Electric poles\n\nGroup 2\n(1) Inorganic coating\n(2) Sacrificial anode\n(3) Aluminium paint\n(4) Impressed current\n(5) Galvanizing"
+      "text": "Match applications in Group 1 with the commonly used corrosion protection methods in Group 2\n\nGroup 1 | Group 2\n(P) Seagoing vessel | (1) Inorganic coating\n(Q) Underground pipeline | (2) Sacrificial anode\n(R) Electric traction tower | (3) Aluminium paint\n(S) Electric poles | (4) Impressed current\n | (5) Galvanizing"
     },
     "options": [
       {
@@ -1990,7 +1990,7 @@
     "topic": "Binary Phase Diagrams & Invariant Reactions",
     "content": {
       "format": "latex",
-      "text": "Match the names in Group 1 with the invariant reactions in binary phase diagrams in Group 2\n\nGroup 1\n(P) Eutectic\n(Q) Eutectoid\n(R) Peritectoid\n(S) Monotectic\n\nGroup 2\n(1) $\\text{S1} = \\text{S2} + \\text{S3}$\n(2) $\\text{L} = \\text{S1} + \\text{S2}$\n(3) $\\text{L1} = \\text{L2} + \\text{S}$\n(4) $\\text{S1} + \\text{S2} = \\text{S3}$"
+      "text": "Match the names in Group 1 with the invariant reactions in binary phase diagrams in Group 2\n\nGroup 1 | Group 2\n(P) Eutectic | (1) $\\text{S1} = \\text{S2} + \\text{S3}$\n(Q) Eutectoid | (2) $\\text{L} = \\text{S1} + \\text{S2}$\n(R) Peritectoid | (3) $\\text{L1} = \\text{L2} + \\text{S}$\n(S) Monotectic | (4) $\\text{S1} + \\text{S2} = \\text{S3}$"
     },
     "options": [
       {
@@ -2036,7 +2036,7 @@
     "topic": "Transport Properties & Dimensional Analysis",
     "content": {
       "format": "latex",
-      "text": "Match the properties in Group 1 with the units in Group 2\n\nGroup 1\n(P) Thermal conductivity\n(Q) Heat transfer coefficient\n(R) Specific heat\n(S) Diffusivity\n\nGroup 2\n(1) $\\text{J m}^{-2}\\text{s}^{-1}\\text{K}^{-1}$\n(2) $\\text{J m}^{-1}\\text{s}^{-1}\\text{K}^{-1}$\n(3) $\\text{m}^2\\text{s}^{-1}$\n(4) $\\text{J mol}^{-1}\\text{K}^{-1}$"
+      "text": "Match the properties in Group 1 with the units in Group 2\n\nGroup 1 | Group 2\n(P) Thermal conductivity | (1) $\\text{J m}^{-2}\\text{s}^{-1}\\text{K}^{-1}$\n(Q) Heat transfer coefficient | (2) $\\text{J m}^{-1}\\text{s}^{-1}\\text{K}^{-1}$\n(R) Specific heat | (3) $\\text{m}^2\\text{s}^{-1}$\n(S) Diffusivity | (4) $\\text{J mol}^{-1}\\text{K}^{-1}$"
     },
     "options": [
       {
@@ -2082,7 +2082,7 @@
     "topic": "Heat Treatment of Steels & Microstructures",
     "content": {
       "format": "latex",
-      "text": "Match the heat treatment processes of steels in Group 1 with the microstructural features in Group 2\n\nGroup 1\n(P) Quenching\n(Q) Maraging\n(R) Tempering\n(S) Austempering\n\nGroup 2\n(1) Bainite\n(2) Martensite\n(3) Intermetallic precipitates\n(4) Epsilon carbide"
+      "text": "Match the heat treatment processes of steels in Group 1 with the microstructural features in Group 2\n\nGroup 1 | Group 2\n(P) Quenching | (1) Bainite\n(Q) Maraging | (2) Martensite\n(R) Tempering | (3) Intermetallic precipitates\n(S) Austempering | (4) Epsilon carbide"
     },
     "options": [
       {
@@ -2128,7 +2128,7 @@
     "topic": "Non-Ferrous Alloys & Applications",
     "content": {
       "format": "latex",
-      "text": "Match the nonferrous alloys in Group 1 with their applications in Group 2\n\nGroup 1\n(P) $\\text{Ti}$ alloy\n(Q) $\\text{Zr}$ alloy\n(R) $\\text{Ni}$ alloy\n(S) $\\text{Cu}$ alloy\n\nGroup 2\n(1) Nuclear reactors\n(2) Bells\n(3) Dental implants\n(4) Gas Turbines"
+      "text": "Match the nonferrous alloys in Group 1 with their applications in Group 2\n\nGroup 1 | Group 2\n(P) $\\text{Ti}$ alloy | (1) Nuclear reactors\n(Q) $\\text{Zr}$ alloy | (2) Bells\n(R) $\\text{Ni}$ alloy | (3) Dental implants\n(S) $\\text{Cu}$ alloy | (4) Gas Turbines"
     },
     "options": [
       {
@@ -2174,7 +2174,7 @@
     "topic": "Electronic, Magnetic & Functional Materials",
     "content": {
       "format": "latex",
-      "text": "Match the materials in Group 1 with their functional applications in Group 2\n\nGroup 1\n(P) $\\text{Nb}_3\\text{Sn}$\n(Q) $\\text{GaAs}$\n(R) $\\text{Fe-}4\\%\\text{Si}$ alloy\n(S) $\\text{SiO}_2$\n\nGroup 2\n(1) Dielectric\n(2) Soft magnet\n(3) Superconductor\n(4) Semiconductor"
+      "text": "Match the materials in Group 1 with their functional applications in Group 2\n\nGroup 1 | Group 2\n(P) $\\text{Nb}_3\\text{Sn}$ | (1) Dielectric\n(Q) $\\text{GaAs}$ | (2) Soft magnet\n(R) $\\text{Fe-}4\\%\\text{Si}$ alloy | (3) Superconductor\n(S) $\\text{SiO}_2$ | (4) Semiconductor"
     },
     "options": [
       {
@@ -2358,7 +2358,7 @@
     "topic": "Cast Irons & Microstructures",
     "content": {
       "format": "latex",
-      "text": "Match the cast irons in Group 1 with the distinguishing microstructural features in Group 2\n\nGroup 1\n(P) Grey cast iron\n(Q) Ductile cast iron\n(R) Malleable cast iron\n(S) White cast iron\n\nGroup 2\n(1) Temper graphite\n(2) Pearlite\n(3) Graphite flakes\n(4) Massive cementite\n(5) Nodular graphite"
+      "text": "Match the cast irons in Group 1 with the distinguishing microstructural features in Group 2\n\nGroup 1 | Group 2\n(P) Grey cast iron | (1) Temper graphite\n(Q) Ductile cast iron | (2) Pearlite\n(R) Malleable cast iron | (3) Graphite flakes\n(S) White cast iron | (4) Massive cementite\n | (5) Nodular graphite"
     },
     "options": [
       {
@@ -2404,7 +2404,7 @@
     "topic": "Casting Defects & Causes",
     "content": {
       "format": "latex",
-      "text": "Match the casting defects in Group 1 with causes given in Group 2\n\nGroup 1\n(P) Hot tear\n(Q) Misrun\n(R) Blister\n(S) Rat tail\n\nGroup 2\n(1) Insufficient melt super heat\n(2) High residual stresses\n(3) Improper venting\n(4) Expansion of sand"
+      "text": "Match the casting defects in Group 1 with causes given in Group 2\n\nGroup 1 | Group 2\n(P) Hot tear | (1) Insufficient melt super heat\n(Q) Misrun | (2) High residual stresses\n(R) Blister | (3) Improper venting\n(S) Rat tail | (4) Expansion of sand"
     },
     "options": [
       {
@@ -2496,7 +2496,7 @@
     "topic": "Powder Metallurgy & Powder Production Methods",
     "content": {
       "format": "latex",
-      "text": "Match the particle morphologies in Group 1 with the powder production methods in Group 2\n\nGroup 1\n(P) Superalloy powder with rounded morphology\n(Q) Monosized spherical $\\text{Ta}$ powder\n(R) $\\text{Fe}$ powder with onion peel structure\n(S) Irregularly shaped $\\text{W}$ powder\n\nGroup 2\n(1) Carbonyl process\n(2) Gas atomization\n(3) Oxide reduction\n(4) Rotating electrode process"
+      "text": "Match the particle morphologies in Group 1 with the powder production methods in Group 2\n\nGroup 1 | Group 2\n(P) Superalloy powder with rounded morphology | (1) Carbonyl process\n(Q) Monosized spherical $\\text{Ta}$ powder | (2) Gas atomization\n(R) $\\text{Fe}$ powder with onion peel structure | (3) Oxide reduction\n(S) Irregularly shaped $\\text{W}$ powder | (4) Rotating electrode process"
     },
     "options": [
       {
@@ -2634,7 +2634,7 @@
     "topic": "Forms of Aqueous Corrosion",
     "content": {
       "format": "latex",
-      "text": "Match the forms of corrosion in Group 1 with the typical examples in Group 2\n\nGroup 1\n(P) Filliform corrosion\n(Q) Crevice corrosion\n(R) Galvanic corrosion\n(S) Stress corrosion cracking\n\nGroup 2\n(1) Austenitic stainless steel in chloride environment\n(2) Nut bolt with gasket\n(3) Painted food cans\n(4) Steel studs in copper plate"
+      "text": "Match the forms of corrosion in Group 1 with the typical examples in Group 2\n\nGroup 1 | Group 2\n(P) Filliform corrosion | (1) Austenitic stainless steel in chloride environment\n(Q) Crevice corrosion | (2) Nut bolt with gasket\n(R) Galvanic corrosion | (3) Painted food cans\n(S) Stress corrosion cracking | (4) Steel studs in copper plate"
     },
     "options": [
       {
@@ -2772,7 +2772,7 @@
     "topic": "Precipitation Hardening Alloys & Strengthening Phases",
     "content": {
       "format": "latex",
-      "text": "Match the alloys in Group 1 with the main precipitates responsible for hardening in Group 2\n\nGroup 1\n(P) $\\text{Al-}4.4\\%\\text{Cu-}1.5\\%\\text{Mg-}0.6\\%\\text{Mn}$\n(Q) $\\text{Fe-}18.0\\%\\text{Ni-}8.5\\%\\text{Co-}3.5\\%\\text{Mo-}0.2\\%\\text{Ti-}0.1\\%\\text{Al}$\n(R) $\\text{Al-}1.0\\%\\text{Mg-}0.6\\%\\text{Si-}0.3\\%\\text{Cu-}0.2\\%\\text{Cr}$\n(S) $\\text{Ni-}15.0\\%\\text{Cr-}2.7\\%\\text{Al-}1.7\\%\\text{Ti-}1.0\\%\\text{Fe}$\n\nGroup 2\n(1) $\\text{Ni}_3\\text{Mo}$\n(2) $\\text{Mg}_2\\text{Si}$\n(3) $\\text{CuAl}_2$\n(4) $\\text{TiAl}_3$\n(5) $\\text{Ni}_3\\text{Al}$"
+      "text": "Match the alloys in Group 1 with the main precipitates responsible for hardening in Group 2\n\nGroup 1 | Group 2\n(P) $\\text{Al-}4.4\\%\\text{Cu-}1.5\\%\\text{Mg-}0.6\\%\\text{Mn}$ | (1) $\\text{Ni}_3\\text{Mo}$\n(Q) $\\text{Fe-}18.0\\%\\text{Ni-}8.5\\%\\text{Co-}3.5\\%\\text{Mo-}0.2\\%\\text{Ti-}0.1\\%\\text{Al}$ | (2) $\\text{Mg}_2\\text{Si}$\n(R) $\\text{Al-}1.0\\%\\text{Mg-}0.6\\%\\text{Si-}0.3\\%\\text{Cu-}0.2\\%\\text{Cr}$ | (3) $\\text{CuAl}_2$\n(S) $\\text{Ni-}15.0\\%\\text{Cr-}2.7\\%\\text{Al-}1.7\\%\\text{Ti-}1.0\\%\\text{Fe}$ | (4) $\\text{TiAl}_3$\n | (5) $\\text{Ni}_3\\text{Al}$"
     },
     "options": [
       {
@@ -3048,7 +3048,7 @@
     "topic": "Welding Processes & Heat Sources",
     "content": {
       "format": "latex",
-      "text": "Match the welding processes in Group 1 with the sources of heat in Group 2\n\nGroup 1\n(P) Ultrasonic welding\n(Q) Spot welding\n(R) SMAW\n(S) Thermit welding\n\nGroup 2\n(1) Thermochemical\n(2) Electrical resistance\n(3) Friction\n(4) Electrical arc"
+      "text": "Match the welding processes in Group 1 with the sources of heat in Group 2\n\nGroup 1 | Group 2\n(P) Ultrasonic welding | (1) Thermochemical\n(Q) Spot welding | (2) Electrical resistance\n(R) SMAW | (3) Friction\n(S) Thermit welding | (4) Electrical arc"
     },
     "options": [
       {

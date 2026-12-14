@@ -1002,7 +1002,7 @@
     "topic": "Metal Forming Defects",
     "content": {
       "format": "latex",
-      "text": "Match the processes given in Group 1 with the corresponding typical defects given in Group 2.\n\nGroup 1\nP. Forging\nQ. Rolling\nR. Deep drawing\nS. Extrusion\n\nGroup 2\n1. Alligatoring\n2. Cold shut\n3. Chevron cracks\n4. Wrinkles"
+      "text": "Match the processes given in Group 1 with the corresponding typical defects given in Group 2.\n\nGroup 1 | Group 2\n(P) Forging | (1) Alligatoring\n(Q) Rolling | (2) Cold shut\n(R) Deep drawing | (3) Chevron cracks\n(S) Extrusion | (4) Wrinkles"
     },
     "options": [
       {
@@ -1094,7 +1094,7 @@
     "topic": "Deformation & Fracture Modes",
     "content": {
       "format": "latex",
-      "text": "Match the loading conditions in Group 1 with the characteristics in Group 2.\n\nGroup 1\nP. Tensile\nQ. Compressive\nR. Fatigue\nS. Creep\n\nGroup 2\n1. Barreling\n2. Intergranular cracking\n3. Striations\n4. Cup and cone\n5. Earing"
+      "text": "Match the loading conditions in Group 1 with the characteristics in Group 2.\n\nGroup 1 | Group 2\n(P) Tensile | (1) Barreling\n(Q) Compressive | (2) Intergranular cracking\n(R) Fatigue | (3) Striations\n(S) Creep | (4) Cup and cone\n | (5) Earing"
     },
     "options": [
       {
@@ -1140,7 +1140,7 @@
     "topic": "Extractive Metallurgy Flowsheets",
     "content": {
       "format": "latex",
-      "text": "Match the extraction methods in Group 1 with the metals in Group 2.\n\nGroup 1\nP. Roasting followed by carbothermic reduction\nQ. Electrolysis of fused salt\nR. Roasting followed by controlled oxidation\nS. Halide process\n\nGroup 2\n1. $\\text{Ti}$\n2. $\\text{Pb}$\n3. $\\text{Al}$\n4. $\\text{Cu}$\n5. $\\text{Au}$"
+      "text": "Match the extraction methods in Group 1 with the metals in Group 2.\n\nGroup 1 | Group 2\n(P) Roasting followed by carbothermic reduction | (1) $\\text{Ti}$\n(Q) Electrolysis of fused salt | (2) $\\text{Pb}$\n(R) Roasting followed by controlled oxidation | (3) $\\text{Al}$\n(S) Halide process | (4) $\\text{Cu}$\n | (5) $\\text{Au}$"
     },
     "options": [
       {
@@ -1462,7 +1462,7 @@
     "topic": "Ironmaking & Steelmaking Reactors",
     "content": {
       "format": "latex",
-      "text": "Match the practices in Group 1 with reactors in Group 2.\n\nGroup 1\nP. Layered charging of coke and ore\nQ. Oxygen injection through supersonic nozzle\nR. Aluminium wire feeding\nS. Foamy slag practice\n\nGroup 2\n1. Ladle furnace\n2. Electric arc furnace\n3. Blast furnace\n4. LD converter"
+      "text": "Match the practices in Group 1 with reactors in Group 2.\n\nGroup 1 | Group 2\n(P) Layered charging of coke and ore | (1) Ladle furnace\n(Q) Oxygen injection through supersonic nozzle | (2) Electric arc furnace\n(R) Aluminium wire feeding | (3) Blast furnace\n(S) Foamy slag practice | (4) LD converter"
     },
     "options": [
       {
@@ -1600,7 +1600,7 @@
     "topic": "Joining Processes & Filler Metals",
     "content": {
       "format": "latex",
-      "text": "Match the joining processes in Group 1 with the filler materials in Group 2.\n\nGroup 1\nP. Soldering\nQ. Welding\nR. Brazing\n\nGroup 2\n1. Silver – Titanium alloy\n2. Silver – Tin alloy\n3. Mild steel\n4. Lead flouride"
+      "text": "Match the joining processes in Group 1 with the filler materials in Group 2.\n\nGroup 1 | Group 2\n(P) Soldering | (1) Silver – Titanium alloy\n(Q) Welding | (2) Silver – Tin alloy\n(R) Brazing | (3) Mild steel\n | (4) Lead flouride"
     },
     "options": [
       {
@@ -1646,7 +1646,7 @@
     "topic": "Magnetic & Superconducting Properties of Metals",
     "content": {
       "format": "latex",
-      "text": "Match the properties in Group 1 with the metals in Group 2.\n\nGroup 1\nP. Ferromagnetism\nQ. Superconductivity\nR. Diamagnetism\nS. Antiferromagnetism\n\nGroup 2\n1. $\\text{Nb}$\n2. $\\text{Fe}$\n3. $\\text{Cu}$\n4. $\\text{Cr}$"
+      "text": "Match the properties in Group 1 with the metals in Group 2.\n\nGroup 1 | Group 2\n(P) Ferromagnetism | (1) $\\text{Nb}$\n(Q) Superconductivity | (2) $\\text{Fe}$\n(R) Diamagnetism | (3) $\\text{Cu}$\n(S) Antiferromagnetism | (4) $\\text{Cr}$"
     },
     "options": [
       {
@@ -2152,7 +2152,7 @@
     "topic": "Materials Characterization & Testing Techniques",
     "content": {
       "format": "latex",
-      "text": "Match the properties in Group 1 with the testing techniques in Group 2.\n\nGroup 1\nP. Electrical conductivity\nQ. Impact energy\nR. Thermal expansion\nS. Specific heat\n\nGroup 2\n1. Jominy test\n2. Izod test\n3. Dilatometry\n4. Four probe technique\n5. Differential scanning calorimetry"
+      "text": "Match the properties in Group 1 with the testing techniques in Group 2.\n\nGroup 1 | Group 2\n(P) Electrical conductivity | (1) Jominy test\n(Q) Impact energy | (2) Izod test\n(R) Thermal expansion | (3) Dilatometry\n(S) Specific heat | (4) Four probe technique\n | (5) Differential scanning calorimetry"
     },
     "options": [
       {

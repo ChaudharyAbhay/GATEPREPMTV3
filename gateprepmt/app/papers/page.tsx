@@ -10,9 +10,9 @@ import {
 } from "@/components/ui/breadcrumb";
 
 export const metadata = {
-  title: "Previous Year Papers (2007–2025) | GATE MT",
+  title: "Previous Year Papers (2007–2026) | GATE MT",
   description:
-    "Browse and attempt previous-year GATE Metallurgical Engineering (MT) papers from 2007 to 2025.",
+    "Browse and attempt previous-year GATE Metallurgical Engineering (MT) papers from 2007 to 2026.",
 };
 
 export default function PapersPage() {
@@ -39,7 +39,7 @@ export default function PapersPage() {
           Previous Year Papers
         </h1>
         <p className="text-sm text-muted-foreground">
-          GATE Metallurgical Engineering (MT) question papers from 2007 to 2025.
+          GATE Metallurgical Engineering (MT) question papers from 2007 to 2026.
           Years with imported structured data can be attempted in full CBT mode.
         </p>
       </div>

@@ -441,7 +441,7 @@
       },
       {
         "id": "D",
-        "text": "Increased birth rate of crows will cause an increase in the sale of crackers.\nEND OF THE QUESTION PAPER\nGATE 2018                                                                                                                                                                                    Metallurgical Engineering"
+        "text": "Increased birth rate of crows will cause an increase in the sale of crackers."
       }
     ]
   },
@@ -570,7 +570,7 @@
       },
       {
         "id": "D",
-        "text": "5\nGATE 2018                                                                                                                                                                                    Metallurgical Engineering"
+        "text": "5"
       }
     ]
   },
@@ -707,7 +707,7 @@
       },
       {
         "id": "D",
-        "text": "0.0002\nGATE 2018                                                                                                                                                                                    Metallurgical Engineering"
+        "text": "0.0002"
       }
     ]
   },
@@ -793,7 +793,7 @@
       },
       {
         "id": "D",
-        "text": "P & S\nGATE 2018                                                                                                                                                                                    Metallurgical Engineering"
+        "text": "P & S"
       }
     ]
   },
@@ -922,7 +922,7 @@
       },
       {
         "id": "D",
-        "text": "4\nGATE 2018                                                                                                                                                                                    Metallurgical Engineering"
+        "text": "4"
       }
     ]
   },
@@ -938,15 +938,7 @@
     "topic": "Metallurgical Thermodynamics",
     "content": {
       "format": "latex",
-      "text": "For a single phase system with K components, the exact differential of Gibbs free energy is\ngiven as :\nK\ndG= -SdT+ VdP+ ∑𝜇idni\ni=1\nWhich one of the following can be derived from the above expression as a Maxwell’s\nrelation?\n𝜕S\n𝜕V",
-      "images": [
-        {
-          "src": "/questions/2018/images/q22_p7_clip1.png",
-          "alt": "GATE MT 2018 Question 22 (Page 7)",
-          "width": 1371,
-          "height": 873
-        }
-      ]
+      "text": "For a single phase system with $K$ components, the exact differential of Gibbs free energy is given as:\n$$dG = -S\\,dT + V\\,dP + \\sum_{i=1}^{K} \\mu_i\\,dn_i$$\nWhich one of the following can be derived from the above expression as a Maxwell’s relation?"
     },
     "answer": null,
     "explanation": null,
@@ -961,19 +953,19 @@
     "options": [
       {
         "id": "A",
-        "text": "[Equation / expression shown in attached figure]"
+        "text": "$\\left.\\dfrac{\\partial S}{\\partial P}\\right|_{T,n_i} = -\\left.\\dfrac{\\partial V}{\\partial T}\\right|_{P,n_i}$"
       },
       {
         "id": "B",
-        "text": "[Equation / expression shown in attached figure]"
+        "text": "$\\left.\\dfrac{\\partial S}{\\partial V}\\right|_{T,n_i} = \\left.\\dfrac{\\partial V}{\\partial T}\\right|_{P,n_i}$"
       },
       {
         "id": "C",
-        "text": "[Equation / expression shown in attached figure]"
+        "text": "$\\left.\\dfrac{\\partial S}{\\partial T}\\right|_{T,n_i} = -\\left.\\dfrac{\\partial V}{\\partial P}\\right|_{T,n_i}$"
       },
       {
         "id": "D",
-        "text": "[Equation / expression shown in attached figure]"
+        "text": "$\\left.\\dfrac{\\partial S}{\\partial P}\\right|_{T,n_i} = \\left.\\dfrac{\\partial V}{\\partial P}\\right|_{T,n_i}$"
       }
     ]
   },
@@ -1059,7 +1051,7 @@
       },
       {
         "id": "D",
-        "text": "MgO\nGATE 2018                                                                                                                                                                                    Metallurgical Engineering"
+        "text": "MgO"
       }
     ]
   },
@@ -1211,12 +1203,6 @@
           "alt": "GATE MT 2018 Question 28 (Page 8)",
           "width": 1371,
           "height": 595
-        },
-        {
-          "src": "/questions/2018/images/q28_p9_clip2.png",
-          "alt": "GATE MT 2018 Question 28 (Page 9)",
-          "width": 1371,
-          "height": 92
         }
       ]
     },
@@ -1245,7 +1231,7 @@
       },
       {
         "id": "D",
-        "text": "Martensite,\nMartensite and Pearlite,\nCoarse Pearlite,\nFine Pearlite\nGATE 2018                                                                                                                                                                                    Metallurgical Engineering"
+        "text": "Martensite,\nMartensite and Pearlite,\nCoarse Pearlite,\nFine Pearlite"
       }
     ]
   },
@@ -1382,7 +1368,7 @@
       },
       {
         "id": "D",
-        "text": "𝛾23sin (𝜃1) = 𝛾13sin (𝜃2) = 𝛾12sin (𝜃3)\nGATE 2018                                                                                                                                                                                    Metallurgical Engineering"
+        "text": "𝛾23sin (𝜃1) = 𝛾13sin (𝜃2) = 𝛾12sin (𝜃3)"
       }
     ]
   },
@@ -1401,10 +1387,10 @@
       "text": "In the A-rich end of the A-B binary eutectic phase diagram (shown below), the solidus and\nliquidus are straight lines.\nThe freezing range of the alloy with 16% B is _________ (in ^{o}C to one decimal place)",
       "images": [
         {
-          "src": "/questions/2018/images/q32_p10_clip1.png",
-          "alt": "GATE MT 2018 Question 32 (Page 10)",
-          "width": 1371,
-          "height": 900
+          "src": "/questions/2018/images/q32_fig.png",
+          "alt": "Diagram for GATE MT 2018 Question 32",
+          "width": 914,
+          "height": 761
         }
       ]
     },
@@ -1576,7 +1562,7 @@
       },
       {
         "id": "D",
-        "text": "[A] is true but [R] is false\nGATE 2018                                                                                                                                                                                    Metallurgical Engineering"
+        "text": "[A] is true but [R] is false"
       }
     ]
   },
@@ -1635,21 +1621,7 @@
     "topic": "Deformation, Fracture & Testing",
     "content": {
       "format": "latex",
-      "text": "A glass fibre of 5 micron diameter is subjected to a tensile stress of 20 MPa. The surface\nenergy and elastic modulus of this material are 0.3 Jm^{-2} and 70 GPa, respectively. Pick the\ncorrect answer based on the information provided above:\nNote: The glass fibre contains a population of flaws of different lengths.",
-      "images": [
-        {
-          "src": "/questions/2018/images/q39_p13_clip1.png",
-          "alt": "GATE MT 2018 Question 39 (Page 13)",
-          "width": 1371,
-          "height": 1201
-        },
-        {
-          "src": "/questions/2018/images/q39_p14_clip2.png",
-          "alt": "GATE MT 2018 Question 39 (Page 14)",
-          "width": 1371,
-          "height": 92
-        }
-      ]
+      "text": "A glass fibre of 5 micron diameter is subjected to a tensile stress of 20 MPa. The surface\nenergy and elastic modulus of this material are 0.3 Jm^{-2} and 70 GPa, respectively. Pick the\ncorrect answer based on the information provided above:\nNote: The glass fibre contains a population of flaws of different lengths."
     },
     "answer": null,
     "explanation": null,
@@ -1676,7 +1648,7 @@
       },
       {
         "id": "D",
-        "text": "The fibre will undergo buckling\nGATE 2018                                                                                                                                                                                    Metallurgical Engineering"
+        "text": "The fibre will undergo buckling"
       }
     ]
   },
@@ -1695,16 +1667,10 @@
       "text": "Two equal and opposite point charges + Q and  - Q are located as shown in the figure\nabove. A surface integral, Fi is defined on surface Si of a sphere of radius ri as follows:\nFi= ∮(E⃗⃗∙n̂)dS\nSi\n,\nwhere E⃗⃗ is the electric field, and n̂ is the unit normal to the surface of integration.\nIf r1: r2: r3 are in the ratio 1: 2: 5, use the Gauss divergence theorem to determine the ratio\nF1: F2: F3 .",
       "images": [
         {
-          "src": "/questions/2018/images/q40_p14_clip1.png",
-          "alt": "GATE MT 2018 Question 40 (Page 14)",
-          "width": 1371,
-          "height": 1809
-        },
-        {
-          "src": "/questions/2018/images/q40_p15_clip2.png",
-          "alt": "GATE MT 2018 Question 40 (Page 15)",
-          "width": 1371,
-          "height": 92
+          "src": "/questions/2018/images/q40_fig.png",
+          "alt": "Diagram for GATE MT 2018 Question 40",
+          "width": 774,
+          "height": 775
         }
       ]
     },
@@ -1733,7 +1699,7 @@
       },
       {
         "id": "D",
-        "text": "1 : 1 : 0\nGATE 2018                                                                                                                                                                                    Metallurgical Engineering"
+        "text": "1 : 1 : 0"
       }
     ]
   },
@@ -1752,10 +1718,10 @@
       "text": "Match the four tensile stress-strain curves (P,Q, R, S) with the materials listed in the box:\n1. Polyester (PET)\n2. High purity Copper\n3. Mild Steel\n4. Soda-lime Glass",
       "images": [
         {
-          "src": "/questions/2018/images/q41_p15_clip1.png",
-          "alt": "GATE MT 2018 Question 41 (Page 15)",
-          "width": 1371,
-          "height": 1043
+          "src": "/questions/2018/images/q41_fig.png",
+          "alt": "Diagram for GATE MT 2018 Question 41",
+          "width": 922,
+          "height": 885
         }
       ]
     },
@@ -1800,7 +1766,7 @@
     "topic": "Iron, Steel & Non-Ferrous Extraction",
     "content": {
       "format": "latex",
-      "text": "Match the metal in Group 1 with the appropriate extractive process in Group 2\nGroup 1\nGroup 2\nP. Fe\n1. Metallothermic Reduction\nQ. Ni\n2. Carbothermic reduction\nR. Al\n3. Matte Smelting\nS. Cr\n4. Fused Salt Electrolysis"
+      "text": "Match the metal in Group 1 with the appropriate extractive process in Group 2\n\nGroup 1 | Group 2\n(P) Fe | (1) Metallothermic Reduction\n(Q) Ni | (2) Carbothermic reduction\n(R) Al | (3) Matte Smelting\n(S) Cr | (4) Fused Salt Electrolysis"
     },
     "answer": null,
     "explanation": null,
@@ -1827,7 +1793,7 @@
       },
       {
         "id": "D",
-        "text": "P-2, Q-1, R-4, S-3\nGATE 2018                                                                                                                                                                                    Metallurgical Engineering"
+        "text": "P-2, Q-1, R-4, S-3"
       }
     ]
   },
@@ -1886,21 +1852,7 @@
     "topic": "Metallurgical Thermodynamics",
     "content": {
       "format": "latex",
-      "text": "What is the voltage required to electrolytically refine impure copper of activity aCu= 0.9\n(Raoultian standard state) to pure copper at 300 K\nGiven: Gas constant R = 8.314 J mol^{-1}K^{-1}, and Faraday’s constant F = 96500 C mol ^{-1}.",
-      "images": [
-        {
-          "src": "/questions/2018/images/q44_p16_clip1.png",
-          "alt": "GATE MT 2018 Question 44 (Page 16)",
-          "width": 1371,
-          "height": 1461
-        },
-        {
-          "src": "/questions/2018/images/q44_p17_clip2.png",
-          "alt": "GATE MT 2018 Question 44 (Page 17)",
-          "width": 1371,
-          "height": 96
-        }
-      ]
+      "text": "What is the voltage required to electrolytically refine impure copper of activity aCu= 0.9\n(Raoultian standard state) to pure copper at 300 K\nGiven: Gas constant R = 8.314 J mol^{-1}K^{-1}, and Faraday’s constant F = 96500 C mol ^{-1}."
     },
     "answer": null,
     "explanation": null,
@@ -1927,7 +1879,7 @@
       },
       {
         "id": "D",
-        "text": "5.44 mV\nGATE 2018                                                                                                                                                                                    Metallurgical Engineering"
+        "text": "5.44 mV"
       }
     ]
   },
@@ -1970,7 +1922,7 @@
       },
       {
         "id": "D",
-        "text": "S\nGATE 2018                                                                                                                                                                                    Metallurgical Engineering"
+        "text": "S"
       }
     ]
   },
@@ -1986,7 +1938,7 @@
     "topic": "Casting, Welding, Forming & NDT",
     "content": {
       "format": "latex",
-      "text": "Match the manufacturing processes in Group 1, with the types of cracks in Group 2:\nGroup 1\nGroup 2\nP. Arc welding\n1. Edge crack\nQ. Extrusion\n2. Chevron crack\nR. Drawing\n3. Surface crack\nS. Rolling\n4. Liquation crack"
+      "text": "Match the manufacturing processes in Group 1, with the types of cracks in Group 2:\n\nGroup 1 | Group 2\n(P) Arc welding | (1) Edge crack\n(Q) Extrusion | (2) Chevron crack\n(R) Drawing | (3) Surface crack\n(S) Rolling | (4) Liquation crack"
     },
     "answer": null,
     "explanation": null,
@@ -2013,7 +1965,7 @@
       },
       {
         "id": "D",
-        "text": "P-4, Q-2, R-1, S-3\nGATE 2018                                                                                                                                                                                    Metallurgical Engineering"
+        "text": "P-4, Q-2, R-1, S-3"
       }
     ]
   },
@@ -2032,10 +1984,10 @@
       "text": "Consider a dilute substitutional solid solution of X in a metal A. The powder diffraction\npattern of this alloy reveals that all the peaks have shifted to the left when compared to\nthose for pure A (with no splitting of peaks). If such a solute interacts and segregates to an\nedge dislocation, which of the following positions around the dislocation will it\npreferentially occupy?",
       "images": [
         {
-          "src": "/questions/2018/images/q47_p19_clip1.png",
-          "alt": "GATE MT 2018 Question 47 (Page 19)",
-          "width": 1371,
-          "height": 1003
+          "src": "/questions/2018/images/q47_fig.png",
+          "alt": "Diagram for GATE MT 2018 Question 47",
+          "width": 815,
+          "height": 800
         }
       ]
     },
@@ -2150,7 +2102,7 @@
       },
       {
         "id": "D",
-        "text": "46%\nGATE 2018                                                                                                                                                                                    Metallurgical Engineering"
+        "text": "46%"
       }
     ]
   },
@@ -2575,7 +2527,7 @@
     "topic": "Deformation, Fracture & Testing",
     "content": {
       "format": "latex",
-      "text": "The ideal plastic work involved in extruding a cylindrical billet of length 100 mm, from an\ninitial diameter of 20 mm to a final diameter of 16 mm is __________ (in J to one decimal\nplace).\nThe flow stress in compression is 40 MPa, and remains constant throughout the process.\nEND OF THE QUESTION PAPER"
+      "text": "The ideal plastic work involved in extruding a cylindrical billet of length 100 mm, from an\ninitial diameter of 20 mm to a final diameter of 16 mm is __________ (in J to one decimal\nplace).\nThe flow stress in compression is 40 MPa, and remains constant throughout the process."
     },
     "answer": null,
     "explanation": null,

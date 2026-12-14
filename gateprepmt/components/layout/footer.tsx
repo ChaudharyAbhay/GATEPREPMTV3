@@ -25,7 +25,7 @@ export function Footer() {
           />
           <div className="space-y-1">
             <p>
-              GATE MT Practice Platform — Metallurgical Engineering Previous Year Papers &amp; CBT Simulator (2007–2025).
+              GATE MT Practice Platform — Metallurgical Engineering Previous Year Papers &amp; CBT Simulator (2007–2026).
             </p>
             <p>
               Contributors:{" "}

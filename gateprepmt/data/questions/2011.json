@@ -1584,7 +1584,7 @@
     "topic": "Mineralogy & Commercial Metal Ores",
     "content": {
       "format": "latex",
-      "text": "Match the metals in Group I with the corresponding ores in Group II.\n\nGroup I\nP. Lead\nQ. Zinc\nR. Uranium\nS. Niobium\n\nGroup II\n1. Columbite\n2. Cassiterite\n3. Galena\n4. Pitchblende\n5. Sphalerite"
+      "text": "Match the metals in Group I with the corresponding ores in Group II.\n\nGroup I | Group II\n(P) Lead | (1) Columbite\n(Q) Zinc | (2) Cassiterite\n(R) Uranium | (3) Galena\n(S) Niobium | (4) Pitchblende\n | (5) Sphalerite"
     },
     "options": [
       {
@@ -1768,7 +1768,7 @@
     "topic": "Heat Treatment of Steels & Resultant Microstructures",
     "content": {
       "format": "latex",
-      "text": "Match the heat treatment processes in Group I with resultant microstructure of steel in Group II.\n\nGroup I\nP. Martempering\nQ. Normalising\nR. Subcritical annealing for long time\nS. Full annealing\n\nGroup II\n1. Coarse Pearlite\n2. Fine Pearlite\n3. Tempered martensite\n4. Spheroidised cementite in the matrix of ferrite"
+      "text": "Match the heat treatment processes in Group I with resultant microstructure of steel in Group II.\n\nGroup I | Group II\n(P) Martempering | (1) Coarse Pearlite\n(Q) Normalising | (2) Fine Pearlite\n(R) Subcritical annealing for long time | (3) Tempered martensite\n(S) Full annealing | (4) Spheroidised cementite in the matrix of ferrite"
     },
     "options": [
       {
@@ -1998,7 +1998,7 @@
     "topic": "Hardness Testing Methods & Indenters",
     "content": {
       "format": "latex",
-      "text": "Match the hardness test methods in Group I with the indenter used in Group II.\n\nGroup I\nP. Brinell hardness\nQ. Vickers hardness\nR. Rockwell C hardness\nS. Rockwell B hardness\n\nGroup II\n1. Brale indenter\n2. Square base diamond pyramid\n3. $10\\text{ mm}$ diameter steel ball\n4. $1.6\\text{ mm}$ diameter steel ball"
+      "text": "Match the hardness test methods in Group I with the indenter used in Group II.\n\nGroup I | Group II\n(P) Brinell hardness | (1) Brale indenter\n(Q) Vickers hardness | (2) Square base diamond pyramid\n(R) Rockwell C hardness | (3) $10\\text{ mm}$ diameter steel ball\n(S) Rockwell B hardness | (4) $1.6\\text{ mm}$ diameter steel ball"
     },
     "options": [
       {
@@ -2090,7 +2090,7 @@
     "topic": "Non-Destructive Testing (NDT) Instrumentation",
     "content": {
       "format": "latex",
-      "text": "Match those listed in Group I with the NDT methods listed in Group II.\n\nGroup I\nP. Penetrameter\nQ. Differential coil probe\nR. Piezo-electric probe\nS. Developer\n\nGroup II\n1. Ultrasonic test\n2. Dye-penetrant test\n3. X-Ray radiography\n4. Acoustic emission test"
+      "text": "Match those listed in Group I with the NDT methods listed in Group II.\n\nGroup I | Group II\n(P) Penetrameter | (1) Ultrasonic test\n(Q) Differential coil probe | (2) Dye-penetrant test\n(R) Piezo-electric probe | (3) X-Ray radiography\n(S) Developer | (4) Acoustic emission test"
     },
     "options": [
       {
@@ -2136,7 +2136,7 @@
     "topic": "Metal Forming Processes & Industrial Products",
     "content": {
       "format": "latex",
-      "text": "Match the manufacturing process of Group I to be used for producing the product in Group II.\n\nGroup I\nP. Drawing\nQ. Forging\nR. Rolling\nS. Stretch forming\n\nGroup II\n1. Large curved disc\n2. Tube\n3. Crank shaft\n4. Plate"
+      "text": "Match the manufacturing process of Group I to be used for producing the product in Group II.\n\nGroup I | Group II\n(P) Drawing | (1) Large curved disc\n(Q) Forging | (2) Tube\n(R) Rolling | (3) Crank shaft\n(S) Stretch forming | (4) Plate"
     },
     "options": [
       {

@@ -134,7 +134,7 @@ export function PaperGrid({ papers }: PaperGridProps) {
               <SelectValue placeholder="Filter papers" />
             </SelectTrigger>
             <SelectContent>
-              <SelectItem value="all">All Years (2007–2025)</SelectItem>
+              <SelectItem value="all">All Years (2007–2026)</SelectItem>
               <SelectItem value="cbt">CBT Practice Ready</SelectItem>
               <SelectItem value="pdf">Original PDF Available</SelectItem>
             </SelectContent>

@@ -97,19 +97,13 @@
     "topic": "Quantitative & Analytical Aptitude",
     "content": {
       "format": "latex",
-      "text": "In the given figure, PQRS is a parallelogram with PS = 7 cm, PT = 4 cm and\nPV = 5 cm. What is the length of RS in cm? (The diagram is representative.)\n[Equation / expression shown in attached figure]",
+      "text": "In the given figure, PQRS is a parallelogram with $PS = 7\\text{ cm}$, $PT = 4\\text{ cm}$ and $PV = 5\\text{ cm}$. What is the length of $RS$ in cm? *(The diagram is representative.)*",
       "images": [
         {
-          "src": "/questions/2023/images/q03_p2_clip1.png",
-          "alt": "GATE MT 2023 Question 3 (Page 2)",
-          "width": 1371,
-          "height": 1778
-        },
-        {
-          "src": "/questions/2023/images/q03_p3_clip2.png",
-          "alt": "GATE MT 2023 Question 3 (Page 3)",
-          "width": 1371,
-          "height": 124
+          "src": "/questions/2023/images/q03_fig.png",
+          "alt": "Parallelogram PQRS with altitudes PT and PV",
+          "width": 862,
+          "height": 362
         }
       ]
     },
@@ -126,19 +120,19 @@
     "options": [
       {
         "id": "A",
-        "text": "20\n7"
+        "text": "$\\dfrac{20}{7}$"
       },
       {
         "id": "B",
-        "text": "28\n5"
+        "text": "$\\dfrac{28}{5}$"
       },
       {
         "id": "C",
-        "text": "9\n2"
+        "text": "$\\dfrac{9}{2}$"
       },
       {
         "id": "D",
-        "text": "35\n4"
+        "text": "$\\dfrac{35}{4}$"
       }
     ]
   },
@@ -197,19 +191,13 @@
     "topic": "Quantitative & Analytical Aptitude",
     "content": {
       "format": "latex",
-      "text": "A line of symmetry is defined as a line that divides a figure into two parts in a way\nsuch that each part is a mirror image of the other part about that line.\nThe given figure consists of 16 unit squares arranged as shown. In addition to the\nthree black squares, what is the minimum number of squares that must be coloured\nblack, such that both PQ and MN form lines of symmetry? (The figure is\nrepresentative)\n[Equation / expression shown in attached figure]",
+      "text": "A line of symmetry is defined as a line that divides a figure into two parts in a way\nsuch that each part is a mirror image of the other part about that line.\nThe given figure consists of 16 unit squares arranged as shown. In addition to the\nthree black squares, what is the minimum number of squares that must be coloured\nblack, such that both PQ and MN form lines of symmetry? (The figure is\nrepresentative)",
       "images": [
         {
-          "src": "/questions/2023/images/q05_p4_clip1.png",
-          "alt": "GATE MT 2023 Question 5 (Page 4)",
-          "width": 1371,
-          "height": 1778
-        },
-        {
-          "src": "/questions/2023/images/q05_p5_clip2.png",
-          "alt": "GATE MT 2023 Question 5 (Page 5)",
-          "width": 1371,
-          "height": 180
+          "src": "/questions/2023/images/q05_fig.png",
+          "alt": "4x4 grid with symmetry lines PQ and MN",
+          "width": 828,
+          "height": 762
         }
       ]
     },
@@ -324,7 +312,7 @@
       },
       {
         "id": "D",
-        "text": "200\nThe World Bank has declared that it does not plan to offer new financing to Sri\nLanka, which is battling its worst economic crisis in decades, until the country has\nan adequate macroeconomic policy framework in place. In a statement, the World\nBank said Sri Lanka needed to adopt structural reforms that focus on economic\nstabilisation and tackle the root causes of its crisis. The latter has starved it of\nforeign exchange and led to shortages of food, fuel, and medicines. The bank is\nrepurposing resources under existing loans to help alleviate shortages of essential\nitems such as medicine, cooking gas, fertiliser, meals for children, and cash for\nvulnerable households.\nBased only on the above passage, which one of the following statements can be\ninferred with certainty?"
+        "text": "200"
       }
     ]
   },
@@ -340,15 +328,7 @@
     "topic": "Quantitative & Analytical Aptitude",
     "content": {
       "format": "latex",
-      "text": "",
-      "images": [
-        {
-          "src": "/questions/2023/images/q08_p6_clip1.png",
-          "alt": "GATE MT 2023 Question 8 (Page 6)",
-          "width": 1371,
-          "height": 1106
-        }
-      ]
+      "text": "The World Bank has declared that it does not plan to offer new financing to Sri Lanka, which is battling its worst economic crisis in decades, until the country has an adequate macroeconomic policy framework in place. In a statement, the World Bank said Sri Lanka needed to adopt structural reforms that focus on economic stabilisation and tackle the root causes of its crisis. The latter has starved it of foreign exchange and led to shortages of food, fuel, and medicines. The bank is repurposing resources under existing loans to help alleviate shortages of essential items such as medicine, cooking gas, fertiliser, meals for children, and cash for vulnerable households.\n\nBased only on the above passage, which one of the following statements can be inferred with *certainty*?"
     },
     "answer": null,
     "explanation": null,
@@ -665,19 +645,19 @@
     "options": [
       {
         "id": "A",
-        "text": "f= 16\nRe"
+        "text": "$f = \\dfrac{16}{Re}$"
       },
       {
         "id": "B",
-        "text": "f= 24\nRe"
+        "text": "$f = \\dfrac{24}{Re}$"
       },
       {
         "id": "C",
-        "text": "f= 16\n√Re"
+        "text": "$f = \\dfrac{16}{\\sqrt{Re}}$"
       },
       {
         "id": "D",
-        "text": "f= 24\n√Re"
+        "text": "$f = \\dfrac{24}{\\sqrt{Re}}$"
       }
     ]
   },
@@ -908,7 +888,7 @@
     "topic": "Crystal Structures & Phase Diagrams",
     "content": {
       "format": "latex",
-      "text": "Magnitude of Burgers vector of the dislocation resulting from reaction of\ndislocations with Burgers vectors\na\n2 [101] and\na\n2 [01̅1̅] is"
+      "text": "Magnitude of Burgers vector of the dislocation resulting from reaction of dislocations with Burgers vectors $\\frac{a}{2}[101]$ and $\\frac{a}{2}[0\\bar{1}\\bar{1}]$ is"
     },
     "answer": null,
     "explanation": null,
@@ -923,19 +903,19 @@
     "options": [
       {
         "id": "A",
-        "text": "a\n√2"
+        "text": "$\\dfrac{a}{\\sqrt{2}}$"
       },
       {
         "id": "B",
-        "text": "√2 a"
+        "text": "$\\sqrt{2}\\,a$"
       },
       {
         "id": "C",
-        "text": "a\n2"
+        "text": "$\\dfrac{a}{2}$"
       },
       {
         "id": "D",
-        "text": "2 a"
+        "text": "$2a$"
       }
     ]
   },
@@ -954,16 +934,10 @@
       "text": "The mechanism of creep for a single crystal as depicted in the schematic is",
       "images": [
         {
-          "src": "/questions/2023/images/q22_p14_clip1.png",
-          "alt": "GATE MT 2023 Question 22 (Page 14)",
-          "width": 1371,
-          "height": 1778
-        },
-        {
-          "src": "/questions/2023/images/q22_p15_clip2.png",
-          "alt": "GATE MT 2023 Question 22 (Page 15)",
-          "width": 1371,
-          "height": 124
+          "src": "/questions/2023/images/q22_fig.png",
+          "alt": "Single crystal creep schematic with vacancy and mass flux arrows",
+          "width": 926,
+          "height": 979
         }
       ]
     },
@@ -1008,7 +982,7 @@
     "topic": "Core Metallurgy",
     "content": {
       "format": "latex",
-      "text": "The value of lim\n7x^{7}-20x^{5}+13x\n3x^{3}+x-4\n is\nx→1"
+      "text": "The value of $\\displaystyle \\lim_{x \\to 1} \\frac{7x^7 - 20x^5 + 13x}{3x^3 + x - 4}$ is"
     },
     "answer": null,
     "explanation": null,
@@ -1023,15 +997,15 @@
     "options": [
       {
         "id": "A",
-        "text": "-38\n10"
+        "text": "$-\\dfrac{38}{10}$"
       },
       {
         "id": "B",
-        "text": "-51\n10"
+        "text": "$-\\dfrac{51}{10}$"
       },
       {
         "id": "C",
-        "text": "38\n10"
+        "text": "$\\dfrac{38}{10}$"
       },
       {
         "id": "D",
@@ -1051,7 +1025,7 @@
     "topic": "Casting, Welding, Forming & NDT",
     "content": {
       "format": "latex",
-      "text": "Match the defects in Column I with corresponding metal forming techniques in\nColumn II.\nColumn I\nColumn II\n(P) Cold shut\n(1) Rolling\n(Q) Zipper breaks\n(2) Sheet metal forming\n(R) Stretcher strains\n(3) Drawing\n(S) Center burst\n(4) Forging"
+      "text": "Match the defects in Column I with corresponding metal forming techniques in\nColumn II.\n\nColumn I | Column II\n(P) Cold shut | (1) Rolling\n(Q) Zipper breaks | (2) Sheet metal forming\n(R) Stretcher strains | (3) Drawing\n(S) Center burst | (4) Forging"
     },
     "answer": null,
     "explanation": null,
@@ -1309,15 +1283,7 @@
     "topic": "Linear Algebra, Calculus & Numerical Methods",
     "content": {
       "format": "latex",
-      "text": "The sum of eigen values of the matrix\n[Equation / expression shown in attached figure]\n] is__________ (in integer).",
-      "images": [
-        {
-          "src": "/questions/2023/images/q30_p18_clip1.png",
-          "alt": "GATE MT 2023 Question 30 (Page 18)",
-          "width": 1371,
-          "height": 406
-        }
-      ]
+      "text": "The sum of eigen values of the matrix\n$$\\begin{bmatrix} 4 & 3 & 2 \\\\ 0 & -1 & 2 \\\\ 0 & 0 & -3 \\end{bmatrix}$$\nis _________ *(in integer)*."
     },
     "answer": null,
     "explanation": null,
@@ -1342,7 +1308,7 @@
     "topic": "Linear Algebra, Calculus & Numerical Methods",
     "content": {
       "format": "latex",
-      "text": "The probability of setting an easy exam paper by three setters are\n1\n2 ,\n1\n3 , and\n1\n4 .\nIf all three are setting one paper each, then the probability that at least one of the\npapers will be easy is __________  (round off to 2 decimal places)."
+      "text": "The probability of setting an easy exam paper by three setters are $\\frac{1}{2}$, $\\frac{1}{3}$, and $\\frac{1}{4}$. If all three are setting one paper each, then the probability that at least one of the papers will be easy is _________ *(round off to 2 decimal places)*."
     },
     "answer": null,
     "explanation": null,
@@ -1467,7 +1433,7 @@
     "topic": "Metallurgical Thermodynamics",
     "content": {
       "format": "latex",
-      "text": "Taking S as entropy, T as temperature, P as pressure, and V as volume,\nmatch Column I with Column II.\nColumn I\nColumn II"
+      "text": "Taking $S$ as entropy, $T$ as temperature, $P$ as pressure, and $V$ as volume, match Column I with Column II.\n\nColumn I | Column II\n(A) Gibbs Free Energy | (1) depends on $T$, $V$ and composition\n(B) Helmholtz Free Energy | (2) depends on $T$, $P$ and composition\n(C) Enthalpy | (3) depends on $S$, $P$ and composition\n(D) Internal Energy | (4) depends on $S$, $V$ and composition"
     },
     "answer": null,
     "explanation": null,
@@ -1482,19 +1448,19 @@
     "options": [
       {
         "id": "A",
-        "text": "Gibbs Free Energy\n(1) depends on T, V and composition"
+        "text": "A - 2, B - 1, C - 3, D - 4"
       },
       {
         "id": "B",
-        "text": "Helmholtz Free Energy\n(2) depends on T, P and composition"
+        "text": "A - 4, B - 3, C - 2, D - 1"
       },
       {
         "id": "C",
-        "text": "Enthalpy\n(3) depends on S, P and composition"
+        "text": "A - 3, B - 1, C - 4, D - 2"
       },
       {
         "id": "D",
-        "text": "Internal Energy\n(4) depends on S, V and composition"
+        "text": "A - 2, B - 1, C - 4, D - 3"
       }
     ]
   },
@@ -1510,7 +1476,7 @@
     "topic": "Crystal Structures & Phase Diagrams",
     "content": {
       "format": "latex",
-      "text": "Match the transport processes in Column I with the relationships in Column II.\nColumn I\nColumn II\n(P) Molecular momentum transport\n(1) Stefan-Boltzmann law\n(Q) Molecular mass transport\n(2) Newton’s law of viscosity\n(R) Molecular energy transport              (3) Fick’s law\n(S) Radiation energy transport\n(4) Fourier law"
+      "text": "Match the transport processes in Column I with the relationships in Column II.\n\nColumn I | Column II\n(P) Molecular momentum transport | (1) Stefan-Boltzmann law\n(Q) Molecular mass transport | (2) Newton’s law of viscosity\n(R) Molecular energy transport              (3) Fick’s law | (4) Fourier law\n(S) Radiation energy transport |"
     },
     "answer": null,
     "explanation": null,
@@ -1599,16 +1565,10 @@
       "text": "Elutriator is used to separate particles based on their sizes in flowing air as shown in\nthe figure.\nAssuming spherical particles, the diameter (D50) of the suspended particles which\nhave 50% chance to report to overflow by turbulent air flow is expressed as",
       "images": [
         {
-          "src": "/questions/2023/images/q39_p23_clip1.png",
-          "alt": "GATE MT 2023 Question 39 (Page 23)",
-          "width": 1371,
-          "height": 1778
-        },
-        {
-          "src": "/questions/2023/images/q39_p24_clip2.png",
-          "alt": "GATE MT 2023 Question 39 (Page 24)",
-          "width": 1371,
-          "height": 124
+          "src": "/questions/2023/images/q39_fig.png",
+          "alt": "Elutriator separating fine and coarse particles in flowing air",
+          "width": 1225,
+          "height": 834
         }
       ]
     },
@@ -1625,19 +1585,19 @@
     "options": [
       {
         "id": "A",
-        "text": "D50 =\n3fv^{2}ρa\n4g(ρs -ρa)"
+        "text": "$D_{50} = \\dfrac{3 f v^2 \\rho_a}{4 g (\\rho_s - \\rho_a)}$"
       },
       {
         "id": "B",
-        "text": "[Equation / expression shown in attached figure]"
+        "text": "$D_{50} = \\left(\\dfrac{18 \\mu v}{g f (\\rho_s - \\rho_a)}\\right)^{0.5}$"
       },
       {
         "id": "C",
-        "text": "D50 = (\n9𝜇v\n2g( ρs -ρa))"
+        "text": "$D_{50} = \\left(\\dfrac{9 \\mu v}{2 g (\\rho_s - \\rho_a)}\\right)^2$"
       },
       {
         "id": "D",
-        "text": "D50 =\n3fvρa\n8g(ρs -ρa)"
+        "text": "$D_{50} = \\dfrac{3 f v \\rho_a}{8 g (\\rho_s - \\rho_a)}$"
       }
     ]
   },
@@ -1739,7 +1699,7 @@
     "topic": "Iron, Steel & Non-Ferrous Extraction",
     "content": {
       "format": "latex",
-      "text": "Match the processes in Column I with the corresponding applications in\nColumn II.\nColumn I\nColumn II\n(P) Fused salt electrolysis\n(1) Ironmaking\n(Q) Carbothermal reduction\n(2) Aluminium extraction\n(R) Oxidation-refining\n(3) Copper extraction\n(S) Matte converting                               (4) Steelmaking"
+      "text": "Match the processes in Column I with the corresponding applications in\nColumn II.\n\nColumn I | Column II\n(P) Fused salt electrolysis | (1) Ironmaking\n(Q) Carbothermal reduction | (2) Aluminium extraction\n(R) Oxidation-refining | (3) Copper extraction\n(S) Matte converting | (4) Steelmaking"
     },
     "answer": null,
     "explanation": null,
@@ -1782,7 +1742,7 @@
     "topic": "Iron, Steel & Non-Ferrous Extraction",
     "content": {
       "format": "latex",
-      "text": "Match Column I with Column II.\nColumn I\nColumn II\n(P) Gallium arsenide\n(1) Superconductor\n(Q) Barium titanate\n(2) Soft magnetic material\n(R) Iron - 4 wt.% silicon\n(3) Semiconductor\n(S) Yttrium-barium-copper oxide\n(4) Piezoelectric material"
+      "text": "Match Column I with Column II.\n\nColumn I | Column II\n(P) Gallium arsenide | (1) Superconductor\n(Q) Barium titanate | (2) Soft magnetic material\n(R) Iron - 4 wt.% silicon | (3) Semiconductor\n(S) Yttrium-barium-copper oxide | (4) Piezoelectric material"
     },
     "answer": null,
     "explanation": null,
@@ -1809,7 +1769,7 @@
       },
       {
         "id": "D",
-        "text": "P - 4, Q - 2, R - 1, S - 3\nMatch the plots in Section I with the corresponding functions in Section II."
+        "text": "P - 4, Q - 2, R - 1, S - 3"
       }
     ]
   },
@@ -1825,19 +1785,13 @@
     "topic": "Core Metallurgy",
     "content": {
       "format": "latex",
-      "text": "Section I\nSection II\n(1) y= ^{sin2x}\nx                                             (2) y= x sin^{2}x\n(3) y= ^{sinx}\nx                                               (4) y= x sinx",
+      "text": "Match the plots in **Section I** with the corresponding functions in **Section II**.\n\n**Section II**\n(1) $y = \\dfrac{\\sin^2 x}{x}$ \\qquad (2) $y = x\\sin^2 x$\n(3) $y = \\dfrac{\\sin x}{x}$ \\qquad (4) $y = x\\sin x$",
       "images": [
         {
-          "src": "/questions/2023/images/q44_p27_clip1.png",
-          "alt": "GATE MT 2023 Question 44 (Page 27)",
-          "width": 1371,
-          "height": 1778
-        },
-        {
-          "src": "/questions/2023/images/q44_p28_clip2.png",
-          "alt": "GATE MT 2023 Question 44 (Page 28)",
-          "width": 1371,
-          "height": 124
+          "src": "/questions/2023/images/q44_plots.png",
+          "alt": "Section I plots P, Q, R, and S",
+          "width": 1300,
+          "height": 771
         }
       ]
     },
@@ -1882,7 +1836,7 @@
     "topic": "Casting, Welding, Forming & NDT",
     "content": {
       "format": "latex",
-      "text": "Match the components in Column I with corresponding manufacturing processes in\nColumn II.\nColumn I\nColumn II\n(P) Crank shaft\n(1) Sheet metal forming\n(Q) Machine bed\n(2) Forging\n(R) Automobile brake pad\n(3) Casting\n(S) Beverage can\n(4) Powder metallurgy"
+      "text": "Match the components in Column I with corresponding manufacturing processes in\nColumn II.\n\nColumn I | Column II\n(P) Crank shaft | (1) Sheet metal forming\n(Q) Machine bed | (2) Forging\n(R) Automobile brake pad | (3) Casting\n(S) Beverage can | (4) Powder metallurgy"
     },
     "answer": null,
     "explanation": null,
@@ -1925,7 +1879,7 @@
     "topic": "Casting, Welding, Forming & NDT",
     "content": {
       "format": "latex",
-      "text": "Match the welding techniques in Column I with the most appropriate applications\nin Column II.\nColumn I\nColumn II\n(P) Submerged arc welding\n(1) Thick sections\n(Q) Electroslag welding\n(2) Surfacing and repair\n(R) Shielded metal arc welding\n(3) Thin sheets\n(S) Resistance spot welding\n(4) Flat position"
+      "text": "Match the welding techniques in Column I with the most appropriate applications\nin Column II.\n\nColumn I | Column II\n(P) Submerged arc welding | (1) Thick sections\n(Q) Electroslag welding | (2) Surfacing and repair\n(R) Shielded metal arc welding | (3) Thin sheets\n(S) Resistance spot welding | (4) Flat position"
     },
     "answer": null,
     "explanation": null,
@@ -2285,15 +2239,7 @@
     "topic": "Core Metallurgy",
     "content": {
       "format": "latex",
-      "text": "For the equation\nx+ 3\n3x+ 4\n4x+ 5\n[Equation / expression shown in attached figure]\nthe value of x is____________(in integer).",
-      "images": [
-        {
-          "src": "/questions/2023/images/q54_p34_clip1.png",
-          "alt": "GATE MT 2023 Question 54 (Page 34)",
-          "width": 1371,
-          "height": 476
-        }
-      ]
+      "text": "For the equation\n$$\\begin{vmatrix} x + 3 & -2 & -3 \\\\ 3x + 4 & -3 & -4 \\\\ 4x + 5 & -4 & -5 \\end{vmatrix} = 0$$\nthe value of $x$ is ____________ *(in integer)*."
     },
     "answer": null,
     "explanation": null,
@@ -2371,16 +2317,10 @@
       "text": "A chimney as shown in the figure requires to have natural draft (pressure difference\nbetween the furnace and the bottom of chimney, P0 - P1) of 1.0133 × 10^{3} Pa.\nGiven: acceleration due to gravity, g = 9.81 m s^{-2}\nAssume densities of air and flue do not change along the chimney height. Neglect\nfrictional energy loss and kinetic energy difference at the bottom and top of the\nchimney.\nIf the density difference between the air and flue is 0.5 kg m^{-3}, the minimum\nheight (h) of the chimney in meters is____________ (round off to nearest integer).",
       "images": [
         {
-          "src": "/questions/2023/images/q57_p35_clip1.png",
-          "alt": "GATE MT 2023 Question 57 (Page 35)",
-          "width": 1371,
-          "height": 1778
-        },
-        {
-          "src": "/questions/2023/images/q57_p36_clip2.png",
-          "alt": "GATE MT 2023 Question 57 (Page 36)",
-          "width": 1371,
-          "height": 123
+          "src": "/questions/2023/images/q57_fig.png",
+          "alt": "Furnace and chimney schematic showing P0, P1, and height h",
+          "width": 702,
+          "height": 749
         }
       ]
     },
@@ -2410,10 +2350,10 @@
       "text": "Two circular surfaces A and B with the values of emissivity ε, temperature T, and\nrespective view factors are shown in the figure. Consider heat radiation only\nbetween surfaces A and B.\nGiven: Stefan-Boltzmann constant, 𝜎= 5.67 × 10^{-8} Wm^{-2}K^{-4}\nNet heat flow rate by radiation from surface A in kW is____________\n(round off to 1 decimal place).",
       "images": [
         {
-          "src": "/questions/2023/images/q58_p36_clip1.png",
-          "alt": "GATE MT 2023 Question 58 (Page 36)",
-          "width": 1371,
-          "height": 957
+          "src": "/questions/2023/images/q58_fig.png",
+          "alt": "Two circular radiative surfaces A and B separated by 2 m",
+          "width": 912,
+          "height": 467
         }
       ]
     },

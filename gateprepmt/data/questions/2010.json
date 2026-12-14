@@ -1400,7 +1400,7 @@
     "topic": "Pyrometallurgical Reactors & Unit Processes",
     "content": {
       "format": "latex",
-      "text": "Match the metallurgical processes in Group I with their corresponding reactors types in Group II.\n\nGroup I\nP. Roasting of sulphide concentrate\nQ. LD steel making\nR. Dwight-Lloyd sintering\nS. Zinc extraction\n\nGroup II\n1. Pneumatic reactor\n2. Retort\n3. Travelling grate reactor\n4. Fluidized bed reactor"
+      "text": "Match the metallurgical processes in Group I with their corresponding reactors types in Group II.\n\nGroup I | Group II\n(P) Roasting of sulphide concentrate | (1) Pneumatic reactor\n(Q) LD steel making | (2) Retort\n(R) Dwight-Lloyd sintering | (3) Travelling grate reactor\n(S) Zinc extraction | (4) Fluidized bed reactor"
     },
     "options": [
       {
@@ -1630,7 +1630,7 @@
     "topic": "Non-Destructive Evaluation (NDE) Selection",
     "content": {
       "format": "latex",
-      "text": "Match the defects given in Group I with the suitable non-destructive evaluation technique from Group II.\n\nGroup I\nP. Cracks in a flat aluminium slab\nQ. Subsurface porosity in a bronze casting\nR. Surface cracks in a steel tool\nS. Internal porosity in a ceramic block\n\nGroup II\n1. Radiography\n2. Eddy current technique\n3. Ultrasonic technique\n4. Magnetic particle technique"
+      "text": "Match the defects given in Group I with the suitable non-destructive evaluation technique from Group II.\n\nGroup I | Group II\n(P) Cracks in a flat aluminium slab | (1) Radiography\n(Q) Subsurface porosity in a bronze casting | (2) Eddy current technique\n(R) Surface cracks in a steel tool | (3) Ultrasonic technique\n(S) Internal porosity in a ceramic block | (4) Magnetic particle technique"
     },
     "options": [
       {
@@ -1952,7 +1952,7 @@
     "topic": "Alternative Ironmaking Technologies (DRI & Smelting Reduction)",
     "content": {
       "format": "latex",
-      "text": "Group I is a list of technologies for alternate methods of producing iron. Group II is a list of terms you come across in the context of these technologies. Match the items.\n\nGroup I\nP. MIDREX\nQ. COREX\nR. SL/RN\nS. HyL-I\n\nGroup II\n1. Retort\n2. Rotary kiln\n3. Smelting reduction\n4. Shaft furnace"
+      "text": "Group I is a list of technologies for alternate methods of producing iron. Group II is a list of terms you come across in the context of these technologies. Match the items.\n\nGroup I | Group II\n(P) MIDREX | (1) Retort\n(Q) COREX | (2) Rotary kiln\n(R) SL/RN | (3) Smelting reduction\n(S) HyL-I | (4) Shaft furnace"
     },
     "options": [
       {
@@ -2090,7 +2090,7 @@
     "topic": "Casting Process Selection & Capabilities",
     "content": {
       "format": "latex",
-      "text": "Match the requirement from Group I with the suitable casting process from Group II.\n\nGroup I\nP. Good surface finish\nQ. Expendable mould\nR. Heavy casting\nS. Hollow ornamental casting\n\nGroup II\n1. Slush casting\n2. Pressure die casting\n3. Investment casting\n4. Sand casting"
+      "text": "Match the requirement from Group I with the suitable casting process from Group II.\n\nGroup I | Group II\n(P) Good surface finish | (1) Slush casting\n(Q) Expendable mould | (2) Pressure die casting\n(R) Heavy casting | (3) Investment casting\n(S) Hollow ornamental casting | (4) Sand casting"
     },
     "options": [
       {

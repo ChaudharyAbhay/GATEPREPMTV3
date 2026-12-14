@@ -9,7 +9,7 @@ import type {
 import { validatePaperMetadata, validateQuestion } from "@/lib/validation";
 
 const MIN_YEAR = 2007;
-const MAX_YEAR = 2025;
+const MAX_YEAR = 2026;
 
 const DATA_ROOT = path.join(process.cwd(), "data");
 const PAPERS_DIR = path.join(DATA_ROOT, "papers");

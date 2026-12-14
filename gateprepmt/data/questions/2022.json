@@ -285,7 +285,7 @@
     "topic": "Quantitative & Analytical Aptitude",
     "content": {
       "format": "latex",
-      "text": "Consider the following inequalities.\n(i)\n2x-1 > 7\n(ii)\n2x-9 < 1\nWhich one of the following expressions below satisfies the above two\ninequalities?"
+      "text": "Consider the following inequalities.\n(i) $2x - 1 > 7$\n(ii) $2x - 9 < 1$\n\nWhich one of the following expressions below satisfies the above two inequalities?"
     },
     "answer": [
       "C"
@@ -300,19 +300,19 @@
     "options": [
       {
         "id": "A",
-        "text": "x≤-4"
+        "text": "$x \\le -4$"
       },
       {
         "id": "B",
-        "text": "-4 < x≤4"
+        "text": "$-4 < x \\le 4$"
       },
       {
         "id": "C",
-        "text": "4 < x< 5"
+        "text": "$4 < x < 5$"
       },
       {
         "id": "D",
-        "text": "x≥5\nFour points P(0, 1), Q(0, -3), R(-2, -1),  and S(2, -1) represent the vertices"
+        "text": "$x \\ge 5$"
       }
     ]
   },
@@ -328,21 +328,7 @@
     "topic": "Quantitative & Analytical Aptitude",
     "content": {
       "format": "latex",
-      "text": "of a quadrilateral.\nWhat is the area enclosed by the quadrilateral?",
-      "images": [
-        {
-          "src": "/questions/2022/images/q08_p6_clip1.png",
-          "alt": "GATE MT 2022 Question 8 (Page 6)",
-          "width": 1411,
-          "height": 722
-        },
-        {
-          "src": "/questions/2022/images/q08_p7_clip2.png",
-          "alt": "GATE MT 2022 Question 8 (Page 7)",
-          "width": 1411,
-          "height": 238
-        }
-      ]
+      "text": "Four points $P(0, 1)$, $Q(0, -3)$, $R(-2, -1)$, and $S(2, -1)$ represent the vertices of a quadrilateral.\n\nWhat is the area enclosed by the quadrilateral?"
     },
     "answer": [
       "C"
@@ -385,21 +371,7 @@
     "topic": "Quantitative & Analytical Aptitude",
     "content": {
       "format": "latex",
-      "text": "In a class of five students P, Q, R, S and T, only one student is known to have\ncopied in the exam. The disciplinary committee has investigated the situation\nand recorded the statements from the students as given below.\nStatement of P: R has copied in the exam.\nStatement of Q: S has copied in the exam.\nStatement of R: P did not copy in the exam.\nStatement of S: Only one of us is telling the truth.\nStatement of T: R is telling the truth.\nThe investigating team had authentic information that S never lies.\nBased on the information given above, the person who has copied in the exam is",
-      "images": [
-        {
-          "src": "/questions/2022/images/q09_p7_clip1.png",
-          "alt": "GATE MT 2022 Question 9 (Page 7)",
-          "width": 1411,
-          "height": 1543
-        },
-        {
-          "src": "/questions/2022/images/q09_p8_clip2.png",
-          "alt": "GATE MT 2022 Question 9 (Page 8)",
-          "width": 1411,
-          "height": 175
-        }
-      ]
+      "text": "In a class of five students P, Q, R, S and T, only one student is known to have\ncopied in the exam. The disciplinary committee has investigated the situation\nand recorded the statements from the students as given below.\nStatement of P: R has copied in the exam.\nStatement of Q: S has copied in the exam.\nStatement of R: P did not copy in the exam.\nStatement of S: Only one of us is telling the truth.\nStatement of T: R is telling the truth.\nThe investigating team had authentic information that S never lies.\nBased on the information given above, the person who has copied in the exam is"
     },
     "answer": [
       "B"
@@ -477,7 +449,7 @@
       },
       {
         "id": "D",
-        "text": "The sequence of operations (1), (2) and (3) are equivalent\nGATE 2022 Metallurgical Engineering (MT)\n+\n=\n+truncated"
+        "text": "The sequence of operations (1), (2) and (3) are equivalent"
       }
     ]
   },
@@ -493,15 +465,7 @@
     "topic": "Linear Algebra, Calculus & Numerical Methods",
     "content": {
       "format": "latex",
-      "text": "The Taylor series expansion around\n0\nx =\nof the function\n[Equation / expression shown in attached figure]\nf x\ne\nto first two terms is __________",
-      "images": [
-        {
-          "src": "/questions/2022/images/q11_p9_clip1.png",
-          "alt": "GATE MT 2022 Question 11 (Page 9)",
-          "width": 1411,
-          "height": 772
-        }
-      ]
+      "text": "The Taylor series expansion around $x = 0$ of the function $f(x) = \\dfrac{x + 1}{e^x + 1}$ truncated to first two terms is __________"
     },
     "answer": [
       "A"
@@ -516,19 +480,19 @@
     "options": [
       {
         "id": "A",
-        "text": "1\n1\n2\n4 x\n+"
+        "text": "$\\dfrac{1}{2} + \\dfrac{1}{4}x$"
       },
       {
         "id": "B",
-        "text": "1\n1\n2\n2 x\n+"
+        "text": "$\\dfrac{1}{2} + \\dfrac{1}{2}x$"
       },
       {
         "id": "C",
-        "text": "[Equation / expression shown in attached figure]"
+        "text": "$\\dfrac{1}{2} + x$"
       },
       {
         "id": "D",
-        "text": "[Equation / expression shown in attached figure]"
+        "text": "$\\dfrac{1}{2} + 2x$"
       }
     ]
   },
@@ -544,21 +508,7 @@
     "topic": "Core Metallurgy",
     "content": {
       "format": "latex",
-      "text": "According to Sieverts’ law, the equilibrium solubility of N2 (gas) in molten steel\nis proportional to _________\nGiven: Equilibrium partial pressure of N2 (gas) is p",
-      "images": [
-        {
-          "src": "/questions/2022/images/q12_p9_clip1.png",
-          "alt": "GATE MT 2022 Question 12 (Page 9)",
-          "width": 1411,
-          "height": 793
-        },
-        {
-          "src": "/questions/2022/images/q12_p10_clip2.png",
-          "alt": "GATE MT 2022 Question 12 (Page 10)",
-          "width": 1411,
-          "height": 269
-        }
-      ]
+      "text": "According to Sieverts’ law, the equilibrium solubility of $\\text{N}_2$ (gas) in molten steel is proportional to _________\n\nGiven: Equilibrium partial pressure of $\\text{N}_2$ (gas) is $p_{\\text{N}_2}$"
     },
     "answer": [
       "B"
@@ -573,19 +523,19 @@
     "options": [
       {
         "id": "A",
-        "text": "p"
+        "text": "$p_{\\text{N}_2}$"
       },
       {
         "id": "B",
-        "text": "p"
+        "text": "$\\sqrt{p_{\\text{N}_2}}$"
       },
       {
         "id": "C",
-        "text": "1\np"
+        "text": "$\\dfrac{1}{p_{\\text{N}_2}}$"
       },
       {
         "id": "D",
-        "text": "p\n\nGATE 2022 Metallurgical Engineering (MT)"
+        "text": "$p_{\\text{N}_2}^2$"
       }
     ]
   },
@@ -671,7 +621,7 @@
       },
       {
         "id": "D",
-        "text": "malleable\nGATE 2022 Metallurgical Engineering (MT)"
+        "text": "malleable"
       }
     ]
   },
@@ -757,7 +707,7 @@
       },
       {
         "id": "D",
-        "text": "Gamma ray radiography\nGATE 2022 Metallurgical Engineering (MT)"
+        "text": "Gamma ray radiography"
       }
     ]
   },
@@ -843,7 +793,7 @@
       },
       {
         "id": "D",
-        "text": "Prandtl number\nGATE 2022 Metallurgical Engineering (MT)"
+        "text": "Prandtl number"
       }
     ]
   },
@@ -902,33 +852,7 @@
     "topic": "Core Metallurgy",
     "content": {
       "format": "latex",
-      "text": "Match the nature of bonding (Column I) with material (Column II)\nColumn I\nColumn II\n(P) Ionic\n(1) Diamond\n(Q) Covalent\n(2) Silver\n(R) Metallic\n(3) NaCl\n(S) Secondary\n(4) Solid argon",
-      "images": [
-        {
-          "src": "/questions/2022/images/q20_p14_1.jpeg",
-          "alt": "Diagram for GATE MT 2022 Question 20",
-          "width": 545,
-          "height": 330
-        },
-        {
-          "src": "/questions/2022/images/q20_p14_2.jpeg",
-          "alt": "Diagram for GATE MT 2022 Question 20",
-          "width": 439,
-          "height": 330
-        },
-        {
-          "src": "/questions/2022/images/q20_p14_3.jpeg",
-          "alt": "Diagram for GATE MT 2022 Question 20",
-          "width": 477,
-          "height": 487
-        },
-        {
-          "src": "/questions/2022/images/q20_p14_4.jpeg",
-          "alt": "Diagram for GATE MT 2022 Question 20",
-          "width": 346,
-          "height": 479
-        }
-      ]
+      "text": "Match the nature of bonding (Column I) with material (Column II)\n\nColumn I | Column II\n(P) Ionic | (1) Diamond\n(Q) Covalent | (2) Silver\n(R) Metallic | (3) NaCl\n(S) Secondary | (4) Solid argon"
     },
     "answer": [
       "D"
@@ -955,7 +879,7 @@
       },
       {
         "id": "D",
-        "text": "P - 3, Q - 1, R - 2, S - 4\nGATE 2022 Metallurgical Engineering (MT)"
+        "text": "P - 3, Q - 1, R - 2, S - 4"
       }
     ]
   },
@@ -974,9 +898,9 @@
       "text": "Which one of the following figures illustrates a lap joint with fillet weld?",
       "images": [
         {
-          "src": "/questions/2022/images/q21_p15_1.jpeg",
-          "alt": "Diagram for GATE MT 2022 Question 21",
-          "width": 961,
+          "src": "/questions/2022/images/q21_joints.png",
+          "alt": "Four weld joint geometries labelled (I), (II), (III), and (IV)",
+          "width": 1198,
           "height": 1009
         }
       ]
@@ -1006,7 +930,7 @@
       },
       {
         "id": "D",
-        "text": "IV\nGATE 2022 Metallurgical Engineering (MT)"
+        "text": "IV"
       }
     ]
   },
@@ -1025,16 +949,10 @@
       "text": "The CCT diagram of a eutectoid steel with a superimposed cooling curve is\nshown in the figure. The microstructure at room temperature (RT) after this heat\ntreatment is ____________",
       "images": [
         {
-          "src": "/questions/2022/images/q22_p15_clip1.png",
-          "alt": "GATE MT 2022 Question 22 (Page 15)",
-          "width": 1411,
-          "height": 1669
-        },
-        {
-          "src": "/questions/2022/images/q22_p16_clip2.png",
-          "alt": "GATE MT 2022 Question 22 (Page 16)",
-          "width": 1411,
-          "height": 112
+          "src": "/questions/2022/images/q22_cct.png",
+          "alt": "CCT diagram of eutectoid steel with superimposed cooling curve",
+          "width": 1058,
+          "height": 1127
         }
       ]
     },
@@ -1063,7 +981,7 @@
       },
       {
         "id": "D",
-        "text": "pearlite + martensite\nGATE 2022 Metallurgical Engineering (MT)"
+        "text": "pearlite + martensite"
       }
     ]
   },
@@ -1079,15 +997,7 @@
     "topic": "Linear Algebra, Calculus & Numerical Methods",
     "content": {
       "format": "latex",
-      "text": "Given that V is a closed volume in space bounded by the surface S with unit\nnormal nρ. If f\nρ\nρ\nis any non-zero vector and ∇\nis the gradient operator, then the\n[Equation / expression shown in attached figure]\nvolume integral (\n)\nis equal to the surface integral (\n[Equation / expression shown in attached figure]\nn f\n[Equation / expression shown in attached figure]\nvirtue of ___________",
-      "images": [
-        {
-          "src": "/questions/2022/images/q23_p16_clip1.png",
-          "alt": "GATE MT 2022 Question 23 (Page 16)",
-          "width": 1411,
-          "height": 745
-        }
-      ]
+      "text": "Given that $V$ is a closed volume in space bounded by the surface $S$ with unit normal $\\vec{n}$. If $\\vec{f}$ is any non-zero vector and $\\vec{\\nabla}$ is the gradient operator, then the volume integral $\\displaystyle \\int_V (\\vec{\\nabla} \\cdot \\vec{f})\\,dV$ is equal to the surface integral $\\displaystyle \\int_S (\\vec{n} \\cdot \\vec{f})\\,dS$ by virtue of ___________"
     },
     "answer": [
       "D"
@@ -1157,7 +1067,7 @@
       },
       {
         "id": "D",
-        "text": "fin\nGATE 2022 Metallurgical Engineering (MT)"
+        "text": "fin"
       }
     ]
   },
@@ -1231,19 +1141,19 @@
     "options": [
       {
         "id": "A",
-        "text": "d𝜎\nd𝜖= 0"
+        "text": "$\\dfrac{d\\sigma}{d\\epsilon} = 0$"
       },
       {
         "id": "B",
-        "text": "d𝜎\nd𝜖= ϵ"
+        "text": "$\\dfrac{d\\sigma}{d\\epsilon} = \\epsilon$"
       },
       {
         "id": "C",
-        "text": "d𝜎\nd𝜖= σ"
+        "text": "$\\dfrac{d\\sigma}{d\\epsilon} = \\sigma$"
       },
       {
         "id": "D",
-        "text": "d𝜎\nd𝜖= ∞\nGATE 2022 Metallurgical Engineering (MT)"
+        "text": "$\\dfrac{d\\sigma}{d\\epsilon} = \\infty$"
       }
     ]
   },
@@ -1259,7 +1169,7 @@
     "topic": "Casting, Welding, Forming & NDT",
     "content": {
       "format": "latex",
-      "text": "Match the processes (Column I) with the corresponding defects (Column II).\nColumn I\nColumn II\n(P) Extrusion\n(1) Earing\n(Q) Deep drawing\n(2) Cold shut\n(R) Forging\n(3) Edge cracking\n(S) Rolling\n(4) Fir-tree cracking"
+      "text": "Match the processes (Column I) with the corresponding defects (Column II).\n\nColumn I | Column II\n(P) Extrusion | (1) Earing\n(Q) Deep drawing | (2) Cold shut\n(R) Forging | (3) Edge cracking\n(S) Rolling | (4) Fir-tree cracking"
     },
     "answer": [
       "D"
@@ -1329,7 +1239,7 @@
       },
       {
         "id": "D",
-        "text": "Both c and a decrease\nGATE 2022 Metallurgical Engineering (MT)"
+        "text": "Both c and a decrease"
       }
     ]
   },
@@ -1345,7 +1255,7 @@
     "topic": "Deformation, Fracture & Testing",
     "content": {
       "format": "latex",
-      "text": "With reference to the stress intensity factor, find the correct match of\nnomenclature (Column A) with the mode of deformation applied to the crack\n(Column B).\nColumn A\nColumn B\n(P) Mode I\n(X) Forward shear mode\n(Q) Mode II\n(Y) Parallel shear mode\n(R) Mode III\n(Z) Crack opening mode"
+      "text": "With reference to the stress intensity factor, find the correct match of\nnomenclature (Column A) with the mode of deformation applied to the crack\n(Column B).\n\nColumn A | Column B\n(P) Mode I | (X) Forward shear mode\n(Q) Mode II | (Y) Parallel shear mode\n(R) Mode III | (Z) Crack opening mode"
     },
     "answer": [
       "B"
@@ -1372,7 +1282,7 @@
       },
       {
         "id": "D",
-        "text": "P - Y, Q - Z, R - X\nGATE 2022 Metallurgical Engineering (MT)"
+        "text": "P - Y, Q - Z, R - X"
       }
     ]
   },
@@ -1433,21 +1343,7 @@
     "topic": "Core Metallurgy",
     "content": {
       "format": "latex",
-      "text": "Identify the correct statement(s) with respect to the role of nickel as an alloying\nelement in steels.",
-      "images": [
-        {
-          "src": "/questions/2022/images/q31_p20_clip1.png",
-          "alt": "GATE MT 2022 Question 31 (Page 20)",
-          "width": 1411,
-          "height": 916
-        },
-        {
-          "src": "/questions/2022/images/q31_p21_clip2.png",
-          "alt": "GATE MT 2022 Question 31 (Page 21)",
-          "width": 1411,
-          "height": 112
-        }
-      ]
+      "text": "Identify the correct statement(s) with respect to the role of nickel as an alloying\nelement in steels."
     },
     "answer": [
       "B",
@@ -1475,7 +1371,7 @@
       },
       {
         "id": "D",
-        "text": "It is a carbide former\nGATE 2022 Metallurgical Engineering (MT)"
+        "text": "It is a carbide former"
       }
     ]
   },
@@ -1535,15 +1431,7 @@
     "topic": "Crystal Structures & Phase Diagrams",
     "content": {
       "format": "latex",
-      "text": "Given the strain rate (𝜖̇), dislocation density (𝜌), dislocation velocity (v), which\nof the following relationship(s) is(are) correct? Assume that Orowan equation for\nplastic flow due to the dislocation movement is obeyed.",
-      "images": [
-        {
-          "src": "/questions/2022/images/q33_p22_1.jpeg",
-          "alt": "Diagram for GATE MT 2022 Question 33",
-          "width": 487,
-          "height": 218
-        }
-      ]
+      "text": "Given the strain rate (𝜖̇), dislocation density (𝜌), dislocation velocity (v), which\nof the following relationship(s) is(are) correct? Assume that Orowan equation for\nplastic flow due to the dislocation movement is obeyed."
     },
     "answer": [
       "B",
@@ -1571,7 +1459,7 @@
       },
       {
         "id": "D",
-        "text": "𝜖̇ ∝𝜌\nGATE 2022 Metallurgical Engineering (MT)"
+        "text": "𝜖̇ ∝𝜌"
       }
     ]
   },
@@ -1614,19 +1502,13 @@
     "topic": "Deformation, Fracture & Testing",
     "content": {
       "format": "latex",
-      "text": "A Newtonian incompressible liquid is contained between two parallel metal\nplates separated by 10 m (see figure). A stress of 5 Pa is required to maintain\nthe upper plate in motion with a constant speed of 2 m·s^{-1} in the horizontal\ndirection relative to the bottom plate.\nThe viscosity of liquid contained between the plates is ________ × 10Pa·s\n(answer rounded off to 1 decimal place).\nGATE 2022 Metallurgical Engineering (MT)",
+      "text": "A Newtonian incompressible liquid is contained between two parallel metal\nplates separated by 10 m (see figure). A stress of 5 Pa is required to maintain\nthe upper plate in motion with a constant speed of 2 m·s^{-1} in the horizontal\ndirection relative to the bottom plate.\nThe viscosity of liquid contained between the plates is ________ × 10Pa·s\n(answer rounded off to 1 decimal place).",
       "images": [
         {
-          "src": "/questions/2022/images/q35_p22_clip1.png",
-          "alt": "GATE MT 2022 Question 35 (Page 22)",
-          "width": 1411,
-          "height": 1201
-        },
-        {
-          "src": "/questions/2022/images/q35_p23_clip2.png",
-          "alt": "GATE MT 2022 Question 35 (Page 23)",
-          "width": 1411,
-          "height": 271
+          "src": "/questions/2022/images/q35_plates.png",
+          "alt": "Two parallel plates separated by 10^-3 m with liquid in between",
+          "width": 720,
+          "height": 322
         }
       ]
     },
@@ -1655,15 +1537,7 @@
     "topic": "Linear Algebra, Calculus & Numerical Methods",
     "content": {
       "format": "latex",
-      "text": "The general solution to the following differential equation is __________ , where\nA and B are constants\ndy\ndt-4 dy\ndt+ 4y= 0",
-      "images": [
-        {
-          "src": "/questions/2022/images/q36_p23_clip1.png",
-          "alt": "GATE MT 2022 Question 36 (Page 23)",
-          "width": 1411,
-          "height": 728
-        }
-      ]
+      "text": "The general solution to the following differential equation is __________, where $A$ and $B$ are constants\n$$\\frac{d^2y}{dt^2} - 4\\frac{dy}{dt} + 4y = 0$$"
     },
     "answer": [
       "D"
@@ -1678,19 +1552,19 @@
     "options": [
       {
         "id": "A",
-        "text": "y= Asin(2t) + B"
+        "text": "$y = A\\sin(2t) + B$"
       },
       {
         "id": "B",
-        "text": "y= Asin(2t) + Bcos(2t)"
+        "text": "$y = A\\sin(2t) + B\\cos(2t)$"
       },
       {
         "id": "C",
-        "text": "y= Ae+ Be"
+        "text": "$y = Ae^{2t} + Be^{-2t}$"
       },
       {
         "id": "D",
-        "text": "y= Ae+ Bte"
+        "text": "$y = Ae^{2t} + Bte^{2t}$"
       }
     ]
   },
@@ -1733,7 +1607,7 @@
       },
       {
         "id": "D",
-        "text": "tan(x) - x = 0\nGATE 2022 Metallurgical Engineering (MT)"
+        "text": "tan(x) - x = 0"
       }
     ]
   },
@@ -1749,15 +1623,7 @@
     "topic": "Iron, Steel & Non-Ferrous Extraction",
     "content": {
       "format": "latex",
-      "text": "Match the following mineral processing operations (Column I) with the\ncorresponding physical principles (Column II)\nColumn I\nColumn II\n(P) Flotation\n(1) Difference in speed of lateral movements\n(Q) Jigging\n(2) Hydrophobicity\n(R) Tabling\n(3) Difference in size reduction\n(S) Comminution\n(4) Difference in initial acceleration",
-      "images": [
-        {
-          "src": "/questions/2022/images/q38_p25_1.jpeg",
-          "alt": "Diagram for GATE MT 2022 Question 38",
-          "width": 985,
-          "height": 1152
-        }
-      ]
+      "text": "Match the following mineral processing operations (Column I) with the\ncorresponding physical principles (Column II)\n\nColumn I | Column II\n(P) Flotation | (1) Difference in speed of lateral movements\n(Q) Jigging | (2) Hydrophobicity\n(R) Tabling | (3) Difference in size reduction\n(S) Comminution | (4) Difference in initial acceleration"
     },
     "answer": [
       "A"
@@ -1784,7 +1650,7 @@
       },
       {
         "id": "D",
-        "text": "P - 1, Q - 4, R - 2, S - 3\nGATE 2022 Metallurgical Engineering (MT)"
+        "text": "P - 1, Q - 4, R - 2, S - 3"
       }
     ]
   },
@@ -1800,7 +1666,15 @@
     "topic": "Core Metallurgy",
     "content": {
       "format": "latex",
-      "text": "Figures P, Q, R and S schematically show the atomic dipole moments in the\nabsence of external magnetic field. Which one of the following is the correct\nmapping of nature of magnetism to atomic dipole moments?"
+      "text": "Figures P, Q, R and S schematically show the atomic dipole moments in the\nabsence of external magnetic field. Which one of the following is the correct\nmapping of nature of magnetism to atomic dipole moments?",
+      "images": [
+        {
+          "src": "/questions/2022/images/q39_dipoles.png",
+          "alt": "Atomic dipole moment schematics P, Q, R, and S",
+          "width": 996,
+          "height": 1130
+        }
+      ]
     },
     "answer": [
       "B"
@@ -1827,7 +1701,7 @@
       },
       {
         "id": "D",
-        "text": "P - Ferromagnetism, Q - Diamagnetism, R - Antiferromagnetism,\nS - Paramagnetism\nGATE 2022 Metallurgical Engineering (MT)"
+        "text": "P - Ferromagnetism, Q - Diamagnetism, R - Antiferromagnetism,\nS - Paramagnetism"
       }
     ]
   },
@@ -1843,21 +1717,7 @@
     "topic": "Crystal Structures & Phase Diagrams",
     "content": {
       "format": "latex",
-      "text": "Find the correct match between dislocation reactions (Column A) to the\ndescriptions (Column B)\nColumn A\nColumn B\n\n[111] = a[001]\n(1) Leading partials merging to form\n(P)\n[1 1 1] +\na Lomer-Cottrell lock in an FCC\nmetal\n\n[011]\n(2) Energetically unfavorable\n(Q)\n[121] +\n[112] =\ndislocation reaction in an FCC\nmetal\n\n[011]\n(3) Typical dislocation reaction in a\n(R)\n[121] +\n[1 1 2] =\nBCC metal",
-      "images": [
-        {
-          "src": "/questions/2022/images/q40_p26_clip1.png",
-          "alt": "GATE MT 2022 Question 40 (Page 26)",
-          "width": 1411,
-          "height": 1512
-        },
-        {
-          "src": "/questions/2022/images/q40_p27_clip2.png",
-          "alt": "GATE MT 2022 Question 40 (Page 27)",
-          "width": 1411,
-          "height": 217
-        }
-      ]
+      "text": "Find the correct match between dislocation reactions (**Column A**) to the descriptions (**Column B**)\n\nColumn A | Column B\n(P) $\\frac{a_o}{2}[\\bar{1}\\bar{1}1] + \\frac{a_o}{2}[111] = a_o[001]$ | (1) Leading partials merging to form a Lomer-Cottrell lock in an FCC metal\n(Q) $\\frac{a_o}{6}[\\bar{1}2\\bar{1}] + \\frac{a_o}{6}[1\\bar{1}2] = \\frac{a_o}{6}[011]$ | (2) Energetically unfavorable dislocation reaction in an FCC metal\n(R) $\\frac{a_o}{6}[1\\bar{2}1] + \\frac{a_o}{6}[\\bar{1}\\bar{1}2] = \\frac{a_o}{2}[0\\bar{1}1]$ | (3) Typical dislocation reaction in a BCC metal"
     },
     "answer": [
       "B"
@@ -1884,7 +1744,7 @@
       },
       {
         "id": "D",
-        "text": "P - 2, Q - 1, R - 3\nGATE 2022 Metallurgical Engineering (MT)"
+        "text": "P - 2, Q - 1, R - 3"
       }
     ]
   },
@@ -1900,7 +1760,7 @@
     "topic": "Deformation, Fracture & Testing",
     "content": {
       "format": "latex",
-      "text": "Match the phenomena (Column I) with the descriptions (Column II)\nColumn I\nColumn II\n(P) Cottrell atmosphere\n(1) Decrease in yield stress when loading\ndirection is reversed\n(Q) Suzuki interaction\n(2) Stress assisted diffusion of vacancies\nresulting in plastic deformation in a\npolycrystalline material\n(R) Bauschinger effect\n(3) Lüders bands\n(S) Nabarro-Herring creep\n(4) Segregation of solutes to the stacking fault"
+      "text": "Match the phenomena (Column I) with the descriptions (Column II)\n\nColumn I | Column II\n(P) Cottrell atmosphere | (1) Decrease in yield stress when loading direction is reversed\n(Q) Suzuki interaction | (2) Stress assisted diffusion of vacancies resulting in plastic deformation in a polycrystalline material\n(R) Bauschinger effect | (3) Lüders bands\n(S) Nabarro-Herring creep | (4) Segregation of solutes to the stacking fault"
     },
     "answer": [
       "C"
@@ -1927,7 +1787,7 @@
       },
       {
         "id": "D",
-        "text": "P - 3, Q - 1, R - 4, S - 2\nGATE 2022 Metallurgical Engineering (MT)"
+        "text": "P - 3, Q - 1, R - 4, S - 2"
       }
     ]
   },
@@ -1970,7 +1830,7 @@
       },
       {
         "id": "D",
-        "text": "-4, 0\nGATE 2022 Metallurgical Engineering (MT)"
+        "text": "-4, 0"
       }
     ]
   },
@@ -2030,15 +1890,7 @@
     "topic": "Casting, Welding, Forming & NDT",
     "content": {
       "format": "latex",
-      "text": "Which of the following parameter(s) influence(s) the melting rate of the\nconsumable wire in a gas metal arc welding process?",
-      "images": [
-        {
-          "src": "/questions/2022/images/q44_p30_1.jpeg",
-          "alt": "Diagram for GATE MT 2022 Question 44",
-          "width": 660,
-          "height": 317
-        }
-      ]
+      "text": "Which of the following parameter(s) influence(s) the melting rate of the\nconsumable wire in a gas metal arc welding process?"
     },
     "answer": [
       "A",
@@ -2067,7 +1919,7 @@
       },
       {
         "id": "D",
-        "text": "Diameter of the consumable wire\nGATE 2022 Metallurgical Engineering (MT)"
+        "text": "Diameter of the consumable wire"
       }
     ]
   },
@@ -2086,16 +1938,10 @@
       "text": "A non-rotating smooth solid spherical object is fixed in the stream of an inviscid\nincompressible fluid of density 𝜌 (see figure). The flow is horizontal, slow, steady,\nand fully developed far from the object as shown by the streamline arrows near\npoint O. Which of the following statement(s) is(are) TRUE?\n(Note: B is the center of the sphere and the straight horizontal line OAB intersects\nthe surface of the sphere at the point A.)",
       "images": [
         {
-          "src": "/questions/2022/images/q45_p30_clip1.png",
-          "alt": "GATE MT 2022 Question 45 (Page 30)",
-          "width": 1411,
-          "height": 1669
-        },
-        {
-          "src": "/questions/2022/images/q45_p31_clip2.png",
-          "alt": "GATE MT 2022 Question 45 (Page 31)",
-          "width": 1411,
-          "height": 269
+          "src": "/questions/2022/images/q45_sphere.png",
+          "alt": "Inviscid fluid streamlines around sphere at points O, A, and B",
+          "width": 1007,
+          "height": 482
         }
       ]
     },
@@ -2114,19 +1960,19 @@
     "options": [
       {
         "id": "A",
-        "text": "The velocity of the fluid at the point A is zero\n𝒗^{𝟐}"
+        "text": "The velocity of the fluid at the point A is zero"
       },
       {
         "id": "B",
-        "text": "The fluid pressure at the point A exceeds that at point O by the amount\n ,\nwhere 𝒗 is the fluid velocity at point O"
+        "text": "The fluid pressure at the point A exceeds that at point O by the amount $\\dfrac{\\rho v^2}{2}$, where $v$ is the fluid velocity at point O"
       },
       {
         "id": "C",
-        "text": "Fluid moving precisely along OA will turn perpendicular to OA to circumvent the\nobject"
+        "text": "Fluid moving precisely along OA will turn perpendicular to OA to circumvent the object"
       },
       {
         "id": "D",
-        "text": "On each side of the central streamline OA, the flow will be deflected round the\nobject\nGATE 2022 Metallurgical Engineering (MT)"
+        "text": "On each side of the central streamline OA, the flow will be deflected round the object"
       }
     ]
   },
@@ -2142,15 +1988,7 @@
     "topic": "Deformation, Fracture & Testing",
     "content": {
       "format": "latex",
-      "text": "From high temperature tensile testing, the flow stress (measured at the same\nvalue of strain) of an alloy was found to be 50 MPa at a strain rate of 0.1 s and\n70 MPa at a strain rate of 10 s. The strain rate sensitivity parameter is\n_______ (round off to 3 decimal places).",
-      "images": [
-        {
-          "src": "/questions/2022/images/q46_p31_clip1.png",
-          "alt": "GATE MT 2022 Question 46 (Page 31)",
-          "width": 1411,
-          "height": 291
-        }
-      ]
+      "text": "From high temperature tensile testing, the flow stress (measured at the same\nvalue of strain) of an alloy was found to be 50 MPa at a strain rate of 0.1 s and\n70 MPa at a strain rate of 10 s. The strain rate sensitivity parameter is\n_______ (round off to 3 decimal places)."
     },
     "answer": {
       "min": 0.069,
@@ -2177,15 +2015,7 @@
     "topic": "Core Metallurgy",
     "content": {
       "format": "latex",
-      "text": "A spherical gas bubble of radius 0.01 mm is entrapped in molten steel held at\n1773 K. If the pressure outside the bubble is 1.5 bar, the pressure inside the bubble\nis _____ bar (round off to 1 decimal place).\nGiven: 1 bar = 10 Pa and the surface tension of the steel at 1773 K is 1.4 N⋅m.\n\nratio for the given reaction at 1873 K? (round off to 2",
-      "images": [
-        {
-          "src": "/questions/2022/images/q47_p31_clip1.png",
-          "alt": "GATE MT 2022 Question 47 (Page 31)",
-          "width": 1411,
-          "height": 317
-        }
-      ]
+      "text": "A spherical gas bubble of radius 0.01 mm is entrapped in molten steel held at\n1773 K. If the pressure outside the bubble is 1.5 bar, the pressure inside the bubble\nis _____ bar (round off to 1 decimal place).\nGiven: 1 bar = 10 Pa and the surface tension of the steel at 1773 K is 1.4 N⋅m.\n\nratio for the given reaction at 1873 K? (round off to 2"
     },
     "answer": {
       "min": 4.3,
@@ -2212,15 +2042,7 @@
     "topic": "Core Metallurgy",
     "content": {
       "format": "latex",
-      "text": "What is the equilibrium\ndecimal places)\nMo(s) + O2(g) ⇌ MoO2(s)\n∘\n = -120860 J for the\nreaction CO(g) + 0.5O2(g) ⇌ CO2(g); R = 8.314 J·K^{-1}·mol^{-1}.\n∘\n= -262300 J; aMoO2(s) = 0.5 and ΔG\nGiven: ΔG",
-      "images": [
-        {
-          "src": "/questions/2022/images/q48_p31_clip1.png",
-          "alt": "GATE MT 2022 Question 48 (Page 31)",
-          "width": 1411,
-          "height": 405
-        }
-      ]
+      "text": "What is the equilibrium $\\dfrac{p_{\\text{CO}}}{p_{\\text{CO}_2}}$ ratio for the given reaction at $1873\\text{ K}$? *(round off to 2 decimal places)*\n\n$$\\text{Mo(s)} + \\text{O}_2\\text{(g)} \\rightleftharpoons \\text{MoO}_2\\text{(s)}$$\n\nGiven: $\\Delta_f G^\\circ_{1873} = -262300\\text{ J}$; $a_{\\text{MoO}_2(\\text{s})} = 0.5$ and $\\Delta_r G^\\circ_{1873} = -120860\\text{ J}$ for the reaction $\\text{CO(g)} + 0.5\\,\\text{O}_2\\text{(g)} \\rightleftharpoons \\text{CO}_2\\text{(g)}$; $R = 8.314\\text{ J}\\cdot\\text{K}^{-1}\\cdot\\text{mol}^{-1}$."
     },
     "answer": {
       "min": 2.7,
@@ -2247,15 +2069,7 @@
     "topic": "Metallurgical Thermodynamics",
     "content": {
       "format": "latex",
-      "text": "The emf of the cell\nAu-Pb(liquid) |PbCl2-KCl(liquid) |Cl2(gas, 0.5 atm), C(graphite)\nis 1.2327 V at 873 K.  Activity of Pb in the Au-Pb alloy is 0.72 and the activity of\nPbCl2 in the electrolyte is 0.18. The standard Gibbs energy of formation of\nPbCl2(liquid) at 873 K is _______ kJ·mol^{-1} (round off to 1 decimal place).\nGiven: R = 8.314 J·K^{-1}·mol^{-1}and F = 96500 C·mol^{-1}.\nGATE 2022 Metallurgical Engineering (MT)",
-      "images": [
-        {
-          "src": "/questions/2022/images/q49_p32_1.jpeg",
-          "alt": "Diagram for GATE MT 2022 Question 49",
-          "width": 524,
-          "height": 330
-        }
-      ]
+      "text": "The emf of the cell\nAu-Pb(liquid) |PbCl2-KCl(liquid) |Cl2(gas, 0.5 atm), C(graphite)\nis 1.2327 V at 873 K.  Activity of Pb in the Au-Pb alloy is 0.72 and the activity of\nPbCl2 in the electrolyte is 0.18. The standard Gibbs energy of formation of\nPbCl2(liquid) at 873 K is _______ kJ·mol^{-1} (round off to 1 decimal place).\nGiven: R = 8.314 J·K^{-1}·mol^{-1}and F = 96500 C·mol^{-1}."
     },
     "answer": {
       "min": -233.5,
@@ -2282,15 +2096,7 @@
     "topic": "Crystal Structures & Phase Diagrams",
     "content": {
       "format": "latex",
-      "text": "Consider a tilt boundary of misorientation of 2in an aluminium grain. The\nlattice parameter of aluminium is 0.143 nm. The spacing between the\ndislocations that form the tilt boundary is ____________ nm (round off to 2\ndecimal places).",
-      "images": [
-        {
-          "src": "/questions/2022/images/q50_p32_clip1.png",
-          "alt": "GATE MT 2022 Question 50 (Page 32)",
-          "width": 1411,
-          "height": 290
-        }
-      ]
+      "text": "Consider a tilt boundary of misorientation of $2^\\circ$ in an aluminium grain. The lattice parameter of aluminium is $0.143\\text{ nm}$. The spacing between the dislocations that form the tilt boundary is _________ $\\text{nm}$ *(round off to 2 decimal places)*."
     },
     "answer": {
       "min": 2.86,
@@ -2344,13 +2150,13 @@
     "topic": "Deformation, Fracture & Testing",
     "content": {
       "format": "latex",
-      "text": "High cycle fatigue data for an alloy at various alternating stresses, 𝜎 (see figure)\nis given below\nStress, 𝜎\n(MPa)\nN, Number of\ncycles to failure\n[Equation / expression shown in attached figure]\nA specimen of this alloy is subjected to multiple stress cycles sequentially in the\nfollowing order: (i) first 5000 cycles at σ = 400 MPa followed by (ii) 25000\ncycles at σ = 300 MPa and finally (iii) at σ = 500 MPa. Assuming that Miner’s\nlaw is obeyed, the number of cycles to failure at the final applied stress of\n500 MPa is ___________.\nGATE 2022 Metallurgical Engineering (MT)",
+      "text": "High cycle fatigue data for an alloy at various alternating stresses, $\\sigma_a$ *(see figure)* is given below\n\nStress, $\\sigma_a$ (MPa) | $N_f$, Number of cycles to failure\n500 | 1000\n400 | 10000\n300 | 100000\n200 | 1000000\n\nA specimen of this alloy is subjected to multiple stress cycles sequentially in the following order: (i) first $5000$ cycles at $\\sigma_a = 400\\text{ MPa}$ followed by (ii) $25000$ cycles at $\\sigma_a = 300\\text{ MPa}$ and finally (iii) at $\\sigma_a = 500\\text{ MPa}$. Assuming that Miner’s law is obeyed, the number of cycles to failure at the final applied stress of $500\\text{ MPa}$ is _________.",
       "images": [
         {
-          "src": "/questions/2022/images/q52_p33_1.jpeg",
-          "alt": "Diagram for GATE MT 2022 Question 52",
-          "width": 528,
-          "height": 426
+          "src": "/questions/2022/images/q52_waveform.png",
+          "alt": "Alternating stress sigma_a sinusoidal cycle diagram",
+          "width": 539,
+          "height": 344
         }
       ]
     },
@@ -2406,19 +2212,13 @@
     "topic": "Core Metallurgy",
     "content": {
       "format": "latex",
-      "text": "A rectangular block made of Material I and Material II of identical cross sections\n(as shown in the figure) has a temperature (T) of 435 K and 400 K at the bottom\nand top surfaces, respectively. Assuming purely steady state conductive heat\ntransfer, the temperature at the interface is _______ K (round off to nearest\ninteger).\n(Given: The two parts of the block made of Material I and Material II have equal\nthickness of 25 mm each. The thermal conductivities of Material I and Material II\nare 50 W·m^{-1}·K^{-1} and 200 W·m^{-1}·K^{-1}, respectively.)\nGATE 2022 Metallurgical Engineering (MT)",
+      "text": "A rectangular block made of Material I and Material II of identical cross sections\n(as shown in the figure) has a temperature (T) of 435 K and 400 K at the bottom\nand top surfaces, respectively. Assuming purely steady state conductive heat\ntransfer, the temperature at the interface is _______ K (round off to nearest\ninteger).\n(Given: The two parts of the block made of Material I and Material II have equal\nthickness of 25 mm each. The thermal conductivities of Material I and Material II\nare 50 W·m^{-1}·K^{-1} and 200 W·m^{-1}·K^{-1}, respectively.)",
       "images": [
         {
-          "src": "/questions/2022/images/q54_p33_clip1.png",
-          "alt": "GATE MT 2022 Question 54 (Page 33)",
-          "width": 1411,
-          "height": 1140
-        },
-        {
-          "src": "/questions/2022/images/q54_p34_clip2.png",
-          "alt": "GATE MT 2022 Question 54 (Page 34)",
-          "width": 1411,
-          "height": 217
+          "src": "/questions/2022/images/q54_block.png",
+          "alt": "Composite rectangular block of Material I and Material II at 435 K and 400 K",
+          "width": 774,
+          "height": 561
         }
       ]
     },
@@ -2447,15 +2247,7 @@
     "topic": "Casting, Welding, Forming & NDT",
     "content": {
       "format": "latex",
-      "text": "During solidification of a pure metal, the radius of critical nucleus at an\nundercooling of 10 K is __________ × 10m (answer rounded off to 1 decimal\nplace).\nGiven: solid/liquid interface energy = 0.177 J·m^{-2},\nmelting point of the metal = 1356 K and\nlatent heat of fusion = 1.88 × 10^{9} J·m^{-3}",
-      "images": [
-        {
-          "src": "/questions/2022/images/q55_p34_clip1.png",
-          "alt": "GATE MT 2022 Question 55 (Page 34)",
-          "width": 1411,
-          "height": 752
-        }
-      ]
+      "text": "During solidification of a pure metal, the radius of critical nucleus at an\nundercooling of 10 K is __________ × 10m (answer rounded off to 1 decimal\nplace).\nGiven: solid/liquid interface energy = 0.177 J·m^{-2},\nmelting point of the metal = 1356 K and\nlatent heat of fusion = 1.88 × 10^{9} J·m^{-3}"
     },
     "answer": {
       "min": 25.1,
@@ -2482,21 +2274,7 @@
     "topic": "Crystal Structures & Phase Diagrams",
     "content": {
       "format": "latex",
-      "text": "The concentration C of a solute (in units of atoms·mm^{-3}) in a solid along x\ndirection (for x > 0) follows the expression\nC= ax+ ax\nwhere x is in mm, a and a are in units of atoms·mm^{-5}and atoms·mm^{-4},\nrespectively. Assuming a=  a= 1, the magnitude of flux at x= 2 mm is\n______ × 10 atoms·mm^{-2}·s^{-1}(answer rounded off to the nearest integer).\nGiven: diffusion coefficient of the solute in the solid is 3 × 10 mm^{2}⋅s^{-1}.\nGATE 2022 Metallurgical Engineering (MT)",
-      "images": [
-        {
-          "src": "/questions/2022/images/q56_p34_clip1.png",
-          "alt": "GATE MT 2022 Question 56 (Page 34)",
-          "width": 1411,
-          "height": 813
-        },
-        {
-          "src": "/questions/2022/images/q56_p35_clip2.png",
-          "alt": "GATE MT 2022 Question 56 (Page 35)",
-          "width": 1411,
-          "height": 217
-        }
-      ]
+      "text": "The concentration C of a solute (in units of atoms·mm^{-3}) in a solid along x\ndirection (for x > 0) follows the expression\nC= ax+ ax\nwhere x is in mm, a and a are in units of atoms·mm^{-5}and atoms·mm^{-4},\nrespectively. Assuming a=  a= 1, the magnitude of flux at x= 2 mm is\n______ × 10 atoms·mm^{-2}·s^{-1}(answer rounded off to the nearest integer).\nGiven: diffusion coefficient of the solute in the solid is 3 × 10 mm^{2}⋅s^{-1}."
     },
     "answer": {
       "min": 15.0,
@@ -2523,15 +2301,7 @@
     "topic": "Core Metallurgy",
     "content": {
       "format": "latex",
-      "text": "Assuming that Dulong-Petit law is valid for a monoatomic solid, the ratio of heat\n\nat 500 K is _______ (round off to 3 decimals).\ncapacities\nGiven:  molar volume = 7×10^{-6} m^{3}·mol^{-1},\nisothermal compressibility = 8×10^{-12} Pa^{-1},\nisobaric expansivity = 6×10^{-5} K^{-1} and\nR = 8.314 J·K^{-1}·mol^{-1}.",
-      "images": [
-        {
-          "src": "/questions/2022/images/q57_p35_clip1.png",
-          "alt": "GATE MT 2022 Question 57 (Page 35)",
-          "width": 1411,
-          "height": 499
-        }
-      ]
+      "text": "Assuming that Dulong-Petit law is valid for a monoatomic solid, the ratio of heat capacities $\\dfrac{C_p}{C_v}$ at $500\\text{ K}$ is _______ *(round off to 3 decimals)*.\n\nGiven: molar volume $= 7 \\times 10^{-6}\\text{ m}^3\\cdot\\text{mol}^{-1}$, isothermal compressibility $= 8 \\times 10^{-12}\\text{ Pa}^{-1}$, isobaric expansivity $= 6 \\times 10^{-5}\\text{ K}^{-1}$ and $R = 8.314\\text{ J}\\cdot\\text{K}^{-1}\\cdot\\text{mol}^{-1}$."
     },
     "answer": {
       "min": 1.059,
@@ -2585,15 +2355,7 @@
     "topic": "Casting, Welding, Forming & NDT",
     "content": {
       "format": "latex",
-      "text": "Steel plates are welded autogenously using Gas Tungsten Arc welding with an\narc heat transfer efficiency of 0.65. The first weld is made using a welding\ncurrent of 200 A at an arc voltage of 18 V with a welding speed of 0.002 m·s.\nThe second weld is made at a welding speed of 0.0022 m·s with the same arc\nvoltage. If both the welds have identical heat input, the welding current of the\nsecond weld is _________ A (round off to the nearest integer).",
-      "images": [
-        {
-          "src": "/questions/2022/images/q59_p35_clip1.png",
-          "alt": "GATE MT 2022 Question 59 (Page 35)",
-          "width": 1411,
-          "height": 354
-        }
-      ]
+      "text": "Steel plates are welded autogenously using Gas Tungsten Arc welding with an\narc heat transfer efficiency of 0.65. The first weld is made using a welding\ncurrent of 200 A at an arc voltage of 18 V with a welding speed of 0.002 m·s.\nThe second weld is made at a welding speed of 0.0022 m·s with the same arc\nvoltage. If both the welds have identical heat input, the welding current of the\nsecond weld is _________ A (round off to the nearest integer)."
     },
     "answer": {
       "min": 220.0,
@@ -2620,21 +2382,7 @@
     "topic": "Core Metallurgy",
     "content": {
       "format": "latex",
-      "text": "A cylindrical specimen of an Al alloy with diameter of 30 mm is cold extruded to\na diameter of 20 mm. If the flow behavior of the alloy is expressed by the\nequation, 𝜎= 350 𝜖^{.} MPa, the ideal plastic work of deformation per unit\nvolume is ________ × 10 J (answer rounded off to the nearest integer).\nGATE 2022 Metallurgical Engineering (MT)",
-      "images": [
-        {
-          "src": "/questions/2022/images/q60_p35_clip1.png",
-          "alt": "GATE MT 2022 Question 60 (Page 35)",
-          "width": 1411,
-          "height": 436
-        },
-        {
-          "src": "/questions/2022/images/q60_p36_clip2.png",
-          "alt": "GATE MT 2022 Question 60 (Page 36)",
-          "width": 1411,
-          "height": 112
-        }
-      ]
+      "text": "A cylindrical specimen of an Al alloy with diameter of $30\\text{ mm}$ is cold extruded to a diameter of $20\\text{ mm}$. If the flow behavior of the alloy is expressed by the equation, $\\sigma = 350\\,\\epsilon^{0.3}\\text{ MPa}$, the ideal plastic work of deformation per unit volume is ________ $\\times 10^6\\text{ J}$ *(answer rounded off to the nearest integer)*."
     },
     "answer": {
       "min": 200.0,
@@ -2661,15 +2409,7 @@
     "topic": "Linear Algebra, Calculus & Numerical Methods",
     "content": {
       "format": "latex",
-      "text": "The integral of the function\n2\n( )\n0.2 10\nf x\nx\n=\n+\nestimated by the trapezoidal rule\nwith a single segment from\n[Equation / expression shown in attached figure]\nx =is _________ (round off to 1 decimal\nplace).",
-      "images": [
-        {
-          "src": "/questions/2022/images/q61_p36_clip1.png",
-          "alt": "GATE MT 2022 Question 61 (Page 36)",
-          "width": 1411,
-          "height": 268
-        }
-      ]
+      "text": "The integral of the function $f(x) = 0.2 + 10x^2$ estimated by the trapezoidal rule with a single segment from $x = 0$ to $x = 1$ is _________ *(round off to 1 decimal place)*."
     },
     "answer": {
       "min": 5.1,
@@ -2723,15 +2463,7 @@
     "topic": "Deformation, Fracture & Testing",
     "content": {
       "format": "latex",
-      "text": "Given the stress tensor\n[Equation / expression shown in attached figure]\nthe maximum shear stress is _________ MPa (round off to the nearest integer).",
-      "images": [
-        {
-          "src": "/questions/2022/images/q63_p36_clip1.png",
-          "alt": "GATE MT 2022 Question 63 (Page 36)",
-          "width": 1411,
-          "height": 367
-        }
-      ]
+      "text": "Given the stress tensor\n$$\\begin{bmatrix} 130 & 30 & 0 \\\\ 30 & 50 & 0 \\\\ 0 & 0 & 0 \\end{bmatrix}\\text{ MPa},$$\nthe maximum shear stress is _________ $\\text{MPa}$ *(round off to the nearest integer)*."
     },
     "answer": {
       "min": 70.0,

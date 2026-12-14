@@ -1161,15 +1161,7 @@
     "topic": "Linear Algebra, Calculus & Numerical Methods",
     "content": {
       "format": "latex",
-      "text": "Given that v is a vector field and f is a scalar field, match the equations in Group I with their\nphysical meaning in Group II\nGroup I\n     Group II\nP.\n[Equation / expression shown in attached figure]\n                                                       1.  Irrotational\nQ.\n[Equation / expression shown in attached figure]\n                                             2.  Incompressible\nR.\n[Equation / expression shown in attached figure]\n                                              3.  Potential\nS.\ngrad(f)\nv =\n                                                      4.  Laplace equation",
-      "images": [
-        {
-          "src": "/questions/2012/images/q27_p5_clip1.png",
-          "alt": "GATE MT 2012 Question 27 (Page 5)",
-          "width": 1371,
-          "height": 423
-        }
-      ]
+      "text": "Given that $\\vec{v}$ is a vector field and $f$ is a scalar field, match the equations in **Group I** with their physical meaning in **Group II**\n\nGroup I | Group II\n(P) $\\operatorname{div}(\\vec{v}) = 0$ | (1) Irrotational\n(Q) $\\operatorname{curl}(\\operatorname{grad}(f)) = 0$ | (2) Incompressible\n(R) $\\operatorname{div}(\\operatorname{grad}(f)) = 0$ | (3) Potential\n(S) $\\vec{v} = \\operatorname{grad}(f)$ | (4) Laplace equation"
     },
     "answer": null,
     "explanation": null,
@@ -1314,19 +1306,13 @@
     "topic": "Crystal Structures & Phase Diagrams",
     "content": {
       "format": "latex",
-      "text": "A thin layer of material B (of total amount m) is plated on the end faces of two long rods of\nmaterial A. These are then joined together on the plated side (see the figure below) and heated to a\nhigh temperature. Assuming the diffusion coefficient of B in A is D, the composition profile cB\nalong the rod axis x after a time t is described by\n[Equation / expression shown in attached figure]",
+      "text": "A thin layer of material B (of total amount $m$) is plated on the end faces of two long rods of material A. These are then joined together on the plated side *(see the figure below)* and heated to a high temperature. Assuming the diffusion coefficient of B in A is $D$, the composition profile $c_B$ along the rod axis $x$ after a time $t$ is described by",
       "images": [
         {
-          "src": "/questions/2012/images/q30_p5_clip1.png",
-          "alt": "GATE MT 2012 Question 30 (Page 5)",
-          "width": 1371,
-          "height": 902
-        },
-        {
-          "src": "/questions/2012/images/q30_p6_clip2.png",
-          "alt": "GATE MT 2012 Question 30 (Page 6)",
-          "width": 1371,
-          "height": 109
+          "src": "/questions/2012/images/q30_bar.png",
+          "alt": "Thin film B sandwiched between two long rods of material A along x-axis",
+          "width": 1466,
+          "height": 264
         }
       ]
     },
@@ -1371,7 +1357,7 @@
     "topic": "Crystal Structures & Phase Diagrams",
     "content": {
       "format": "latex",
-      "text": "Match the principles given in Group I with corresponding corrosion terminology in Group II\nGroup I\n    Group II\nP.  Electrode polarization\n1. Dezincification\nQ. Passivity\n2. Intergranular attack\nR. Selective leaching\n3. Over voltage\nS. Grain boundary precipitation\n4. Surface oxide film"
+      "text": "Match the principles given in Group I with corresponding corrosion terminology in Group II\n\nGroup I | Group II\n(P) Electrode polarization | (1) Dezincification\n(Q) Passivity | (2) Intergranular attack\n(R) Selective leaching | (3) Over voltage\n(S) Grain boundary precipitation | (4) Surface oxide film"
     },
     "answer": null,
     "explanation": null,
@@ -1500,7 +1486,7 @@
     "topic": "Iron, Steel & Non-Ferrous Extraction",
     "content": {
       "format": "latex",
-      "text": "Match the processes in Group I with the objectives in Group II\nGroup I\n    Group II\nP. Vacuum Arc Degassing (VAD)\n1. Primary iron making\nQ. LD\n2. Secondary steel making\nR. COREX\n3. Direct smelting\nS. Blast Furnace\n4. Primary steel making"
+      "text": "Match the processes in Group I with the objectives in Group II\n\nGroup I | Group II\n(P) Vacuum Arc Degassing (VAD) | (1) Primary iron making\n(Q) LD | (2) Secondary steel making\n(R) COREX | (3) Direct smelting\n(S) Blast Furnace | (4) Primary steel making"
     },
     "answer": null,
     "explanation": null,
@@ -1593,12 +1579,6 @@
           "alt": "GATE MT 2012 Question 36 (Page 6)",
           "width": 1371,
           "height": 468
-        },
-        {
-          "src": "/questions/2012/images/q36_p7_clip2.png",
-          "alt": "GATE MT 2012 Question 36 (Page 7)",
-          "width": 1371,
-          "height": 109
         }
       ]
     },
@@ -1643,7 +1623,7 @@
     "topic": "Iron, Steel & Non-Ferrous Extraction",
     "content": {
       "format": "latex",
-      "text": "Match the processes given in Group I with the corresponding metals in Group II\nGroup I\n    Group II\nP. Matte smelting                                               1. Lead\nQ. Cyanide leaching                                           2. Copper\nR. Carbothermic reduction                                 3. Gold\nS. Fused salt electrolysis                                    4. Aluminium"
+      "text": "Match the processes given in Group I with the corresponding metals in Group II\n\nGroup I | Group II\n(P) Matte smelting | (1) Lead\n(Q) Cyanide leaching | (2) Copper\n(R) Carbothermic reduction | (3) Gold\n(S) Fused salt electrolysis | (4) Aluminium"
     },
     "answer": null,
     "explanation": null,
@@ -1729,7 +1709,7 @@
     "topic": "Crystal Structures & Phase Diagrams",
     "content": {
       "format": "latex",
-      "text": "Match the phases of steel in Group I with the crystal structures in Group II\nGroup I\n    Group II\nP. Martensite\n1. bcc\nQ. Cementite\n2. fcc\nR. Austenite\n3. bct\nS. Ferrite\n4. Orthorhombic"
+      "text": "Match the phases of steel in Group I with the crystal structures in Group II\n\nGroup I | Group II\n(P) Martensite | (1) bcc\n(Q) Cementite | (2) fcc\n(R) Austenite | (3) bct\n(S) Ferrite | (4) Orthorhombic"
     },
     "answer": null,
     "explanation": null,
@@ -1909,7 +1889,7 @@
     "topic": "Deformation, Fracture & Testing",
     "content": {
       "format": "latex",
-      "text": "Match the phenomena listed in Group I with the possible mechanisms in Group II\nGroup I\n    Group II\nP.  Fatigue\n1. Grain boundary sliding\nQ. Creep\n2. Slip band extrusion and intrusion\nR. Strain hardening\n3. Cottrell atmosphere\nS. Yield point phenomenon\n4. Dislocation interaction"
+      "text": "Match the phenomena listed in Group I with the possible mechanisms in Group II\n\nGroup I | Group II\n(P) Fatigue | (1) Grain boundary sliding\n(Q) Creep | (2) Slip band extrusion and intrusion\n(R) Strain hardening | (3) Cottrell atmosphere\n(S) Yield point phenomenon | (4) Dislocation interaction"
     },
     "answer": null,
     "explanation": null,
@@ -2081,7 +2061,7 @@
     "topic": "Casting, Welding, Forming & NDT",
     "content": {
       "format": "latex",
-      "text": "Match the defects listed in Group I with the processes listed in Group II\nGroup I\n   Group II\nP.  Cold shut\n1. Rolling\nQ. Earing\n2. Forging\nR. Alligatoring\n3. Deep drawing\nS. Shrinkage porosity\n4. Fusion welding"
+      "text": "Match the defects listed in Group I with the processes listed in Group II\n\nGroup I | Group II\n(P) Cold shut | (1) Rolling\n(Q) Earing | (2) Forging\n(R) Alligatoring | (3) Deep drawing\n(S) Shrinkage porosity | (4) Fusion welding"
     },
     "answer": null,
     "explanation": null,
@@ -2730,12 +2710,6 @@
           "alt": "GATE MT 2012 Question 61 (Page 11)",
           "width": 1371,
           "height": 518
-        },
-        {
-          "src": "/questions/2012/images/q61_p12_clip2.png",
-          "alt": "GATE MT 2012 Question 61 (Page 12)",
-          "width": 1371,
-          "height": 141
         }
       ]
     },
@@ -2936,7 +2910,7 @@
       },
       {
         "id": "D",
-        "text": "9/16\nEND OF THE QUESTION PAPER\nMT\n2012                                                                                                                                                            METALLURGICAL ENGINEERING  -  MT\nSpace for Rough Work\nMT\n2012                                                                                                                                                            METALLURGICAL ENGINEERING  -  MT\nSpace for Rough Work\nMT\n2012                                                                                                                                                            METALLURGICAL ENGINEERING  -  MT\nSpace for Rough Work\nMT\n2012                                                                                                                                                            METALLURGICAL ENGINEERING  -  MT\nSpace for Rough Work\nMT"
+        "text": "9/16"
       }
     ]
   }
