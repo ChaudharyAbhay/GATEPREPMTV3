@@ -1,0 +1,68 @@
+import type { MetadataRoute } from "next";
+import { getPaperCatalog } from "@/lib/data";
+import { getMockCatalog } from "@/lib/mocks";
+import { getSiteUrl } from "@/lib/site-url";
+
+export default function sitemap(): MetadataRoute.Sitemap {
+  const siteUrl = getSiteUrl();
+  const now = new Date();
+
+  const staticRoutes: MetadataRoute.Sitemap = [
+    {
+      url: `${siteUrl}/`,
+      lastModified: now,
+      changeFrequency: "weekly",
+      priority: 1,
+    },
+    {
+      url: `${siteUrl}/papers`,
+      lastModified: now,
+      changeFrequency: "weekly",
+      priority: 0.9,
+    },
+    {
+      url: `${siteUrl}/questions`,
+      lastModified: now,
+      changeFrequency: "weekly",
+      priority: 0.9,
+    },
+    {
+      url: `${siteUrl}/mock-tests`,
+      lastModified: now,
+      changeFrequency: "weekly",
+      priority: 0.9,
+    },
+  ];
+
+  const paperRoutes: MetadataRoute.Sitemap = getPaperCatalog().flatMap((paper) => {
+    const entries: MetadataRoute.Sitemap = [
+      {
+        url: `${siteUrl}/papers/${paper.year}`,
+        lastModified: now,
+        changeFrequency: "monthly",
+        priority: 0.8,
+      },
+    ];
+    if (
+      paper.availabilityStatus === "available" ||
+      paper.availabilityStatus === "sample"
+    ) {
+      entries.push({
+        url: `${siteUrl}/papers/${paper.year}/instructions`,
+        lastModified: now,
+        changeFrequency: "monthly",
+        priority: 0.7,
+      });
+    }
+    return entries;
+  });
+
+  const mockRoutes: MetadataRoute.Sitemap = getMockCatalog().map((mock) => ({
+    url: `${siteUrl}/mock-tests/${mock.id}`,
+    lastModified: now,
+    changeFrequency: "monthly",
+    priority: 0.5,
+  }));
+
+  return [...staticRoutes, ...paperRoutes, ...mockRoutes];
+}
