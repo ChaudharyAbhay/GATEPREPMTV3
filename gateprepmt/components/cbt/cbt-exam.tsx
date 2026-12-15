@@ -113,6 +113,7 @@ function CBTExamSession({ paper }: CBTExamProps) {
   const [calcOpen, setCalcOpen] = useState(false);
   const [paperModalOpen, setPaperModalOpen] = useState(false);
   const [fontSize, setFontSize] = useState<ExamFontSize>("base");
+  const [eliminatedMap, setEliminatedMap] = useState<Record<string, string[]>>({});
   const submittingRef = useRef(false);
   const lastTickAtRef = useRef<number>(0);
   const remainderMsRef = useRef<number>(0);
@@ -524,6 +525,55 @@ function CBTExamSession({ paper }: CBTExamProps) {
     };
   }, [attempt.statuses, paper.questions]);
 
+  const sections = useMemo(() => {
+    const map = new Map<
+      string,
+      { id: string; label: string; firstIndex: number; total: number; answered: number }
+    >();
+    for (let i = 0; i < paper.questions.length; i++) {
+      const q = paper.questions[i];
+      const secId =
+        q.section === "GA" || q.subject === "General Aptitude" ? "GA" : "MT";
+      const label =
+        secId === "GA" ? "General Aptitude" : "Metallurgical Engg.";
+      const rec = map.get(secId) ?? {
+        id: secId,
+        label,
+        firstIndex: i,
+        total: 0,
+        answered: 0,
+      };
+      rec.total += 1;
+      const st = attempt.statuses[q.id];
+      if (st === "answered" || st === "answered_and_marked") {
+        rec.answered += 1;
+      }
+      map.set(secId, rec);
+    }
+    return Array.from(map.values());
+  }, [paper.questions, attempt.statuses]);
+
+  const activeSectionId =
+    currentQuestion &&
+    (currentQuestion.section === "GA" ||
+      currentQuestion.subject === "General Aptitude")
+      ? "GA"
+      : "MT";
+
+  const handleToggleEliminate = useCallback(
+    (optionId: string) => {
+      if (!currentQuestion) return;
+      setEliminatedMap((prev) => {
+        const cur = prev[currentQuestion.id] ?? [];
+        const next = cur.includes(optionId)
+          ? cur.filter((id) => id !== optionId)
+          : [...cur, optionId];
+        return { ...prev, [currentQuestion.id]: next };
+      });
+    },
+    [currentQuestion]
+  );
+
   if (!currentQuestion) {
     return null;
   }
@@ -552,6 +602,42 @@ function CBTExamSession({ paper }: CBTExamProps) {
           aria-label="Question area"
           className="flex flex-1 flex-col justify-between min-w-0"
         >
+          {sections.length > 1 && (
+            <div className="border-b border-border bg-muted/40 px-4 py-2 sm:px-6">
+              <div className="mx-auto flex max-w-4xl items-center gap-2 overflow-x-auto no-scrollbar">
+                <span className="text-[11px] font-medium uppercase tracking-wider text-muted-foreground shrink-0">
+                  Sections:
+                </span>
+                {sections.map((sec) => {
+                  const isActive = sec.id === activeSectionId;
+                  return (
+                    <button
+                      key={sec.id}
+                      type="button"
+                      onClick={() => navigateToIndex(sec.firstIndex)}
+                      className={`inline-flex shrink-0 items-center gap-1.5 rounded-full border px-3 py-1 text-xs font-medium transition-colors cursor-pointer ${
+                        isActive
+                          ? "border-primary bg-primary text-primary-foreground shadow-xs"
+                          : "border-border bg-card text-muted-foreground hover:bg-accent hover:text-foreground"
+                      }`}
+                    >
+                      <span>{sec.label}</span>
+                      <span
+                        className={`rounded-full px-1.5 py-0.5 font-mono text-[10px] ${
+                          isActive
+                            ? "bg-primary-foreground/20 text-primary-foreground"
+                            : "bg-muted text-muted-foreground"
+                        }`}
+                      >
+                        {sec.answered}/{sec.total}
+                      </span>
+                    </button>
+                  );
+                })}
+              </div>
+            </div>
+          )}
+
           <div className="flex-1 overflow-y-auto p-4 sm:p-6">
             <div className="mx-auto max-w-4xl">
               <QuestionDisplay
@@ -560,6 +646,8 @@ function CBTExamSession({ paper }: CBTExamProps) {
                 response={attempt.answers[currentQuestion.id]}
                 fontSize={fontSize}
                 disabled={attempt.submitted || submitting}
+                eliminatedIds={eliminatedMap[currentQuestion.id] ?? []}
+                onToggleEliminate={handleToggleEliminate}
                 onChangeResponse={handleResponseChange}
               />
             </div>

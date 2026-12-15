@@ -22,6 +22,8 @@ interface QuestionDisplayProps {
   response: UserResponseValue | undefined;
   fontSize?: ExamFontSize;
   disabled?: boolean;
+  eliminatedIds?: string[];
+  onToggleEliminate?: (optionId: string) => void;
   onChangeResponse: (value: UserResponseValue) => void;
 }
 
@@ -31,6 +33,8 @@ export function QuestionDisplay({
   response,
   fontSize = "base",
   disabled = false,
+  eliminatedIds,
+  onToggleEliminate,
   onChangeResponse,
 }: QuestionDisplayProps) {
   const negMarks =
@@ -108,6 +112,8 @@ export function QuestionDisplay({
             selected={Array.isArray(response) ? response : []}
             onChange={onChangeResponse}
             disabled={disabled}
+            eliminatedIds={eliminatedIds}
+            onToggleEliminate={onToggleEliminate}
           />
         )}
 
@@ -118,6 +124,8 @@ export function QuestionDisplay({
             selected={Array.isArray(response) ? response : []}
             onChange={onChangeResponse}
             disabled={disabled}
+            eliminatedIds={eliminatedIds}
+            onToggleEliminate={onToggleEliminate}
           />
         )}
 

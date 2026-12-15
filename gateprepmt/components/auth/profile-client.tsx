@@ -64,6 +64,7 @@ import { StreakWidget } from "@/components/streak/streak-widget";
 import { predictGatePerformance } from "@/lib/gate-predictor";
 import { useAuth } from "@/components/auth/auth-provider";
 import { createSupabaseBrowserClient } from "@/lib/supabase/client";
+import { useIsClient } from "@/lib/use-is-client";
 import {
   computeOverallProgress,
   syncProgressWithSupabase,
@@ -87,18 +88,35 @@ function getInitials(name: string, email?: string | null): string {
   return (email?.[0] ?? "S").toUpperCase();
 }
 
-function getEstimatedExamCountdown(targetYear: number): string {
-  // GATE examinations typically occur in the first week of February
+function getExamCountdownDetails(targetYear: number, isClient: boolean) {
+  if (!isClient) {
+    return {
+      label: `GATE ${targetYear} Cycle`,
+      daysLeft: null as number | null,
+      weeksLeft: null as number | null,
+    };
+  }
   const examDate = new Date(Date.UTC(targetYear, 1, 7));
   const now = new Date();
   const diffDays = Math.ceil(
     (examDate.getTime() - now.getTime()) / (1000 * 60 * 60 * 24)
   );
-  if (diffDays <= 0) return `GATE ${targetYear} Cycle`;
-  return `${diffDays} days to Feb ${targetYear}`;
+  if (diffDays <= 0) {
+    return {
+      label: `GATE ${targetYear} Cycle`,
+      daysLeft: 0,
+      weeksLeft: 0,
+    };
+  }
+  return {
+    label: `${diffDays} days to Feb ${targetYear}`,
+    daysLeft: diffDays,
+    weeksLeft: Math.ceil(diffDays / 7),
+  };
 }
 
 export function ProfileClient({ questions }: ProfileClientProps) {
+  const isClient = useIsClient();
   const router = useRouter();
   const { configured, loading, user, profile, refreshProfile, signOut } =
     useAuth();
@@ -356,7 +374,14 @@ export function ProfileClient({ questions }: ProfileClientProps) {
   };
 
   const initials = getInitials(displayName, user.email);
-  const countdownText = getEstimatedExamCountdown(currentTargetYear);
+  const countdown = getExamCountdownDetails(currentTargetYear, isClient);
+  const remainingPyqs = Math.max(0, stats.totalQuestions - stats.attemptedCount);
+  const dailyPaceNeeded =
+    countdown.daysLeft && countdown.daysLeft > 0
+      ? Math.max(1, Math.ceil(remainingPyqs / countdown.daysLeft))
+      : remainingPyqs > 0
+        ? 5
+        : 0;
 
   return (
     <div className="space-y-6">
@@ -383,7 +408,7 @@ export function ProfileClient({ questions }: ProfileClientProps) {
                 <div className="flex flex-wrap items-center gap-x-3 gap-y-1 pt-0.5 text-xs text-muted-foreground">
                   <span className="inline-flex items-center gap-1">
                     <Calendar className="h-3.5 w-3.5 text-primary" />
-                    {countdownText}
+                    {countdown.label}
                   </span>
                   {strongestSubject && (
                     <span className="inline-flex items-center gap-1 text-emerald-700 dark:text-emerald-400">
@@ -452,6 +477,69 @@ export function ProfileClient({ questions }: ProfileClientProps) {
               </span>
             </div>
           )}
+        </div>
+      </Card>
+
+      {/* GATE Exam Countdown & Daily Pacing Card */}
+      <Card className="border-border/80 bg-card/90 p-4 sm:p-5 shadow-xs">
+        <div className="grid grid-cols-1 gap-4 sm:grid-cols-3 sm:items-center">
+          <div className="flex items-center gap-3">
+            <div className="flex h-10 w-10 shrink-0 items-center justify-center rounded-xl border border-primary/30 bg-primary/10 text-primary">
+              <Calendar className="h-5 w-5" />
+            </div>
+            <div>
+              <p className="text-[11px] font-medium uppercase tracking-wider text-muted-foreground">
+                GATE {currentTargetYear} Countdown
+              </p>
+              <p className="font-mono text-lg font-bold text-foreground">
+                {countdown.daysLeft === null
+                  ? "Calculating..."
+                  : countdown.daysLeft > 0
+                    ? `${countdown.daysLeft} Days`
+                    : "Exam Window Active"}
+              </p>
+              <p className="text-[11px] text-muted-foreground">
+                {countdown.weeksLeft && countdown.weeksLeft > 0
+                  ? `~${countdown.weeksLeft} weeks until Feb ${currentTargetYear}`
+                  : `Target cycle: Feb ${currentTargetYear}`}
+              </p>
+            </div>
+          </div>
+
+          <div className="rounded-xl border border-border bg-muted/40 p-3">
+            <div className="flex items-center justify-between text-xs">
+              <span className="text-muted-foreground">Recommended Daily Pace</span>
+              <Badge
+                variant={remainingPyqs === 0 ? "success" : dailyPaceNeeded <= 10 ? "info" : "warning"}
+                className="font-mono text-[10px]"
+              >
+                {remainingPyqs === 0 ? "100% Covered" : `${dailyPaceNeeded} PYQs / day`}
+              </Badge>
+            </div>
+            <p className="mt-1.5 text-[11px] text-muted-foreground">
+              {remainingPyqs === 0
+                ? "All PYQs attempted! Focus on Rank Booster mocks & revision."
+                : `${remainingPyqs} unsolved PYQs remaining across 7 subjects.`}
+            </p>
+          </div>
+
+          <div className="space-y-1.5">
+            <div className="flex items-center justify-between text-xs">
+              <span className="font-medium text-muted-foreground">Syllabus Coverage</span>
+              <span className="font-mono font-semibold text-foreground">
+                {stats.completionPercentage}%
+              </span>
+            </div>
+            <Progress value={stats.completionPercentage} className="h-2" />
+            <div className="flex justify-end">
+              <Link
+                href="/questions?progress=unattempted"
+                className="text-[11px] font-medium text-primary hover:underline"
+              >
+                Practice unsolved queue →
+              </Link>
+            </div>
+          </div>
         </div>
       </Card>
 

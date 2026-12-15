@@ -32,6 +32,7 @@ import {
 import { Separator } from "@/components/ui/separator";
 import { CommandPalette } from "@/components/layout/command-palette";
 import { useAuth } from "@/components/auth/auth-provider";
+import { useStreak } from "@/lib/streak-store";
 import { cn } from "@/lib/utils";
 
 const NAV_LINKS = [
@@ -115,6 +116,7 @@ export function Navbar() {
   const pathname = usePathname();
   const router = useRouter();
   const { user, profile, signOut } = useAuth();
+  const streak = useStreak();
   const [mobileOpen, setMobileOpen] = useState(false);
   const [cmdOpen, setCmdOpen] = useState(false);
   const [hiddenOnScroll, setHiddenOnScroll] = useState(false);
@@ -237,7 +239,7 @@ export function Navbar() {
             </nav>
           </div>
 
-          <div className="flex items-center gap-1.5">
+          <div className="flex items-center gap-1 sm:gap-1.5">
             <Button
               type="button"
               variant="outline"
@@ -263,6 +265,35 @@ export function Navbar() {
             >
               <Search className="h-4 w-4" />
             </Button>
+
+            <Link
+              href={user ? "/profile" : "/questions"}
+              title={
+                streak.completedToday
+                  ? `${streak.currentStreak}-day streak active (Done today!)`
+                  : `${streak.currentStreak}-day streak · ${streak.todayPyqs}/${streak.pyqGoal} PYQs today`
+              }
+              aria-label={`${streak.currentStreak} day study streak`}
+              className={cn(
+                "inline-flex items-center gap-1 rounded-full border px-2 py-1 text-xs font-semibold transition-all hover:scale-[1.03] sm:px-2.5",
+                streak.completedToday
+                  ? "border-copper/45 bg-copper/15 text-copper shadow-xs"
+                  : streak.currentStreak > 0
+                    ? "border-primary/40 bg-primary/10 text-primary"
+                    : "border-border/70 bg-muted/60 text-muted-foreground hover:text-foreground"
+              )}
+            >
+              <span
+                aria-hidden="true"
+                className={cn(
+                  "text-xs leading-none",
+                  !streak.completedToday && streak.currentStreak === 0 && "grayscale opacity-75"
+                )}
+              >
+                🔥
+              </span>
+              <span className="font-mono tabular-nums">{streak.currentStreak}</span>
+            </Link>
 
             <DropdownMenu>
               <DropdownMenuTrigger asChild>
@@ -450,6 +481,18 @@ export function Navbar() {
                   })}
 
                   <Separator className="my-2" />
+
+                  <div className="flex items-center justify-between rounded-xl border border-border/70 bg-muted/40 px-3.5 py-2 text-xs">
+                    <span className="flex items-center gap-1.5 font-medium text-foreground">
+                      <span aria-hidden="true">🔥</span>
+                      {streak.currentStreak}-Day Streak
+                    </span>
+                    <span className="font-mono text-muted-foreground">
+                      {streak.completedToday
+                        ? "Done today"
+                        : `${streak.todayPyqs}/${streak.pyqGoal} PYQs`}
+                    </span>
+                  </div>
 
                   <Link
                     href={user ? "/profile" : "/login"}

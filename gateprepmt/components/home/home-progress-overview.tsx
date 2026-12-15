@@ -20,7 +20,7 @@ export interface QuestionIndexItem {
 
 interface HomeProgressOverviewProps {
   questionIndex: QuestionIndexItem[];
-  mode?: "card-summary" | "full-section";
+  mode?: "card-summary" | "mastery-only" | "full-section";
 }
 
 const SUBJECT_ORDER = [
@@ -113,7 +113,7 @@ export function HomeProgressOverview({
 
   return (
     <section aria-label="Subject-wise question progress" className="space-y-4">
-      <StreakWidget mode="compact" />
+      {mode === "full-section" && <StreakWidget mode="compact" />}
 
       <Card className="shadow-xs">
         <CardContent className="space-y-4 pt-5">

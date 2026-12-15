@@ -1,6 +1,7 @@
 "use client";
 
-import React from "react";
+import React, { useState } from "react";
+import { Strikethrough } from "lucide-react";
 import { RadioGroup, RadioGroupItem } from "@/components/ui/radio-group";
 import { MathRenderer } from "@/components/questions/math-renderer";
 import type { QuestionOption } from "@/types/exam";
@@ -14,6 +15,8 @@ interface McqRendererProps {
   disabled?: boolean;
   correctAnswers?: string[] | null;
   showFeedback?: boolean;
+  eliminatedIds?: string[];
+  onToggleEliminate?: (optionId: string) => void;
 }
 
 export function McqRenderer({
@@ -24,7 +27,20 @@ export function McqRenderer({
   disabled = false,
   correctAnswers = null,
   showFeedback = false,
+  eliminatedIds,
+  onToggleEliminate,
 }: McqRendererProps) {
+  const [localEliminated, setLocalEliminated] = useState<string[]>([]);
+  const activeEliminated = eliminatedIds ?? localEliminated;
+  const handleToggleEliminate = (optId: string) => {
+    if (onToggleEliminate) {
+      onToggleEliminate(optId);
+      return;
+    }
+    setLocalEliminated((prev) =>
+      prev.includes(optId) ? prev.filter((id) => id !== optId) : [...prev, optId]
+    );
+  };
   const currentValue = selected[0] ?? "";
 
   if (options.length === 0) {
@@ -56,45 +72,68 @@ export function McqRenderer({
             isSelected &&
             !correctAnswers.includes(opt.id)
         );
+        const isEliminated = activeEliminated.includes(opt.id) && !isSelected && !showFeedback;
 
         return (
-          <label
+          <div
             key={opt.id}
-            htmlFor={`${questionId}-opt-${opt.id}`}
             className={cn(
-              "flex items-start gap-3 rounded-lg border p-3.5 text-sm transition-colors",
-              !disabled && "cursor-pointer hover:bg-accent/50",
+              "flex items-stretch gap-1.5 rounded-lg border transition-colors",
+              !disabled && "hover:bg-accent/50",
               isSelected &&
                 !showFeedback &&
                 "border-primary bg-primary/5 ring-1 ring-primary/30",
               isCorrect &&
                 "border-emerald-500 bg-emerald-50/70 dark:bg-emerald-950/30",
               isWrongSelected &&
-                "border-red-500 bg-red-50/70 dark:bg-red-950/30"
+                "border-red-500 bg-red-50/70 dark:bg-red-950/30",
+              isEliminated && "opacity-55 bg-muted/30"
             )}
           >
-            <RadioGroupItem
-              id={`${questionId}-opt-${opt.id}`}
-              value={opt.id}
-              className="mt-0.5 shrink-0"
-            />
-            <div className="flex min-w-0 flex-1 items-start gap-2.5">
-              <span className="font-mono text-xs font-semibold text-muted-foreground pt-0.5 shrink-0">
-                ({opt.id})
-              </span>
-              <div className="min-w-0 flex-1">
-                <MathRenderer text={opt.text} className="text-sm" />
-                {opt.image && (
-                  /* eslint-disable-next-line @next/next/no-img-element */
-                  <img
-                    src={opt.image}
-                    alt={`Option ${opt.id}`}
-                    className="mt-2 max-h-40 rounded border border-border bg-white object-contain p-1"
-                  />
-                )}
+            <label
+              htmlFor={`${questionId}-opt-${opt.id}`}
+              className={cn(
+                "flex min-w-0 flex-1 items-start gap-3 p-3.5 text-sm",
+                !disabled && "cursor-pointer"
+              )}
+            >
+              <RadioGroupItem
+                id={`${questionId}-opt-${opt.id}`}
+                value={opt.id}
+                className="mt-0.5 shrink-0"
+              />
+              <div className="flex min-w-0 flex-1 items-start gap-2.5">
+                <span className="font-mono text-xs font-semibold text-muted-foreground pt-0.5 shrink-0">
+                  ({opt.id})
+                </span>
+                <div className={cn("min-w-0 flex-1", isEliminated && "line-through")}>
+                  <MathRenderer text={opt.text} className="text-sm" />
+                  {opt.image && (
+                    /* eslint-disable-next-line @next/next/no-img-element */
+                    <img
+                      src={opt.image}
+                      alt={`Option ${opt.id}`}
+                      className="mt-2 max-h-40 rounded border border-border bg-white object-contain p-1"
+                    />
+                  )}
+                </div>
               </div>
-            </div>
-          </label>
+            </label>
+            {!disabled && !showFeedback && (
+              <button
+                type="button"
+                onClick={() => handleToggleEliminate(opt.id)}
+                title={isEliminated ? "Restore option" : "Cross out option"}
+                aria-label={isEliminated ? `Restore option ${opt.id}` : `Cross out option ${opt.id}`}
+                className={cn(
+                  "flex w-9 shrink-0 items-center justify-center rounded-r-lg border-l border-border/50 text-muted-foreground transition-colors hover:bg-muted hover:text-foreground cursor-pointer",
+                  isEliminated && "bg-muted/80 text-foreground"
+                )}
+              >
+                <Strikethrough className="h-3.5 w-3.5" />
+              </button>
+            )}
+          </div>
         );
       })}
     </RadioGroup>
