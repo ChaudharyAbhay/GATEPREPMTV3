@@ -38,6 +38,7 @@ import { Badge } from "@/components/ui/badge";
 import { getSubjectStyle } from "@/lib/subject-theme";
 import { cn, formatMarks } from "@/lib/utils";
 import { useSubmittedResults } from "@/lib/exam-storage";
+import { useCloudAttemptHistory } from "@/lib/cloud-attempts-store";
 import { useAuth } from "@/components/auth/auth-provider";
 import { createSupabaseBrowserClient } from "@/lib/supabase/client";
 import {
@@ -57,6 +58,49 @@ export function ProfileClient({ questions }: ProfileClientProps) {
     useAuth();
   const progress = useQuestionProgress();
   const submittedResults = useSubmittedResults();
+  const cloudAttempts = useCloudAttemptHistory();
+
+  const mergedAttempts = useMemo(() => {
+    const localIds = new Set(submittedResults.map((r) => r.attemptId));
+    const items: Array<{
+      attemptId: string;
+      paperId: string;
+      year: number;
+      title: string;
+      marksObtained: number;
+      maxMarks: number;
+      gateScore: number | null;
+      submittedAt: number;
+      hasLocalDetail: boolean;
+    }> = submittedResults.map((r) => ({
+      attemptId: r.attemptId,
+      paperId: r.paper.id,
+      year: r.paper.year,
+      title: r.paper.title,
+      marksObtained: r.marksObtained,
+      maxMarks: r.maxMarks,
+      gateScore: null,
+      submittedAt: r.submittedAt,
+      hasLocalDetail: true,
+    }));
+
+    for (const c of cloudAttempts) {
+      if (localIds.has(c.attemptId)) continue;
+      items.push({
+        attemptId: c.attemptId,
+        paperId: c.paperId,
+        year: c.year,
+        title: c.title,
+        marksObtained: c.marksObtained,
+        maxMarks: c.maxMarks,
+        gateScore: c.gateScore,
+        submittedAt: c.submittedAt,
+        hasLocalDetail: false,
+      });
+    }
+
+    return items.sort((a, b) => b.submittedAt - a.submittedAt);
+  }, [submittedResults, cloudAttempts]);
 
   const [draftName, setDraftName] = useState<string | null>(null);
   const [draftYear, setDraftYear] = useState<string | null>(null);
@@ -142,10 +186,13 @@ export function ProfileClient({ questions }: ProfileClientProps) {
   const handleSyncNow = async () => {
     setSyncing(true);
     setStatusMsg(null);
-    await syncProgressWithSupabase(user.id, { force: true });
+    await Promise.all([
+      syncProgressWithSupabase(user.id, { force: true }),
+      refreshProfile(),
+    ]);
     setSyncing(false);
-    setStatusMsg("Progress synced with Supabase.");
-    toast.success("Progress synced with cloud");
+    setStatusMsg("Progress, bookmarks, and score history synced.");
+    toast.success("Cloud data synced");
   };
 
   const handleSignOut = async () => {
@@ -357,11 +404,11 @@ export function ProfileClient({ questions }: ProfileClientProps) {
               Recent CBT Attempts
             </CardTitle>
             <CardDescription className="text-xs">
-              Submitted full-length paper simulations in this browser.
+              Submitted paper &amp; mock attempts synced across your devices.
             </CardDescription>
           </CardHeader>
           <CardContent className="pt-5">
-            {submittedResults.length === 0 ? (
+            {mergedAttempts.length === 0 ? (
               <p className="text-xs text-muted-foreground">
                 No completed CBT attempts yet.{" "}
                 <Link href="/papers" className="text-primary hover:underline">
@@ -370,27 +417,52 @@ export function ProfileClient({ questions }: ProfileClientProps) {
               </p>
             ) : (
               <div className="space-y-2">
-                {submittedResults.slice(0, 4).map((res) => (
-                  <Link
-                    key={res.attemptId}
-                    href={`/results/${res.attemptId}`}
-                    className="flex items-center justify-between rounded-md border border-border px-3 py-2 text-xs hover:border-primary/60 transition-colors"
-                  >
-                    <span className="truncate font-medium text-foreground">
-                      {res.paper.id.startsWith("MOCK-")
-                        ? res.paper.title
-                        : `GATE MT ${res.paper.year}`}{" "}
-                      ·{" "}
-                      <span className="font-mono">
-                        {formatMarks(res.marksObtained)}/{res.maxMarks}
+                {mergedAttempts.slice(0, 6).map((res) =>
+                  res.hasLocalDetail ? (
+                    <Link
+                      key={res.attemptId}
+                      href={`/results/${res.attemptId}`}
+                      className="flex items-center justify-between rounded-md border border-border px-3 py-2 text-xs hover:border-primary/60 transition-colors"
+                    >
+                      <span className="truncate font-medium text-foreground">
+                        {res.paperId.startsWith("MOCK-")
+                          ? res.title
+                          : `GATE MT ${res.year}`}{" "}
+                        ·{" "}
+                        <span className="font-mono">
+                          {formatMarks(res.marksObtained)}/{res.maxMarks}
+                        </span>
                       </span>
-                    </span>
-                    <span className="inline-flex items-center gap-1 text-primary">
-                      Review
-                      <ArrowRight className="h-3 w-3" />
-                    </span>
-                  </Link>
-                ))}
+                      <span className="inline-flex shrink-0 items-center gap-1 text-primary">
+                        Review
+                        <ArrowRight className="h-3 w-3" />
+                      </span>
+                    </Link>
+                  ) : (
+                    <div
+                      key={res.attemptId}
+                      className="flex items-center justify-between rounded-md border border-border bg-muted/20 px-3 py-2 text-xs"
+                    >
+                      <span className="truncate font-medium text-foreground">
+                        {res.paperId.startsWith("MOCK-")
+                          ? res.title
+                          : `GATE MT ${res.year}`}{" "}
+                        ·{" "}
+                        <span className="font-mono">
+                          {formatMarks(res.marksObtained)}/{res.maxMarks}
+                        </span>
+                        {res.gateScore !== null && (
+                          <span className="ml-1.5 font-mono text-muted-foreground">
+                            (GS {res.gateScore})
+                          </span>
+                        )}
+                      </span>
+                      <Badge variant="outline" className="shrink-0 text-[10px]">
+                        Synced
+                      </Badge>
+                    </div>
+                  )
+                )}
               </div>
             )}
           </CardContent>

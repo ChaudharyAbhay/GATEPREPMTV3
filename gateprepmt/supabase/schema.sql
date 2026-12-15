@@ -7,8 +7,15 @@ create table if not exists public.profiles (
   id uuid primary key references auth.users (id) on delete cascade,
   full_name text,
   target_year smallint not null default 2026,
+  bookmarks text[] not null default '{}',
+  attempt_history jsonb not null default '[]'::jsonb,
   updated_at timestamptz not null default now()
 );
+
+-- Safe migration for existing deployments
+alter table public.profiles
+  add column if not exists bookmarks text[] not null default '{}',
+  add column if not exists attempt_history jsonb not null default '[]'::jsonb;
 
 alter table public.profiles enable row level security;
 

@@ -12,9 +12,15 @@ import type { User } from "@supabase/supabase-js";
 import { createSupabaseBrowserClient } from "@/lib/supabase/client";
 import { isSupabaseConfigured } from "@/lib/supabase/config";
 import {
+  flushPendingProgress,
   setActiveProgressUser,
   syncProgressWithSupabase,
 } from "@/lib/progress-store";
+import {
+  flushBookmarksToSupabase,
+  mergeCloudBookmarks,
+} from "@/lib/bookmarks-store";
+import { mergeCloudAttempts } from "@/lib/cloud-attempts-store";
 
 const PROFILE_CACHE_PREFIX = "gate_mt_profile_cache_v1";
 const PROFILE_CACHE_TTL_MS = 15 * 60 * 1000;
@@ -118,16 +124,45 @@ export function AuthProvider({ children }: { children: React.ReactNode }) {
         }
       }
 
-      const { data } = await supabase
+      let rowData: Record<string, unknown> | null = null;
+      const { data: fullData, error: fullErr } = await supabase
         .from("profiles")
-        .select("id, full_name, target_year")
+        .select("id, full_name, target_year, bookmarks, attempt_history")
         .eq("id", u.id)
         .maybeSingle();
 
-      if (data) {
-        const loaded = data as StudentProfile;
+      if (!fullErr) {
+        rowData = fullData as Record<string, unknown> | null;
+      } else {
+        // Fallback cleanly if bookmarks/attempt_history columns aren't migrated yet
+        const { data: basicData } = await supabase
+          .from("profiles")
+          .select("id, full_name, target_year")
+          .eq("id", u.id)
+          .maybeSingle();
+        rowData = basicData as Record<string, unknown> | null;
+      }
+
+      if (rowData) {
+        const loaded: StudentProfile = {
+          id: String(rowData.id),
+          full_name:
+            typeof rowData.full_name === "string" ? rowData.full_name : null,
+          target_year:
+            typeof rowData.target_year === "number" ? rowData.target_year : 2026,
+        };
         writeCachedProfile(loaded);
         setProfile(loaded);
+
+        if (Array.isArray(rowData.bookmarks)) {
+          await mergeCloudBookmarks(
+            u.id,
+            rowData.bookmarks.filter((x): x is string => typeof x === "string")
+          );
+        }
+        if (rowData.attempt_history !== undefined) {
+          await mergeCloudAttempts(u.id, rowData.attempt_history);
+        }
       } else {
         const fallbackName =
           (u.user_metadata?.full_name as string | undefined) ??
@@ -186,6 +221,10 @@ export function AuthProvider({ children }: { children: React.ReactNode }) {
   }, [user, loadUserProfile]);
 
   const signOut = useCallback(async () => {
+    await Promise.allSettled([
+      flushPendingProgress(),
+      flushBookmarksToSupabase(),
+    ]);
     const supabase = createSupabaseBrowserClient();
     if (supabase) {
       await supabase.auth.signOut();

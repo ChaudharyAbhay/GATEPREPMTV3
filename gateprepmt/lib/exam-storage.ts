@@ -1,4 +1,8 @@
 import { useSyncExternalStore } from "react";
+import {
+  recordCloudAttemptFromResult,
+  removeCloudAttempt,
+} from "@/lib/cloud-attempts-store";
 import type {
   ExamAttemptState,
   ExamQuestionPayload,
@@ -180,6 +184,7 @@ export function saveEvaluatedResult(result: ExamResultSummary): void {
   if (!isBrowser()) return;
   try {
     window.localStorage.setItem(RESULT_KEY(result.attemptId), JSON.stringify(result));
+    recordCloudAttemptFromResult(result);
     notifyExamStorageChanged();
   } catch {
     // Ignore
@@ -202,6 +207,7 @@ export function deleteSubmittedResult(attemptId: string): void {
   try {
     window.localStorage.removeItem(RESULT_KEY(attemptId));
     window.localStorage.removeItem(ATTEMPT_KEY(attemptId));
+    removeCloudAttempt(attemptId);
     notifyExamStorageChanged();
   } catch {
     // Ignore
