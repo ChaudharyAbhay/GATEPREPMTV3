@@ -16,7 +16,7 @@
     "answer": [
       "A"
     ],
-    "explanation": null,
+    "explanation": "The first blank refers to something one falls down, so **stairs** (steps) fits grammatically and contextually. The second blank contrasts onlookers' reactions with receiving little help, so **stares** (fixed looks) is appropriate. Hence, the correct option is **(A)**.",
     "verificationStatus": "verified",
     "source": {
       "pdf": "/papers/2018.pdf",
@@ -58,7 +58,7 @@
     "answer": [
       "C"
     ],
-    "explanation": null,
+    "explanation": "The phrase \"In spite of being warned repeatedly\" indicates improper or misbehaving conduct that needed correction. Among the choices, **errant** (deviating from acceptable or proper standards) fits the context, whereas *rational*, *reasonable*, and *good* carry positive meanings. Hence, the correct option is **(C)**.",
     "verificationStatus": "verified",
     "source": {
       "pdf": "/papers/2018.pdf",
@@ -108,7 +108,7 @@
     "answer": [
       "B"
     ],
-    "explanation": null,
+    "explanation": "A differentiable function $f(x)$ is decreasing where $f'(x) < 0$. For $\\sin x$, the derivative is $\\cos x < 0$ on $(\\frac{\\pi}{2}, \\frac{3\\pi}{2})$. For $\\cos x$, the derivative is $-\\sin x < 0$ on $(0, \\pi)$. Taking the intersection of these two intervals, both $\\sin x$ and $\\cos x$ are decreasing on $(\\frac{\\pi}{2}, \\pi)$, which is option **(B)**.",
     "verificationStatus": "verified",
     "source": {
       "pdf": "/papers/2018.pdf",
@@ -150,7 +150,7 @@
     "answer": [
       "C"
     ],
-    "explanation": null,
+    "explanation": "The area of an equilateral triangle of side $a$ is $A = \\frac{\\sqrt{3}}{4}a^2$. Setting $\\frac{\\sqrt{3}}{4}a^2 = \\sqrt{3}$ gives $a^2 = 4 \\implies a = 2$. Therefore, the perimeter is $3a = 3 \\times 2 = 6$, corresponding to option **(C)**.",
     "verificationStatus": "verified",
     "source": {
       "pdf": "/papers/2018.pdf",
@@ -192,7 +192,7 @@
     "answer": [
       "D"
     ],
-    "explanation": null,
+    "explanation": "Computing each volume:\n- (i) Cuboid: $V_1 = 10 \\times 8 \\times 6 = 480\\text{ cm}^3$\n- (ii) Cube: $V_2 = 8^3 = 512\\text{ cm}^3$\n- (iii) Cylinder: $V_3 = \\pi r^2 h = \\pi (7)^2 (7) = 343\\pi \\approx 1077.6\\text{ cm}^3$\n- (iv) Sphere: $V_4 = \\frac{4}{3}\\pi r^3 = \\frac{4}{3}\\pi (7)^3 \\approx 1436.8\\text{ cm}^3$\nArranging in descending order gives **(iv), (iii), (ii), (i)**, which is option **(D)**.",
     "verificationStatus": "verified",
     "source": {
       "pdf": "/papers/2018.pdf",
@@ -234,7 +234,7 @@
     "answer": [
       "A"
     ],
-    "explanation": null,
+    "explanation": "For a round trip over the same distance $d$ at constant speeds $v_1 = 60\\text{ km/h}$ and $v_2 = 90\\text{ km/h}$, the average speed is the harmonic mean:\n$$v_{\\text{avg}} = \\frac{2v_1 v_2}{v_1 + v_2} = \\frac{2 \\times 60 \\times 90}{60 + 90} = \\frac{10800}{150} = 72\\text{ km/h}$$\nHence, the correct option is **(A)**.",
     "verificationStatus": "verified",
     "source": {
       "pdf": "/papers/2018.pdf",
@@ -276,7 +276,7 @@
     "answer": [
       "C"
     ],
-    "explanation": null,
+    "explanation": "A parallelogram is uniquely formed by choosing $2$ parallel lines from the first set of $4$ lines and $2$ parallel lines from the second set of $5$ lines. The total number of parallelograms is:\n$$\\binom{4}{2} \\times \\binom{5}{2} = \\frac{4 \\times 3}{2} \\times \\frac{5 \\times 4}{2} = 6 \\times 10 = 60$$\nHence, the correct option is **(C)**.",
     "verificationStatus": "verified",
     "source": {
       "pdf": "/papers/2018.pdf",
@@ -318,7 +318,7 @@
     "answer": [
       "D"
     ],
-    "explanation": null,
+    "explanation": "Let $x$ be the number of candidates who answered all three questions correctly, which equals the number who answered none. Using inclusion–exclusion for total candidates $N = 630{,}000$:\n$$N = |A| + |B| + |C| - |A\\cap B| - |B\\cap C| - |A\\cap C| + x + x$$\n$$630{,}000 = (330{,}000 + 250{,}000 + 260{,}000 - 100{,}000 - 90{,}000 - 80{,}000) + 2x = 570{,}000 + 2x \\implies x = 30{,}000$$\nThe number of candidates passing (at least $2$ correct) is:\n$$|A\\cap B| + |B\\cap C| + |A\\cap C| - 2x = 100{,}000 + 90{,}000 + 80{,}000 - 60{,}000 = 210{,}000$$\nThus, the number who failed is $630{,}000 - 210{,}000 = 420{,}000$, which is option **(D)**.",
     "verificationStatus": "verified",
     "source": {
       "pdf": "/papers/2018.pdf",
@@ -360,7 +360,7 @@
     "answer": [
       "C"
     ],
-    "explanation": null,
+    "explanation": "Given $x^2 + x - 1 = 0$ (clearly $x \\neq 0$), dividing by $x$ yields $x - \\frac{1}{x} = -1$. Squaring both sides gives:\n$$x^2 + \\frac{1}{x^2} - 2 = 1 \\implies x^2 + \\frac{1}{x^2} = 3$$\nSquaring once more gives:\n$$x^4 + \\frac{1}{x^4} + 2 = 9 \\implies x^4 + \\frac{1}{x^4} = 7$$\nHence, the correct option is **(C)**.",
     "verificationStatus": "verified",
     "source": {
       "pdf": "/papers/2018.pdf",
@@ -410,7 +410,7 @@
     "answer": [
       "A"
     ],
-    "explanation": null,
+    "explanation": "Both the solid curve (annual sale of crackers) and the dashed curve (annual crow births) show the same temporal trend: flat/slow variation from 2002–2004, a sharp spike in 2005, and a decline in 2006. Because the two studies are explicitly unrelated, no causal relationship can be inferred (ruling out B, C, and D); only a strong **correlation** between the two variables can be concluded, making **(A)** correct.",
     "verificationStatus": "verified",
     "source": {
       "pdf": "/papers/2018.pdf",
@@ -452,7 +452,7 @@
     "answer": [
       "A"
     ],
-    "explanation": null,
+    "explanation": "The Prandtl number is defined as the ratio of momentum diffusivity (kinematic viscosity $\\nu$) to thermal diffusivity ($\\alpha$): $\\Pr = \\frac{\\nu}{\\alpha}$. For laminar boundary layer flow over a flat plate, the boundary layer thickness ratio scales as $\\frac{\\delta_v}{\\delta_t} \\sim \\Pr^{1/3}$ (or $\\Pr^{1/2}$ for $\\Pr \\ll 1$). Since $\\nu \\ll \\alpha$ for liquid metals, $\\Pr \\ll 1$, so $\\delta_v < \\delta_t$, corresponding to option **(A)**.",
     "verificationStatus": "verified",
     "source": {
       "pdf": "/papers/2018.pdf",
@@ -494,7 +494,7 @@
     "answer": [
       "A"
     ],
-    "explanation": null,
+    "explanation": "In a $2\\text{CaO}\\cdot\\text{SiO}_2$ ($\\text{Ca}_2\\text{SiO}_4$) melt, the basic oxide $\\text{CaO}$ supplies $\\text{O}^{2-}$ ions that break all $\\text{Si–O–Si}$ bridging oxygen bonds. At the orthosilicate stoichiometry ($\\text{CaO}/\\text{SiO}_2 = 2$, i.e., $\\text{O}/\\text{Si} = 4$), the silicate network is completely depolymerized into discrete orthosilicate anions $(\\text{SiO}_4)^{4-}$. Hence, option **(A)** is correct.",
     "verificationStatus": "verified",
     "source": {
       "pdf": "/papers/2018.pdf",
@@ -536,7 +536,7 @@
     "answer": [
       "A"
     ],
-    "explanation": null,
+    "explanation": "There are $n = 5$ physical variables ($P, V, L, \\rho, \\mu$) involving $m = 3$ independent fundamental dimensions ($M, L, T$). According to the Buckingham $\\Pi$ theorem, the number of independent dimensionless $\\Pi$ groups required to describe the system is $n - m = 5 - 3 = 2$ (specifically the Reynolds number and Euler number). Thus, option **(A)** is correct.",
     "verificationStatus": "verified",
     "source": {
       "pdf": "/papers/2018.pdf",
@@ -578,7 +578,7 @@
     "answer": [
       "A"
     ],
-    "explanation": null,
+    "explanation": "In froth flotation, collectors are heteropolar organic reagents whose polar head adsorbs selectively onto the desired mineral surface while the non-polar hydrocarbon tail faces outward. This renders the mineral surface **hydrophobic** (water-repellent), enabling attachment to rising air bubbles. Hence, option **(A)** is correct.",
     "verificationStatus": "verified",
     "source": {
       "pdf": "/papers/2018.pdf",
@@ -620,7 +620,7 @@
     "answer": [
       "D"
     ],
-    "explanation": null,
+    "explanation": "In an integrated steel plant, iron ore is first reduced to hot metal in the **Blast Furnace (BF)**, then refined into liquid steel in the **Basic Oxygen Furnace (BOF)**, followed by secondary refining/alloying and heating in the **Ladle Furnace (LF)**, and finally vacuum degassing in the **Ruhrstahl Heraeus (RH)** unit. Thus, the sequence is **BF $\\to$ BOF $\\to$ LF $\\to$ RH**, which is option **(D)**.",
     "verificationStatus": "verified",
     "source": {
       "pdf": "/papers/2018.pdf",
@@ -657,20 +657,12 @@
     "topic": "Metallurgical Thermodynamics",
     "content": {
       "format": "latex",
-      "text": "During decarburization in a steel bath at 1550 ^{o}C, the compositions of dissolved C (wt.%C)\nand dissolved O (wt.%O) follow the relation:\n(wt.%C)(wt.%O) = K\nWhen the partial pressure of CO (pCO) is 1 atm, K =  0.002.\nIf pCO = 0.1 atm, what is the value of K, at the same temperature?\nNote: Assume Henry’s law is applicable.",
-      "images": [
-        {
-          "src": "/questions/2018/images/q16_p5_1.webp",
-          "alt": "Diagram for GATE MT 2018 Question 16",
-          "width": 371,
-          "height": 371
-        }
-      ]
+      "text": "During decarburization in a steel bath at 1550 ^{o}C, the compositions of dissolved C (wt.%C)\nand dissolved O (wt.%O) follow the relation:\n(wt.%C)(wt.%O) = K\nWhen the partial pressure of CO (pCO) is 1 atm, K =  0.002.\nIf pCO = 0.1 atm, what is the value of K, at the same temperature?\nNote: Assume Henry’s law is applicable."
     },
     "answer": [
       "D"
     ],
-    "explanation": null,
+    "explanation": "For the decarburization reaction $[\\text{C}] + [\\text{O}] \\rightleftharpoons \\text{CO}(g)$ obeying Henry's law at constant temperature ($1550\\,^\\circ\\text{C}$), the equilibrium constant is $K_{\\text{eq}} = \\frac{p_{\\text{CO}}}{h_{\\text{C}} h_{\\text{O}}} \\propto \\frac{p_{\\text{CO}}}{(\\text{wt.}\\%\\text{C})(\\text{wt.}\\%\\text{O})}$. Thus, $K = (\\text{wt.}\\%\\text{C})(\\text{wt.}\\%\\text{O})$ is directly proportional to $p_{\\text{CO}}$. When $p_{\\text{CO}}$ drops from $1\\text{ atm}$ to $0.1\\text{ atm}$, $K = 0.002 \\times 0.1 = 0.0002$. Hence, option **(D)** is correct.",
     "verificationStatus": "verified",
     "source": {
       "pdf": "/papers/2018.pdf",
@@ -707,12 +699,20 @@
     "topic": "Deformation, Fracture & Testing",
     "content": {
       "format": "latex",
-      "text": "During upset forging, and considering friction, which of the following profiles represents\nthe axial compressive stress?\nNote: In these profiles, the absolute value of the axial compressive stress is plotted on the\ny-axis."
+      "text": "During upset forging, and considering friction, which of the following profiles represents\nthe axial compressive stress?\nNote: In these profiles, the absolute value of the axial compressive stress is plotted on the\ny-axis.",
+      "images": [
+        {
+          "src": "/questions/2018/images/q16_p5_1.webp",
+          "alt": "Axial compressive stress profiles for GATE MT 2018 Question 17",
+          "width": 371,
+          "height": 371
+        }
+      ]
     },
     "answer": [
       "A"
     ],
-    "explanation": null,
+    "explanation": "During open-die upset forging with interface friction, the slab analysis yields an axial compressive stress profile $\\sigma_z(r) = \\sigma_0 \\exp\\!\\left(\\frac{2\\mu(R - r)}{h}\\right)$ (for Coulomb friction), which rises steeply from the outer free edge toward the center ($r = 0$). This creates a characteristic sharp peak at the center known as the **friction hill**, represented by curve **P**. Hence, option **(A)** is correct.",
     "verificationStatus": "verified",
     "source": {
       "pdf": "/papers/2018.pdf",
@@ -754,7 +754,7 @@
     "answer": [
       "B"
     ],
-    "explanation": null,
+    "explanation": "Tungsten-based heavy alloy penetrators (**Q**) are produced by liquid-phase sintering via powder metallurgy because tungsten has an extremely high melting point ($3422\\,^\\circ\\text{C}$) unsuitable for conventional melting/casting. Self-lubricating bearings (**R**) rely on controlled interconnected porosity impregnated with oil, which is uniquely achieved by powder metallurgy. Gas turbine blades are typically investment cast, and engine blocks are sand/die cast. Hence, **Q & R** is option **(B)**.",
     "verificationStatus": "verified",
     "source": {
       "pdf": "/papers/2018.pdf",
@@ -796,7 +796,7 @@
     "answer": [
       "D"
     ],
-    "explanation": null,
+    "explanation": "Aluminium alloys (**P**) form a thin, dense, adherent $\\text{Al}_2\\text{O}_3$ passive film, and stainless steels (**R**) form a protective $\\text{Cr}_2\\text{O}_3$ passive layer that resists further corrosion. Mild steel forms porous, non-protective rust, while silver resists oxidation primarily due to thermodynamic nobility rather than passivation. Hence, **P & R** corresponds to option **(D)**.",
     "verificationStatus": "verified",
     "source": {
       "pdf": "/papers/2018.pdf",
@@ -838,7 +838,7 @@
     "answer": [
       "C"
     ],
-    "explanation": null,
+    "explanation": "In HCP metals, the ideal $c/a$ ratio is $1.633$. When $c/a > 1.633$ (as in $\\text{Zn}$ with $c/a = 1.856$), the basal planes $\\{0001\\}$ have the largest interplanar spacing and highest planar atomic density, giving the lowest critical resolved shear stress. Consequently, slip at room temperature occurs most easily on the basal slip system $\\{0001\\}\\langle 11\\bar{2}0\\rangle$, which is option **(C)**.",
     "verificationStatus": "verified",
     "source": {
       "pdf": "/papers/2018.pdf",
@@ -880,7 +880,7 @@
     "answer": [
       "D"
     ],
-    "explanation": null,
+    "explanation": "By the Gibbs phase rule, $P + F = C + 2$. At constant pressure, one degree of freedom is fixed, reducing the rule to $P + F = C + 1$. For a three-component system ($C = 3$), the maximum number of coexisting phases at equilibrium occurs when $F = 0$, giving $P_{\\max} = 3 + 1 = 4$. Hence, option **(D)** is correct.",
     "verificationStatus": "verified",
     "source": {
       "pdf": "/papers/2018.pdf",
@@ -922,7 +922,7 @@
     "answer": [
       "A"
     ],
-    "explanation": null,
+    "explanation": "Since $dG = -S\\,dT + V\\,dP + \\sum_{i=1}^{K} \\mu_i\\,dn_i$ is an exact differential, equating the mixed second partial derivatives of $G$ with respect to $T$ and $P$ at constant $n_i$ gives:\n$$\\left.\\frac{\\partial (-S)}{\\partial P}\\right|_{T,n_i} = \\left.\\frac{\\partial V}{\\partial T}\\right|_{P,n_i} \\implies \\left.\\frac{\\partial S}{\\partial P}\\right|_{T,n_i} = -\\left.\\frac{\\partial V}{\\partial T}\\right|_{P,n_i}$$\nThis matches option **(A)**.",
     "verificationStatus": "verified",
     "source": {
       "pdf": "/papers/2018.pdf",
@@ -964,7 +964,7 @@
     "answer": [
       "D"
     ],
-    "explanation": null,
+    "explanation": "The electrical conductivity of an intrinsic semiconductor is $\\sigma = e(n\\mu_e + p\\mu_h)$. Substituting $n = p = 1 \\times 10^{16}\\text{ m}^{-3}$, $\\mu_e = 0.1\\text{ m}^2\\text{V}^{-1}\\text{s}^{-1}$, $\\mu_h = 0.2\\text{ m}^2\\text{V}^{-1}\\text{s}^{-1}$, and $e = 1.6 \\times 10^{-19}\\text{ C}$:\n$$\\sigma = 1.6 \\times 10^{-19} \\times 10^{16} \\times (0.1 + 0.2) = 1.6 \\times 10^{-3} \\times 0.3 = 4.8 \\times 10^{-4}\\ (\\Omega\\cdot\\text{m})^{-1}$$\nHence, option **(D)** is correct.",
     "verificationStatus": "verified",
     "source": {
       "pdf": "/papers/2018.pdf",
@@ -1006,7 +1006,7 @@
     "answer": [
       "D"
     ],
-    "explanation": null,
+    "explanation": "Basic Oxygen Furnaces (BOF) are lined with basic magnesia ($\\text{MgO}$ / magnesia–carbon) refractories. To eliminate the chemical driving force for refractory dissolution into the liquid slag, dolomitic lime is added so that the slag is saturated (or supersaturated) with **$\\text{MgO}$**. Hence, option **(D)** is correct.",
     "verificationStatus": "verified",
     "source": {
       "pdf": "/papers/2018.pdf",
@@ -1048,7 +1048,7 @@
     "answer": [
       "B"
     ],
-    "explanation": null,
+    "explanation": "**Electro Slag Welding (ESW)** is a high-heat-input vertical welding process that maintains a deep molten slag pool between water-cooled copper shoes, making it suitable only for thick plates (typically $> 25\\text{ mm}$) and unsuitable for thin metal sheets. GMAW, Electron Beam Welding, and Laser Beam Welding can all join thin sheets. Hence, option **(B)** is correct.",
     "verificationStatus": "verified",
     "source": {
       "pdf": "/papers/2018.pdf",
@@ -1090,7 +1090,7 @@
     "answer": [
       "B"
     ],
-    "explanation": null,
+    "explanation": "Brazing filler metals must melt below the solidus of the steel base metal (above $450\\,^\\circ\\text{C}$), exhibit high fluidity for capillary flow into tight clearances, and freeze over a narrow temperature range to prevent liquation/hot tearing. **Near-eutectic alloys** satisfy these requirements due to their low melting temperatures and minimal freezing range. Hence, option **(B)** is correct.",
     "verificationStatus": "verified",
     "source": {
       "pdf": "/papers/2018.pdf",
@@ -1132,7 +1132,7 @@
     "answer": [
       "C"
     ],
-    "explanation": null,
+    "explanation": "Comparing typical cast surface roughness ($R_a$): **Pressure die casting (R)** produces the smoothest finish via high-pressure injection into polished metal dies, followed closely by **Investment casting (P)** using fine ceramic slurry shells, then **Permanent mould casting (Q)** (gravity-fed metal moulds), and **Sand casting (S)** gives the roughest surface due to sand grains. Thus, the increasing order is **R < P < Q < S**, which is option **(C)**.",
     "verificationStatus": "verified",
     "source": {
       "pdf": "/papers/2018.pdf",
@@ -1182,7 +1182,7 @@
     "answer": [
       "B"
     ],
-    "explanation": null,
+    "explanation": "In a Jominy end-quench test of eutectoid steel, the cooling rate decreases monotonically with distance from the water-quenched end. Immediately at the quenched end (cooling rate exceeding the critical cooling rate), $100\\%$ **Martensite** forms; further away it transitions to **Martensite and Pearlite**, then **Fine Pearlite** (faster pearlitic cooling), and finally **Coarse Pearlite** at the slow-cooled far end. Hence, option **(B)** is correct.",
     "verificationStatus": "verified",
     "source": {
       "pdf": "/papers/2018.pdf",
@@ -1224,7 +1224,7 @@
     "answer": [
       "C"
     ],
-    "explanation": null,
+    "explanation": "For an in-service long steel oil pipeline, internal corrosion scale can only be accessed from the outer surface. Dye penetrant and magnetic particle tests detect only outer-surface/near-surface flaws, while acoustic emission only detects active growing cracks under load. **Ultrasonic inspection** penetrates the pipe wall from outside and accurately measures wall thickness and internal scale/corrosion defects, making **(C)** correct.",
     "verificationStatus": "verified",
     "source": {
       "pdf": "/papers/2018.pdf",
@@ -1266,7 +1266,7 @@
     "answer": [
       "B"
     ],
-    "explanation": null,
+    "explanation": "**Ausforming** is a thermomechanical treatment in which steel is austenitized, quenched to the metastable austenite bay (below the pearlite nose and above $M_s$), plastically deformed there, and then quenched to form fine, high-strength martensite. Martempering involves isothermal holding above $M_s$ without deformation. Hence, option **(B)** is correct.",
     "verificationStatus": "verified",
     "source": {
       "pdf": "/papers/2018.pdf",
@@ -1303,20 +1303,12 @@
     "topic": "Crystal Structures & Phase Diagrams",
     "content": {
       "format": "latex",
-      "text": "What is the requirement for equilibrium at a triple junction as shown in the schematic, with\nγ12 , γ23 and γ13 as grain boundary tensions and θ1 , θ2 and θ3 as dihedral angles?\n[Equation / expression shown in attached figure]",
-      "images": [
-        {
-          "src": "/questions/2018/images/q31_p10_1.webp",
-          "alt": "Diagram for GATE MT 2018 Question 31",
-          "width": 375,
-          "height": 308
-        }
-      ]
+      "text": "What is the requirement for equilibrium at a triple junction as shown in the schematic, with\nγ12 , γ23 and γ13 as grain boundary tensions and θ1 , θ2 and θ3 as dihedral angles?\n[Equation / expression shown in attached figure]"
     },
     "answer": [
       "B"
     ],
-    "explanation": null,
+    "explanation": "At a grain boundary triple junction in mechanical equilibrium, the three boundary tension vectors $\\gamma_{12}$, $\\gamma_{23}$, and $\\gamma_{13}$ sum to zero. Applying Lami's theorem (the sine rule) with dihedral angles $\\theta_1, \\theta_2, \\theta_3$ opposite to $\\gamma_{23}, \\gamma_{13}, \\gamma_{12}$ respectively gives the equilibrium condition:\n$$\\frac{\\gamma_{23}}{\\sin\\theta_1} = \\frac{\\gamma_{13}}{\\sin\\theta_2} = \\frac{\\gamma_{12}}{\\sin\\theta_3}$$",
     "verificationStatus": "verified",
     "source": {
       "pdf": "/papers/2018.pdf",
@@ -1367,7 +1359,7 @@
       "min": 95.0,
       "max": 105.0
     },
-    "explanation": null,
+    "explanation": "From the phase diagram, pure A melts at $660\\,^\\circ\\text{C}$, the solidus runs linearly to $12\\text{ atom}\\%\\text{ B}$ at $460\\,^\\circ\\text{C}$, and the liquidus runs linearly to the eutectic at $32\\text{ atom}\\%\\text{ B}$ and $460\\,^\\circ\\text{C}$. For the $16\\text{ atom}\\%\\text{ B}$ alloy:\n- Liquidus temperature: $T_L = 660 - \\frac{660 - 460}{32} \\times 16 = 660 - 100 = 560\\,^\\circ\\text{C}$.\n- Since $16\\%$ lies between $12\\%$ and $32\\%$, solidification finishes at the eutectic temperature $T_S = 460\\,^\\circ\\text{C}$.\nThus, the freezing range is $\\Delta T = T_L - T_S = 560 - 460 = 100.0\\,^\\circ\\text{C}$.",
     "verificationStatus": "verified",
     "source": {
       "pdf": "/papers/2018.pdf",
@@ -1392,7 +1384,7 @@
       "min": -0.1,
       "max": 0.1
     },
-    "explanation": null,
+    "explanation": "The divergence of $\\vec{f} = (-x^2 y + x y^2)\\hat{i} + (x^2 y)\\hat{j}$ is:\n$$\\nabla \\cdot \\vec{f} = \\frac{\\partial}{\\partial x}(-x^2 y + x y^2) + \\frac{\\partial}{\\partial y}(x^2 y) = (-2xy + y^2) + x^2$$\nEvaluating at $(x, y) = (2, 2)$:\n$$\\nabla \\cdot \\vec{f} = -2(2)(2) + 2^2 + 2^2 = -8 + 4 + 4 = 0$$",
     "verificationStatus": "verified",
     "source": {
       "pdf": "/papers/2018.pdf",
@@ -1417,7 +1409,7 @@
       "min": 0.9,
       "max": 1.1
     },
-    "explanation": null,
+    "explanation": "Given roll diameter $D = 200\\text{ mm}$ (roll radius $R = 100\\text{ mm}$) and coefficient of friction $\\mu = 0.1$, the maximum possible draft (reduction) in a single pass without slipping is:\n$$\\Delta h_{\\max} = \\mu^2 R = (0.1)^2 \\times 100 = 0.01 \\times 100 = 1.0\\text{ mm}$$",
     "verificationStatus": "verified",
     "source": {
       "pdf": "/papers/2018.pdf",
@@ -1442,7 +1434,7 @@
       "min": 180.0,
       "max": 220.0
     },
-    "explanation": null,
+    "explanation": "To achieve the same diffusion concentration profile at two temperatures, the characteristic diffusion parameter $Dt$ must remain constant ($D_1 t_1 = D_2 t_2$). Using $D_{600} = 8 \\times 10^{-13}\\text{ m}^2\\text{s}^{-1}$, $t_{600} = 10\\text{ h}$, and $D_{500} = 4 \\times 10^{-14}\\text{ m}^2\\text{s}^{-1}$:\n$$t_{500} = \\frac{D_{600}}{D_{500}}\\,t_{600} = \\frac{8 \\times 10^{-13}}{4 \\times 10^{-14}} \\times 10 = 20 \\times 10 = 200.0\\text{ hours}$$",
     "verificationStatus": "verified",
     "source": {
       "pdf": "/papers/2018.pdf",
@@ -1466,7 +1458,7 @@
     "answer": [
       "A"
     ],
-    "explanation": null,
+    "explanation": "The molar free energy of a solution is $G^L = (1-x)G_A^{0,L} + xG_B^{0,L} + \\Delta G_{\\text{mix}}^{\\text{id}} + G^{\\text{XS},L}$, where the ideal mixing term is $RT[x\\ln x + (1-x)\\ln(1-x)]$. Comparing with the given expression, the excess molar free energy is:\n$$G^{\\text{XS},L} = 4000\\,x(1-x)$$\nAt $x = 0.5$, $G^{\\text{XS},L} = 4000 \\times 0.5 \\times 0.5 = 1000\\text{ J mol}^{-1}$, which is option **(A)**.",
     "verificationStatus": "verified",
     "source": {
       "pdf": "/papers/2018.pdf",
@@ -1508,7 +1500,7 @@
     "answer": [
       "B"
     ],
-    "explanation": null,
+    "explanation": "In Coble creep (grain-boundary diffusion-controlled creep), the creep rate scales as $\\dot{\\varepsilon} \\propto d^{-3}$, so reducing the grain size $d$ significantly increases the creep rate; thus **[A] is true**. Reason **[R]** is also true (grain boundaries impede dislocation glide at lower temperatures, causing Hall–Petch strengthening), but Coble creep is governed by vacancy/atomic diffusion along grain boundaries rather than dislocation barrier effects, so [R] is not the correct reason for [A]. Hence, option **(B)** is correct.",
     "verificationStatus": "verified",
     "source": {
       "pdf": "/papers/2018.pdf",
@@ -1550,7 +1542,7 @@
     "answer": [
       "D"
     ],
-    "explanation": null,
+    "explanation": "Refractory BCC metals (W, Mo) have high Peierls–Nabarro lattice friction stress for screw dislocations at room temperature, making them significantly less ductile than FCC metals (Ni, Pt); thus **[A] is true**. However, BCC metals possess at least $12$ $\\{110\\}\\langle 111\\rangle$ slip systems (and up to $48$ with $\\{112\\}$ and $\\{123\\}$ planes), providing well over the $5$ independent slip systems required by the von Mises criterion—not fewer than FCC metals—so **[R] is false**. Hence, option **(D)** is correct.",
     "verificationStatus": "verified",
     "source": {
       "pdf": "/papers/2018.pdf",
@@ -1592,7 +1584,7 @@
     "answer": [
       "C"
     ],
-    "explanation": null,
+    "explanation": "By Griffith's criterion, the critical crack half-length for brittle fracture at stress $\\sigma = 20\\text{ MPa}$ with $E = 70\\text{ GPa}$ and $\\gamma_s = 0.3\\text{ J m}^{-2}$ is:\n$$a_c = \\frac{2 E \\gamma_s}{\\pi \\sigma^2} = \\frac{2 \\times 70 \\times 10^9 \\times 0.3}{\\pi \\times (20 \\times 10^6)^2} \\approx 3.34 \\times 10^{-5}\\text{ m} = 33.4\\ \\mu\\text{m}$$\nBecause $a_c = 33.4\\ \\mu\\text{m}$ far exceeds the $5\\ \\mu\\text{m}$ fibre diameter, no flaw present in the fibre can reach critical size at $20\\text{ MPa}$. Moreover, glass exhibits negligible room-temperature plasticity and is loaded in tension (not compression/buckling), so it undergoes **elastic deformation without fracture**, which is option **(C)**.",
     "verificationStatus": "verified",
     "source": {
       "pdf": "/papers/2018.pdf",
@@ -1642,7 +1634,7 @@
     "answer": [
       "C"
     ],
-    "explanation": null,
+    "explanation": "By Gauss's law (and the divergence theorem), the electric flux $F_i = \\oint_{S_i} \\vec{E}\\cdot\\hat{n}\\,dS = \\frac{q_{\\text{enc}}}{\\varepsilon_0}$ depends solely on the net enclosed charge and is independent of the sphere radius $r_i$. Since $S_1$ encloses $+Q$, $S_2$ encloses $-Q$, and $S_3$ encloses $+Q - Q = 0$, the flux ratio is:\n$$F_1 : F_2 : F_3 = 1 : -1 : 0$$\nHence, option **(C)** is correct.",
     "verificationStatus": "verified",
     "source": {
       "pdf": "/papers/2018.pdf",
@@ -1692,7 +1684,7 @@
     "answer": [
       "C"
     ],
-    "explanation": null,
+    "explanation": "Matching each tensile curve to its characteristic mechanical response:\n- **P** exhibits a sharp upper/lower yield point with Lüders plateau followed by strain hardening, typical of **Mild Steel (3)**.\n- **Q** shows smooth elastic–plastic yielding at low stress with high strain hardening and ductility, typical of **High purity Copper (2)**.\n- **R** is purely linear elastic up to brittle fracture at low strain, typical of **Soda-lime Glass (4)**.\n- **S** has a low initial modulus, yield peak, strain softening (cold drawing), and orientation hardening at large strain, typical of **Polyester/PET (1)**.\nThus, **P-3, Q-2, R-4, S-1** corresponds to option **(C)**.",
     "verificationStatus": "verified",
     "source": {
       "pdf": "/papers/2018.pdf",
@@ -1734,7 +1726,7 @@
     "answer": [
       "C"
     ],
-    "explanation": null,
+    "explanation": "Matching each metal to its primary industrial extraction route:\n- **Fe (P)** is extracted by **Carbothermic reduction (2)** in a blast furnace.\n- **Ni (Q)** from sulfide ores is extracted via **Matte smelting (3)**.\n- **Al (R)** is produced by **Fused salt electrolysis (4)** (Hall–Héroult process).\n- **Cr (S)** is produced by **Metallothermic (aluminothermic) reduction (1)** of $\\text{Cr}_2\\text{O}_3$.\nThus, **P-2, Q-3, R-4, S-1** corresponds to option **(C)**.",
     "verificationStatus": "verified",
     "source": {
       "pdf": "/papers/2018.pdf",
@@ -1776,7 +1768,7 @@
     "answer": [
       "A"
     ],
-    "explanation": null,
+    "explanation": "Taking a basis of $1\\text{ mol Fe}$ produced, $\\frac{1}{2}\\text{ mol Fe}_2\\text{O}_3$ is reduced, supplying $1.5\\text{ mol}$ of O atoms. Total carbon input is $2.38\\text{ mol C}$, exiting as $\\text{CO}$ and $\\text{CO}_2$ in a $1:1$ molar ratio, so $n_{\\text{CO}} = n_{\\text{CO}_2} = \\frac{2.38}{2} = 1.19\\text{ mol}$ each. Total O atoms leaving in the exit gas $= 1.19 + 2(1.19) = 3.57\\text{ mol}$. Subtracting O from $\\text{Fe}_2\\text{O}_3$, the O atoms from $\\text{O}_2$ gas $= 3.57 - 1.50 = 2.07\\text{ mol}$, corresponding to $\\frac{2.07}{2} = 1.035\\text{ mol O}_2$. Hence, option **(A)** is correct.",
     "verificationStatus": "verified",
     "source": {
       "pdf": "/papers/2018.pdf",
@@ -1818,7 +1810,7 @@
     "answer": [
       "A"
     ],
-    "explanation": null,
+    "explanation": "Electrorefining transfers $\\text{Cu}$ from the impure anode ($a_{\\text{Cu}} = 0.9$) to the pure cathode ($a_{\\text{Cu}} = 1$) via $n = 2$ electrons per atom. The minimum reversible voltage required at $T = 300\\text{ K}$ is given by the Nernst equation:\n$$E = \\frac{RT}{nF}\\ln\\left(\\frac{1}{a_{\\text{Cu}}}\\right) = \\frac{8.314 \\times 300}{2 \\times 96500}\\ln\\left(\\frac{1}{0.9}\\right) \\approx 0.012923 \\times 0.10536 = 1.36 \\times 10^{-3}\\text{ V} = 1.36\\text{ mV}$$\nHence, option **(A)** is correct.",
     "verificationStatus": "verified",
     "source": {
       "pdf": "/papers/2018.pdf",
@@ -1860,7 +1852,7 @@
     "answer": [
       "B"
     ],
-    "explanation": null,
+    "explanation": "Integrating $\\frac{d}{dx}\\left(c\\frac{dc}{dx}\\right) = 0$ once gives $c\\frac{dc}{dx} = K_1$, and integrating again yields $\\frac{1}{2}c^2 = K_1 x + K_2 \\implies c^2 = Ax + B$. Applying $c(0) = 0.5$ gives $B = 0.25$, and $c(t) = 1.0$ gives $A = \\frac{0.75}{t}$, so:\n$$c(x) = \\sqrt{0.25 + 0.75\\frac{x}{t}}$$\nBecause $c'(x) > 0$ and $c''(x) < 0$, $c(x)$ is an increasing, concave-downward parabolic curve from $0.5$ to $1.0$, corresponding to profile **Q**, option **(B)**.",
     "verificationStatus": "verified",
     "source": {
       "pdf": "/papers/2018.pdf",
@@ -1903,7 +1895,7 @@
       "C",
       "D"
     ],
-    "explanation": null,
+    "explanation": "Both **(C)** and **(D)** are accepted keys:\n- In **(C)**: Arc welding causes HAZ **Liquation cracks (P-4)**; Extrusion can produce **Surface cracks / fir-tree cracking (Q-3)**; Wire/rod Drawing produces central burst or **Chevron cracks (R-2)**; Rolling produces **Edge cracks (S-1)**.\n- In **(D)**: Arc welding causes **Liquation cracks (P-4)**; Extrusion produces central burst / **Chevron cracks (Q-2)**; Sheet/deep Drawing causes **Edge cracks (R-1)**; Rolling causes **Surface cracks (S-3)**.",
     "verificationStatus": "verified",
     "source": {
       "pdf": "/papers/2018.pdf",
@@ -1953,7 +1945,7 @@
     "answer": [
       "D"
     ],
-    "explanation": null,
+    "explanation": "A leftward shift of all XRD peaks ($2\\theta$ decreases) indicates an increase in interplanar spacing $d$ (by Bragg's law $\\lambda = 2d\\sin\\theta$) and lattice expansion, meaning the substitutional solute X is larger than the host atom A. Around a positive edge dislocation, the region above the slip plane is under compression whereas the region directly beneath the extra half-plane is under tension. To minimize elastic strain energy, the oversized solute X preferentially segregates to the tensile site **S** below the extra half-plane, which is option **(D)**.",
     "verificationStatus": "verified",
     "source": {
       "pdf": "/papers/2018.pdf",
@@ -1995,7 +1987,7 @@
     "answer": [
       "B"
     ],
-    "explanation": null,
+    "explanation": "The total number of ways to choose $4$ students out of $20$ is $\\binom{20}{4} = \\frac{20 \\times 19 \\times 18 \\times 17}{24} = 4845$. Selecting one student from each of the four blood-type groups of $5$ gives $5^4 = 625$ favorable outcomes. Thus, the probability is:\n$$P = \\frac{625}{4845} = \\frac{125}{969} \\approx 0.12899 \\approx 0.1289$$\nHence, option **(B)** is correct.",
     "verificationStatus": "verified",
     "source": {
       "pdf": "/papers/2018.pdf",
@@ -2037,7 +2029,7 @@
     "answer": [
       "B"
     ],
-    "explanation": null,
+    "explanation": "The energy barrier for homogeneous nucleation of a spherical nucleus is $\\Delta G^* = \\frac{16\\pi\\gamma_{SL}^3}{3(\\Delta G_v)^2} \\propto \\gamma_{SL}^3$. If the solid–liquid interfacial energy $\\gamma_{SL}$ increases by $10\\%$ ($\\gamma'_{SL} = 1.1\\,\\gamma_{SL}$), the barrier becomes:\n$$\\frac{\\Delta G^{*\\prime}}{\\Delta G^*} = (1.1)^3 = 1.331$$\nThis corresponds to a $33.1\\% \\approx 33\\%$ increase, which is option **(B)**.",
     "verificationStatus": "verified",
     "source": {
       "pdf": "/papers/2018.pdf",
@@ -2087,7 +2079,7 @@
     "answer": [
       "C"
     ],
-    "explanation": null,
+    "explanation": "From the stress tensor, the mean (hydrostatic) normal stress is:\n$$\\sigma_m = \\frac{\\sigma_{xx} + \\sigma_{yy} + \\sigma_{zz}}{3} = \\frac{90 + (-20) + 140}{3} = \\frac{210}{3} = 70\\text{ MPa}$$\nWith volumetric strain $\\Delta = 3.5 \\times 10^{-4}$, the bulk modulus $K$ is:\n$$K = \\frac{\\sigma_m}{\\Delta} = \\frac{70\\text{ MPa}}{3.5 \\times 10^{-4}} = 2 \\times 10^5\\text{ MPa} = 200\\text{ GPa}$$\nHence, option **(C)** is correct.",
     "verificationStatus": "verified",
     "source": {
       "pdf": "/papers/2018.pdf",
@@ -2130,7 +2122,7 @@
       "min": 0.96,
       "max": 0.98
     },
-    "explanation": null,
+    "explanation": "Under longitudinal iso-strain loading ($\\varepsilon_f = \\varepsilon_m = \\varepsilon_c$) with $V_f = 0.25$, $V_m = 0.75$, $E_f = 250\\text{ GPa}$, and $E_m = 2.5\\text{ GPa}$, the fraction of load borne by the fibers is:\n$$\\frac{P_f}{P_c} = \\frac{E_f V_f}{E_f V_f + E_m V_m} = \\frac{250 \\times 0.25}{250 \\times 0.25 + 2.5 \\times 0.75} = \\frac{62.5}{62.5 + 1.875} = \\frac{62.5}{64.375} \\approx 0.97$$",
     "verificationStatus": "verified",
     "source": {
       "pdf": "/papers/2018.pdf",
@@ -2149,21 +2141,13 @@
     "topic": "Crystal Structures & Phase Diagrams",
     "content": {
       "format": "latex",
-      "text": "Pure iron transforms from body centered cubic (BCC) to face centered cubic (FCC) crystal\nstructure at 912 °C. If the lattice parameter of the BCC phase is 0.293 nm and that of the\nFCC phase is 0.363 nm, the associated volume change is  _______ (in % to one decimal\nplace)\nGATE 2018                                                                                                                                                                                    Metallurgical Engineering",
-      "images": [
-        {
-          "src": "/questions/2018/images/q52_p21_1.webp",
-          "alt": "Diagram for GATE MT 2018 Question 52",
-          "width": 264,
-          "height": 229
-        }
-      ]
+      "text": "Pure iron transforms from body centered cubic (BCC) to face centered cubic (FCC) crystal\nstructure at 912 °C. If the lattice parameter of the BCC phase is 0.293 nm and that of the\nFCC phase is 0.363 nm, the associated volume change is  _______ (in % to one decimal\nplace)\nGATE 2018                                                                                                                                                                                    Metallurgical Engineering"
     },
     "answer": {
       "min": -5.5,
       "max": -4.5
     },
-    "explanation": null,
+    "explanation": "A BCC unit cell contains $2$ atoms, giving atomic volume $V_{\\text{BCC}} = \\frac{a_{\\text{BCC}}^3}{2} = \\frac{(0.293)^3}{2} = 0.012577\\text{ nm}^3$. An FCC unit cell contains $4$ atoms, giving $V_{\\text{FCC}} = \\frac{a_{\\text{FCC}}^3}{4} = \\frac{(0.363)^3}{4} = 0.011958\\text{ nm}^3$. The percentage volume change for BCC $\\to$ FCC is:\n$$\\frac{V_{\\text{FCC}} - V_{\\text{BCC}}}{V_{\\text{BCC}}} \\times 100\\% = \\frac{0.011958 - 0.012577}{0.012577} \\times 100\\% \\approx -4.9\\%$$",
     "verificationStatus": "verified",
     "source": {
       "pdf": "/papers/2018.pdf",
@@ -2182,13 +2166,21 @@
     "topic": "Core Metallurgy",
     "content": {
       "format": "latex",
-      "text": "As shown in schematic below, an alloy is cast as a rectangular slab between two thick\nmould walls that differ in their thermal conductivities. Shrinkage defects are found at a\ndistance L1 from Mould-1 with thermal conductivity k1 and distance L2 from Mould-2\nwith thermal conductivity k2. If the ratio L1:L2 = 3:2, and assuming 1-D heat transfer, the\nratio  (k^{1} k2\n⁄\n) is ________ (to two decimal places)"
+      "text": "As shown in schematic below, an alloy is cast as a rectangular slab between two thick\nmould walls that differ in their thermal conductivities. Shrinkage defects are found at a\ndistance L1 from Mould-1 with thermal conductivity k1 and distance L2 from Mould-2\nwith thermal conductivity k2. If the ratio L1:L2 = 3:2, and assuming 1-D heat transfer, the\nratio  (k^{1} k2\n⁄\n) is ________ (to two decimal places)",
+      "images": [
+        {
+          "src": "/questions/2018/images/q52_p21_1.webp",
+          "alt": "Slab solidification between mould walls for GATE MT 2018 Question 53",
+          "width": 264,
+          "height": 229
+        }
+      ]
     },
     "answer": {
       "min": 2.2,
       "max": 2.3
     },
-    "explanation": null,
+    "explanation": "For 1-D solidification controlled by heat conduction into thick (semi-infinite) mould walls of equal $\\rho c_p$, the heat absorbed per unit area in time $t$ scales as $Q \\propto \\sqrt{k\\,t}$, so the solidified thickness scales as $L \\propto \\sqrt{k\\,t}$. Since both solidification fronts meet at the shrinkage defect at the same time $t$:\n$$\\frac{L_1}{L_2} = \\sqrt{\\frac{k_1}{k_2}} \\implies \\frac{k_1}{k_2} = \\left(\\frac{L_1}{L_2}\\right)^2 = \\left(\\frac{3}{2}\\right)^2 = 2.25$$",
     "verificationStatus": "verified",
     "source": {
       "pdf": "/papers/2018.pdf",
@@ -2213,7 +2205,7 @@
       "min": 1.9,
       "max": 2.0
     },
-    "explanation": null,
+    "explanation": "At the fusion zone boundary, the temperature equals the melting point $T = 1500\\text{ K}$:\n$$1500 = 2000\\exp(-0.3x^2) \\implies \\exp(-0.3x^2) = 0.75 \\implies 0.3x^2 = \\ln\\!\\left(\\frac{4}{3}\\right) \\approx 0.28768$$\nSolving gives $x^2 \\approx 0.95894 \\implies x \\approx 0.9793\\text{ mm}$. Since $x$ is the half-width from the weld centreline, the total fusion zone width is $2x \\approx 1.96\\text{ mm}$.",
     "verificationStatus": "verified",
     "source": {
       "pdf": "/papers/2018.pdf",
@@ -2238,7 +2230,7 @@
       "min": 0.9,
       "max": 1.0
     },
-    "explanation": null,
+    "explanation": "At terminal velocity, the net buoyancy force equals Stokes drag: $\\frac{\\pi}{6}D^3(\\rho_s - \\rho_i)g = 3\\pi\\mu D v$, which gives:\n$$v = \\frac{D^2(\\rho_s - \\rho_i)g}{18\\mu} = \\frac{(50 \\times 10^{-6})^2 \\times (7900 - 2500) \\times 9.8}{18 \\times 0.0079} = \\frac{1.323 \\times 10^{-4}}{0.1422} \\approx 9.30 \\times 10^{-4}\\text{ m s}^{-1} = 0.93\\text{ mm s}^{-1}$$",
     "verificationStatus": "verified",
     "source": {
       "pdf": "/papers/2018.pdf",
@@ -2263,7 +2255,7 @@
       "min": 4.5,
       "max": 4.8
     },
-    "explanation": null,
+    "explanation": "Using Schmid's law with tensile axis $\\vec{l} = [321]$, slip plane normal $\\vec{n} = (11\\bar{1})$, and slip direction $\\vec{s} = [101]$:\n$$\\cos\\phi = \\frac{\\vec{l}\\cdot\\vec{n}}{|\\vec{l}||\\vec{n}|} = \\frac{3 + 2 - 1}{\\sqrt{14}\\sqrt{3}} = \\frac{4}{\\sqrt{42}}, \\qquad \\cos\\lambda = \\frac{\\vec{l}\\cdot\\vec{s}}{|\\vec{l}||\\vec{s}|} = \\frac{3 + 0 + 1}{\\sqrt{14}\\sqrt{2}} = \\frac{4}{\\sqrt{28}}$$\nThe resolved shear stress is:\n$$\\tau_R = \\sigma\\cos\\phi\\cos\\lambda = 10 \\times \\frac{16}{\\sqrt{42 \\times 28}} = \\frac{160}{14\\sqrt{6}} \\approx 4.67\\text{ MPa}$$",
     "verificationStatus": "verified",
     "source": {
       "pdf": "/papers/2018.pdf",
@@ -2288,7 +2280,7 @@
       "min": 1500.0,
       "max": 1600.0
     },
-    "explanation": null,
+    "explanation": "A BCC unit cell contains $2$ Fe atoms, each with magnetic moment $2\\mu_B$, so the total magnetic moment per unit cell is $4\\mu_B$. With $a = 0.287\\text{ nm} = 0.287 \\times 10^{-9}\\text{ m}$ and $\\mu_B = 9.273 \\times 10^{-24}\\text{ A m}^2$, the saturation magnetization is:\n$$M_s = \\frac{4\\mu_B}{a^3} = \\frac{4 \\times 9.273 \\times 10^{-24}}{(0.287 \\times 10^{-9})^3} = \\frac{3.7092 \\times 10^{-23}}{2.3640 \\times 10^{-29}} \\approx 1.5690 \\times 10^6\\text{ A m}^{-1} = 1569.0\\text{ kA m}^{-1}$$",
     "verificationStatus": "verified",
     "source": {
       "pdf": "/papers/2018.pdf",
@@ -2313,7 +2305,7 @@
       "min": 24.9,
       "max": 29.0
     },
-    "explanation": null,
+    "explanation": "For $n = 2 + 3 = 5\\text{ mol}$ total, the mole fractions are $X_{\\text{Au}} = 0.4$ and $X_{\\text{Ag}} = 0.6$. The total entropy of mixing for an ideal solid solution is:\n$$\\Delta S_{\\text{mix}} = -nR\\left(X_{\\text{Au}}\\ln X_{\\text{Au}} + X_{\\text{Ag}}\\ln X_{\\text{Ag}}\\right) = -5 \\times 8.314 \\times (0.4\\ln 0.4 + 0.6\\ln 0.6)$$\n$$\\Delta S_{\\text{mix}} = -41.57 \\times (-0.67301) \\approx 28.0\\text{ J K}^{-1}$$",
     "verificationStatus": "verified",
     "source": {
       "pdf": "/papers/2018.pdf",
@@ -2338,7 +2330,7 @@
       "min": 14.9,
       "max": 15.1
     },
-    "explanation": null,
+    "explanation": "Equating the total latent heat of fusion to convective heat removal over solidification time $t$: $\\rho V \\Delta H_f = h A (T_m - T_\\infty) t$. For a sphere of diameter $D = 10^{-3}\\text{ m}$, $\\frac{V}{A} = \\frac{D}{6}$, so:\n$$t = \\frac{\\rho (D/6) \\Delta H_f}{h(T_m - T_\\infty)} = \\frac{2700 \\times (10^{-3}/6) \\times 4 \\times 10^6}{200 \\times (900 - 300)} = \\frac{1.8 \\times 10^6}{1.2 \\times 10^5} = 15.0\\text{ s}$$",
     "verificationStatus": "verified",
     "source": {
       "pdf": "/papers/2018.pdf",
@@ -2363,7 +2355,7 @@
       "min": 0.74,
       "max": 0.78
     },
-    "explanation": null,
+    "explanation": "At $X_{\\text{Zn}} = 0.7$, the activity coefficient is given by $\\ln\\gamma_{\\text{Zn}} = 0.875(1 - 0.7)^2 = 0.07875$, so $\\gamma_{\\text{Zn}} = e^{0.07875} \\approx 1.0819$. The vapour pressure ratio relative to pure liquid Zn equals the Raoultian activity:\n$$\\frac{p_{\\text{Zn}}(X_{\\text{Zn}} = 0.7)}{p_{\\text{Zn}}(X_{\\text{Zn}} = 1.0)} = a_{\\text{Zn}} = \\gamma_{\\text{Zn}} X_{\\text{Zn}} = 1.0819 \\times 0.7 \\approx 0.76$$",
     "verificationStatus": "verified",
     "source": {
       "pdf": "/papers/2018.pdf",
@@ -2388,7 +2380,7 @@
       "min": 427.0,
       "max": 432.0
     },
-    "explanation": null,
+    "explanation": "At the decomposition temperature, $\\Delta G = \\Delta H^\\circ - T\\Delta S^\\circ + RT\\ln(1/p_{\\text{O}_2}) = 0$, so:\n$$T = \\frac{\\Delta H^\\circ}{\\Delta S^\\circ + R\\ln(p_{\\text{O}_2})} = \\frac{-61080}{-132.22 + 8.314\\ln(0.3)} = \\frac{-61080}{-132.22 - 10.01} = \\frac{-61080}{-142.23} \\approx 429.4\\text{ K}$$",
     "verificationStatus": "verified",
     "source": {
       "pdf": "/papers/2018.pdf",
@@ -2413,7 +2405,7 @@
       "min": 0.225,
       "max": 0.235
     },
-    "explanation": null,
+    "explanation": "For a BCC crystal, the first allowed reflection is from $\\{110\\}$ ($h^2 + k^2 + l^2 = 2$), giving $d_{110} = \\frac{a}{\\sqrt{2}} = \\frac{0.287}{\\sqrt{2}} \\approx 0.20294\\text{ nm}$. With $2\\theta = 68.7^\\circ$ ($\\theta = 34.35^\\circ$), Bragg's law gives:\n$$\\lambda = 2 d_{110} \\sin\\theta = 2 \\times 0.20294 \\times \\sin(34.35^\\circ) \\approx 0.40588 \\times 0.56425 \\approx 0.229\\text{ nm}$$",
     "verificationStatus": "verified",
     "source": {
       "pdf": "/papers/2018.pdf",
@@ -2438,7 +2430,7 @@
       "min": 0.45,
       "max": 0.48
     },
-    "explanation": null,
+    "explanation": "Because the two $1\\text{ mol}$ copper pieces have equal heat capacity $C_p = 22.6\\text{ J K}^{-1}\\text{mol}^{-1}$ and form an isolated system, the final equilibrium temperature is $T_f = \\frac{400 + 300}{2} = 350\\text{ K}$. The total entropy change is:\n$$\\Delta S = C_p\\ln\\!\\left(\\frac{T_f}{T_1}\\right) + C_p\\ln\\!\\left(\\frac{T_f}{T_2}\\right) = 22.6\\ln\\!\\left(\\frac{350^2}{400 \\times 300}\\right) = 22.6\\ln(1.02083) \\approx 0.466\\text{ J K}^{-1}$$",
     "verificationStatus": "verified",
     "source": {
       "pdf": "/papers/2018.pdf",
@@ -2463,7 +2455,7 @@
       "min": 1.95,
       "max": 2.05
     },
-    "explanation": null,
+    "explanation": "Applying the trapezoidal rule to $\\int_2^4 \\frac{1}{\\ln x}\\,dx$ with $n = 2$ and $\\Delta x = 1$ at nodes $x_0 = 2$, $x_1 = 3$, $x_2 = 4$:\n$$I \\approx \\frac{\\Delta x}{2}\\left[\\frac{1}{\\ln 2} + \\frac{2}{\\ln 3} + \\frac{1}{\\ln 4}\\right] = \\frac{1}{2}\\left[1.4427 + 2(0.9102) + 0.7213\\right] = \\frac{3.9845}{2} \\approx 1.99$$",
     "verificationStatus": "verified",
     "source": {
       "pdf": "/papers/2018.pdf",
@@ -2488,7 +2480,7 @@
       "min": 555.5,
       "max": 565.5
     },
-    "explanation": null,
+    "explanation": "The billet volume is $V = \\frac{\\pi}{4}D_0^2 L_0 = \\frac{\\pi}{4}(0.020)^2(0.100) = \\pi \\times 10^{-5}\\text{ m}^3$, and the true extrusion strain is $\\varepsilon = 2\\ln\\!\\left(\\frac{D_0}{D_f}\\right) = 2\\ln\\!\\left(\\frac{20}{16}\\right) \\approx 0.44629$. With constant flow stress $\\sigma_0 = 40\\text{ MPa}$, the ideal plastic work is:\n$$W = V\\sigma_0\\varepsilon = (\\pi \\times 10^{-5}) \\times (40 \\times 10^6) \\times 0.44629 \\approx 560.8\\text{ J}$$",
     "verificationStatus": "verified",
     "source": {
       "pdf": "/papers/2018.pdf",

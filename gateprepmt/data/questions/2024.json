@@ -1776,7 +1776,7 @@
     "answer": [
       "A"
     ],
-    "explanation": "In the binary phase diagram (left), addition of B raises the liquidus of A ( > 1$), so solute B partitions preferentially into the solid and is depleted in the boundary layer X ahead of the solid–liquid interface. Hence, the solute concentration in region X is **less than** the average composition of the initial liquid phase.",
+    "explanation": "In the binary phase diagram (left), addition of B raises the liquidus of A ($k > 1$), so solute B partitions preferentially into the solid and is depleted in the boundary layer X ahead of the solid–liquid interface. Hence, the solute concentration in region X is **less than** the average composition of the initial liquid phase.",
     "verificationStatus": "verified",
     "verificationFlags": [],
     "source": {

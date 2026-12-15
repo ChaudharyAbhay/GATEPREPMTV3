@@ -16,7 +16,7 @@
     "answer": [
       "B"
     ],
-    "explanation": null,
+    "explanation": "For an $n \\times n$ matrix $A$ and a scalar $k$, $\\det(kA) = k^n \\det(A)$. Here $n = 2$, $k = 2$, and $\\det(A) = 2$, so:\n$$\\det(2A) = 2^2 \\det(A) = 4 \\times 2 = 8$$\nHence, option (B) is correct.",
     "verificationStatus": "verified",
     "source": {
       "pdf": "/papers/2012.pdf",
@@ -66,7 +66,7 @@
     "answer": [
       "A"
     ],
-    "explanation": null,
+    "explanation": "From the attached figure, the matrix is $A = \\begin{pmatrix} -3 & 1 \\\\ -1 & -1 \\end{pmatrix}$. Setting $\\det(A - \\lambda I) = 0$ gives the characteristic equation:\n$$(-3 - \\lambda)(-1 - \\lambda) - (1)(-1) = 0 \\implies \\lambda^2 + 4\\lambda + 4 = 0 \\implies (\\lambda + 2)^2 = 0$$\nThus, the eigenvalues are $-2, -2$. Hence, option (A) is correct.",
     "verificationStatus": "verified",
     "source": {
       "pdf": "/papers/2012.pdf",
@@ -108,7 +108,7 @@
     "answer": [
       "A"
     ],
-    "explanation": null,
+    "explanation": "Given mean $\\mu = 6\\text{ cm}$ and standard deviation $\\sigma = 0.02\\text{ cm}$, the interval $5.98\\text{ cm}$ to $6.02\\text{ cm}$ corresponds to $[\\mu - \\sigma, \\mu + \\sigma]$. By the empirical rule for a normal distribution, approximately $68\\%$ of the values lie within $\\pm 1\\sigma$ of the mean. Hence, option (A) is correct.",
     "verificationStatus": "verified",
     "source": {
       "pdf": "/papers/2012.pdf",
@@ -150,7 +150,7 @@
     "answer": [
       "D"
     ],
-    "explanation": null,
+    "explanation": "Rectangular rule, trapezoidal rule, and Simpson's rule are numerical quadrature methods used to approximate definite integrals. Cramer's rule is an algebraic method using determinants to solve a system of linear equations, not for numerical integration. Hence, option (D) is correct.",
     "verificationStatus": "verified",
     "source": {
       "pdf": "/papers/2012.pdf",
@@ -200,7 +200,7 @@
     "answer": [
       "C"
     ],
-    "explanation": null,
+    "explanation": "From the attached figure, the transient radial heat conduction equation is $\\frac{\\partial^2 T}{\\partial r^2} + \\frac{1}{r}\\frac{\\partial T}{\\partial r} = \\frac{1}{\\alpha}\\frac{\\partial T}{\\partial t}$. It is second-order in the spatial coordinate $r$ and first-order in time $t$, so solving it requires two boundary conditions in the $r$-direction and one condition (initial condition) for time. Hence, option (C) is correct.",
     "verificationStatus": "verified",
     "source": {
       "pdf": "/papers/2012.pdf",
@@ -242,7 +242,7 @@
     "answer": [
       "A"
     ],
-    "explanation": null,
+    "explanation": "Zinc has a lower standard reduction potential ($E^\\circ_{\\text{Zn}^{2+}/\\text{Zn}} = -0.76\\text{ V}$) than hydrogen ($E^\\circ_{\\text{H}^+/\\text{H}_2} = 0\\text{ V}$), so it displaces hydrogen from dilute hydrochloric acid:\n$$\\text{Zn}(s) + 2\\text{HCl}(aq) \\rightarrow \\text{ZnCl}_2(aq) + \\text{H}_2(g)\\uparrow$$\nThis results in the evolution of hydrogen gas. Hence, option (A) is correct.",
     "verificationStatus": "verified",
     "source": {
       "pdf": "/papers/2012.pdf",
@@ -284,7 +284,7 @@
     "answer": [
       "B"
     ],
-    "explanation": null,
+    "explanation": "By the no-slip boundary condition for a viscous fluid in contact with a solid surface, the fluid layer immediately adjacent to the plate has zero relative velocity with respect to the plate. Since the plate moves at $0.01\\text{ m/s}$, the fluid velocity at the fluid–plate interface is also $0.01\\text{ m/s}$. Hence, option (B) is correct.",
     "verificationStatus": "verified",
     "source": {
       "pdf": "/papers/2012.pdf",
@@ -326,7 +326,7 @@
     "answer": [
       "D"
     ],
-    "explanation": null,
+    "explanation": "The liquid metal at $1700\\text{ K}$ loses heat into the surrounding sand mould by conduction, while from the open top surface heat is transferred to the surroundings by both radiation (significant at $1700\\text{ K}$) and natural convection. Thus, all three modes—radiation, conduction, and convection—are involved. Hence, option (D) is correct.",
     "verificationStatus": "verified",
     "source": {
       "pdf": "/papers/2012.pdf",
@@ -368,7 +368,7 @@
     "answer": [
       "A"
     ],
-    "explanation": null,
+    "explanation": "Vacancies increase configurational entropy sufficiently to minimize the Gibbs free energy $G = H - TS$ at any temperature $T > 0\\text{ K}$, making them thermodynamically stable equilibrium defects. Dislocations, stacking faults, and grain boundaries have formation energies far larger than their entropy contribution and are non-equilibrium defects. Hence, option (A) is correct.",
     "verificationStatus": "verified",
     "source": {
       "pdf": "/papers/2012.pdf",
@@ -410,7 +410,7 @@
     "answer": [
       "A"
     ],
-    "explanation": null,
+    "explanation": "Froth flotation separates valuable minerals from gangue based on differences in surface wettability (hydrophobicity). Hydrophobic mineral particles attach to rising air bubbles and collect in the froth, while hydrophilic particles remain wetted in the pulp. Hence, option (A) is correct.",
     "verificationStatus": "verified",
     "source": {
       "pdf": "/papers/2012.pdf",
@@ -452,7 +452,7 @@
     "answer": [
       "B"
     ],
-    "explanation": null,
+    "explanation": "In the electrochemical series, iron ($E^\\circ_{\\text{Fe}^{2+}/\\text{Fe}} = -0.44\\text{ V}$) is much less noble than copper ($E^\\circ_{\\text{Cu}^{2+}/\\text{Cu}} = +0.34\\text{ V}$), so scrap iron reduces $\\text{Cu}^{2+}$ from acidic $\\text{CuSO}_4$ solution via cementation ($\\text{Cu}^{2+} + \\text{Fe} \\rightarrow \\text{Cu} + \\text{Fe}^{2+}$). Silver is more noble than Cu, carbon does not reduce $\\text{Cu}^{2+}$ in aqueous solution, and lead passivates by forming insoluble $\\text{PbSO}_4$. Hence, option (B) is correct.",
     "verificationStatus": "verified",
     "source": {
       "pdf": "/papers/2012.pdf",
@@ -494,7 +494,7 @@
     "answer": [
       "C"
     ],
-    "explanation": null,
+    "explanation": "Nodulizing, briquetting, and pelletizing are agglomeration (size-enlargement) processes that bind fine ore particles into larger compacts. Roasting is a thermal chemical treatment (heating ore in air/oxygen to oxidize sulphides or drive off volatiles), not an agglomeration process. Hence, option (C) is correct.",
     "verificationStatus": "verified",
     "source": {
       "pdf": "/papers/2012.pdf",
@@ -536,7 +536,7 @@
     "answer": [
       "D"
     ],
-    "explanation": null,
+    "explanation": "During oxygen blowing in an LD converter, silicon has the highest thermodynamic affinity for oxygen among the dissolved hot-metal impurities at steelmaking temperatures. Consequently, silicon oxidizes first to $\\text{SiO}_2$ during the initial stage of the blow before major decarburization begins. Hence, option (D) is correct.",
     "verificationStatus": "verified",
     "source": {
       "pdf": "/papers/2012.pdf",
@@ -578,7 +578,7 @@
     "answer": [
       "A"
     ],
-    "explanation": null,
+    "explanation": "Dendritic growth in a pure metal requires a negative temperature gradient in the liquid ahead of the solid–liquid interface (thermal undercooling) so that latent heat of fusion can be conducted into the liquid. Since the interface is at the melting temperature, the temperature decreases from the interface into the liquid. Hence, option (A) is correct.",
     "verificationStatus": "verified",
     "source": {
       "pdf": "/papers/2012.pdf",
@@ -620,7 +620,7 @@
     "answer": [
       "B"
     ],
-    "explanation": null,
+    "explanation": "Given $2\\theta = 78^\\circ$ ($\\theta = 39^\\circ$), $\\lambda = 0.154\\text{ nm}$, and $\\{311\\}$ planes, Bragg's law gives the interplanar spacing:\n$$d_{311} = \\frac{\\lambda}{2\\sin\\theta} = \\frac{0.154}{2\\sin 39^\\circ} = \\frac{0.154}{2 \\times 0.6293} \\approx 0.1224\\text{ nm}$$\nFor a cubic lattice, $a = d_{hkl}\\sqrt{h^2 + k^2 + l^2} = 0.1224\\sqrt{3^2 + 1^2 + 1^2} = 0.1224\\sqrt{11} \\approx 0.406\\text{ nm} \\approx 0.4\\text{ nm}$. Hence, option (B) is correct.",
     "verificationStatus": "verified",
     "source": {
       "pdf": "/papers/2012.pdf",
@@ -662,7 +662,7 @@
     "answer": [
       "B"
     ],
-    "explanation": null,
+    "explanation": "In any crystal lattice, the interplanar spacing $d_{hkl}$ is the reciprocal of the magnitude of the reciprocal lattice vector $\\mathbf{g}_{hkl}$. Scaling the Miller indices by an integer $n$ scales $\\mathbf{g}_{nh\\,nk\\,nl} = n\\mathbf{g}_{hkl}$, so:\n$$d_{nh\\,nk\\,nl} = \\frac{d_{hkl}}{n} = \\frac{d}{n}$$\nHence, option (B) is correct.",
     "verificationStatus": "verified",
     "source": {
       "pdf": "/papers/2012.pdf",
@@ -704,7 +704,7 @@
     "answer": [
       "C"
     ],
-    "explanation": null,
+    "explanation": "In pure metals, carrier concentration is essentially constant and higher temperature increases lattice phonon scattering, causing resistivity $\\rho_m$ to increase. In intrinsic semiconductors, higher temperature exponentially increases charge carrier concentration ($n_i \\propto e^{-E_g/2kT}$), which dominates over increased scattering and causes resistivity $\\rho_s$ to decrease. Hence, option (C) is correct.",
     "verificationStatus": "verified",
     "source": {
       "pdf": "/papers/2012.pdf",
@@ -746,7 +746,7 @@
     "answer": [
       "B"
     ],
-    "explanation": null,
+    "explanation": "Since interatomic force and potential energy are related by $F = -\\frac{dU}{dr}$, at the equilibrium interatomic spacing $r_0$ the attractive and repulsive forces balance ($F = 0$), which corresponds to $\\frac{dU}{dr} = 0$ and a minimum in potential energy $U$ ($\\frac{d^2U}{dr^2} > 0$). Hence, option (B) is correct.",
     "verificationStatus": "verified",
     "source": {
       "pdf": "/papers/2012.pdf",
@@ -788,7 +788,7 @@
     "answer": [
       "D"
     ],
-    "explanation": null,
+    "explanation": "Yield strength, ultimate tensile strength, and ductility are structure-sensitive properties strongly affected by grain size, dislocation density, and phase morphology altered during heat treatment. Elastic modulus is a structure-insensitive property governed primarily by interatomic bond stiffness and crystal structure, so it cannot be significantly changed by heat treatment. Hence, option (D) is correct.",
     "verificationStatus": "verified",
     "source": {
       "pdf": "/papers/2012.pdf",
@@ -838,7 +838,7 @@
     "answer": [
       "A"
     ],
-    "explanation": null,
+    "explanation": "From the attached figure, the unit dislocation has Burgers vector $\\mathbf{b} = \\frac{a}{2}[1\\bar{1}0]$. Checking vector conservation $\\mathbf{b} = \\mathbf{b}_1 + \\mathbf{b}_2$:\n$$\\frac{a}{6}[2\\bar{1}1] + \\frac{a}{6}[1\\bar{2}\\bar{1}] = \\frac{a}{6}[3\\bar{3}0] = \\frac{a}{2}[1\\bar{1}0]$$\nBy Frank's rule, $b^2 = \\frac{a^2}{2}$ while $b_1^2 + b_2^2 = \\frac{6a^2}{36} + \\frac{6a^2}{36} = \\frac{a^2}{3} < \\frac{a^2}{2}$, so the dissociation is energetically favourable (the other options do not sum to $\\frac{a}{2}[1\\bar{1}0]$). Hence, option (A) is correct.",
     "verificationStatus": "verified",
     "source": {
       "pdf": "/papers/2012.pdf",
@@ -888,7 +888,7 @@
     "answer": [
       "C"
     ],
-    "explanation": null,
+    "explanation": "Under the iso-stress condition perpendicular to the fibre direction, both matrix and fibres carry the same stress ($\\sigma_C = \\sigma_m = \\sigma_f = \\sigma$), while the composite strain is the volume-weighted sum $\\varepsilon_C = (1 - f)\\varepsilon_m + f\\varepsilon_f$. Substituting $\\varepsilon = \\sigma / E$ yields the inverse rule of mixtures:\n$$\\frac{1}{E_C} = \\frac{1 - f}{E_m} + \\frac{f}{E_f}$$\nHence, option (C) is correct.",
     "verificationStatus": "verified",
     "source": {
       "pdf": "/papers/2012.pdf",
@@ -930,7 +930,7 @@
     "answer": [
       "D"
     ],
-    "explanation": null,
+    "explanation": "Arc welding, gas welding, and resistance welding are fusion welding processes that rely on localized melting of the base metals to form a joint. Friction stir welding is a solid-state joining process in which frictional heat from a rotating tool plasticizes the metal without melting. Hence, option (D) is correct.",
     "verificationStatus": "verified",
     "source": {
       "pdf": "/papers/2012.pdf",
@@ -1015,7 +1015,7 @@
     "answer": [
       "C"
     ],
-    "explanation": null,
+    "explanation": "A riser acts as a molten metal reservoir that feeds liquid into the casting to compensate for solidification shrinkage. Therefore, the riser must be designed (with a larger volume-to-surface-area ratio) so that the melt in the riser solidifies after the casting solidifies. Hence, option (C) is correct.",
     "verificationStatus": "verified",
     "source": {
       "pdf": "/papers/2012.pdf",
@@ -1057,7 +1057,7 @@
     "answer": [
       "D"
     ],
-    "explanation": null,
+    "explanation": "Industrial radiography passes X-rays or gamma rays through a specimen onto a film or detector. Variations in material thickness or internal defects (such as pores or inclusions) change the local X-ray attenuation/absorption ($I = I_0 e^{-\\mu x}$), producing contrast on the radiograph. Hence, option (D) is correct.",
     "verificationStatus": "verified",
     "source": {
       "pdf": "/papers/2012.pdf",
@@ -1099,7 +1099,7 @@
     "answer": [
       "D"
     ],
-    "explanation": null,
+    "explanation": "Let $f(x) = x^2(1 - x)^2 = (x - x^2)^2$. Differentiating gives $f'(x) = 2(x - x^2)(1 - 2x)$, which equals $0$ at $x = 0.5$. The second derivative is $f''(x) = 2(1 - 2x)^2 - 4(x - x^2)$; at $x = 0.5$, $f''(0.5) = 0 - 4(0.25) = -1 < 0$, indicating a local maximum. Hence, option (D) is correct.",
     "verificationStatus": "verified",
     "source": {
       "pdf": "/papers/2012.pdf",
@@ -1141,7 +1141,7 @@
     "answer": [
       "B"
     ],
-    "explanation": null,
+    "explanation": "Matching each vector calculus relation to its physical meaning:\n- $\\operatorname{div}(\\vec{v}) = 0$ is the continuity condition for an **incompressible** flow (P-2).\n- $\\operatorname{curl}(\\operatorname{grad}(f)) = 0$ implies zero vorticity, i.e., an **irrotational** field (Q-1).\n- $\\operatorname{div}(\\operatorname{grad}(f)) = \\nabla^2 f = 0$ is the **Laplace equation** (R-4).\n- $\\vec{v} = \\operatorname{grad}(f)$ defines $f$ as a scalar **potential** (S-3).\nThus, P-2, Q-1, R-4, S-3. Hence, option (B) is correct.",
     "verificationStatus": "verified",
     "source": {
       "pdf": "/papers/2012.pdf",
@@ -1191,7 +1191,7 @@
     "answer": [
       "A"
     ],
-    "explanation": null,
+    "explanation": "Given $T = 400 - 50z\\exp(-t - x^2 - y^2)$, the temperature gradient in the $y$-direction is the partial derivative $\\frac{\\partial T}{\\partial y}$:\n$$\\frac{\\partial T}{\\partial y} = -50z\\exp(-t - x^2 - y^2) \\cdot (-2y) = 100yz\\exp(-t - x^2 - y^2)$$\nHence, option (A) is correct.",
     "verificationStatus": "verified",
     "source": {
       "pdf": "/papers/2012.pdf",
@@ -1241,7 +1241,7 @@
     "answer": [
       "B"
     ],
-    "explanation": null,
+    "explanation": "From the attached figure, the differential equation is $y\\frac{dy}{dx} + x = 0$. Separating variables gives $y\\,dy + x\\,dx = 0$, and integrating yields:\n$$\\frac{y^2}{2} + \\frac{x^2}{2} = C_1 \\implies x^2 + y^2 = R^2$$\nwhich represents a circle centered at the origin. Hence, option (B) is correct.",
     "verificationStatus": "verified",
     "source": {
       "pdf": "/papers/2012.pdf",
@@ -1291,7 +1291,7 @@
     "answer": [
       "A"
     ],
-    "explanation": null,
+    "explanation": "For a thin planar source of material B of total amount $m$ per unit cross-sectional area placed at $x = 0$ between two long (semi-infinite) rods of A, solving Fick's second law $\\frac{\\partial c_B}{\\partial t} = D\\frac{\\partial^2 c_B}{\\partial x^2}$ subject to $\\int_{-\\infty}^{\\infty} c_B(x,t)\\,dx = m$ gives the Gaussian thin-film solution:\n$$c_B(x,t) = \\frac{m}{2\\sqrt{\\pi D t}}\\exp\\left(-\\frac{x^2}{4Dt}\\right)$$\n(Note: the attached figure `q30_bar.webp` is cropped and omits the expression options, but this standard thin-film profile corresponds to official key (A).)",
     "verificationStatus": "verified",
     "source": {
       "pdf": "/papers/2012.pdf",
@@ -1333,7 +1333,7 @@
     "answer": [
       "A"
     ],
-    "explanation": null,
+    "explanation": "Matching each principle to the corresponding corrosion term:\n- Electrode polarization produces a potential shift known as **over voltage** (P-3).\n- Passivity results from a protective **surface oxide film** (Q-4).\n- Selective leaching in brass is **dezincification** (R-1).\n- Grain boundary precipitation (e.g., chromium carbides) causes **intergranular attack** (S-2).\nThus, P-3, Q-4, R-1, S-2. Hence, option (A) is correct.",
     "verificationStatus": "verified",
     "source": {
       "pdf": "/papers/2012.pdf",
@@ -1375,7 +1375,7 @@
     "answer": [
       "C"
     ],
-    "explanation": null,
+    "explanation": "Evaluating each statement:\n- **P (True):** The Standard Hydrogen Electrode (SHE) is the primary reference ($E^\\circ = 0\\text{ V}$) for redox potentials.\n- **Q (True):** Activation polarization arises from slow reaction steps at the metal–electrolyte interface.\n- **R (False):** Pourbaix (potential–pH) diagrams are purely thermodynamic and predict immunity, passivity, or corrosion domains, not corrosion rates.\n- **S (True):** Active metals such as magnesium serve as sacrificial anodes in cathodic protection.\nThus, P, Q, and S are correct. Hence, option (C) is correct.",
     "verificationStatus": "verified",
     "source": {
       "pdf": "/papers/2012.pdf",
@@ -1417,7 +1417,7 @@
     "answer": [
       "B"
     ],
-    "explanation": null,
+    "explanation": "Using the Arrhenius equation $\\ln\\left(\\frac{k_2}{k_1}\\right) = \\frac{E_a}{R}\\left(\\frac{1}{T_1} - \\frac{1}{T_2}\\right)$ with $E_a = 8314\\text{ J/mol}$, $R = 8.314\\text{ J/(mol}\\cdot\\text{K)}$, $T_1 = 300\\text{ K}$, and $\\frac{k_2}{k_1} = 3$:\n$$\\ln 3 = \\frac{8314}{8.314}\\left(\\frac{1}{300} - \\frac{1}{T_2}\\right) \\implies 1.0986 = 1000\\left(\\frac{1}{300} - \\frac{1}{T_2}\\right)$$\n$$\\frac{1}{T_2} = 0.003333 - 0.001099 = 0.002235\\text{ K}^{-1} \\implies T_2 \\approx 447.5\\text{ K}$$\nHence, option (B) is correct.",
     "verificationStatus": "verified",
     "source": {
       "pdf": "/papers/2012.pdf",
@@ -1459,7 +1459,7 @@
     "answer": [
       "D"
     ],
-    "explanation": null,
+    "explanation": "Matching the metallurgical processes to their objectives:\n- Vacuum Arc Degassing (VAD) is a **secondary steel making** refining process (P-2).\n- LD (Linz–Donawitz) is a **primary steel making** process (Q-4).\n- COREX is a **direct smelting** (smelting-reduction) ironmaking process (R-3).\n- Blast Furnace is the conventional **primary iron making** process (S-1).\nThus, P-2, Q-4, R-3, S-1. Hence, option (D) is correct.",
     "verificationStatus": "verified",
     "source": {
       "pdf": "/papers/2012.pdf",
@@ -1501,7 +1501,7 @@
     "answer": [
       "D"
     ],
-    "explanation": null,
+    "explanation": "For $\\text{FeO}(s) + \\text{CO}(g) = \\text{Fe}(s) + \\text{CO}_2(g)$, taking unit activities for pure solids gives $K = \\frac{p_{\\text{CO}_2}}{p_{\\text{CO}}}$. Using $\\Delta G^\\circ = -RT\\ln K$ at $T = 1173\\text{ K}$:\n$$8120 = -(8.314)(1173)\\ln\\left(\\frac{p_{\\text{CO}_2}}{p_{\\text{CO}}}\\right) \\implies \\ln\\left(\\frac{p_{\\text{CO}}}{p_{\\text{CO}_2}}\\right) = \\frac{8120}{9752.3} \\approx 0.8326$$\n$$\\frac{p_{\\text{CO}}}{p_{\\text{CO}_2}} = e^{0.8326} \\approx 2.30$$\nHence, option (D) is correct.",
     "verificationStatus": "verified",
     "source": {
       "pdf": "/papers/2012.pdf",
@@ -1551,7 +1551,7 @@
     "answer": [
       "B"
     ],
-    "explanation": null,
+    "explanation": "Taking a $100\\text{ g}$ basis of slag, the molar masses are $M_{\\text{CaO}} = 56$, $M_{\\text{SiO}_2} = 60$, $M_{\\text{Al}_2\\text{O}_3} = 102$, and $M_{\\text{MgO}} = 40\\text{ g/mol}$. The moles are $n_{\\text{CaO}} = \\frac{55}{56} = 0.9821$, $n_{\\text{SiO}_2} = \\frac{20}{60} = 0.3333$, $n_{\\text{Al}_2\\text{O}_3} = \\frac{15}{102} = 0.1471$, and $n_{\\text{MgO}} = \\frac{10}{40} = 0.2500$, giving $n_{\\text{total}} = 1.7125\\text{ mol}$ and mole fractions $X_{\\text{CaO}} = 0.5735$, $X_{\\text{MgO}} = 0.1460$, $X_{\\text{Al}_2\\text{O}_3} = 0.0859$, $X_{\\text{SiO}_2} = 0.1946$. From the formula in the attached figure at $T = 1900\\text{ K}$:\n$$\\log_{10} C_S = 3.44(0.5735 + 0.1(0.1460) - 0.8(0.0859) - 0.1946) - \\frac{9894}{1900} + 2.05$$\n$$\\log_{10} C_S = 3.44(0.3248) - 5.2074 + 2.05 = -2.040 \\implies C_S = 10^{-2.040} \\approx 0.0091 \\approx 0.009$$\nHence, option (B) is correct.",
     "verificationStatus": "verified",
     "source": {
       "pdf": "/papers/2012.pdf",
@@ -1636,7 +1636,7 @@
     "answer": [
       "A"
     ],
-    "explanation": null,
+    "explanation": "Evaluating each statement:\n- **P (True):** Peirce–Smith (Bessemer-type) converters oxidize FeS and $\\text{Cu}_2\\text{S}$ in copper matte to blister copper.\n- **Q (False):** The Mond process refines nickel using carbon monoxide ($\\text{CO}$) to form volatile $\\text{Ni(CO)}_4$, not $\\text{H}_2$.\n- **R (True):** Roasted $\\text{ZnS}$ concentrates (sinter) can be smelted in an Imperial Smelting blast furnace.\n- **S (True):** Magnesium is produced commercially (Dow process) by precipitating $\\text{Mg(OH)}_2$ from seawater, converting it to $\\text{MgCl}_2$, and electrolyzing molten $\\text{MgCl}_2$.\nThus, P, R, and S are correct. Hence, option (A) is correct.",
     "verificationStatus": "verified",
     "source": {
       "pdf": "/papers/2012.pdf",
@@ -1678,7 +1678,7 @@
     "answer": [
       "C"
     ],
-    "explanation": null,
+    "explanation": "Matching steel phases to their crystal structures:\n- Martensite has a body-centered tetragonal (**bct**) structure (P-3).\n- Cementite ($\\text{Fe}_3\\text{C}$) has an **orthorhombic** crystal structure (Q-4).\n- Austenite ($\\gamma$-Fe) has an **fcc** crystal structure (R-2).\n- Ferrite ($\\alpha$-Fe) has a **bcc** crystal structure (S-1).\nThus, P-3, Q-4, R-2, S-1. Hence, option (C) is correct.",
     "verificationStatus": "verified",
     "source": {
       "pdf": "/papers/2012.pdf",
@@ -1720,7 +1720,7 @@
     "answer": [
       "A"
     ],
-    "explanation": null,
+    "explanation": "Severity of quench ($H$-value) increases with faster heat extraction from the hot metal surface: oil quenching (P) is mildest due to lower thermal conductivity and boiling characteristics, still water (Q) is faster, agitated water (R) disrupts the vapour blanket to accelerate cooling, and brine (S) gives the most severe quench as salt precipitation violently breaks the vapour film. Thus, $P < Q < R < S$. Hence, option (A) is correct.",
     "verificationStatus": "verified",
     "source": {
       "pdf": "/papers/2012.pdf",
@@ -1762,7 +1762,7 @@
     "answer": [
       "D"
     ],
-    "explanation": null,
+    "explanation": "Greater cold work increases stored strain energy and lowers recrystallization temperature (A is true). Greater prior recovery or working at a higher temperature reduces retained stored energy, raising recrystallization temperature (B and C are true). However, a finer initial grain size provides more grain-boundary nucleation sites and higher work hardening, which **lowers** (not raises) the recrystallization temperature. Thus, statement (D) is NOT correct.",
     "verificationStatus": "verified",
     "source": {
       "pdf": "/papers/2012.pdf",
@@ -1812,7 +1812,7 @@
     "answer": [
       "A"
     ],
-    "explanation": null,
+    "explanation": "Resolving the horizontal components of the interfacial tensions at the triple junction shown in the attached figure gives Young's equation:\n$$\\gamma_{\\alpha\\delta} = \\gamma_{\\beta\\delta} + \\gamma_{\\alpha\\beta}\\cos\\theta \\implies \\cos\\theta = \\frac{\\gamma_{\\alpha\\delta} - \\gamma_{\\beta\\delta}}{\\gamma_{\\alpha\\beta}}$$\nTherefore, $\\theta = \\cos^{-1}\\left(\\frac{\\gamma_{\\alpha\\delta} - \\gamma_{\\beta\\delta}}{\\gamma_{\\alpha\\beta}}\\right)$. Hence, option (A) is correct.",
     "verificationStatus": "verified",
     "source": {
       "pdf": "/papers/2012.pdf",
@@ -1854,7 +1854,7 @@
     "answer": [
       "C"
     ],
-    "explanation": null,
+    "explanation": "Matching each mechanical phenomenon to its governing mechanism:\n- Fatigue crack initiation occurs by **slip band extrusion and intrusion** (P-2).\n- High-temperature creep involves **grain boundary sliding** (Q-1).\n- Strain hardening arises from **dislocation interaction** and tangling (R-4).\n- The yield point phenomenon in low-carbon steel is caused by interstitial pinning via **Cottrell atmospheres** (S-3).\nThus, P-2, Q-1, R-4, S-3. Hence, option (C) is correct.",
     "verificationStatus": "verified",
     "source": {
       "pdf": "/papers/2012.pdf",
@@ -1896,7 +1896,7 @@
     "answer": [
       "C"
     ],
-    "explanation": null,
+    "explanation": "By Griffith's brittle fracture criterion, fracture stress scales inversely with the square root of crack length: $\\sigma_f \\propto \\frac{1}{\\sqrt{c}}$. Increasing the crack length from $c_1 = 1\\text{ }\\mu\\text{m}$ to $c_2 = 4\\text{ }\\mu\\text{m}$ gives:\n$$\\sigma_{f2} = \\sigma_{f1}\\sqrt{\\frac{c_1}{c_2}} = 200\\sqrt{\\frac{1}{4}} = 100\\text{ MPa}$$\nHence, option (C) is correct.",
     "verificationStatus": "verified",
     "source": {
       "pdf": "/papers/2012.pdf",
@@ -1938,7 +1938,7 @@
     "answer": [
       "B"
     ],
-    "explanation": null,
+    "explanation": "Note that in the actual GATE 2012 paper, the constitutive relation is $\\sigma = 100(\\dot{\\varepsilon})^{0.1}\\text{ MPa}$ (the `1.0` exponent in the extracted JSON text is a formatting/OCR artifact). For extrusion from $D_0 = 10\\text{ cm}$ to $D_f = 5\\text{ cm}$ at ram speed $v_0 = 2\\text{ cm/s}$, the extrusion ratio is $R = (10/5)^2 = 4$ ($\\varepsilon = \\ln 4 \\approx 1.386$). Using the mean extrusion strain-rate estimate $\\dot{\\varepsilon} = \\frac{6v_0 D_0^2 \\tan\\alpha}{D_0^3 - D_f^3}\\ln R$ (with typical dead-metal zone semi-angle $\\alpha \\approx 40^\\circ\\text{–}45^\\circ$, giving $\\dot{\\varepsilon} \\approx 1.6\\text{–}1.9\\text{ s}^{-1}$), the flow stress is $\\sigma = 100(\\dot{\\varepsilon})^{0.1} \\approx 105\\text{ MPa}$. Hence, option (B) is correct.",
     "verificationStatus": "verified",
     "source": {
       "pdf": "/papers/2012.pdf",
@@ -1980,7 +1980,7 @@
     "answer": [
       "C"
     ],
-    "explanation": null,
+    "explanation": "Applying front and/or back tensile stresses during rolling reduces the vertical roll pressure needed for plastic yielding according to the plane-strain yield criterion ($\\sigma_p - \\sigma_h = 2k$), which lowers the apparent compressive flow resistance in the roll bite and thus decreases the total rolling load. Both Assertion (a) and Reason (r) are true, and (r) is the correct explanation for (a). Hence, option (C) is correct.",
     "verificationStatus": "verified",
     "source": {
       "pdf": "/papers/2012.pdf",
@@ -2022,7 +2022,7 @@
     "answer": [
       "C"
     ],
-    "explanation": null,
+    "explanation": "Matching each defect to its manufacturing process:\n- Cold shut (lap/fold where metal fails to fuse) occurs in **forging** (P-2).\n- Earing (wavy cup rim from planar anisotropy) occurs in **deep drawing** (Q-3).\n- Alligatoring (centreline splitting of a slab) occurs in **rolling** (R-1).\n- Shrinkage porosity occurs during weld-pool solidification in **fusion welding** (S-4).\nThus, P-2, Q-3, R-1, S-4. Hence, option (C) is correct.",
     "verificationStatus": "verified",
     "source": {
       "pdf": "/papers/2012.pdf",
@@ -2064,7 +2064,7 @@
     "answer": [
       "A"
     ],
-    "explanation": null,
+    "explanation": "From the Reynolds number $\\text{Re} = \\frac{\\rho_{\\text{Al}} v (2R)}{\\mu_{\\text{Al}}} = 5 \\times 10^5$, we obtain:\n$$Rv = \\frac{\\text{Re}\\cdot\\mu_{\\text{Al}}}{2\\rho_{\\text{Al}}} = \\frac{(5 \\times 10^5)(1 \\times 10^{-3})}{2 \\times 2360} = 0.10593\\text{ m}^2/\\text{s}$$\nSubstituting into the given force expression with $f = 0.2$:\n$$F = f\\pi R^2 \\frac{\\rho_{\\text{Al}} v^2}{2} = \\frac{0.2\\pi(2360)}{2}(Rv)^2 = 236\\pi(0.10593)^2 \\approx 8.32\\text{ N}$$\nHence, option (A) is correct.",
     "verificationStatus": "verified",
     "source": {
       "pdf": "/papers/2012.pdf",
@@ -2114,7 +2114,7 @@
     "answer": [
       "B"
     ],
-    "explanation": null,
+    "explanation": "For a fine spherical particle in the $\\mu\\text{m}$ range falling in a quiescent bath ($\\text{Re} \\ll 1$), Stokes' law gives the terminal velocity:\n$$v_t = \\frac{g d_p^2 (\\rho_{\\text{steel}} - \\rho_{\\text{Al}})}{18\\mu_{\\text{Al}}} = \\frac{9.81 \\times (7200 - 2360)}{18 \\times 10^{-3}}\\,d_p^2 = \\frac{9.81 \\times 4840}{0.018}\\,d_p^2 \\approx 2.64 \\times 10^6\\,d_p^2\\text{ m/s}$$\nHence, option (B) is correct.",
     "verificationStatus": "verified",
     "source": {
       "pdf": "/papers/2012.pdf",
@@ -2156,7 +2156,7 @@
     "answer": [
       "C"
     ],
-    "explanation": null,
+    "explanation": "From the stress cycle figure (shown in the Common Data diagram attached to Q49), $\\sigma_{\\max} = +50\\text{ MPa}$ and $\\sigma_{\\min} = -100\\text{ MPa}$. The stress ratio $R$ is:\n$$R = \\frac{\\sigma_{\\min}}{\\sigma_{\\max}} = \\frac{-100}{50} = -2$$\nHence, option (C) is correct.",
     "verificationStatus": "verified",
     "source": {
       "pdf": "/papers/2012.pdf",
@@ -2198,7 +2198,7 @@
     "answer": [
       "D"
     ],
-    "explanation": null,
+    "explanation": "From the stress cycle figure (shown in the Common Data diagram attached to Q49), $\\sigma_{\\max} = +50\\text{ MPa}$ and $\\sigma_{\\min} = -100\\text{ MPa}$. The stress amplitude is $\\sigma_a = \\frac{50 - (-100)}{2} = 75\\text{ MPa}$ and the mean stress is $\\sigma_m = \\frac{50 + (-100)}{2} = -25\\text{ MPa}$, giving the amplitude ratio:\n$$A = \\frac{\\sigma_a}{\\sigma_m} = \\frac{75}{-25} = -3$$\nHence, option (D) is correct.",
     "verificationStatus": "verified",
     "source": {
       "pdf": "/papers/2012.pdf",
@@ -2240,7 +2240,7 @@
     "answer": [
       "A"
     ],
-    "explanation": null,
+    "explanation": "For ASTM grain size number $n = 6$, the number of grains per square inch at $100\\times$ magnification is $N = 2^{n-1} = 2^5 = 32\\text{ in}^{-2}$. At $1\\times$, the actual area per grain is:\n$$A_{\\text{grain}} = \\frac{(25400\\text{ }\\mu\\text{m})^2}{32 \\times 100^2} = \\frac{254^2}{32} = 2016.1\\text{ }\\mu\\text{m}^2$$\nThe approximate grain diameter is $d \\approx \\sqrt{A_{\\text{grain}}} = \\sqrt{2016.1} \\approx 44.9\\text{ }\\mu\\text{m} \\approx 45\\text{ }\\mu\\text{m}$. Hence, option (A) is correct.",
     "verificationStatus": "verified",
     "source": {
       "pdf": "/papers/2012.pdf",
@@ -2282,7 +2282,7 @@
     "answer": [
       "B"
     ],
-    "explanation": null,
+    "explanation": "Using the Hall–Petch relation $\\sigma_y = \\sigma_0 + k_y d^{-1/2}$ with $\\sigma_0 = 100\\text{ MPa}$, $k_y = 0.10\\text{ MPa}\\cdot\\text{m}^{1/2}$, and $d = 45\\text{ }\\mu\\text{m} = 45 \\times 10^{-6}\\text{ m}$:\n$$\\sigma_y = 100 + \\frac{0.10}{\\sqrt{45 \\times 10^{-6}}} = 100 + \\frac{100}{6.708} \\approx 100 + 14.9 = 114.9\\text{ MPa} \\approx 115\\text{ MPa}$$\nHence, option (B) is correct.",
     "verificationStatus": "verified",
     "source": {
       "pdf": "/papers/2012.pdf",
@@ -2324,7 +2324,7 @@
     "answer": [
       "B"
     ],
-    "explanation": null,
+    "explanation": "Note that in the actual GATE 2012 paper, the strain-hardening law is $\\sigma = 700\\,\\varepsilon^{0.2}\\text{ MPa}$ (the `2.0` exponent in the extracted JSON text is a formatting/OCR artifact). For a $50\\%$ reduction in area ($r = 0.50$), the true strain is $\\varepsilon = \\ln\\left(\\frac{1}{1 - 0.50}\\right) = \\ln 2 \\approx 0.6931$. Therefore:\n$$\\sigma = 700 \\times (0.6931)^{0.2} \\approx 700 \\times 0.9293 \\approx 650.5\\text{ MPa} \\approx 650\\text{ MPa}$$\nHence, option (B) is correct.",
     "verificationStatus": "verified",
     "source": {
       "pdf": "/papers/2012.pdf",
@@ -2417,7 +2417,7 @@
     "answer": [
       "B"
     ],
-    "explanation": null,
+    "explanation": "Beyond its geographical sense, \"latitude\" means scope for freedom of action or thought. Among the given choices, \"Freedom\" is closest in meaning. Hence, option (B) is correct.",
     "verificationStatus": "verified",
     "source": {
       "pdf": "/papers/2012.pdf",
@@ -2467,7 +2467,7 @@
     "answer": [
       "D"
     ],
-    "explanation": null,
+    "explanation": "\"Nonchalance\" means appearing casually calm and unconcerned. Remaining calm and unruffled despite facing a very serious situation makes \"nonchalance\" the most appropriate word to complete the sentence. Hence, option (D) is correct.",
     "verificationStatus": "verified",
     "source": {
       "pdf": "/papers/2012.pdf",
@@ -2517,7 +2517,7 @@
     "answer": [
       "A"
     ],
-    "explanation": null,
+    "explanation": "In the conditional sentence, \"should take\" expresses the appropriate course of action following \"If the tired soldier wanted to lie down\", whereas \"shall take\" and \"will have taken\" clash with the past/tentative form \"wanted\" and \"should have taken\" implies an unfulfilled past obligation. Hence, option (A) is correct.",
     "verificationStatus": "verified",
     "source": {
       "pdf": "/papers/2012.pdf",
@@ -2559,7 +2559,7 @@
     "answer": [
       "D"
     ],
-    "explanation": null,
+    "explanation": "Observing that $1259 + 2062 = 3321$ and applying the law of exponents $a^{m+n} = a^m \\cdot a^n$:\n$$(1.001)^{3321} = (1.001)^{1259} \\times (1.001)^{2062} = 3.52 \\times 7.85 = 27.632 \\approx 27.64$$\n(The slight difference from $27.64$ is due to rounding of the two given values.) Hence, option (D) is correct.",
     "verificationStatus": "verified",
     "source": {
       "pdf": "/papers/2012.pdf",
@@ -2609,7 +2609,7 @@
     "answer": [
       "B"
     ],
-    "explanation": null,
+    "explanation": "After verbs of request or demand such as \"requested that\", standard formal English uses the mandative subjunctive (bare infinitive \"be given\") rather than \"should be given\" (i.e., \"I requested that he be given the driving test...\"). Therefore, part (B) contains the error. Hence, option (B) is correct.",
     "verificationStatus": "verified",
     "source": {
       "pdf": "/papers/2012.pdf",
@@ -2659,7 +2659,7 @@
     "answer": [
       "D"
     ],
-    "explanation": null,
+    "explanation": "From the table in the attached figure, the total monthly budget is $4000 + 1200 + 2000 + 1500 + 1800 = 10500\\text{ Rs.}$ The amount NOT spent on savings is $10500 - 1500 = 9000\\text{ Rs.}$, so the required percentage is:\n$$\\frac{9000}{10500} \\times 100\\% = \\frac{6}{7} \\times 100\\% \\approx 85.7\\% \\approx 86\\%$$\nHence, option (D) is correct.",
     "verificationStatus": "verified",
     "source": {
       "pdf": "/papers/2012.pdf",
@@ -2701,7 +2701,7 @@
     "answer": [
       "A"
     ],
-    "explanation": null,
+    "explanation": "Divide the 8 bags into groups of 3, 3, and 2. In the **first weighing**, compare the two groups of 3: if they balance, the heavier bag is in the group of 2 and a **second weighing** comparing those 2 identifies it; if one group of 3 is heavier, a **second weighing** comparing 1 bag against 1 bag from that group identifies the heavier bag (if they balance, it is the third bag). Thus, a minimum of $2$ weighings suffices. Hence, option (A) is correct.",
     "verificationStatus": "verified",
     "source": {
       "pdf": "/papers/2012.pdf",
@@ -2743,7 +2743,7 @@
     "answer": [
       "A"
     ],
-    "explanation": null,
+    "explanation": "Let $x$ be the number of Rs. $10$ notes and $y$ be the number of Rs. $20$ notes. Then $x + y = 14$ and $10x + 20y = 230 \\implies x + 2y = 23$. Subtracting the first equation from the second gives $y = 9$, so $x = 14 - 9 = 5$. Hence, option (A) is correct.",
     "verificationStatus": "verified",
     "source": {
       "pdf": "/papers/2012.pdf",
@@ -2785,7 +2785,7 @@
     "answer": [
       "A"
     ],
-    "explanation": null,
+    "explanation": "The passage emphasizes that brutal military discipline kept the Roman legions obedient, cohesive, and fighting effectively even under unfavourable conditions. Option (A) accurately summarizes this main point, whereas the remaining options distort or contradict the passage. Hence, option (A) is correct.",
     "verificationStatus": "verified",
     "source": {
       "pdf": "/papers/2012.pdf",
@@ -2827,7 +2827,7 @@
     "answer": [
       "C"
     ],
-    "explanation": null,
+    "explanation": "Let $x, y \\in [0, 60]$ (in minutes after 1 PM) denote the arrival times of A and B. They meet if $|x - y| \\le 15$; the complementary failure region ($|x - y| > 15$) consists of two right triangles of leg $60 - 15 = 45$ in the $60 \\times 60$ sample space:\n$$P(\\text{meet}) = 1 - \\frac{2 \\times \\frac{1}{2}(45)^2}{60^2} = 1 - \\left(\\frac{3}{4}\\right)^2 = 1 - \\frac{9}{16} = \\frac{7}{16}$$\nHence, option (C) is correct.",
     "verificationStatus": "verified",
     "source": {
       "pdf": "/papers/2012.pdf",

@@ -16,7 +16,7 @@
     "answer": [
       "A"
     ],
-    "explanation": null,
+    "explanation": "The word **comprehension** means the ability to grasp or understand something. Among the given options, **understanding** is closest in meaning to comprehension, whereas meaning, concentration, and stability carry different senses. Hence, **(A)** is correct.",
     "verificationStatus": "verified",
     "source": {
       "pdf": "/papers/2014.pdf",
@@ -66,7 +66,7 @@
     "answer": [
       "B"
     ],
-    "explanation": null,
+    "explanation": "The phrase \"One of his biggest ______\" requires a plural countable noun. Since \"ability to forgive\" is a positive moral quality, **virtues** fits both grammatically (plural) and contextually, whereas *vice* and *strength* are singular and *choices* does not match the meaning. Hence, **(B)** is correct.",
     "verificationStatus": "verified",
     "source": {
       "pdf": "/papers/2014.pdf",
@@ -108,7 +108,7 @@
     "answer": [
       "D"
     ],
-    "explanation": null,
+    "explanation": "Rajan was unhappy specifically because Sajan decided to do the project on his own, and Sajan explained that he preferred working independently. This logically implies that Rajan had expected or believed that Sajan and he would work together. Options (A), (B), and (C) make claims not supported by the text. Hence, **(D)** is correct.",
     "verificationStatus": "verified",
     "source": {
       "pdf": "/papers/2014.pdf",
@@ -150,7 +150,7 @@
     "answer": [
       "C"
     ],
-    "explanation": null,
+    "explanation": "Given $y = 5x^2 + 3$, differentiating with respect to $x$ gives $\\frac{dy}{dx} = 10x$. At $(x, y) = (0, 3)$, the slope of the tangent is $\\left.\\frac{dy}{dx}\\right|_{x=0} = 10(0) = 0$. Therefore, the tangent line is $y = 3$, which is parallel to the $x$-axis. Hence, **(C)** is correct.",
     "verificationStatus": "verified",
     "source": {
       "pdf": "/papers/2014.pdf",
@@ -194,7 +194,7 @@
       "max": 1300.0,
       "exact": 1300.0
     },
-    "explanation": null,
+    "explanation": "For a daily production of $Q = 100\\text{ tonnes}$, the total daily cost is:\n\n$$C = 50000 + 800Q = 50000 + 800(100) = \\text{Rs } 130000$$\n\nDividing by the daily production gives the cost per tonne:\n\n$$\\text{Cost per tonne} = \\frac{130000}{100} = 1300\\text{ Rs/tonne}$$",
     "verificationStatus": "verified",
     "source": {
       "pdf": "/papers/2014.pdf",
@@ -218,7 +218,7 @@
     "answer": [
       "D"
     ],
-    "explanation": null,
+    "explanation": "Using alphabetical positions ($A = 1, B = 2, \\dots, Z = 26$, wrapping modulo 26):\n- $\\text{ALRVX}: 1 \\xrightarrow{+11} 12 \\xrightarrow{+6} 18 \\xrightarrow{+4} 22 \\xrightarrow{+2} 24$\n- $\\text{EPVZB}: 5 \\xrightarrow{+11} 16 \\xrightarrow{+6} 22 \\xrightarrow{+4} 26 \\xrightarrow{+2} 2$\n- $\\text{ITZDF}: 9 \\xrightarrow{+11} 20 \\xrightarrow{+6} 26 \\xrightarrow{+4} 4 \\xrightarrow{+2} 6$\n- $\\text{OYEIK}: 15 \\xrightarrow{+10} 25 \\xrightarrow{+6} 5 \\xrightarrow{+4} 9 \\xrightarrow{+2} 11$\n\nIn the first three strings, the consecutive letter steps are $+11, +6, +4, +2$, whereas in **OYEIK** the first step is $+10$. Thus, **OYEIK** is the odd one out, making **(D)** correct.",
     "verificationStatus": "verified",
     "source": {
       "pdf": "/papers/2014.pdf",
@@ -255,20 +255,12 @@
     "topic": "Quantitative & Analytical Aptitude",
     "content": {
       "format": "latex",
-      "text": "Anuj, Bhola, Chandan, Dilip, Eswar and Faisal live on different floors in a six-storeyed building\n(the ground floor is numbered 1, the floor above it 2, and so on). Anuj lives on an even-numbered\nfloor. Bhola does not live on an odd numbered floor. Chandan does not live on any of the floors\nbelow Faisal’s floor. Dilip does not live on floor number 2. Eswar does not live on a floor\nimmediately above or immediately below Bhola. Faisal lives three floors above Dilip. Which of the\nfollowing floor-person combinations is correct?\nAnuj\nBhola\nChandan\nDilip\nEswar\nFaisal",
-      "images": [
-        {
-          "src": "/questions/2014/images/q07_p6_1.webp",
-          "alt": "Diagram for GATE MT 2014 Question 7",
-          "width": 643,
-          "height": 386
-        }
-      ]
+      "text": "Anuj, Bhola, Chandan, Dilip, Eswar and Faisal live on different floors in a six-storeyed building\n(the ground floor is numbered 1, the floor above it 2, and so on). Anuj lives on an even-numbered\nfloor. Bhola does not live on an odd numbered floor. Chandan does not live on any of the floors\nbelow Faisal’s floor. Dilip does not live on floor number 2. Eswar does not live on a floor\nimmediately above or immediately below Bhola. Faisal lives three floors above Dilip. Which of the\nfollowing floor-person combinations is correct?\nAnuj\nBhola\nChandan\nDilip\nEswar\nFaisal"
     },
     "answer": [
       "B"
     ],
-    "explanation": null,
+    "explanation": "Let the floors be numbered 1 (ground) to 6 (top):\n1. Faisal lives three floors above Dilip ($F = D + 3$) and Dilip does not live on floor 2, so $(D, F)$ is either $(1, 4)$ or $(3, 6)$.\n2. Chandan does not live below Faisal's floor ($C > F$), which rules out $F = 6$. Thus, **Dilip = 1** and **Faisal = 4**, leaving Chandan on floor 5 or 6.\n3. Both Anuj and Bhola live on even-numbered floors ($\\{2, 4, 6\\}$). Since floor 4 is occupied by Faisal, Anuj and Bhola occupy floors 2 and 6, which forces **Chandan = 5** and leaves **Eswar = 3**.\n4. Eswar (floor 3) is neither immediately above nor immediately below Bhola, so Bhola cannot be on floor 2. Hence, **Bhola = 6** and **Anuj = 2**.\n\nThe unique floor-person assignment is **Anuj: 2, Bhola: 6, Chandan: 5, Dilip: 1, Eswar: 3, Faisal: 4**, corresponding to **(B)**.",
     "verificationStatus": "verified",
     "source": {
       "pdf": "/papers/2014.pdf",
@@ -312,7 +304,7 @@
       "max": 180.0,
       "exact": 180.0
     },
-    "explanation": null,
+    "explanation": "The sum of the interior angles of a quadrilateral is $360^\\circ$. With the ratio $3:4:5:6$ (total $3+4+5+6 = 18$ parts), each part equals $360^\\circ / 18 = 20^\\circ$, so the quadrilateral's angles are $60^\\circ, 80^\\circ, 100^\\circ, 120^\\circ$. Thus, its smallest angle is $60^\\circ$ and its largest angle is $120^\\circ$.\n\nFor the triangle, the smallest angle is $\\frac{2}{3} \\times 60^\\circ = 40^\\circ$, the largest angle is $2 \\times 40^\\circ = 80^\\circ$, and the remaining (second largest) angle is $180^\\circ - 40^\\circ - 80^\\circ = 60^\\circ$. Therefore, the required sum is $60^\\circ + 120^\\circ = 180^\\circ$.",
     "verificationStatus": "verified",
     "source": {
       "pdf": "/papers/2014.pdf",
@@ -336,7 +328,7 @@
     "answer": [
       "D"
     ],
-    "explanation": null,
+    "explanation": "Let the population of country Y be $N$; then the population of country X is $3N$, and the combined population is $4N$. The number of people taller than 6 ft is:\n\n$$N_{\\text{tall}} = 0.01(3N) + 0.02(N) = 0.05N$$\n\nTaking both countries together, the percentage of people taller than 6 ft is:\n\n$$\\frac{0.05N}{4N} \\times 100\\% = 1.25\\%$$\n\nHence, **(D)** is correct.",
     "verificationStatus": "verified",
     "source": {
       "pdf": "/papers/2014.pdf",
@@ -386,7 +378,7 @@
     "answer": [
       "B"
     ],
-    "explanation": null,
+    "explanation": "From the monthly rainfall chart:\n- **(i) True:** The average rainfall in July (~650 mm) is much greater than in December (~70 mm).\n- **(ii) False:** Only the average, 5th percentile, and 95th percentile are plotted—not yearly extremes—so it cannot be concluded that August rainfall exceeded January rainfall in *every* year.\n- **(iii) True:** The spread between the 5th and 95th percentiles in July ($\\approx 675 - 635 = 40\\text{ mm}$, or ~6% of the mean) is smaller in both absolute and relative terms than in February ($\\approx 90 - 15 = 75\\text{ mm}$, over 100% of the mean), allowing a higher-confidence estimate for July.\n- **(iv) False:** In August, the 5th percentile is ~530 mm, meaning 5% of years lie below ~530 mm (potentially below 500 mm).\n\nThus, **(i) and (iii)** are true, making **(B)** correct.",
     "verificationStatus": "verified",
     "source": {
       "pdf": "/papers/2014.pdf",
@@ -428,7 +420,7 @@
     "answer": [
       "C"
     ],
-    "explanation": null,
+    "explanation": "Dephosphorization in BOF steelmaking occurs via the exothermic slag-metal reaction:\n\n$$2[\\text{P}] + 5(\\text{FeO}) + 3(\\text{CaO}) \\rightleftharpoons (3\\text{CaO}\\cdot\\text{P}_2\\text{O}_5) + 5\\text{Fe}$$\n\nEffective phosphorus removal is favoured by oxidizing conditions (high $\\text{FeO}$ in slag), high basicity (high $\\text{CaO}$), and **lower temperature**. A **higher temperature** shifts this exothermic equilibrium backward and is therefore NOT desirable. Hence, **(C)** is correct.",
     "verificationStatus": "verified",
     "source": {
       "pdf": "/papers/2014.pdf",
@@ -470,7 +462,7 @@
     "answer": [
       "D"
     ],
-    "explanation": null,
+    "explanation": "At high temperatures, creep deformation is accelerated by grain boundary sliding and grain boundary diffusion. Eliminating grain boundaries completely in a **single crystal** Ni-base superalloy removes these failure and deformation paths, imparting the highest creep resistance among the given microstructures. Hence, **(D)** is correct.",
     "verificationStatus": "verified",
     "source": {
       "pdf": "/papers/2014.pdf",
@@ -520,7 +512,7 @@
     "answer": [
       "B"
     ],
-    "explanation": null,
+    "explanation": "For a **Newtonian fluid**, shear stress $\\tau$ is directly proportional to shear strain rate $\\dot{\\gamma}$ according to $\\tau = \\mu\\dot{\\gamma}$, which plots as a straight line passing through the origin. In the given figure, curve **Q** is a straight line through the origin (whereas P is dilatant, R is pseudoplastic, and S is Bingham plastic). Hence, **(B)** is correct.",
     "verificationStatus": "verified",
     "source": {
       "pdf": "/papers/2014.pdf",
@@ -562,7 +554,7 @@
     "answer": [
       "C"
     ],
-    "explanation": null,
+    "explanation": "Dislocation density $\\rho$ is defined as total dislocation line length per unit volume, giving units of $\\text{m}/\\text{m}^3 = \\text{m}^{-2}$. The stress intensity factor $K = Y\\sigma\\sqrt{\\pi a}$ has units of stress multiplied by $\\sqrt{\\text{length}}$, i.e., $\\text{MPa}\\cdot\\text{m}^{1/2}$. Hence, **(C)** is correct.",
     "verificationStatus": "verified",
     "source": {
       "pdf": "/papers/2014.pdf",
@@ -604,7 +596,7 @@
     "answer": [
       "C"
     ],
-    "explanation": null,
+    "explanation": "Intensive properties (such as temperature, pressure, and refractive index) do not depend on the size or mass of the system. **Volume** scales directly with the amount of matter in the system, so it is an extensive property. Hence, **(C)** is correct.",
     "verificationStatus": "verified",
     "source": {
       "pdf": "/papers/2014.pdf",
@@ -646,7 +638,7 @@
     "answer": [
       "C"
     ],
-    "explanation": null,
+    "explanation": "The classical one-dimensional wave equation relates the second spatial derivative to the second time derivative as:\n\n$$\\frac{\\partial^2 f}{\\partial x^2} = \\frac{1}{v^2}\\frac{\\partial^2 f}{\\partial t^2} = A^2\\frac{\\partial^2 f}{\\partial t^2}$$\n\nwhere $v = 1/A$ is the wave speed. Option (A) is Laplace's equation, (B) is the 1D diffusion/heat equation, and (D) is a 2D elliptic PDE. Hence, **(C)** is correct.",
     "verificationStatus": "verified",
     "source": {
       "pdf": "/papers/2014.pdf",
@@ -688,7 +680,7 @@
     "answer": [
       "A"
     ],
-    "explanation": null,
+    "explanation": "**Earing** is the formation of wavy edge projections (\"ears\") along the top rim of a drawn cup during **deep drawing**. It arises from planar anisotropy (directional variation of the plastic strain ratio $r$) in the rolled sheet blank. Hence, **(A)** is correct.",
     "verificationStatus": "verified",
     "source": {
       "pdf": "/papers/2014.pdf",
@@ -730,7 +722,7 @@
     "answer": [
       "B"
     ],
-    "explanation": null,
+    "explanation": "The **Pilling–Bedworth ratio** (PBR) predicts whether a metal oxide scale is protective and is defined as:\n\n$$\\text{PBR} = \\frac{\\text{Volume of oxide formed}}{\\text{Volume of metal consumed}}$$\n\nHence, **(B)** is correct.",
     "verificationStatus": "verified",
     "source": {
       "pdf": "/papers/2014.pdf",
@@ -773,7 +765,7 @@
       "min": 19.95,
       "max": 20.05
     },
-    "explanation": null,
+    "explanation": "Converting the crosshead speed to $\\text{mm/s}$:\n\n$$v = 6\\text{ mm/min} = \\frac{6}{60}\\text{ mm/s} = 0.1\\text{ mm/s}$$\n\nUsing the initial strain rate $\\dot{\\varepsilon}_0 = v / L_0$, the initial gauge length is:\n\n$$L_0 = \\frac{v}{\\dot{\\varepsilon}_0} = \\frac{0.1}{5\\times 10^{-3}} = 20\\text{ mm}$$",
     "verificationStatus": "verified",
     "source": {
       "pdf": "/papers/2014.pdf",
@@ -799,7 +791,7 @@
       "max": 3.0,
       "exact": 3.0
     },
-    "explanation": null,
+    "explanation": "By the multilinearity property of determinants, multiplying all elements of a single row (or column) of a square matrix by a constant $k$ multiplies its determinant by $k$. With $k = 3$, the determinant changes by a factor of $3$.",
     "verificationStatus": "verified",
     "source": {
       "pdf": "/papers/2014.pdf",
@@ -823,7 +815,7 @@
     "answer": [
       "C"
     ],
-    "explanation": null,
+    "explanation": "At room temperature, mercury is a metallic **conductor**. When cooled below its superconducting critical temperature ($T_c \\approx 4.15\\text{ K}$) down to $3\\text{ K}$, its electrical resistance drops to zero and it becomes a **superconductor**. Hence, **(C)** is correct.",
     "verificationStatus": "verified",
     "source": {
       "pdf": "/papers/2014.pdf",
@@ -865,7 +857,7 @@
     "answer": [
       "C"
     ],
-    "explanation": null,
+    "explanation": "**Resilience** is the capacity of a material to absorb energy when deformed elastically and release that energy upon unloading (quantified by the area under the linear elastic region of the stress–strain curve). Toughness, by contrast, measures energy absorbed up to fracture. Hence, **(C)** is correct.",
     "verificationStatus": "verified",
     "source": {
       "pdf": "/papers/2014.pdf",
@@ -907,7 +899,7 @@
     "answer": [
       "B"
     ],
-    "explanation": null,
+    "explanation": "In the **trapezoidal rule**, the integrand $f(x)$ over each subinterval $[x_i, x_{i+1}]$ is approximated by a straight line (a **linear**, first-degree polynomial) joining $(x_i, f(x_i))$ and $(x_{i+1}, f(x_{i+1}))$, forming a trapezoid. Hence, **(B)** is correct.",
     "verificationStatus": "verified",
     "source": {
       "pdf": "/papers/2014.pdf",
@@ -949,7 +941,7 @@
     "answer": [
       "A"
     ],
-    "explanation": null,
+    "explanation": "**Liquid penetrant inspection** relies on capillary action drawing a penetrating liquid into discontinuities open to the surface; therefore, it cannot detect internal (subsurface) cracks. Radiography, ultrasonic testing, and X-ray tomography are volumetric NDT methods capable of detecting internal defects. Hence, **(A)** is correct.",
     "verificationStatus": "verified",
     "source": {
       "pdf": "/papers/2014.pdf",
@@ -991,7 +983,7 @@
     "answer": [
       "A"
     ],
-    "explanation": null,
+    "explanation": "For Mode I fracture, $K_{IC} = Y\\sigma\\sqrt{\\pi a_c}$, so the critical tolerable flaw size is:\n\n$$a_c = \\frac{1}{\\pi}\\left(\\frac{K_{IC}}{Y\\sigma}\\right)^2$$\n\nFor identical components ($Y$) under the same operating stress ($\\sigma$), $a_c \\propto K_{IC}^2$. Since $K_{IC,\\text{X}} > K_{IC,\\text{Y}}$, the component made from alloy X can tolerate a larger flaw size. Hence, **(A)** is correct.",
     "verificationStatus": "verified",
     "source": {
       "pdf": "/papers/2014.pdf",
@@ -1033,7 +1025,7 @@
     "answer": [
       "C"
     ],
-    "explanation": null,
+    "explanation": "**Ilmenite** ($\\text{FeTiO}_3$) is a major ore mineral of titanium. Haematite ($\\text{Fe}_2\\text{O}_3$) and magnetite ($\\text{Fe}_3\\text{O}_4$) are iron ores, while pyrolusite ($\\text{MnO}_2$) is a manganese ore. Hence, **(C)** is correct.",
     "verificationStatus": "verified",
     "source": {
       "pdf": "/papers/2014.pdf",
@@ -1077,7 +1069,7 @@
       "max": 350.0,
       "exact": 350.0
     },
-    "explanation": null,
+    "explanation": "Taking tensile stress as positive and compressive stress as negative, $\\sigma_{\\max} = +400\\text{ MPa}$ and $\\sigma_{\\min} = -300\\text{ MPa}$. The stress amplitude is:\n\n$$\\sigma_a = \\frac{\\sigma_{\\max} - \\sigma_{\\min}}{2} = \\frac{400 - (-300)}{2} = \\frac{700}{2} = 350\\text{ MPa}$$",
     "verificationStatus": "verified",
     "source": {
       "pdf": "/papers/2014.pdf",
@@ -1101,7 +1093,7 @@
     "answer": [
       "A"
     ],
-    "explanation": null,
+    "explanation": "Weld decay in austenitic stainless steels is caused by sensitization, i.e., precipitation of chromium carbides ($\\text{Cr}_{23}\\text{C}_6$) at grain boundaries in the heat-affected zone, leading to chromium depletion and intergranular corrosion. **Reducing carbon content** (e.g., using L-grades like 304L/316L) suppresses carbide formation and prevents weld decay. Hence, **(A)** is correct.",
     "verificationStatus": "verified",
     "source": {
       "pdf": "/papers/2014.pdf",
@@ -1143,7 +1135,7 @@
     "answer": [
       "A"
     ],
-    "explanation": null,
+    "explanation": "The specific grain boundary energy $\\gamma_{gb}$ (energy per unit area of grain boundary) is an intrinsic interfacial property and does not decrease as average grain size increases. Instead, grain growth reduces the total grain boundary area per unit volume, thereby lowering the grain boundary energy *per unit volume* (statement B). Thus, statement **(A)** is incorrect.",
     "verificationStatus": "verified",
     "source": {
       "pdf": "/papers/2014.pdf",
@@ -1185,7 +1177,7 @@
     "answer": [
       "C"
     ],
-    "explanation": null,
+    "explanation": "In the invariant reaction $\\text{liquid}_1 + \\text{solid}_1 \\rightleftharpoons \\text{solid}_2$, a liquid phase and a solid phase react upon cooling to form a new single solid phase. By definition, this is a **peritectic** reaction. Hence, **(C)** is correct.",
     "verificationStatus": "verified",
     "source": {
       "pdf": "/papers/2014.pdf",
@@ -1229,7 +1221,7 @@
       "max": 5.0,
       "exact": 5.0
     },
-    "explanation": null,
+    "explanation": "Arranging the $7$ numbers in ascending order gives:\n\n$$1,\\ 3,\\ 4,\\ 5,\\ 6,\\ 8,\\ 9$$\n\nFor an odd number of observations ($n = 7$), the median is the $\\left(\\frac{7+1}{2}\\right)\\text{th} = 4\\text{th}$ value, which is $5$.",
     "verificationStatus": "verified",
     "source": {
       "pdf": "/papers/2014.pdf",
@@ -1253,7 +1245,7 @@
     "answer": [
       "A"
     ],
-    "explanation": null,
+    "explanation": "**Gas tungsten arc welding** (GTAW / TIG) uses a **non-consumable** tungsten electrode to sustain the arc, with filler metal added separately if required. GMAW, submerged arc welding, and flux-cored arc welding all use continuously fed consumable electrodes. Hence, **(A)** is correct.",
     "verificationStatus": "verified",
     "source": {
       "pdf": "/papers/2014.pdf",
@@ -1295,7 +1287,7 @@
     "answer": [
       "B"
     ],
-    "explanation": null,
+    "explanation": "**Calcium wire injection** is used in secondary ladle metallurgy to modify solid, angular $\\text{Al}_2\\text{O}_3$ inclusions into lower-melting-point globular calcium aluminates and to control sulfide morphology ($\\text{CaS}$), improving castability and mechanical properties. Hence, **(B)** is correct.",
     "verificationStatus": "verified",
     "source": {
       "pdf": "/papers/2014.pdf",
@@ -1345,7 +1337,7 @@
     "answer": [
       "B"
     ],
-    "explanation": null,
+    "explanation": "For any twice continuously differentiable scalar field $\\varphi$, the curl of its gradient is identically zero:\n\n$$\\vec{\\nabla} \\times \\vec{a} = \\vec{\\nabla} \\times (\\vec{\\nabla}\\varphi) = 0$$\n\nHence, **(B)** is correct.",
     "verificationStatus": "verified",
     "source": {
       "pdf": "/papers/2014.pdf",
@@ -1387,7 +1379,7 @@
     "answer": [
       "C"
     ],
-    "explanation": null,
+    "explanation": "In a scanning electron microscope (SEM), characteristic **X-rays** emitted when the primary electron beam excites inner-shell electrons have element-specific energies/wavelengths and intensities proportional to concentration, enabling quantitative elemental analysis via EDS or WDS. Hence, **(C)** is correct.",
     "verificationStatus": "verified",
     "source": {
       "pdf": "/papers/2014.pdf",
@@ -1430,7 +1422,7 @@
       "min": 26.3,
       "max": 26.5
     },
-    "explanation": null,
+    "explanation": "Since powder mass and die cross-sectional area $A$ remain constant during compaction:\n\n$$\\rho_{\\text{apparent}} A h_{\\text{fill}} = \\rho_{\\text{green}} A h_{\\text{green}} \\implies h_{\\text{fill}} = \\frac{\\rho_{\\text{green}}}{\\rho_{\\text{apparent}}}\\,h_{\\text{green}}$$\n\nSubstituting the given values:\n\n$$h_{\\text{fill}} = \\frac{5.5}{2.5} \\times 12 = 2.2 \\times 12 = 26.4\\text{ mm}$$",
     "verificationStatus": "verified",
     "source": {
       "pdf": "/papers/2014.pdf",
@@ -1454,7 +1446,7 @@
     "answer": [
       "C"
     ],
-    "explanation": null,
+    "explanation": "True strain is $\\varepsilon = \\ln\\left(\\frac{L_f}{L_0}\\right) = 0.405$, which gives:\n\n$$\\frac{L_f}{L_0} = e^{0.405} \\approx 1.5 \\implies L_f = 1.5 L_0$$\n\nGiven $\\Delta L = L_f - L_0 = 5\\text{ mm}$, we obtain $0.5 L_0 = 5\\text{ mm} \\implies L_0 = 10\\text{ mm}$, and thus the final gauge length is $L_f = 10 + 5 = 15\\text{ mm}$. Hence, **(C)** is correct.",
     "verificationStatus": "verified",
     "source": {
       "pdf": "/papers/2014.pdf",
@@ -1504,7 +1496,7 @@
     "answer": [
       "D"
     ],
-    "explanation": null,
+    "explanation": "In three-dimensional Cartesian coordinates, the position vector is $\\vec{r} = x\\hat{i} + y\\hat{j} + z\\hat{k}$. Its divergence is:\n\n$$\\vec{\\nabla}\\cdot\\vec{r} = \\frac{\\partial x}{\\partial x} + \\frac{\\partial y}{\\partial y} + \\frac{\\partial z}{\\partial z} = 1 + 1 + 1 = 3$$\n\nHence, **(D)** is correct.",
     "verificationStatus": "verified",
     "source": {
       "pdf": "/papers/2014.pdf",
@@ -1547,7 +1539,7 @@
       "min": 0.46,
       "max": 0.49
     },
-    "explanation": null,
+    "explanation": "At $x_R = 0.6$, the mole fraction of Q is $x_Q = 1 - x_R = 0.4$. Substituting $x_R = 0.6$ into the activity coefficient expression:\n\n$$\\ln\\gamma_Q = 0.6(0.6)^2 - 0.2(0.6)^3 = 0.216 - 0.0432 = 0.1728$$\n\n$$\\gamma_Q = e^{0.1728} \\approx 1.1886$$\n\nTherefore, the activity of Q is:\n\n$$a_Q = \\gamma_Q x_Q = 1.1886 \\times 0.4 \\approx 0.475$$",
     "verificationStatus": "verified",
     "source": {
       "pdf": "/papers/2014.pdf",
@@ -1571,7 +1563,7 @@
     "answer": [
       "B"
     ],
-    "explanation": null,
+    "explanation": "In a binary isomorphous system such as $\\text{Cu–Ni}$, equilibrating any two alloys within the $(\\alpha + L)$ two-phase field at the same temperature $T_1$ places both on the same horizontal tie-line. Thus, both alloys have the **same liquid composition** (given by the intersection of the tie-line with the liquidus), while by the lever rule their **weight fractions of liquid are different** because their overall compositions ($47\\%$ vs. $53\\%\\text{ Ni}$) differ. Hence, **(B)** is correct.",
     "verificationStatus": "verified",
     "source": {
       "pdf": "/papers/2014.pdf",
@@ -1621,7 +1613,7 @@
     "answer": [
       "D"
     ],
-    "explanation": null,
+    "explanation": "From the given dissociation $\\frac{a}{2}[1\\bar{1}0] \\rightarrow \\frac{a}{6}[2\\bar{1}1] + \\frac{a}{6}[1\\bar{2}\\bar{1}]$, a glide partial with Burgers vector $\\mathbf{b} = [uvw]$ lies on the $\\{111\\}$ slip plane $(hkl)$ if $\\mathbf{b}\\cdot\\mathbf{n} = hu + kv + lw = 0$. Checking $(11\\bar{1})$:\n\n$$[2\\bar{1}1]\\cdot(11\\bar{1}) = 2(1) + (-1)(1) + 1(-1) = 0$$\n\n$$[1\\bar{2}\\bar{1}]\\cdot(11\\bar{1}) = 1(1) + (-2)(1) + (-1)(-1) = 0$$\n\nBoth partial dislocations lie on the **$(11\\bar{1})$** plane. Hence, **(D)** is correct.",
     "verificationStatus": "verified",
     "source": {
       "pdf": "/papers/2014.pdf",
@@ -1663,7 +1655,7 @@
     "answer": [
       "C"
     ],
-    "explanation": null,
+    "explanation": "Matching each corrosion type to its classic example:\n- **(P) Galvanic corrosion $\\rightarrow$ (3)** Brass fittings joined with lead-tin solder (dissimilar metals in electrical contact).\n- **(Q) Filiform corrosion $\\rightarrow$ (4)** Painted food can (thread-like under-film corrosion beneath an organic coating).\n- **(R) Stress corrosion cracking $\\rightarrow$ (1)** Season cracking in brass (SCC of cold-worked brass in ammoniacal environments).\n- **(S) Crevice corrosion $\\rightarrow$ (2)** Nut-bolt assembly with gasket (occluded crevice geometry).\n\nThus, P-3, Q-4, R-1, S-2, making **(C)** correct.",
     "verificationStatus": "verified",
     "source": {
       "pdf": "/papers/2014.pdf",
@@ -1706,7 +1698,7 @@
       "min": 951.0,
       "max": 953.0
     },
-    "explanation": null,
+    "explanation": "The complete combustion of methane is:\n\n$$\\text{CH}_4 + 2\\,\\text{O}_2 \\rightarrow \\text{CO}_2 + 2\\,\\text{H}_2\\text{O}$$\n\nAt STP, $1\\text{ m}^3$ of $\\text{CH}_4$ requires $2\\text{ m}^3$ of $\\text{O}_2$, so $100\\text{ m}^3$ of $\\text{CH}_4$ requires $200\\text{ m}^3$ of $\\text{O}_2$. Since air contains $21\\text{ vol.}\\%$ $\\text{O}_2$, the theoretical air volume required is:\n\n$$V_{\\text{air}} = \\frac{200}{0.21} \\approx 952.38\\text{ m}^3$$",
     "verificationStatus": "verified",
     "source": {
       "pdf": "/papers/2014.pdf",
@@ -1731,7 +1723,7 @@
       "min": 2.8,
       "max": 2.9
     },
-    "explanation": null,
+    "explanation": "The net electrorefining reaction transfers copper from the alloy anode ($a_{\\text{Cu}} = 0.8$) to the pure copper cathode ($a_{\\text{Cu}} = 1$) with $n = 2$ and $T = 298\\text{ K}$. Since $E^\\circ_{\\text{cell}} = 0$, the Nernst equation gives:\n\n$$|E_{\\text{cell}}| = \\frac{RT}{nF}\\ln\\left(\\frac{1}{a_{\\text{Cu}}}\\right) = \\frac{8.314 \\times 298}{2 \\times 96500}\\ln\\left(\\frac{1}{0.8}\\right) = 0.012837 \\times 0.22314 \\approx 0.00286\\text{ V} = 2.86\\text{ mV}$$",
     "verificationStatus": "verified",
     "source": {
       "pdf": "/papers/2014.pdf",
@@ -1755,7 +1747,7 @@
     "answer": [
       "D"
     ],
-    "explanation": null,
+    "explanation": "Matching each alloy to its principal constituent elements:\n- **(P) Babbit $\\rightarrow$ (4)** $\\text{Sn–Sb–Cu}$ (tin-base bearing alloy)\n- **(Q) Muntz metal $\\rightarrow$ (3)** $\\text{Cu–Zn}$ (~60Cu–40Zn $\\alpha+\\beta$ brass)\n- **(R) Invar $\\rightarrow$ (1)** $\\text{Fe–Ni}$ (~Fe–36Ni low-expansion alloy)\n- **(S) Inconel $\\rightarrow$ (2)** $\\text{Ni–Cr–Fe}$ (high-temperature nickel-base superalloy)\n\nThus, P-4, Q-3, R-1, S-2, making **(D)** correct.",
     "verificationStatus": "verified",
     "source": {
       "pdf": "/papers/2014.pdf",
@@ -1807,7 +1799,7 @@
       "max": 100.0,
       "exact": 100.0
     },
-    "explanation": null,
+    "explanation": "From the given stress tensor, the normal stress components are $\\sigma_{11} = 100$, $\\sigma_{22} = 125$, and $\\sigma_{33} = 75$. The hydrostatic (mean) stress is one-third of the trace:\n\n$$\\sigma_m = \\frac{\\sigma_{11} + \\sigma_{22} + \\sigma_{33}}{3} = \\frac{100 + 125 + 75}{3} = \\frac{300}{3} = 100$$",
     "verificationStatus": "verified",
     "source": {
       "pdf": "/papers/2014.pdf",
@@ -1833,7 +1825,7 @@
       "max": 2.0,
       "exact": 2.0
     },
-    "explanation": null,
+    "explanation": "According to Sievert's law for a diatomic gas ($\\text{H}_2 \\rightleftharpoons 2[\\text{H}]$), equilibrium hydrogen solubility is proportional to the square root of hydrogen partial pressure:\n\n$$C_{\\text{H}} = K\\sqrt{p_{\\text{H}_2}}$$\n\nIf $p_{\\text{H}_2}$ increases by a factor of $4$, the solubility increases by a factor of $\\sqrt{4} = 2$.",
     "verificationStatus": "verified",
     "source": {
       "pdf": "/papers/2014.pdf",
@@ -1859,7 +1851,7 @@
       "max": 300.0,
       "exact": 300.0
     },
-    "explanation": null,
+    "explanation": "Given principal stresses $\\sigma_1 = 250\\text{ MPa}$, $\\sigma_2 = 50\\text{ MPa}$, and $\\sigma_3 = -50\\text{ MPa}$, the Tresca yield criterion states that yielding begins when the maximum shear stress reaches $\\sigma_y / 2$, i.e.:\n\n$$\\sigma_y = \\sigma_{\\max} - \\sigma_{\\min} = 250 - (-50) = 300\\text{ MPa}$$",
     "verificationStatus": "verified",
     "source": {
       "pdf": "/papers/2014.pdf",
@@ -1883,7 +1875,7 @@
     "answer": [
       "D"
     ],
-    "explanation": null,
+    "explanation": "In vacuum treatment of liquid steel, carbon and oxygen react via $[\\text{C}] + [\\text{O}] \\rightleftharpoons \\text{CO(g)}$, whose equilibrium constant is $K = p_{\\text{CO}}/(a_{\\text{C}} a_{\\text{O}})$. Reducing the partial pressure $p_{\\text{CO}}$ shifts the equilibrium forward, simultaneously removing both oxygen (deoxidation) and carbon (decarburisation). Thus, both Assertion (a) and Reason (r) are true, and (r) is the correct reason for (a). Hence, **(D)** is correct.",
     "verificationStatus": "verified",
     "source": {
       "pdf": "/papers/2014.pdf",
@@ -1926,7 +1918,7 @@
       "min": 4.2,
       "max": 4.3
     },
-    "explanation": null,
+    "explanation": "By Chvorinov's rule for a large slab ($V/A = x$), the solidified layer thickness grows parabolically with time as $x = k\\sqrt{t}$. Therefore:\n\n$$\\frac{x_2}{x_1} = \\sqrt{\\frac{t_2}{t_1}} \\implies x_2 = 3\\sqrt{\\frac{4}{2}} = 3\\sqrt{2} \\approx 4.24\\text{ cm}$$",
     "verificationStatus": "verified",
     "source": {
       "pdf": "/papers/2014.pdf",
@@ -1952,7 +1944,7 @@
       "max": 0.2,
       "exact": 0.2
     },
-    "explanation": null,
+    "explanation": "By Hooke's law, the elastic strain recovered upon complete unloading from $\\sigma = 400\\text{ MPa}$ with $E = 200\\text{ GPa} = 200 \\times 10^3\\text{ MPa}$ is:\n\n$$\\varepsilon_{\\text{el}} = \\frac{\\sigma}{E} = \\frac{400}{200 \\times 10^3} = 0.002 = 0.2\\%$$",
     "verificationStatus": "verified",
     "source": {
       "pdf": "/papers/2014.pdf",
@@ -1971,20 +1963,12 @@
     "topic": "Crystal Structures & Phase Diagrams",
     "content": {
       "format": "latex",
-      "text": "Match the following strengthening methods (Group I) in metallic alloys with typical mechanisms\nresponsible (Group II) for them.\n\nGroup I | Group II\n(P) Grain size strengthening | (1) Orowan looping\n(Q) Work hardening | (2) Suzuki interaction\n(R) Dispersion strengthening | (3) Lomer-Cottrell barrier\n(S) Solid solution hardening | (4) Dislocation pileup at grain boundaries",
-      "images": [
-        {
-          "src": "/questions/2014/images/q52_p13_1.webp",
-          "alt": "Diagram for GATE MT 2014 Question 52",
-          "width": 537,
-          "height": 319
-        }
-      ]
+      "text": "Match the following strengthening methods (Group I) in metallic alloys with typical mechanisms\nresponsible (Group II) for them.\n\nGroup I | Group II\n(P) Grain size strengthening | (1) Orowan looping\n(Q) Work hardening | (2) Suzuki interaction\n(R) Dispersion strengthening | (3) Lomer-Cottrell barrier\n(S) Solid solution hardening | (4) Dislocation pileup at grain boundaries"
     },
     "answer": [
       "C"
     ],
-    "explanation": null,
+    "explanation": "Matching each strengthening mechanism with its physical origin:\n- **(P) Grain size strengthening $\\rightarrow$ (4)** Dislocation pileup at grain boundaries (Hall–Petch effect).\n- **(Q) Work hardening $\\rightarrow$ (3)** Lomer–Cottrell barrier (sessile dislocation locks formed during intersecting slip).\n- **(R) Dispersion strengthening $\\rightarrow$ (1)** Orowan looping (dislocations bowing around non-shearable particles).\n- **(S) Solid solution hardening $\\rightarrow$ (2)** Suzuki interaction (solute segregation to stacking faults).\n\nThus, P-4, Q-3, R-1, S-2, making **(C)** correct.",
     "verificationStatus": "verified",
     "source": {
       "pdf": "/papers/2014.pdf",
@@ -2026,7 +2010,7 @@
     "answer": [
       "B"
     ],
-    "explanation": null,
+    "explanation": "Matching each metallurgical operation with its process category:\n- **(P) Blast Furnace Ironmaking $\\rightarrow$ (3)** Smelting (carbothermic reduction of iron ore to liquid hot metal).\n- **(Q) BOF Steelmaking $\\rightarrow$ (1)** Refining (oxidative removal of impurities such as C, Si, Mn, and P).\n- **(R) Hall–Heroult Process $\\rightarrow$ (2)** Electrolysis (fused-salt electrolytic reduction of $\\text{Al}_2\\text{O}_3$ in cryolite).\n- **(S) Bayer Process $\\rightarrow$ (4)** Leaching (caustic hydrometallurgical extraction of alumina from bauxite).\n\nThus, P-3, Q-1, R-2, S-4, making **(B)** correct.",
     "verificationStatus": "verified",
     "source": {
       "pdf": "/papers/2014.pdf",
@@ -2068,7 +2052,7 @@
     "answer": [
       "A"
     ],
-    "explanation": null,
+    "explanation": "Assertion (a) is true because peak aging time is defined as the aging duration at which hardness reaches its maximum. However, Reason (r) is false: peak hardness in $\\text{Al–4 wt.}\\%\\text{ Cu}$ is produced by fine, coherent/semi-coherent metastable $\\theta''$ and $\\theta'$ precipitates, whereas formation of the equilibrium incoherent $\\theta$ ($\\text{CuAl}_2$) phase corresponds to **overaging** and a drop in hardness. Hence, **(A)** is correct.",
     "verificationStatus": "verified",
     "source": {
       "pdf": "/papers/2014.pdf",
@@ -2120,7 +2104,7 @@
       "max": 5.0,
       "exact": 5.0
     },
-    "explanation": null,
+    "explanation": "Under steady-state 1D conduction through two layers of equal thickness $L$ in series, the heat flux $q$ is the same across both layers:\n\n$$q = k_1\\frac{T_1 - T_2}{L} = k_2\\frac{T_2 - T_3}{L}$$\n\nGiven $k_2 / k_1 = 10$ and $T_1 - T_2 = 50\\text{ K}$:\n\n$$T_2 - T_3 = \\frac{k_1}{k_2}(T_1 - T_2) = \\frac{1}{10} \\times 50 = 5\\text{ K}$$",
     "verificationStatus": "verified",
     "source": {
       "pdf": "/papers/2014.pdf",
@@ -2144,7 +2128,7 @@
     "answer": [
       "C"
     ],
-    "explanation": null,
+    "explanation": "In gas tungsten arc welding of aluminium alloys, direct current reverse polarity (DCRP, electrode positive) causes heavy positive ions to bombard the workpiece (cathode), breaking up and dispersing the refractory $\\text{Al}_2\\text{O}_3$ surface oxide film via cathodic cleaning. Thus, both Assertion (a) and Reason (r) are true, and (r) is the reason for (a). Hence, **(C)** is correct.",
     "verificationStatus": "verified",
     "source": {
       "pdf": "/papers/2014.pdf",
@@ -2186,7 +2170,7 @@
     "answer": [
       "B"
     ],
-    "explanation": null,
+    "explanation": "Matching each element to its room-temperature crystal structure:\n- **(P) Tungsten $\\rightarrow$ (3)** BCC\n- **(Q) Nickel $\\rightarrow$ (4)** FCC\n- **(R) Magnesium $\\rightarrow$ (1)** HCP\n- **(S) Polonium $\\rightarrow$ (2)** Simple cubic ($\\alpha$-Po)\n\nThus, P-3, Q-4, R-1, S-2, making **(B)** correct.",
     "verificationStatus": "verified",
     "source": {
       "pdf": "/papers/2014.pdf",
@@ -2229,7 +2213,7 @@
       "min": 2.3,
       "max": 2.38
     },
-    "explanation": null,
+    "explanation": "Aluminium has an FCC crystal structure, so its lattice parameter is $a = 2\\sqrt{2}\\,R$. The interplanar spacing of $(111)$ planes is:\n\n$$d_{111} = \\frac{a}{\\sqrt{1^2 + 1^2 + 1^2}} = \\frac{2\\sqrt{2}\\,R}{\\sqrt{3}} = \\sqrt{\\frac{8}{3}} \\times 1.431\\text{ Å} \\approx 2.337\\text{ Å}$$",
     "verificationStatus": "verified",
     "source": {
       "pdf": "/papers/2014.pdf",
@@ -2254,7 +2238,7 @@
       "min": 35.0,
       "max": 36.0
     },
-    "explanation": null,
+    "explanation": "The ideal plastic work of deformation per unit volume is obtained by integrating the flow stress over true strain from $0$ to $\\varepsilon = 0.3$:\n\n$$W_p = \\int_0^{0.3} 200\\,\\varepsilon^{0.25}\\,d\\varepsilon = 200\\left[\\frac{\\varepsilon^{1.25}}{1.25}\\right]_0^{0.3} = 160\\,(0.3)^{1.25} \\approx 35.52\\text{ MPa} = 35.52\\text{ MJ/m}^3$$",
     "verificationStatus": "verified",
     "source": {
       "pdf": "/papers/2014.pdf",
@@ -2278,7 +2262,7 @@
     "answer": [
       "C"
     ],
-    "explanation": null,
+    "explanation": "For two phases $\\alpha$ and $\\beta$ containing components $x$ and $y$ to be in thermodynamic (chemical) equilibrium at constant temperature and pressure, the chemical potential of each component must be equal in both phases:\n\n$$\\mu_x^\\alpha = \\mu_x^\\beta \\quad \\text{and} \\quad \\mu_y^\\alpha = \\mu_y^\\beta$$\n\nHence, **(C)** is correct.",
     "verificationStatus": "verified",
     "source": {
       "pdf": "/papers/2014.pdf",
@@ -2320,7 +2304,7 @@
     "answer": [
       "C"
     ],
-    "explanation": null,
+    "explanation": "Silica reduction into pig iron occurs via $(\\text{SiO}_2) + 2\\text{C} \\rightarrow [\\text{Si}] + 2\\text{CO(g)}$, which is strongly endothermic and driven by the activity of $\\text{SiO}_2$ in the slag. Therefore, producing low-silicon pig iron requires a **lower hearth temperature** (to suppress the endothermic reduction) and **higher slag basicity** (to bind $\\text{SiO}_2$ as calcium silicates and reduce $a_{\\text{SiO}_2}$). Hence, **(C)** is correct.",
     "verificationStatus": "verified",
     "source": {
       "pdf": "/papers/2014.pdf",
@@ -2370,7 +2354,7 @@
     "answer": [
       "A"
     ],
-    "explanation": null,
+    "explanation": "The power series $P(x) = \\sum_{n=0}^{\\infty} 4^n x^n = \\sum_{n=0}^{\\infty} (4x)^n$ is a geometric series with common ratio $r = 4x$. It converges absolutely if and only if $|r| < 1$, which gives:\n\n$$|4x| < 1 \\implies |x| < \\frac{1}{4} = 0.25$$\n\nHence, **(A)** is correct.",
     "verificationStatus": "verified",
     "source": {
       "pdf": "/papers/2014.pdf",
@@ -2413,7 +2397,7 @@
       "min": 22380.0,
       "max": 22480.0
     },
-    "explanation": null,
+    "explanation": "Converting temperatures to Kelvin gives $T_1 = 25 + 273 = 298\\text{ K}$ and $T_2 = 700 + 273 = 973\\text{ K}$. Integrating $C_p$ from $T_1$ to $T_2$:\n\n$$\\Delta H = \\int_{298}^{973} (17.49 + 24.77 \\times 10^{-3} T)\\,dT = 17.49(973 - 298) + \\frac{24.77 \\times 10^{-3}}{2}(973^2 - 298^2)$$\n\n$$\\Delta H = 11805.75 + 10625.40 = 22431.15\\text{ J/mol}$$",
     "verificationStatus": "verified",
     "source": {
       "pdf": "/papers/2014.pdf",
@@ -2439,7 +2423,7 @@
       "max": 5.0,
       "exact": 5.0
     },
-    "explanation": null,
+    "explanation": "For $f(x, y) = x^2 + y^2 + xy + x$, the partial derivatives are:\n\n$$\\frac{\\partial f}{\\partial x} = 2x + y + 1, \\quad \\frac{\\partial f}{\\partial y} = 2y + x$$\n\nEvaluating at $(1, 1)$ gives $\\nabla f(1, 1) = (2 + 1 + 1)\\hat{i} + (2 + 1)\\hat{j} = 4\\hat{i} + 3\\hat{j}$, whose magnitude is:\n\n$$|\\nabla f(1, 1)| = \\sqrt{4^2 + 3^2} = 5$$",
     "verificationStatus": "verified",
     "source": {
       "pdf": "/papers/2014.pdf",
@@ -2464,7 +2448,7 @@
       "min": 30.0,
       "max": 30.5
     },
-    "explanation": null,
+    "explanation": "First convert the fibre weight fraction ($w_f = 0.60, w_m = 0.40$) to volume fraction $V_f$:\n\n$$V_f = \\frac{w_f/\\rho_f}{w_f/\\rho_f + w_m/\\rho_m} = \\frac{0.60/2.58}{0.60/2.58 + 0.40/1.14} = \\frac{0.23256}{0.23256 + 0.35088} \\approx 0.3986$$\n\nThen $V_m = 1 - V_f \\approx 0.6014$. By the rule of mixtures along the fibre direction:\n\n$$E_c = E_f V_f + E_m V_m = 72.5(0.3986) + 2.4(0.6014) \\approx 28.90 + 1.44 = 30.34\\text{ GPa}$$",
     "verificationStatus": "verified",
     "source": {
       "pdf": "/papers/2014.pdf",

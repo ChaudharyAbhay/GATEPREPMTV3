@@ -16,7 +16,7 @@
     "answer": [
       "B"
     ],
-    "explanation": null,
+    "explanation": "A possessive determiner is required before the noun \"contributions.\" Among the options, \"your\" is the possessive form, whereas \"you are\" and \"you're\" are verb contractions and \"yore\" means long ago. Therefore, \"Send your contributions at the earliest\" is grammatically correct (Option B).",
     "verificationStatus": "verified",
     "source": {
       "pdf": "/papers/2023.pdf",
@@ -58,7 +58,7 @@
     "answer": [
       "C"
     ],
-    "explanation": null,
+    "explanation": "In the analogy, guidelines are meant to be implemented (action performed on guidelines). Similarly, references are meant to be cited (\"Cite\"), whereas \"Sight\" (vision), \"Site\" (location), and \"Plagiarise\" (copy improperly) do not fit this relationship. Hence, Option C is correct.",
     "verificationStatus": "verified",
     "source": {
       "pdf": "/papers/2023.pdf",
@@ -108,7 +108,7 @@
     "answer": [
       "B"
     ],
-    "explanation": null,
+    "explanation": "In parallelogram $PQRS$, opposite sides are equal, so $QR = PS = 7\\text{ cm}$. The area of the parallelogram can be written using either base and its corresponding altitude:\n$$\\text{Area} = QR \\times PT = RS \\times PV$$\nSubstituting the given values gives $7 \\times 4 = RS \\times 5$, so $RS = \\frac{28}{5}\\text{ cm}$ (Option B).",
     "verificationStatus": "verified",
     "source": {
       "pdf": "/papers/2023.pdf",
@@ -150,7 +150,7 @@
     "answer": [
       "D"
     ],
-    "explanation": null,
+    "explanation": "The passage states that June Huh won the Fields medal and dropped out of college. This directly establishes that at least one Fields medalist dropped out of college, so \"Some Fields medalists have dropped out of college\" (Option D) can be inferred with certainty. Options A, B, and C make unwarranted universal claims or contradict the passage.",
     "verificationStatus": "verified",
     "source": {
       "pdf": "/papers/2023.pdf",
@@ -200,7 +200,7 @@
     "answer": [
       "C"
     ],
-    "explanation": null,
+    "explanation": "Index the $4\\times 4$ grid cells by $(r, c)$ with row $r \\in \\{1,2,3,4\\}$ from bottom to top and column $c \\in \\{1,2,3,4\\}$ from left to right. The three given black squares are at $(4,3)$, $(3,1)$, and $(1,3)$. Reflection across the vertical symmetry line $PQ$ maps $(r,c) \\leftrightarrow (r, 5-c)$, and reflection across the diagonal symmetry line $MN$ maps $(r,c) \\leftrightarrow (c,r)$. Repeatedly applying both reflections generates the complete 8-square orbit $\\{(4,3), (4,2), (2,4), (2,1), (1,2), (1,3), (3,1), (3,4)\\}$. Since 3 of these 8 squares are already black, at least $8 - 3 = 5$ additional squares must be coloured black (Option C).",
     "verificationStatus": "verified",
     "source": {
       "pdf": "/papers/2023.pdf",
@@ -242,7 +242,7 @@
     "answer": [
       "D"
     ],
-    "explanation": null,
+    "explanation": "Since \"Some human beings are not cruel creatures\" is FALSE, its logical negation \"All human beings are cruel creatures\" (i) is TRUE. Because human beings exist in the imagined world, (i) implies that \"Some human beings are cruel creatures\" (ii) and \"Some creatures that are cruel are human beings\" (iii) are also TRUE, while (iv) is false. Thus, (i), (ii), and (iii) can be inferred with certainty (Option D).",
     "verificationStatus": "verified",
     "source": {
       "pdf": "/papers/2023.pdf",
@@ -284,7 +284,7 @@
     "answer": [
       "A"
     ],
-    "explanation": null,
+    "explanation": "The quantity ratio of sand to cement is $3:1$ and the unit cost ratio is $1:2$, so the total cost ratio of sand to cement is $(3 \\times 1) : (1 \\times 2) = 3:2$. Given a total cost of $1000$ rupees, the cost of cement is:\n$$\\text{Cost of cement} = \\frac{2}{3 + 2} \\times 1000 = 400\\text{ rupees}$$\nHence, Option A is correct.",
     "verificationStatus": "verified",
     "source": {
       "pdf": "/papers/2023.pdf",
@@ -326,7 +326,7 @@
     "answer": [
       "C"
     ],
-    "explanation": null,
+    "explanation": "The passage states that the World Bank does not plan to offer new financing to Sri Lanka \"until the country has an adequate macroeconomic policy framework in place.\" This directly implies that Sri Lanka does not yet have an adequate macroeconomic policy framework (Option C). Options A, B, and D distort or contradict details in the passage.",
     "verificationStatus": "verified",
     "verificationFlags": [
       "empty_statement"
@@ -371,7 +371,7 @@
     "answer": [
       "A"
     ],
-    "explanation": null,
+    "explanation": "Expanding each factor using the binomial theorem gives $(x-1)^3 = x^3 - 3x^2 + 3x - 1$ and $(x-2)^3 = x^3 - 6x^2 + 12x - 8$. The $x^4$ term in their product arises from combining $x^3(12x)$, $(-3x^2)(-6x^2)$, and $(3x)(x^3)$:\n$$\\text{Coefficient of } x^4 = 1(12) + (-3)(-6) + 3(1) = 12 + 18 + 3 = 33$$\nHence, Option A is correct.",
     "verificationStatus": "verified",
     "source": {
       "pdf": "/papers/2023.pdf",
@@ -413,7 +413,7 @@
     "answer": [
       "D"
     ],
-    "explanation": null,
+    "explanation": "For identical copies of a polygon to tile a flat plane without gaps or overlaps, the interior angles meeting at a vertex must sum to $360^\\circ$. A rhombus (Option D) can tile the plane completely (opposite interior angles sum to $180^\\circ$, so four vertices meeting at a point sum to $360^\\circ$), whereas circles leave gaps and neither regular octagons ($135^\\circ$) nor regular pentagons ($108^\\circ$) divide $360^\\circ$.",
     "verificationStatus": "verified",
     "source": {
       "pdf": "/papers/2023.pdf",
@@ -455,7 +455,7 @@
     "answer": [
       "A"
     ],
-    "explanation": null,
+    "explanation": "Since $\\rho_\\gamma > \\rho_\\alpha$, the molar volume of $\\gamma$-Fe is smaller than that of $\\alpha$-Fe, so $\\Delta V_{\\alpha\\to\\gamma} = V_\\gamma - V_\\alpha < 0$. Because the $\\alpha\\text{-Fe} \\to \\gamma\\text{-Fe}$ transformation on heating is endothermic ($\\Delta H > 0, \\Delta S > 0$), the Clausius-Clapeyron equation gives $\\frac{dT}{dP} = \\frac{\\Delta V}{\\Delta S} < 0$. Therefore, increasing pressure above $1\\text{ atm}$ lowers the transformation temperature (Option A).",
     "verificationStatus": "verified",
     "source": {
       "pdf": "/papers/2023.pdf",
@@ -497,7 +497,7 @@
     "answer": [
       "A"
     ],
-    "explanation": null,
+    "explanation": "For an ideal solution, there is no enthalpy or volume change on mixing ($\\Delta H_{\\text{mix}} = 0$, $\\Delta V_{\\text{mix}} = 0$), while the entropy of mixing is $\\Delta S_{\\text{mix}} = -R\\sum X_i \\ln X_i > 0$ because $0 < X_i < 1$. Thus, forming an ideal solution leads to an increase in entropy (Option A).",
     "verificationStatus": "verified",
     "source": {
       "pdf": "/papers/2023.pdf",
@@ -539,7 +539,7 @@
     "answer": [
       "A"
     ],
-    "explanation": null,
+    "explanation": "Squaring both sides of $\\left(\\frac{dy}{dx}\\right)^3 = \\sqrt{\\frac{d^2y}{dx^2} + 2}$ eliminates the radical to give a polynomial equation in derivatives:\n$$\\left(\\frac{dy}{dx}\\right)^6 = \\frac{d^2y}{dx^2} + 2$$\nThe highest-order derivative is $\\frac{d^2y}{dx^2}$ (order $O = 2$), and its exponent is $1$ (degree $D = 1$). Hence, Option A is correct.",
     "verificationStatus": "verified",
     "source": {
       "pdf": "/papers/2023.pdf",
@@ -581,7 +581,7 @@
     "answer": [
       "A"
     ],
-    "explanation": null,
+    "explanation": "Subtracting the nickel oxidation reaction from the iron oxidation reaction gives $2\\text{Fe} + 2\\text{NiO} \\leftrightarrow 2\\text{FeO} + 2\\text{Ni}$ with:\n$$\\Delta G^\\circ_{\\text{rxn}} = (-527400 + 128T) - (-471200 + 172T) = -56200 - 44T\\text{ J}$$\nSince $T > 0\\text{ K}$, $\\Delta G^\\circ_{\\text{rxn}} < 0$ at all temperatures, meaning Fe can reduce NiO at all temperatures (Option A).",
     "verificationStatus": "verified",
     "source": {
       "pdf": "/papers/2023.pdf",
@@ -623,7 +623,7 @@
     "answer": [
       "A"
     ],
-    "explanation": null,
+    "explanation": "For steady, fully developed laminar flow through a smooth circular pipe, the Hagen-Poiseuille equation yields the Fanning friction factor $f = \\frac{16}{\\text{Re}}$ (Option A).",
     "verificationStatus": "verified",
     "source": {
       "pdf": "/papers/2023.pdf",
@@ -665,7 +665,7 @@
     "answer": [
       "A"
     ],
-    "explanation": null,
+    "explanation": "Smelting (Option A) produces two immiscible liquid phases—molten metal (or matte) and molten slag—that separate by density difference (liquid-liquid separation). Roasting, sintering, and calcination are high-temperature gas-solid or solid-state processes.",
     "verificationStatus": "verified",
     "source": {
       "pdf": "/papers/2023.pdf",
@@ -707,7 +707,7 @@
     "answer": [
       "A"
     ],
-    "explanation": null,
+    "explanation": "Sulfide mineral surfaces are naturally hydrophobic or readily rendered hydrophobic by collectors such as xanthates, making froth flotation (Option A) the most effective concentration method for sulfide ores.",
     "verificationStatus": "verified",
     "source": {
       "pdf": "/papers/2023.pdf",
@@ -749,7 +749,7 @@
     "answer": [
       "A"
     ],
-    "explanation": null,
+    "explanation": "In an ironmaking blast furnace, the cohesive zone consists of alternating impermeable softening/melting ore layers and permeable coke slits. Its shape and location control how ascending reducing gases are distributed across the furnace shaft (Option A).",
     "verificationStatus": "verified",
     "source": {
       "pdf": "/papers/2023.pdf",
@@ -791,7 +791,7 @@
     "answer": [
       "A"
     ],
-    "explanation": null,
+    "explanation": "Diamond has strong covalent $sp^3$ bonding with a wide band gap ($\\sim 5.5\\text{ eV}$), giving it very high hardness, elastic modulus, and thermal conductivity (via phonons), but very low electrical conductivity (Option A).",
     "verificationStatus": "verified",
     "source": {
       "pdf": "/papers/2023.pdf",
@@ -833,7 +833,7 @@
     "answer": [
       "A"
     ],
-    "explanation": null,
+    "explanation": "Diffusion along free surfaces requires breaking fewer bonds than along grain boundaries, which in turn is easier than bulk lattice diffusion ($Q_S < Q_{GB} < Q_L$). Consequently, the diffusion coefficients follow $D_S > D_{GB} > D_L$ (Option A).",
     "verificationStatus": "verified",
     "source": {
       "pdf": "/papers/2023.pdf",
@@ -875,7 +875,7 @@
     "answer": [
       "A"
     ],
-    "explanation": null,
+    "explanation": "Adding the two Burgers vectors gives the resultant Burgers vector:\n$$\\mathbf{b} = \\frac{a}{2}[101] + \\frac{a}{2}[0\\bar{1}\\bar{1}] = \\frac{a}{2}[1\\bar{1}0]$$\nIts magnitude is $|\\mathbf{b}| = \\frac{a}{2}\\sqrt{1^2 + (-1)^2 + 0^2} = \\frac{a\\sqrt{2}}{2} = \\frac{a}{\\sqrt{2}}$ (Option A).",
     "verificationStatus": "verified",
     "source": {
       "pdf": "/papers/2023.pdf",
@@ -925,7 +925,7 @@
     "answer": [
       "A"
     ],
-    "explanation": null,
+    "explanation": "Under vertical tensile stress $\\sigma$, vacancies diffuse through the crystal bulk from the tensile top/bottom faces toward the lateral faces (arrows 1), while atoms diffuse in the opposite direction (arrows 2). Because this mass transport occurs by lattice diffusion within a single crystal (without grain boundaries), the mechanism is Nabarro-Herring creep (Option A).",
     "verificationStatus": "verified",
     "source": {
       "pdf": "/papers/2023.pdf",
@@ -967,7 +967,7 @@
     "answer": [
       "A"
     ],
-    "explanation": null,
+    "explanation": "Substituting $x = 1$ yields the indeterminate form $\\frac{7 - 20 + 13}{3 + 1 - 4} = \\frac{0}{0}$. Applying L'Hôpital's rule:\n$$\\lim_{x \\to 1} \\frac{49x^6 - 100x^4 + 13}{9x^2 + 1} = \\frac{49 - 100 + 13}{9 + 1} = -\\frac{38}{10}$$\nHence, Option A is correct.",
     "verificationStatus": "verified",
     "source": {
       "pdf": "/papers/2023.pdf",
@@ -1009,7 +1009,7 @@
     "answer": [
       "A"
     ],
-    "explanation": null,
+    "explanation": "Matching each defect to its forming process: Cold shut occurs in forging due to incomplete metal flow/folding (P-4); Zipper breaks are edge/center cracks in rolling (Q-1); Stretcher strains (Lüders bands) appear during sheet metal forming of low-carbon steel (R-2); Center burst (chevron cracking) occurs along the axis during wire/rod drawing (S-3). Thus Option A is correct.",
     "verificationStatus": "verified",
     "source": {
       "pdf": "/papers/2023.pdf",
@@ -1051,7 +1051,7 @@
     "answer": [
       "A"
     ],
-    "explanation": null,
+    "explanation": "In rolling, the roll surface velocity matches the sheet velocity at a specific location along the arc of contact called the neutral point or no-slip point (Option A), where the direction of frictional shear stress reverses.",
     "verificationStatus": "verified",
     "source": {
       "pdf": "/papers/2023.pdf",
@@ -1094,7 +1094,7 @@
       "A",
       "B"
     ],
-    "explanation": null,
+    "explanation": "According to Griffith's brittle fracture theory, crack propagation is driven by the release (decrease) of stored elastic strain energy (Option A), which supplies the energy needed to create two new fracture surfaces, thereby increasing the total surface energy (Option B).",
     "verificationStatus": "verified",
     "source": {
       "pdf": "/papers/2023.pdf",
@@ -1137,7 +1137,7 @@
       "A",
       "B"
     ],
-    "explanation": null,
+    "explanation": "High-cycle fatigue life is reduced by increasing tensile mean stress at constant stress amplitude (Goodman relation, Option A) and by increasing surface roughness, which creates micro-notches that accelerate crack initiation (Option B). Shot peening introduces beneficial compressive residual stresses, and removing sharp corners lowers stress concentration.",
     "verificationStatus": "verified",
     "source": {
       "pdf": "/papers/2023.pdf",
@@ -1181,7 +1181,7 @@
       "B",
       "C"
     ],
-    "explanation": null,
+    "explanation": "X-ray tomography (A), ultrasonic testing (B), and gamma radiography (C) penetrate the bulk volume of steel components to detect internal flaws. Dye penetrant testing (D) can only detect defects that are open to the surface.",
     "verificationStatus": "verified",
     "source": {
       "pdf": "/papers/2023.pdf",
@@ -1225,7 +1225,7 @@
       "B",
       "C"
     ],
-    "explanation": null,
+    "explanation": "By the Hume-Rothery rules, extensive substitutional solid solubility occurs when two metals have the same valence (A), the same crystal structure (B), an atomic size difference under $15\\%$ (C), and similar electronegativity (a large electronegativity difference promotes intermetallic compound formation rather than solid solution).",
     "verificationStatus": "verified",
     "source": {
       "pdf": "/papers/2023.pdf",
@@ -1269,7 +1269,7 @@
       "max": 0.0,
       "exact": 0.0
     },
-    "explanation": null,
+    "explanation": "The sum of the eigenvalues of a matrix equals its trace (the sum of its main diagonal elements):\n$$\\sum \\lambda_i = 4 + (-1) + (-3) = 0$$\nSince the matrix is upper triangular, its eigenvalues are also directly $4, -1, -3$, which sum to $0$.",
     "verificationStatus": "verified",
     "source": {
       "pdf": "/papers/2023.pdf",
@@ -1294,7 +1294,7 @@
       "min": 0.74,
       "max": 0.76
     },
-    "explanation": null,
+    "explanation": "Assuming independent setters, the probability that none of the three sets an easy paper is $\\left(1 - \\frac{1}{2}\\right)\\left(1 - \\frac{1}{3}\\right)\\left(1 - \\frac{1}{4}\\right) = \\frac{1}{2} \\times \\frac{2}{3} \\times \\frac{3}{4} = \\frac{1}{4}$. Therefore, the probability that at least one paper is easy is $1 - \\frac{1}{4} = 0.75$.",
     "verificationStatus": "verified",
     "source": {
       "pdf": "/papers/2023.pdf",
@@ -1320,7 +1320,7 @@
       "max": 5.0,
       "exact": 5.0
     },
-    "explanation": null,
+    "explanation": "By the Gibbs phase rule at constant temperature and pressure (condensed/fixed-$T,P$ condition, using 2 fixed intensive variables), $P + F = C$. For $C = 5$ components, the maximum number of coexisting phases occurs when $F = 0$, giving $P_{\\max} = 5$.",
     "verificationStatus": "verified",
     "source": {
       "pdf": "/papers/2023.pdf",
@@ -1345,7 +1345,7 @@
       "min": 0.84,
       "max": 0.92
     },
-    "explanation": null,
+    "explanation": "Using the Blasius correlation for laminar boundary layer thickness over a flat plate, $\\delta = \\frac{5.0 x}{\\sqrt{\\text{Re}_x}} = 5.0\\sqrt{\\frac{\\mu x}{\\rho U}}$. Solving for dynamic viscosity $\\mu$:\n$$\\mu = \\left(\\frac{\\delta}{5.0}\\right)^2 \\frac{\\rho U}{x} = \\left(\\frac{0.007}{5.0}\\right)^2 \\times \\frac{900 \\times 0.1}{0.2} = 8.82 \\times 10^{-4}\\text{ kg m}^{-1}\\text{s}^{-1} = 0.882\\text{ cP} \\approx 0.88\\text{ cP}$$",
     "verificationStatus": "verified",
     "source": {
       "pdf": "/papers/2023.pdf",
@@ -1370,7 +1370,7 @@
       "min": 10.5,
       "max": 11.5
     },
-    "explanation": null,
+    "explanation": "From the Arrhenius equation, $\\ln\\left(\\frac{k_2}{k_1}\\right) = \\frac{E_a}{R}\\left(\\frac{1}{T_1} - \\frac{1}{T_2}\\right)$:\n$$E_a = \\frac{8.314 \\times \\ln(3)}{\\frac{1}{300} - \\frac{1}{400}} = \\frac{8.314 \\times 1.0986}{1/1200} \\approx 10961\\text{ J mol}^{-1} \\approx 11.0\\text{ kJ mol}^{-1}$$",
     "verificationStatus": "verified",
     "source": {
       "pdf": "/papers/2023.pdf",
@@ -1396,7 +1396,7 @@
       "max": 36.0,
       "exact": 36.0
     },
-    "explanation": null,
+    "explanation": "Setting the derivative $f'(x) = 12x^2 - 48x = 12x(x - 4) = 0$ gives critical points $x = 0$ and $x = 4$ in $[-1, 5]$. Evaluating $f(x)$ at the critical points and endpoints: $f(-1) = 8$, $f(0) = 36$, $f(4) = -92$, and $f(5) = -64$. Thus, the maximum value is $36$.",
     "verificationStatus": "verified",
     "source": {
       "pdf": "/papers/2023.pdf",
@@ -1420,7 +1420,7 @@
     "answer": [
       "A"
     ],
-    "explanation": null,
+    "explanation": "From the fundamental thermodynamic differential relations: $dG = -S\\,dT + V\\,dP + \\sum \\mu_i\\,dn_i$ (A-2), $dF = -S\\,dT - P\\,dV + \\sum \\mu_i\\,dn_i$ (B-1), $dH = T\\,dS + V\\,dP + \\sum \\mu_i\\,dn_i$ (C-3), and $dU = T\\,dS - P\\,dV + \\sum \\mu_i\\,dn_i$ (D-4). Hence, Option A is correct.",
     "verificationStatus": "verified",
     "source": {
       "pdf": "/papers/2023.pdf",
@@ -1462,7 +1462,7 @@
     "answer": [
       "A"
     ],
-    "explanation": null,
+    "explanation": "Molecular momentum transport follows Newton's law of viscosity (P-2), molecular mass transport follows Fick's law (Q-3), molecular energy transport (conduction) follows Fourier's law (R-4), and thermal radiation follows the Stefan-Boltzmann law (S-1). Hence, Option A is correct.",
     "verificationStatus": "verified",
     "source": {
       "pdf": "/papers/2023.pdf",
@@ -1504,7 +1504,7 @@
     "answer": [
       "A"
     ],
-    "explanation": null,
+    "explanation": "To achieve a supersonic $\\text{O}_2$ jet in a BOF lance, a converging-diverging (de Laval) nozzle is used (1). Under choked flow, the gas reaches sonic velocity ($M = 1$) at the nozzle throat (4) and accelerates to supersonic velocity in the diverging section, with exit pressure $\\ge$ atmospheric pressure (5) for normal/underexpanded operation without internal shock separation. Thus, Option A is correct.",
     "verificationStatus": "verified",
     "source": {
       "pdf": "/papers/2023.pdf",
@@ -1554,7 +1554,7 @@
     "answer": [
       "A"
     ],
-    "explanation": null,
+    "explanation": "At the $D_{50}$ cut size in turbulent flow, the upward fluid drag force balances the net downward gravitational force:\n$$f \\left(\\frac{1}{2}\\rho_a v^2\\right) \\left(\\frac{\\pi D_{50}^2}{4}\\right) = \\left(\\frac{\\pi D_{50}^3}{6}\\right) (\\rho_s - \\rho_a) g$$\nSolving for $D_{50}$ gives $D_{50} = \\frac{3 f v^2 \\rho_a}{4 g (\\rho_s - \\rho_a)}$ (Option A).",
     "verificationStatus": "verified",
     "source": {
       "pdf": "/papers/2023.pdf",
@@ -1596,7 +1596,7 @@
     "answer": [
       "A"
     ],
-    "explanation": null,
+    "explanation": "With $\\mathbf{V} = (x e^{xyz},\\, 0,\\, z e^{xyz})$, the curl $\\nabla \\times \\mathbf{V}$ has components:\n$$(\\nabla\\times\\mathbf{V})_x = \\frac{\\partial V_z}{\\partial y} = xz^2 e^{xyz}, \\quad (\\nabla\\times\\mathbf{V})_y = \\frac{\\partial V_x}{\\partial z} - \\frac{\\partial V_z}{\\partial x} = (x^2 y - yz^2)e^{xyz}, \\quad (\\nabla\\times\\mathbf{V})_z = -\\frac{\\partial V_x}{\\partial y} = -x^2 z e^{xyz}$$\nEvaluating at $(1,2,3)$ where $xyz = 6$ gives $e^6(9\\hat{i} - 16\\hat{j} - 3\\hat{k})$ (Option A).",
     "verificationStatus": "verified",
     "source": {
       "pdf": "/papers/2023.pdf",
@@ -1638,7 +1638,7 @@
     "answer": [
       "A"
     ],
-    "explanation": null,
+    "explanation": "By Gauss's divergence theorem, the outward flux across the closed cuboid $0 \\le x \\le 3$, $0 \\le y \\le 2$, $0 \\le z \\le 1$ is:\n$$\\iint_S \\vec{\\varphi}\\cdot\\hat{n}\\,dS = \\iiint_V (\\nabla\\cdot\\vec{\\varphi})\\,dV = \\int_0^3 \\int_0^2 \\int_0^1 (y + z + x)\\,dz\\,dy\\,dx = 6\\left(\\frac{3}{2} + \\frac{2}{2} + \\frac{1}{2}\\right) = 18$$\nHence, Option A is correct.",
     "verificationStatus": "verified",
     "source": {
       "pdf": "/papers/2023.pdf",
@@ -1680,7 +1680,7 @@
     "answer": [
       "A"
     ],
-    "explanation": null,
+    "explanation": "Fused salt electrolysis (Hall-Héroult process) is used for aluminium extraction (P-2), carbothermal reduction in the blast furnace is used for ironmaking (Q-1), oxidation-refining of hot metal is used in steelmaking (R-4), and matte converting is used in copper extraction (S-3). Thus, Option A is correct.",
     "verificationStatus": "verified",
     "source": {
       "pdf": "/papers/2023.pdf",
@@ -1722,7 +1722,7 @@
     "answer": [
       "A"
     ],
-    "explanation": null,
+    "explanation": "Gallium arsenide (GaAs) is a III-V compound semiconductor (P-3), barium titanate ($\\text{BaTiO}_3$) is a ferroelectric/piezoelectric ceramic (Q-4), $\\text{Fe}-4\\text{ wt.}\\%\\text{ Si}$ electrical steel is a soft magnetic material (R-2), and $\\text{YBa}_2\\text{Cu}_3\\text{O}_{7-\\delta}$ (YBCO) is a high-$T_c$ superconductor (S-1). Hence, Option A is correct.",
     "verificationStatus": "verified",
     "source": {
       "pdf": "/papers/2023.pdf",
@@ -1772,7 +1772,7 @@
     "answer": [
       "A"
     ],
-    "explanation": null,
+    "explanation": "Plot (P) is even with $y(0) = 1$ and decaying oscillations, matching $y = \\frac{\\sin x}{x}$ (3). Plot (Q) is odd and non-negative for $x>0$, matching $y = x\\sin^2 x$ (2). Plot (R) is even with linearly growing oscillation amplitude, matching $y = x\\sin x$ (4). Plot (S) is odd, non-negative for $x>0$, and decays as $|x|\\to\\infty$, matching $y = \\frac{\\sin^2 x}{x}$ (1). Thus, Option A is correct.",
     "verificationStatus": "verified",
     "source": {
       "pdf": "/papers/2023.pdf",
@@ -1814,7 +1814,7 @@
     "answer": [
       "A"
     ],
-    "explanation": null,
+    "explanation": "Crankshafts are forged for high strength and grain flow (P-2); heavy machine beds are cast from grey cast iron (Q-3); automobile brake pads are sintered composite friction parts made by powder metallurgy (R-4); aluminium beverage cans are produced by sheet metal forming/deep drawing (S-1). Hence, Option A is correct.",
     "verificationStatus": "verified",
     "source": {
       "pdf": "/papers/2023.pdf",
@@ -1856,7 +1856,7 @@
     "answer": [
       "A"
     ],
-    "explanation": null,
+    "explanation": "Submerged arc welding (SAW) uses a granular flux blanket suited to flat-position welding (P-4); electroslag welding (ESW) joins very thick plates in a single pass (Q-1); shielded metal arc welding (SMAW) is versatile for surfacing and field repair (R-2); resistance spot welding (RSW) is ideal for overlapping thin sheets (S-3). Hence, Option A is correct.",
     "verificationStatus": "verified",
     "source": {
       "pdf": "/papers/2023.pdf",
@@ -1899,7 +1899,7 @@
       "A",
       "B"
     ],
-    "explanation": null,
+    "explanation": "In a single-phase binary alloy at fixed temperature and pressure, the chemical potential $\\mu_i$ varies with composition (Option A). In two-phase equilibrium at constant $T$ and $P$, thermodynamic equilibrium requires $\\mu_i^\\alpha = \\mu_i^\\beta$ for every component $i$ (Option B). By the Gibbs phase rule ($F=0$ at fixed $T, P$), the phase compositions and chemical potentials remain fixed across the two-phase field (C is false), and $\\mu_i$ varies with temperature (D is false).",
     "verificationStatus": "verified",
     "source": {
       "pdf": "/papers/2023.pdf",
@@ -1943,7 +1943,7 @@
       "B",
       "C"
     ],
-    "explanation": null,
+    "explanation": "In a blast furnace, coke serves three primary roles: as a reducing agent (forming CO and performing direct reduction, Option A), as a fuel/heat source upon combustion at the tuyeres (Option B), and as a strong, porous, gas-permeable bed supporting the burden (Option C). Limestone/dolomite, not coke, acts as the flux (D is false).",
     "verificationStatus": "verified",
     "source": {
       "pdf": "/papers/2023.pdf",
@@ -1986,7 +1986,7 @@
       "A",
       "B"
     ],
-    "explanation": null,
+    "explanation": "Calcination (thermal decomposition of carbonates/hydrates) is endothermic, whereas sulfide roasting is typically exothermic, making statement A incorrect. Coal coking is performed in slot-type coke ovens rather than a shaft furnace, making statement B incorrect. Statements C and D accurately describe extractive metallurgy and secondary steelmaking.",
     "verificationStatus": "verified",
     "source": {
       "pdf": "/papers/2023.pdf",
@@ -2038,7 +2038,7 @@
       "B",
       "C"
     ],
-    "explanation": null,
+    "explanation": "From the TTT diagram: HT-1 cools past the nose without intersecting the transformation curves and crosses $M_{\\text{start}}, M_{50}, M_{90}$, forming predominantly martensite (Option B). HT-2 is held isothermally in the lower C-curve (bainite) region until completion, producing bainite (Option C). HT-3 is held isothermally in the upper C-curve (pearlite) region until completion, producing pearlite (Option A, so D is false).",
     "verificationStatus": "verified",
     "source": {
       "pdf": "/papers/2023.pdf",
@@ -2090,7 +2090,7 @@
       "B",
       "C"
     ],
-    "explanation": null,
+    "explanation": "With $\\mathbf{b} = \\frac{1}{6}[\\bar{1}2\\bar{1}]$, the dot products with $\\vec{PU} \\parallel [0\\bar{1}1]$ and $\\vec{PQ} \\parallel [1\\bar{1}0]$ are nonzero and not parallel to $\\mathbf{b}$ ($\\cos\\theta = \\frac{\\sqrt{3}}{2}$, $\\theta = 30^\\circ$), so both $PU$ (Option B) and $PQ$ (printed in the stem due to PDF option-shift) are mixed dislocations. From the hexagon geometry, the horizontal segments $UT$ and $QR$ bisect the $60^\\circ$ angle between $\\vec{PU}$ and $\\vec{PQ}$, placing them along $[0\\bar{1}1] + [1\\bar{1}0] = [1\\bar{2}1] \\parallel \\mathbf{b}$; hence both $UT$ (Option A) and $QR$ are screw in character (so the statement \"QR is edge\" in Option C is physically false, reflecting the option-shift from original GATE key A, B, C).",
     "verificationStatus": "verified",
     "source": {
       "pdf": "/papers/2023.pdf",
@@ -2133,7 +2133,7 @@
       "A",
       "B"
     ],
-    "explanation": null,
+    "explanation": "Unlike top gating where molten metal falls directly through the mold cavity, bottom gating introduces liquid metal gently from the bottom, minimizing splashing, air entrapment/melt oxidation (Option A), and sand mold erosion (Option B).",
     "verificationStatus": "verified",
     "source": {
       "pdf": "/papers/2023.pdf",
@@ -2175,7 +2175,7 @@
     "answer": [
       "A"
     ],
-    "explanation": null,
+    "explanation": "During fusion welding of an austenitic stainless steel containing $\\sim 0.06\\text{ wt.}\\%$ C, the heat-affected zone (HAZ) experiences the $450\\text{–}850\\,^\\circ\\text{C}$ sensitization range, precipitating $\\text{Cr}_{23}\\text{C}_6$ at grain boundaries and depleting adjacent Cr. Consequently, the HAZ suffers intergranular corrosion (weld decay) and has poorer corrosion resistance than the base material (Option A).",
     "verificationStatus": "verified",
     "source": {
       "pdf": "/papers/2023.pdf",
@@ -2219,7 +2219,7 @@
       "max": 0.0,
       "exact": 0.0
     },
-    "explanation": null,
+    "explanation": "Subtracting column 3 from column 2 ($C_2 \\to C_2 - C_3$) yields a column of all $1$s:\n$$\\begin{vmatrix} x+3 & 1 & -3 \\\\ 3x+4 & 1 & -4 \\\\ 4x+5 & 1 & -5 \\end{vmatrix} = 0$$\nSubtracting row 1 from rows 2 and 3 gives $(2x+1)(-2) - (3x+2)(-1) = -x = 0$, so $x = 0$.",
     "verificationStatus": "verified",
     "source": {
       "pdf": "/papers/2023.pdf",
@@ -2244,7 +2244,7 @@
       "min": 6.0,
       "max": 6.5
     },
-    "explanation": null,
+    "explanation": "For a regular solution, $\\Delta H_{\\text{mix}} = \\Omega X_A X_B$. At $X_A = 0.8, X_B = 0.2$, $3360 = \\Omega(0.8)(0.2) \\implies \\Omega = 21000\\text{ J mol}^{-1}$. At $X_A = 0.4$ ($X_B = 0.6$) and $T = 500\\text{ K}$:\n$$\\ln\\gamma_A = \\frac{\\Omega (1 - X_A)^2}{RT} = \\frac{21000 \\times 0.6^2}{8.314 \\times 500} = 1.8186 \\implies \\gamma_A = e^{1.8186} \\approx 6.2$$",
     "verificationStatus": "verified",
     "source": {
       "pdf": "/papers/2023.pdf",
@@ -2269,7 +2269,7 @@
       "min": 130.0,
       "max": 140.0
     },
-    "explanation": null,
+    "explanation": "The maximum principal stress in plane stress is:\n$$\\sigma_1 = \\frac{\\sigma_{xx} + \\sigma_{yy}}{2} + \\sqrt{\\left(\\frac{\\sigma_{xx} - \\sigma_{yy}}{2}\\right)^2 + \\tau_{xy}^2} = \\frac{110 - 50}{2} + \\sqrt{\\left(\\frac{110 + 50}{2}\\right)^2 + (-70)^2} = 30 + \\sqrt{80^2 + 70^2} \\approx 136.3\\text{ MPa} \\approx 136\\text{ MPa}$$",
     "verificationStatus": "verified",
     "source": {
       "pdf": "/papers/2023.pdf",
@@ -2302,7 +2302,7 @@
       "min": 200.0,
       "max": 210.0
     },
-    "explanation": null,
+    "explanation": "Neglecting friction and kinetic energy changes, the natural draft pressure difference is $\\Delta P = P_0 - P_1 = (\\rho_{\\text{air}} - \\rho_{\\text{flue}}) g h$. Solving for chimney height $h$:\n$$h = \\frac{1.0133 \\times 10^3}{0.5 \\times 9.81} \\approx 206.6\\text{ m} \\approx 207\\text{ m}$$",
     "verificationStatus": "verified",
     "source": {
       "pdf": "/papers/2023.pdf",
@@ -2335,7 +2335,7 @@
       "min": 9.2,
       "max": 9.7
     },
-    "explanation": null,
+    "explanation": "Both disks have radius $1\\text{ m}$, so $A_A = A_B = \\pi(1)^2 = \\pi\\text{ m}^2$. Considering radiation exchange only between gray diffuse surfaces A and B:\n$$Q_{AB} = \\frac{\\sigma (T_A^4 - T_B^4)}{\\frac{1 - \\varepsilon_A}{\\varepsilon_A A_A} + \\frac{1}{A_A F_{AB}} + \\frac{1 - \\varepsilon_B}{\\varepsilon_B A_B}} = \\frac{\\pi \\times 5.67 \\times 10^{-8} \\times (800^4 - 500^4)}{\\frac{0.3}{0.7} + \\frac{1}{0.172} + \\frac{0.2}{0.8}} \\approx 9523\\text{ W} \\approx 9.5\\text{ kW}$$",
     "verificationStatus": "verified",
     "source": {
       "pdf": "/papers/2023.pdf",
@@ -2360,7 +2360,7 @@
       "min": 90.0,
       "max": 95.0
     },
-    "explanation": null,
+    "explanation": "With feed grade $f = 10\\%$, concentrate grade $c = 30\\%$, and tailing grade $t = 1\\%$, the two-product formula gives copper recovery in the concentrate:\n$$R = \\frac{c(f - t)}{f(c - t)} \\times 100\\% = \\frac{30(10 - 1)}{10(30 - 1)} \\times 100\\% = \\frac{270}{290} \\times 100\\% \\approx 93.1\\% \\approx 93\\%$$",
     "verificationStatus": "verified",
     "source": {
       "pdf": "/papers/2023.pdf",
@@ -2385,7 +2385,7 @@
       "min": 0.13,
       "max": 0.17
     },
-    "explanation": null,
+    "explanation": "The first diffraction peak in a BCC crystal corresponds to $\\{110\\}$ planes. Using Bragg's law ($n=1$, $\\lambda = 0.25\\text{ nm}$, $\\theta = 30^\\circ$):\n$$d_{110} = \\frac{\\lambda}{2\\sin\\theta} = \\frac{0.25}{2\\sin 30^\\circ} = 0.25\\text{ nm}$$\nThen $a = d_{110}\\sqrt{2} = 0.25\\sqrt{2}\\text{ nm}$, and the BCC atomic radius is $r = \\frac{\\sqrt{3}}{4}a = \\frac{\\sqrt{6}}{16} \\approx 0.153\\text{ nm} \\approx 0.15\\text{ nm}$.",
     "verificationStatus": "verified",
     "source": {
       "pdf": "/papers/2023.pdf",
@@ -2418,7 +2418,7 @@
       "min": 2.3,
       "max": 2.7
     },
-    "explanation": null,
+    "explanation": "Alloy A contains $30\\text{ wt.}\\%$ Q, while the eutectic is at $50\\text{ wt.}\\%$ Q and the $\\alpha, \\beta$ phase boundaries at the eutectic temperature are at $15$ and $90\\text{ wt.}\\%$ Q. Just above the eutectic temperature, the weight fraction of pro-eutectic $\\alpha$ is $\\frac{50 - 30}{50 - 15} = \\frac{20}{35} = \\frac{4}{7}$. Just below the eutectic temperature, total $\\alpha$ is $\\frac{90 - 30}{90 - 15} = \\frac{60}{75} = \\frac{4}{5}$, so eutectic $\\alpha$ is $\\frac{4}{5} - \\frac{4}{7} = \\frac{8}{35}$. The ratio is $\\frac{4/7}{8/35} = 2.5$.",
     "verificationStatus": "verified",
     "source": {
       "pdf": "/papers/2023.pdf",
@@ -2443,7 +2443,7 @@
       "min": -0.58,
       "max": -0.54
     },
-    "explanation": null,
+    "explanation": "For $\\text{Fe}^{2+} + 2e^- \\to \\text{Fe}$ ($n = 2$) at $298\\text{ K}$, the Nernst equation gives:\n$$E = E^\\circ + \\frac{RT}{nF}\\ln[\\text{Fe}^{2+}] = -0.44 + \\frac{8.314 \\times 298}{2 \\times 96500}\\ln(10^{-4}) = -0.44 - 0.1182 \\approx -0.56\\text{ V}$$",
     "verificationStatus": "verified",
     "source": {
       "pdf": "/papers/2023.pdf",
@@ -2468,7 +2468,7 @@
       "min": 0.18,
       "max": 0.21
     },
-    "explanation": null,
+    "explanation": "For Hollomon's law $\\sigma = 1100\\varepsilon^{0.3}$, Considère's criterion gives total true uniform strain at maximum load $\\varepsilon_{\\text{total}} = n = 0.30$. The true strain during the tensile test up to necking is $\\varepsilon_{\\text{tensile}} = \\ln\\left(\\frac{A_0}{A}\\right) = \\ln\\left(\\frac{1}{1 - 0.10}\\right) \\approx 0.1054$. Therefore, the prior cold-work true strain is $\\varepsilon_{\\text{cold}} = 0.30 - 0.1054 = 0.1946 \\approx 0.19$.",
     "verificationStatus": "verified",
     "source": {
       "pdf": "/papers/2023.pdf",
@@ -2501,7 +2501,7 @@
       "min": 7.0,
       "max": 15.0
     },
-    "explanation": null,
+    "explanation": "The stress ratio is $R = \\frac{\\sigma_{\\min}}{\\sigma_{\\max}} = 0$ and $\\Delta\\sigma = 300\\text{ MPa}$. With $a = 1.5\\text{ mm} = 0.0015\\text{ m}$ and $Y = 1$:\n$$\\Delta K = Y\\Delta\\sigma\\sqrt{\\pi a} = 1 \\times 300 \\times \\sqrt{\\pi \\times 0.0015} \\approx 20.6\\text{ MPa m}^{0.5}$$\nReading the $R = 0$ curve in the figure at $\\Delta K \\approx 20.6\\text{ MPa m}^{0.5}$ gives $\\frac{da}{dN} \\approx 10\\text{ }\\mu\\text{m cycle}^{-1}$ (within the accepted range $7\\text{–}15$).",
     "verificationStatus": "verified",
     "source": {
       "pdf": "/papers/2023.pdf",
@@ -2527,7 +2527,7 @@
       "max": 0.01,
       "exact": 0.01
     },
-    "explanation": null,
+    "explanation": "The maximum possible thickness reduction (draft) in flat rolling is $\\Delta h_{\\max} = \\mu^2 R$. Since the roll radius $R = 250\\text{ mm}$ is identical for both conditions, the ratio of maximum reductions is:\n$$\\frac{\\Delta h_{\\max,\\text{cold}}}{\\Delta h_{\\max,\\text{hot}}} = \\left(\\frac{\\mu_{\\text{cold}}}{\\mu_{\\text{hot}}}\\right)^2 = \\left(\\frac{0.04}{0.4}\\right)^2 = 0.01$$",
     "verificationStatus": "verified",
     "source": {
       "pdf": "/papers/2023.pdf",

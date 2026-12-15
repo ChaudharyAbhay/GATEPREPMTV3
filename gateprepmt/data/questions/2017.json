@@ -775,7 +775,7 @@
       "min": 1.2,
       "max": 1.4
     },
-    "explanation": "At ideal maximum reduction ($\n=0.3$), wire drawing limit satisfies $\\sigma_d = \\sigma_y(\\varepsilon_{\\max})$, so $\\int_0^\\varepsilon K x^n dx = K \\varepsilon^n \\implies \\frac{\\varepsilon^{n+1}}{n+1} = \\varepsilon^n \\implies \\varepsilon_{\\max} = n + 1 = 1 + 0.3 = 1.30$ (official key: 1.20 to 1.40).",
+    "explanation": "At ideal maximum reduction ($n=0.3$), wire drawing limit satisfies $\\sigma_d = \\sigma_y(\\varepsilon_{\\max})$, so $\\int_0^\\varepsilon K x^n dx = K \\varepsilon^n \\implies \\frac{\\varepsilon^{n+1}}{n+1} = \\varepsilon^n \\implies \\varepsilon_{\\max} = n + 1 = 1 + 0.3 = 1.30$ (official key: 1.20 to 1.40).",
     "verificationStatus": "verified",
     "source": {
       "pdf": "/papers/2017.pdf",

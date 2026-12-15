@@ -24,7 +24,7 @@
     "answer": [
       "A"
     ],
-    "explanation": null,
+    "explanation": "For the differential equation $\\frac{d^2y}{dx^2} + 3\\frac{dy}{dx} - 6y = 0$, the **order** is the order of the highest derivative present ($\\frac{d^2y}{dx^2}$), which is $2$. Since the equation is a polynomial in derivatives with no radicals or fractional powers, the **degree** is the exponent of the highest-order derivative, which is $1$. Thus, the degree and order are $1$ and $2$, respectively.",
     "verificationStatus": "verified",
     "source": {
       "pdf": "/papers/2013.pdf",
@@ -66,7 +66,7 @@
     "answer": [
       "D"
     ],
-    "explanation": null,
+    "explanation": "For $n$ point defects distributed over $N$ lattice sites (defect fraction $x = n/N$), the configurational entropy per site is $\\Delta s_{\\text{conf}} = -k_B [x\\ln x + (1-x)\\ln(1-x)]$. It is $0$ at $x = 0$, rises to a maximum at $x = 0.5$, and decreases back to $0$ as $x \\to 1$. Therefore, configurational entropy initially increases and then decreases.",
     "verificationStatus": "verified",
     "source": {
       "pdf": "/papers/2013.pdf",
@@ -108,7 +108,7 @@
     "answer": [
       "A"
     ],
-    "explanation": null,
+    "explanation": "In the quasichemical (regular solution) model, bond energies $\\varepsilon_{AA}$, $\\varepsilon_{BB}$, and $\\varepsilon_{AB}$ are negative for attractive interactions, and the enthalpy of mixing is $\\Delta H_{\\text{mix}} = N_A z \\left[\\varepsilon_{AB} - \\frac{1}{2}(\\varepsilon_{AA} + \\varepsilon_{BB})\\right] x_A x_B$. A miscibility gap occurs when like-atom clustering is energetically favoured ($\\Delta H_{\\text{mix}} > 0$), which requires $\\varepsilon_{AB} > \\frac{1}{2}(\\varepsilon_{AA} + \\varepsilon_{BB})$.",
     "verificationStatus": "verified",
     "source": {
       "pdf": "/papers/2013.pdf",
@@ -150,7 +150,7 @@
     "answer": [
       "B"
     ],
-    "explanation": null,
+    "explanation": "The critical Gibbs free energy for homogeneous nucleation is $\\Delta G^* = \\frac{16\\pi \\gamma^3}{3(\\Delta G_v)^2}$, where $\\gamma$ is the interfacial energy and $\\Delta G_v$ is the volume free energy change. At the equilibrium transformation temperature ($\\Delta T = 0$), $\\Delta G_v = 0$, so $\\Delta G^* \\to \\infty$ (infinite).",
     "verificationStatus": "verified",
     "source": {
       "pdf": "/papers/2013.pdf",
@@ -192,7 +192,7 @@
     "answer": [
       "A"
     ],
-    "explanation": null,
+    "explanation": "In age-hardenable Al–Cu alloys, the precipitation sequence is supersaturated solid solution $\\to$ GP zones $\\to \\theta'' \\to \\theta' \\to \\theta\\text{ (CuAl}_2\\text{)}$. Guinier–Preston (GP) zones are thin Cu-rich platelets on $\\{100\\}$ Al planes that are **coherent** with the Al matrix.",
     "verificationStatus": "verified",
     "source": {
       "pdf": "/papers/2013.pdf",
@@ -234,7 +234,7 @@
     "answer": [
       "C"
     ],
-    "explanation": null,
+    "explanation": "Flame hardening, induction hardening, and carburizing all achieve high surface hardness by forming hard martensite through rapid quenching from austenite. In contrast, **nitriding** diffuses nitrogen into ferritic steel at $500\\text{--}550\\ ^\\circ\\text{C}$ (below $A_1$) to form hard alloy nitrides directly without quenching.",
     "verificationStatus": "verified",
     "source": {
       "pdf": "/papers/2013.pdf",
@@ -276,7 +276,7 @@
     "answer": [
       "A"
     ],
-    "explanation": null,
+    "explanation": "Among the given options, **nitrogen** (an interstitial solute like carbon) expands the $\\gamma$-phase field and is an austenite stabilizer, whereas molybdenum, vanadium, and tungsten are ferrite stabilizers.",
     "verificationStatus": "verified",
     "source": {
       "pdf": "/papers/2013.pdf",
@@ -318,7 +318,7 @@
     "answer": [
       "B"
     ],
-    "explanation": null,
+    "explanation": "Equilibrating a $0.2\\text{ wt.}\\%$ C hypoeutectoid steel in the inter-critical $(\\alpha + \\gamma)$ region produces a two-phase mixture of proeutectoid ferrite ($\\alpha$) and carbon-enriched austenite ($\\gamma$). Upon instant water quenching, the ferrite remains unchanged while the austenite transforms into martensite, yielding **proeutectoid ferrite + martensite**.",
     "verificationStatus": "verified",
     "source": {
       "pdf": "/papers/2013.pdf",
@@ -360,7 +360,7 @@
     "answer": [
       "A"
     ],
-    "explanation": null,
+    "explanation": "Up to necking, true stress $\\sigma_T = \\sigma_e(1 + \\varepsilon_e)$ and true strain $\\varepsilon_T = \\ln(1 + \\varepsilon_e)$. Since $\\varepsilon_e > 0$ in tension, $\\sigma_T > \\sigma_e$ and $\\varepsilon_T < \\varepsilon_e$, so the true stress–true strain curve lies **above and to the left** of the engineering stress–engineering strain curve.",
     "verificationStatus": "verified",
     "source": {
       "pdf": "/papers/2013.pdf",
@@ -402,7 +402,7 @@
     "answer": [
       "B"
     ],
-    "explanation": null,
+    "explanation": "Nitriding and shot-peening introduce compressive surface residual stresses, and improving surface finish removes crack-initiating stress raisers—all improving fatigue life. **Decarburization** depletes carbon at the surface, leaving a weak ferritic layer that reduces fatigue resistance.",
     "verificationStatus": "verified",
     "source": {
       "pdf": "/papers/2013.pdf",
@@ -452,7 +452,7 @@
     "answer": [
       "D"
     ],
-    "explanation": null,
+    "explanation": "For two phases $\\alpha$ and $\\beta$ in an alloy to be in thermodynamic (chemical) equilibrium at constant temperature and pressure, the chemical potential—i.e., the partial molar Gibbs free energy $\\overline{G}_i$—of every component $i$ must be equal in both phases: $\\overline{G}_i^{\\alpha} = \\overline{G}_i^{\\beta}$.",
     "verificationStatus": "verified",
     "source": {
       "pdf": "/papers/2013.pdf",
@@ -502,7 +502,7 @@
     "answer": [
       "C"
     ],
-    "explanation": null,
+    "explanation": "Isothermal compressibility $\\beta_T$ measures the fractional decrease in volume per unit increase in pressure at constant temperature: $\\beta_T = -\\frac{1}{V}\\left(\\frac{\\partial V}{\\partial p}\\right)_T$.",
     "verificationStatus": "verified",
     "source": {
       "pdf": "/papers/2013.pdf",
@@ -552,7 +552,7 @@
     "answer": [
       "A"
     ],
-    "explanation": null,
+    "explanation": "In an Ellingham diagram, a lower $\\Delta G^\\circ$ line represents a more stable oxide; carbon can reduce a metal oxide when the $\\text{C–CO}$ line lies below the metal–oxide line. For $T_1 < T < T_2$, the $\\text{C–CO}$ line lies below the $\\text{M–MO}$ line (above $T_1$) but still above the $\\text{M}'\\text{–M}'\\text{O}$ line (below $T_2$), so carbon can reduce **MO** only.",
     "verificationStatus": "verified",
     "source": {
       "pdf": "/papers/2013.pdf",
@@ -594,7 +594,7 @@
     "answer": [
       "B"
     ],
-    "explanation": null,
+    "explanation": "Pourbaix diagrams, the EMF series, and the galvanic series provide only thermodynamic information about whether corrosion is possible. **Polarization techniques** (such as Tafel extrapolation or linear polarization resistance) measure current density versus potential to determine $i_{\\text{corr}}$ and hence the **corrosion rate**.",
     "verificationStatus": "verified",
     "source": {
       "pdf": "/papers/2013.pdf",
@@ -636,7 +636,7 @@
     "answer": [
       "C"
     ],
-    "explanation": null,
+    "explanation": "Sulphate formation during roasting ($\\text{MS} + 2\\text{O}_2 \\rightleftharpoons \\text{MSO}_4$, or $\\text{MO} + \\text{SO}_3 \\rightleftharpoons \\text{MSO}_4$) is exothermic, so high temperatures decompose sulphates back to oxides. By Le Chatelier's principle, **high partial pressure of $\\text{O}_2$ (Q)** and **high partial pressure of $\\text{SO}_3$ (S)** drive the equilibrium toward sulphate formation.",
     "verificationStatus": "verified",
     "source": {
       "pdf": "/papers/2013.pdf",
@@ -678,7 +678,7 @@
     "answer": [
       "B"
     ],
-    "explanation": null,
+    "explanation": "The solution-loss (Boudouard) reaction $\\text{C}(s) + \\text{CO}_2(g) \\rightleftharpoons 2\\text{CO}(g)$ increases the number of gas moles ($\\Delta n_g = +1$). Operating a blast furnace at high top pressure shifts this equilibrium to the left, thereby **suppressing the solution-loss reaction** and reducing coke consumption.",
     "verificationStatus": "verified",
     "source": {
       "pdf": "/papers/2013.pdf",
@@ -720,7 +720,7 @@
     "answer": [
       "C"
     ],
-    "explanation": null,
+    "explanation": "In L-D (BOF) steelmaking, pure oxygen is blown to oxidize impurities (C, Si, Mn, P) and lime ($\\text{CaO}$) is fluxed to capture acidic oxides ($\\text{SiO}_2$, $\\text{P}_2\\text{O}_5$). Consequently, the final $\\text{CaO–FeO}$-rich slag is both **oxidizing and basic**.",
     "verificationStatus": "verified",
     "source": {
       "pdf": "/papers/2013.pdf",
@@ -762,7 +762,7 @@
     "answer": [
       "B"
     ],
-    "explanation": null,
+    "explanation": "Burden permeability in a blast furnace requires uniform voidage for ascending reducing gases. Charging **agglomerated charge** (sinter and pellets) avoids fine-particle clogging and maintains high gas permeability throughout the shaft.",
     "verificationStatus": "verified",
     "source": {
       "pdf": "/papers/2013.pdf",
@@ -804,7 +804,7 @@
     "answer": [
       "A"
     ],
-    "explanation": null,
+    "explanation": "Brazing relies on capillary flow and good wetting of the base metal by the molten filler alloy. Good wetting corresponds to a **low contact angle** ($\\theta \\ll 90^\\circ$) between the molten filler and the base metal.",
     "verificationStatus": "verified",
     "source": {
       "pdf": "/papers/2013.pdf",
@@ -846,7 +846,7 @@
     "answer": [
       "C"
     ],
-    "explanation": null,
+    "explanation": "In **grey cast iron**, precipitation of low-density graphite flakes during eutectic solidification causes volume expansion that compensates for metallic solidification shrinkage, eliminating the need for risers (unlike steels or white cast iron).",
     "verificationStatus": "verified",
     "source": {
       "pdf": "/papers/2013.pdf",
@@ -890,7 +890,7 @@
       "max": 0.0,
       "exact": 0.0
     },
-    "explanation": null,
+    "explanation": "Using the vector identity $\\nabla \\cdot (\\mathbf{A} \\times \\mathbf{B}) = \\mathbf{B} \\cdot (\\nabla \\times \\mathbf{A}) - \\mathbf{A} \\cdot (\\nabla \\times \\mathbf{B})$, we have $\\nabla \\cdot (\\nabla \\phi \\times \\nabla y) = \\nabla y \\cdot (\\nabla \\times \\nabla \\phi) - \\nabla \\phi \\cdot (\\nabla \\times \\nabla y)$. Since the curl of the gradient of any smooth scalar field is identically zero ($\\nabla \\times \\nabla f = \\mathbf{0}$), the value is $0$.",
     "verificationStatus": "verified",
     "source": {
       "pdf": "/papers/2013.pdf",
@@ -915,7 +915,7 @@
       "min": 0.339,
       "max": 0.341
     },
-    "explanation": null,
+    "explanation": "A diamond cubic unit cell contains $Z = 8$ atoms, and nearest neighbors touch along the body diagonal such that $\\frac{\\sqrt{3}a}{4} = 2r \\implies a = \\frac{8r}{\\sqrt{3}}$. The atomic packing fraction is $$\\text{APF} = \\frac{8 \\times \\frac{4}{3}\\pi r^3}{a^3} = \\frac{\\frac{32}{3}\\pi r^3}{\\left(\\frac{8r}{\\sqrt{3}}\\right)^3} = \\frac{\\pi\\sqrt{3}}{16} \\approx 0.340.$$",
     "verificationStatus": "verified",
     "source": {
       "pdf": "/papers/2013.pdf",
@@ -941,7 +941,7 @@
       "max": 3.0,
       "exact": 3.0
     },
-    "explanation": null,
+    "explanation": "Heat transfer occurs through three fundamental modes: **conduction**, **convection**, and **radiation**. Hence, the total number of possible heat transfer modes is $3$.",
     "verificationStatus": "verified",
     "source": {
       "pdf": "/papers/2013.pdf",
@@ -967,7 +967,7 @@
       "max": 0.25,
       "exact": 0.25
     },
-    "explanation": null,
+    "explanation": "For a metal obeying Hollomon's equation $\\sigma = K\\varepsilon^n$, plastic instability (necking) begins by Considère's criterion when $\\frac{d\\sigma}{d\\varepsilon} = \\sigma$, giving a maximum true uniform strain equal to the strain-hardening exponent: $\\varepsilon_u = n = 0.25$.",
     "verificationStatus": "verified",
     "source": {
       "pdf": "/papers/2013.pdf",
@@ -993,7 +993,7 @@
       "max": 400.0,
       "exact": 400.0
     },
-    "explanation": null,
+    "explanation": "Heat input per unit length in arc welding (with $100\\%$ arc efficiency as none is specified) is $$H = \\frac{V \\times I}{v} = \\frac{20\\text{ V} \\times 200\\text{ A}}{0.01\\text{ m/s}} = 400{,}000\\text{ J/m} = 400\\text{ kJ/m}.$$",
     "verificationStatus": "verified",
     "source": {
       "pdf": "/papers/2013.pdf",
@@ -1025,7 +1025,7 @@
     "answer": [
       "B"
     ],
-    "explanation": null,
+    "explanation": "Checking each series: (A) $\\sum_{n=1}^{\\infty} \\frac{1}{3^{n-1}}$ and (C) $\\sum_{n=0}^{\\infty} \\frac{1}{2^n}$ are convergent geometric series ($r = \\frac{1}{3}, \\frac{1}{2} < 1$); (D) $\\sum_{n=1}^{\\infty} \\frac{1}{n^n}$ converges by the root test since $\\lim_{n\\to\\infty} \\frac{1}{n} = 0 < 1$. Series (B) $\\sum_{n=1}^{\\infty} \\frac{1}{n}$ is the harmonic series ($p$-series with $p = 1 \\le 1$), which is **divergent**.",
     "verificationStatus": "verified",
     "source": {
       "pdf": "/papers/2013.pdf",
@@ -1075,7 +1075,7 @@
     "answer": [
       "D"
     ],
-    "explanation": null,
+    "explanation": "For $|x| < 1$, expanding $\\frac{1}{1+x} = 1 - x + x^2 - x^3 + \\cdots$ and multiplying by $x$ yields the Taylor (Maclaurin) series: $$f(x) = \\frac{x}{1+x} = x(1 - x + x^2 - x^3 + \\cdots) = 0 + x - x^2 + x^3 - \\cdots$$",
     "verificationStatus": "verified",
     "source": {
       "pdf": "/papers/2013.pdf",
@@ -1168,7 +1168,7 @@
     "answer": [
       "C"
     ],
-    "explanation": null,
+    "explanation": "Maximum linear density along $[110]$ corresponds to close-packed face diagonals, characteristic of the **FCC** structure ($4r = \\sqrt{2}a \\implies a = 2\\sqrt{2}r$). On the $(100)$ plane of an FCC cell, there are $4 \\times \\frac{1}{4} + 1 = 2$ atoms, so the planar packing fraction is $$\\text{PPF}_{(100)} = \\frac{2\\pi r^2}{a^2} = \\frac{2\\pi r^2}{8r^2} = \\frac{\\pi}{4} \\approx 0.785 \\approx 0.79.$$",
     "verificationStatus": "verified",
     "source": {
       "pdf": "/papers/2013.pdf",
@@ -1210,7 +1210,7 @@
     "answer": [
       "D"
     ],
-    "explanation": null,
+    "explanation": "For an FCC lattice, allowed XRD reflections have unmixed $(hkl)$ indices, so the first two peaks are $\\{111\\}$ and $\\{200\\}$ with $d_{111} = \\frac{a}{\\sqrt{3}}$ and $d_{200} = \\frac{a}{\\sqrt{4}} = \\frac{a}{2}$. Their interplanar spacing ratio is $$\\frac{d_{111}}{d_{200}} = \\frac{2}{\\sqrt{3}} \\approx 1.155 \\approx 1.15.$$",
     "verificationStatus": "verified",
     "source": {
       "pdf": "/papers/2013.pdf",
@@ -1252,7 +1252,7 @@
     "answer": [
       "A"
     ],
-    "explanation": null,
+    "explanation": "Out of $150$ gearwheels, $21$ are below tolerance and $150 - 112 - 21 = 17$ are above tolerance. Without replacement, the probability of drawing one below tolerance followed by one above tolerance is $$P = \\frac{21}{150} \\times \\frac{17}{149} = \\frac{357}{22350} \\approx 0.016.$$",
     "verificationStatus": "verified",
     "source": {
       "pdf": "/papers/2013.pdf",
@@ -1294,7 +1294,7 @@
     "answer": [
       "C"
     ],
-    "explanation": null,
+    "explanation": "Matching each metal with its principal ore: Nickel (P) $\\to$ Pentlandite (3); Thorium (Q) $\\to$ Monazite (1); Lead (R) $\\to$ Galena (4); Tin (S) $\\to$ Cassiterite (2). Thus, **P-3, Q-1, R-4, S-2**.",
     "verificationStatus": "verified",
     "source": {
       "pdf": "/papers/2013.pdf",
@@ -1336,7 +1336,7 @@
     "answer": [
       "B"
     ],
-    "explanation": null,
+    "explanation": "Using the Hall–Petch equation $\\sigma_y = \\sigma_0 + k d^{-1/2}$: $100 = \\sigma_0 + \\frac{k}{\\sqrt{64}} = \\sigma_0 + \\frac{k}{8}$ and $145 = \\sigma_0 + \\frac{k}{\\sqrt{25}} = \\sigma_0 + \\frac{k}{5}$. Subtracting gives $45 = k\\left(\\frac{1}{5} - \\frac{1}{8}\\right) = \\frac{3k}{40} \\implies k = 600\\text{ MPa}\\cdot\\mu\\text{m}^{1/2}$ and $\\sigma_0 = 25\\text{ MPa}$. At $d = 36\\ \\mu\\text{m}$, $\\sigma_y = 25 + \\frac{600}{\\sqrt{36}} = 125\\text{ MPa}$.",
     "verificationStatus": "verified",
     "source": {
       "pdf": "/papers/2013.pdf",
@@ -1378,7 +1378,7 @@
     "answer": [
       "D"
     ],
-    "explanation": null,
+    "explanation": "For an internal crack of total length $2c = 8\\ \\mu\\text{m}$, the half-crack length is $c = 4 \\times 10^{-6}\\text{ m}$. By Griffith's fracture criterion (plane stress), $$\\sigma_f = \\sqrt{\\frac{2E\\gamma}{\\pi c}} = \\sqrt{\\frac{2 \\times 400 \\times 10^9 \\times 3.14}{3.14 \\times 4 \\times 10^{-6}}} = \\sqrt{2 \\times 10^{17}} \\approx 4.47 \\times 10^8\\text{ Pa} = 447\\text{ MPa}.$$",
     "verificationStatus": "verified",
     "source": {
       "pdf": "/papers/2013.pdf",
@@ -1420,7 +1420,7 @@
     "answer": [
       "D"
     ],
-    "explanation": null,
+    "explanation": "An FCC unit cell has $4$ atoms in volume $a^3 = (0.2 \\times 10^{-9}\\text{ m})^3 = 8 \\times 10^{-30}\\text{ m}^3$, giving atomic density $n = \\frac{4}{8 \\times 10^{-30}} = 5 \\times 10^{29}\\text{ m}^{-3}$. With $M_s = 600\\text{ kA/m} = 6 \\times 10^5\\text{ A/m}$ and $\\mu_B = 9.274 \\times 10^{-24}\\text{ A}\\cdot\\text{m}^2$, the magnetic moment per atom is $$\\frac{M_s}{n\\,\\mu_B} = \\frac{6 \\times 10^5}{5 \\times 10^{29} \\times 9.274 \\times 10^{-24}} \\approx 0.129\\ \\mu_B.$$",
     "verificationStatus": "verified",
     "source": {
       "pdf": "/papers/2013.pdf",
@@ -1462,7 +1462,7 @@
     "answer": [
       "A"
     ],
-    "explanation": null,
+    "explanation": "In flat rolling, the maximum possible thickness reduction (draft) is $\\Delta h_{\\max} = \\mu^2 R$. With roll radius $R = \\frac{720}{2} = 360\\text{ mm}$ and $\\mu = 0.5$, $$\\Delta h_{\\max} = (0.5)^2 \\times 360 = 90\\text{ mm}.$$",
     "verificationStatus": "verified",
     "source": {
       "pdf": "/papers/2013.pdf",
@@ -1504,7 +1504,7 @@
     "answer": [
       "D"
     ],
-    "explanation": null,
+    "explanation": "Matching defects with manufacturing processes: Orange-peel effect (P) $\\to$ Deep drawing (2); Chevron cracking (Q) $\\to$ Extrusion (1); Flash (R) $\\to$ Forging (4); Undercut (S) $\\to$ Arc welding (3). Hence **P-2, Q-1, R-4, S-3**.",
     "verificationStatus": "verified",
     "source": {
       "pdf": "/papers/2013.pdf",
@@ -1546,7 +1546,7 @@
     "answer": [
       "A"
     ],
-    "explanation": null,
+    "explanation": "Matching powder production methods with particle morphology: Reduction of oxides (P) $\\to$ Spongy (2); Gas atomization (Q) $\\to$ Spherical (4); Milling (R) $\\to$ Flaky (1); Electrolysis (S) $\\to$ Dendritic (3). Hence **P-2, Q-4, R-1, S-3**.",
     "verificationStatus": "verified",
     "source": {
       "pdf": "/papers/2013.pdf",
@@ -1588,7 +1588,7 @@
     "answer": [
       "D"
     ],
-    "explanation": null,
+    "explanation": "Matching NDT methods with applications: Magnetic particle inspection (P) detects surface cracks in ferromagnetic martensitic stainless steels (1); X-ray radiography (Q) detects internal inclusions in steels (4); Dye penetrant test (R) detects surface cracks in non-magnetic austenitic stainless steels (2); Ultrasonic testing (S) detects fine hairline cracks in aluminium (3). Thus, **P-1, Q-4, R-2, S-3**.",
     "verificationStatus": "verified",
     "source": {
       "pdf": "/papers/2013.pdf",
@@ -1638,7 +1638,7 @@
     "answer": [
       "C"
     ],
-    "explanation": null,
+    "explanation": "At $298\\text{ K}$, using the Nernst equation: for $\\text{Sn}^{2+} + 2e^- \\to \\text{Sn}$ at $[\\text{Sn}^{2+}] = 10^{-2}\\text{ M}$, $E_{\\text{Sn}^{2+}/\\text{Sn}} = -0.136 + \\frac{0.0591}{2}\\log(10^{-2}) = -0.195\\text{ V}$. For $2\\text{H}^+ + 2e^- \\to \\text{H}_2$ at $\\text{pH} = 5$ and $p_{\\text{H}_2} = 1\\text{ atm}$, $E_{\\text{H}^+/\\text{H}_2} = -0.0591 \\times 5 = -0.296\\text{ V}$. Because $E_{\\text{Sn}^{2+}/\\text{Sn}} > E_{\\text{H}^+/\\text{H}_2}$, the reverse reaction proceeds spontaneously, so **$\\text{Sn}^{2+}$ undergoes reduction**.",
     "verificationStatus": "verified",
     "source": {
       "pdf": "/papers/2013.pdf",
@@ -1680,7 +1680,7 @@
     "answer": [
       "A"
     ],
-    "explanation": null,
+    "explanation": "Matching mineral processing operations with governing principles: Jigging (P) $\\to$ Differential initial acceleration (3); Tabling (Q) $\\to$ Differential lateral movement (4); Heavy media separation (R) $\\to$ Difference in density (2); Flotation (S) $\\to$ Modification of surface tension/wettability (1). Thus, **P-3, Q-4, R-2, S-1**.",
     "verificationStatus": "verified",
     "source": {
       "pdf": "/papers/2013.pdf",
@@ -1717,20 +1717,12 @@
     "topic": "Iron, Steel & Non-Ferrous Extraction",
     "content": {
       "format": "latex",
-      "text": "Determine the correctness or otherwise of the following Assertion (a) and Reason (r).\nAssertion: For the extraction of metal values from their sulphide concentrates by\nhydrometallurgical route, leaching with oxygen under high pressure is used.\nReason:  Presence of oxygen under high pressure causes roasting of sulphides, which helps in\nleaching of the values.",
-      "images": [
-        {
-          "src": "/questions/2013/images/q42_p9_1.webp",
-          "alt": "Diagram for GATE MT 2013 Question 42",
-          "width": 367,
-          "height": 273
-        }
-      ]
+      "text": "Determine the correctness or otherwise of the following Assertion (a) and Reason (r).\nAssertion: For the extraction of metal values from their sulphide concentrates by\nhydrometallurgical route, leaching with oxygen under high pressure is used.\nReason:  Presence of oxygen under high pressure causes roasting of sulphides, which helps in\nleaching of the values."
     },
     "answer": [
       "C"
     ],
-    "explanation": null,
+    "explanation": "Assertion (a) is true: oxygen pressure leaching in autoclaves is a standard hydrometallurgical route for extracting metals from sulphide concentrates. Reason (r) is also true and explains (a): high-pressure oxygen promotes aqueous oxidation (wet roasting) of the insoluble sulphides into soluble sulphates, facilitating metal leaching.",
     "verificationStatus": "verified",
     "source": {
       "pdf": "/papers/2013.pdf",
@@ -1773,7 +1765,7 @@
       "min": 73.0,
       "max": 75.0
     },
-    "explanation": null,
+    "explanation": "A $200$ mesh sieve has $200$ openings per linear inch ($1\\text{ inch} = 25{,}400\\ \\mu\\text{m}$), so the wire pitch is $\\frac{25{,}400}{200} = 127\\ \\mu\\text{m}$. Subtracting the wire diameter of $53\\ \\mu\\text{m}$ gives an aperture size of $127 - 53 = 74\\ \\mu\\text{m}$.",
     "verificationStatus": "verified",
     "source": {
       "pdf": "/papers/2013.pdf",
@@ -1806,7 +1798,7 @@
       "min": 0.257,
       "max": 0.263
     },
-    "explanation": null,
+    "explanation": "Cutting squares of side $x$ from the four corners of a $2\\text{ m} \\times 1.2\\text{ m}$ sheet yields an open box of volume $V(x) = x(2 - 2x)(1.2 - 2x) = 4x^3 - 6.4x^2 + 2.4x$ for $0 < x < 0.6$. Setting $\\frac{dV}{dx} = 12x^2 - 12.8x + 2.4 = 0$ gives $x = \\frac{16 - \\sqrt{76}}{30} \\approx 0.2427\\text{ m}$ (the other root $0.824\\text{ m}$ exceeds $0.6\\text{ m}$). Thus, $V_{\\max} = 0.2427(2 - 0.4855)(1.2 - 0.4855) \\approx 0.263\\text{ m}^3$.",
     "verificationStatus": "verified",
     "source": {
       "pdf": "/papers/2013.pdf",
@@ -1839,7 +1831,7 @@
       "min": 0.314,
       "max": 0.326
     },
-    "explanation": null,
+    "explanation": "For $f(x) = 1 + \\ln x + \\frac{x}{2}$, evaluating at $x_0 = 0.3$ and $x_1 = 0.4$ gives $f(0.3) = 1 + \\ln(0.3) + 0.15 \\approx -0.0540$ and $f(0.4) = 1 + \\ln(0.4) + 0.20 \\approx 0.2837$. Applying the secant method: $$x_2 = x_1 - f(x_1)\\frac{x_1 - x_0}{f(x_1) - f(x_0)} = 0.4 - 0.2837\\left(\\frac{0.4 - 0.3}{0.2837 - (-0.0540)}\\right) \\approx 0.316.$$",
     "verificationStatus": "verified",
     "source": {
       "pdf": "/papers/2013.pdf",
@@ -1864,7 +1856,7 @@
       "min": 7.9,
       "max": 8.3
     },
-    "explanation": null,
+    "explanation": "For an internal crack of length $2a$ under Mode-I stress $\\sigma = 400\\text{ MPa}$ and $K_{Ic} = 45\\text{ MPa}\\sqrt{\\text{m}}$, using $K_{Ic} = \\sigma\\sqrt{\\pi a}$: $$a = \\frac{1}{\\pi}\\left(\\frac{K_{Ic}}{\\sigma}\\right)^2 = \\frac{1}{\\pi}\\left(\\frac{45}{400}\\right)^2 \\approx 4.03 \\times 10^{-3}\\text{ m} = 4.03\\text{ mm}.$$ Hence, the critical internal crack length is $2a \\approx 8.06\\text{ mm}$.",
     "verificationStatus": "verified",
     "source": {
       "pdf": "/papers/2013.pdf",
@@ -1897,7 +1889,7 @@
       "min": 2626.0,
       "max": 2632.0
     },
-    "explanation": null,
+    "explanation": "By Stokes' law, the terminal rising velocity of an alumina particle ($d = 50 \\times 10^{-6}\\text{ m}$) in liquid steel is $$v = \\frac{g d^2 (\\rho_{\\text{steel}} - \\rho_{\\text{alumina}})}{18\\mu} = \\frac{9.81 \\times (50 \\times 10^{-6})^2 \\times (7000 - 3650)}{18 \\times 6 \\times 10^{-3}} \\approx 7.607 \\times 10^{-4}\\text{ m/s}.$$ The time to float a depth of $2\\text{ m}$ is $t = \\frac{2}{7.607 \\times 10^{-4}} \\approx 2629\\text{ s}$.",
     "verificationStatus": "verified",
     "source": {
       "pdf": "/papers/2013.pdf",
@@ -1921,7 +1913,7 @@
     "answer": [
       "D"
     ],
-    "explanation": null,
+    "explanation": "At $T = 870\\ ^\\circ\\text{C} = 1143\\text{ K}$, $D = 2.0 \\times 10^{-5} \\exp\\left(-\\frac{142000}{8.314 \\times 1143}\\right) \\approx 6.48 \\times 10^{-12}\\text{ m}^2/\\text{s}$. From Fick's second law, $\\frac{C_s - C(x,t)}{C_s - C_0} = \\frac{1.2 - 0.4}{1.2 - 0.2} = 0.80 = \\text{erf}\\left(\\frac{x}{2\\sqrt{Dt}}\\right)$. Interpolating from the table gives $\\frac{x}{2\\sqrt{Dt}} \\approx 0.906$; for $t = 10\\text{ h} = 36{,}000\\text{ s}$, $x = 2(0.906)\\sqrt{6.48 \\times 10^{-12} \\times 36000} \\approx 8.75 \\times 10^{-4}\\text{ m} = 875\\ \\mu\\text{m}$.",
     "verificationStatus": "verified",
     "source": {
       "pdf": "/papers/2013.pdf",
@@ -1977,7 +1969,7 @@
     "answer": [
       "A"
     ],
-    "explanation": null,
+    "explanation": "At constant temperature ($D$ constant) and fixed target concentration ($\\frac{x}{2\\sqrt{Dt}} = \\text{constant}$), the penetration depth scales as $x \\propto \\sqrt{t}$, so $t \\propto x^2$. Doubling the depth increases the required time by a factor of $2^2 = 4$, giving $t = 4 \\times 10\\text{ h} = 40\\text{ h}$.",
     "verificationStatus": "verified",
     "source": {
       "pdf": "/papers/2013.pdf",
@@ -2027,7 +2019,7 @@
     "answer": [
       "D"
     ],
-    "explanation": null,
+    "explanation": "Writing $\\Delta H_{\\text{m}}^{\\text{mix}} = -19250 x_{\\text{Cu}}(1 - x_{\\text{Cu}})$, the partial molar enthalpy of mixing for Cu is $$\\Delta\\overline{H}_{\\text{Cu}} = \\Delta H_{\\text{m}}^{\\text{mix}} + (1 - x_{\\text{Cu}})\\frac{d(\\Delta H_{\\text{m}}^{\\text{mix}})}{dx_{\\text{Cu}}} = -19250 x_{\\text{Cu}}(1 - x_{\\text{Cu}}) - 19250(1 - x_{\\text{Cu}})(1 - 2x_{\\text{Cu}}) = -19250(1 - x_{\\text{Cu}})^2 = -19250 x_{\\text{Zn}}^2\\text{ J/mol}.$$",
     "verificationStatus": "verified",
     "source": {
       "pdf": "/papers/2013.pdf",
@@ -2077,7 +2069,7 @@
     "answer": [
       "A"
     ],
-    "explanation": null,
+    "explanation": "In a binary regular solution, the integral enthalpy of mixing is $\\Delta H_{\\text{m}}^{\\text{mix}} = \\Omega\\, x_{\\text{Cu}} x_{\\text{Zn}}$, where $\\Omega$ is the regular solution interaction parameter. Comparing directly with $\\Delta H_{\\text{m}}^{\\text{mix}} = -19250 x_{\\text{Cu}} x_{\\text{Zn}}$ gives $\\Omega = -19250\\text{ J/mol}$.",
     "verificationStatus": "verified",
     "source": {
       "pdf": "/papers/2013.pdf",
@@ -2119,7 +2111,7 @@
     "answer": [
       "D"
     ],
-    "explanation": null,
+    "explanation": "Using the mass-fraction crystallinity relation $\\frac{1}{\\rho} = \\frac{W_c}{\\rho_c} + \\frac{1 - W_c}{\\rho_a}$: at $W_c = 0.50$, $\\frac{1}{1.20} = \\frac{0.5}{\\rho_c} + \\frac{0.5}{\\rho_a}$; at $W_c = 0.80$, $\\frac{1}{1.44} = \\frac{0.8}{\\rho_c} + \\frac{0.2}{\\rho_a}$. Solving these two linear equations for $\\frac{1}{\\rho_c}$ and $\\frac{1}{\\rho_a}$ yields $\\frac{1}{\\rho_c} \\approx 0.6019$ ($\\rho_c \\approx 1.662\\text{ g/cm}^3$) and $\\frac{1}{\\rho_a} \\approx 1.0648$, so the density of totally amorphous polypropylene is $\\rho_a \\approx 0.94\\text{ g/cm}^3$.",
     "verificationStatus": "verified",
     "source": {
       "pdf": "/papers/2013.pdf",
@@ -2161,7 +2153,7 @@
     "answer": [
       "B"
     ],
-    "explanation": null,
+    "explanation": "Substituting $\\rho = 1.3\\text{ g/cm}^3$, $\\frac{1}{\\rho_c} = 0.6019\\text{ cm}^3/\\text{g}$, and $\\frac{1}{\\rho_a} = 1.0648\\text{ cm}^3/\\text{g}$ into $\\frac{1}{\\rho} = \\frac{W_c}{\\rho_c} + \\frac{1 - W_c}{\\rho_a}$ gives $0.7692 = 1.0648 - 0.4630\\,W_c$, hence $W_c \\approx 0.6385$, or $64\\%$ crystallinity.",
     "verificationStatus": "verified",
     "source": {
       "pdf": "/papers/2013.pdf",
@@ -2203,7 +2195,7 @@
     "answer": [
       "B"
     ],
-    "explanation": null,
+    "explanation": "In BCC $\\alpha$-Fe, slip occurs along the close-packed $\\langle 111 \\rangle$ direction where atoms touch along the body diagonal, so the magnitude of the Burgers vector equals the atomic diameter: $|\\mathbf{b}| = \\frac{\\sqrt{3}}{2}a = d_{\\text{atom}} = 0.25\\text{ nm}$.",
     "verificationStatus": "verified",
     "source": {
       "pdf": "/papers/2013.pdf",
@@ -2245,7 +2237,7 @@
     "answer": [
       "C"
     ],
-    "explanation": null,
+    "explanation": "The strain energy per unit length of a dislocation is approximately $E \\approx \\frac{1}{2} G b^2$. Using $G = 70 \\times 10^9\\text{ N/m}^2$ and $b = 0.25 \\times 10^{-9}\\text{ m}$, $$E \\approx \\frac{1}{2}(70 \\times 10^9)(0.25 \\times 10^{-9})^2 \\approx 2.19 \\times 10^{-9}\\text{ J/m} \\approx 2.2 \\times 10^{-9}\\text{ J/m}.$$",
     "verificationStatus": "verified",
     "source": {
       "pdf": "/papers/2013.pdf",
@@ -2287,7 +2279,7 @@
     "answer": [
       "D"
     ],
-    "explanation": null,
+    "explanation": "Let the number be $x$. Then $x - 75 = 117 - x \\implies 2x = 192 \\implies x = 96$.",
     "verificationStatus": "verified",
     "source": {
       "pdf": "/papers/2013.pdf",
@@ -2329,7 +2321,7 @@
     "answer": [
       "B"
     ],
-    "explanation": null,
+    "explanation": "The verb \"ordered\" is transitive and directly takes an object without the preposition \"to\" (\"ordered the students\", not \"ordered to the students\"). Hence, part **II** is grammatically incorrect.",
     "verificationStatus": "verified",
     "source": {
       "pdf": "/papers/2013.pdf",
@@ -2379,7 +2371,7 @@
     "answer": [
       "C"
     ],
-    "explanation": null,
+    "explanation": "**Primeval** means belonging to the earliest ages or origins of the world; its closest synonym among the options is **Primitive**.",
     "verificationStatus": "verified",
     "source": {
       "pdf": "/papers/2013.pdf",
@@ -2421,7 +2413,7 @@
     "answer": [
       "B"
     ],
-    "explanation": null,
+    "explanation": "The word **intimate** (meaning very close or personal) best fits the contrast expressed in \"no matter how intimate it is, has its limitations.\"",
     "verificationStatus": "verified",
     "source": {
       "pdf": "/papers/2013.pdf",
@@ -2463,7 +2455,7 @@
     "answer": [
       "C"
     ],
-    "explanation": null,
+    "explanation": "In **Medicine : Health**, medicine is the means used to achieve health. Analogously, in **Education : Knowledge**, education is the means used to acquire knowledge.",
     "verificationStatus": "verified",
     "source": {
       "pdf": "/papers/2013.pdf",
@@ -2513,7 +2505,7 @@
     "answer": [
       "A"
     ],
-    "explanation": null,
+    "explanation": "The objective function $f(X,Y) = 3X + 6Y = 3(X + 2Y)$ is maximized when $X + 2Y$ is as large as possible, namely along the boundary $X + 2Y = 8$ within the feasible region ($2X + Y \\le 6$, $X, Y > 0$). Solving $2X + Y = 6$ and $X + 2Y = 8$ gives the corner point $(4/3, 10/3)$, which is the only option satisfying both constraints and achieving the maximum value $f = 24$.",
     "verificationStatus": "verified",
     "source": {
       "pdf": "/papers/2013.pdf",
@@ -2563,7 +2555,7 @@
     "answer": [
       "B"
     ],
-    "explanation": null,
+    "explanation": "From $|4X - 7| = 5$, either $4X - 7 = 5 \\implies X = 3$ or $4X - 7 = -5 \\implies X = \\frac{1}{2}$. Since $|-X| = |X|$, the expression simplifies to $2|X| - |-X| = |X|$, which evaluates to $\\frac{1}{2}$ and $3$.",
     "verificationStatus": "verified",
     "source": {
       "pdf": "/papers/2013.pdf",
@@ -2605,7 +2597,7 @@
     "answer": [
       "D"
     ],
-    "explanation": null,
+    "explanation": "Computing percentage increases from 2010 to 2011: Raw material $= \\frac{6240 - 5200}{5200} \\times 100 = 20\\%$, and Research & Development $= \\frac{26400 - 22000}{22000} \\times 100 = 20\\%$ (while the others are $35\\%$, $40\\%$, $25\\%$, and $30\\%$). Thus, **Raw material** and **Research & Development** registered the same percentage increase.",
     "verificationStatus": "verified",
     "source": {
       "pdf": "/papers/2013.pdf",
@@ -2647,7 +2639,7 @@
     "answer": [
       "A"
     ],
-    "explanation": null,
+    "explanation": "Initially, total revenue $= \\text{cost} + \\text{profit} = 100 + 500 = \\text{Rs. } 600$, corresponding to $\\frac{600}{60} = 10\\text{ units}$ sold. After a $30\\%$ cost increase, new cost $= \\text{Rs. } 130$, so maintaining $\\text{Rs. } 500$ profit requires revenue $= 130 + 500 = \\text{Rs. } 630$, or $\\text{Rs. } 63$ per unit—a $\\frac{63 - 60}{60} \\times 100 = 5\\%$ price increase.",
     "verificationStatus": "verified",
     "source": {
       "pdf": "/papers/2013.pdf",
@@ -2689,7 +2681,7 @@
     "answer": [
       "D"
     ],
-    "explanation": null,
+    "explanation": "The statements tell us only that both Abhishek and Anshul are older than Savar, providing no comparison between Abhishek and Anshul themselves. Therefore, **no conclusion follows** among the given comparative statements.",
     "verificationStatus": "verified",
     "source": {
       "pdf": "/papers/2013.pdf",
