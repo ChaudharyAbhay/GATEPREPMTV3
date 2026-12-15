@@ -80,6 +80,8 @@ export type PaperAvailability = "available" | "unavailable" | "sample";
 
 export type PaperCategory = "pyq" | "mock_full" | "mock_subject" | "mock_topic";
 
+export type MockDifficulty = "standard" | "tough" | "rank_booster";
+
 export interface PaperMetadata {
   id: string;
   year: number;
@@ -94,6 +96,8 @@ export interface PaperMetadata {
   category?: PaperCategory;
   mockNumber?: number;
   topicFocus?: string;
+  difficulty?: MockDifficulty;
+  diagramCount?: number;
   isSampleFixture?: boolean;
   sampleNotice?: string;
   markingScheme: PaperMarkingScheme;

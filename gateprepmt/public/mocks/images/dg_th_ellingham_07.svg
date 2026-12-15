@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 540 360" width="540" height="360" font-family="system-ui, -apple-system, Segoe UI, Arial, sans-serif">
+  <rect width="540" height="360" fill="#ffffff" rx="8"/>
+
+        <rect x="80" y="50" width="420" height="250" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1"/>
+        <line x1="103.3" y1="275.0" x2="453.3" y2="200.0" stroke="#dc2626" stroke-width="2.5"/>
+        <line x1="103.3" y1="138.2" x2="453.3" y2="211.1" stroke="#2563eb" stroke-width="2.5"/>
+        <circle cx="427.0" cy="205.6" r="5.5" fill="#0f172a"/>
+        <line x1="427.0" y1="205.6" x2="427.0" y2="300" stroke="#0f172a" stroke-width="1.5" stroke-dasharray="4,4"/>
+        <line x1="80" y1="300" x2="500" y2="300" stroke="#0f172a" stroke-width="2"/>
+        <line x1="80" y1="50" x2="80" y2="300" stroke="#0f172a" stroke-width="2"/>
+        <text x="290" y="28" text-anchor="middle" font-size="14" font-weight="700" fill="#0f172a">Ellingham Diagram: ΔG° vs Temperature</text>
+        <text x="290" y="340" text-anchor="middle" font-size="13" font-weight="600" fill="#0f172a">Temperature T (K)</text>
+        <text x="22" y="175" text-anchor="middle" font-size="12" font-weight="600" fill="#0f172a" transform="rotate(-90 22 175)">ΔG° (kJ / mol O₂)</text>
+        <text x="113.3" y="267.0" font-size="11" font-weight="700" fill="#dc2626">2M + O₂ → 2MO (500 K: -810.0, 1500 K: -630.0)</text>
+        <text x="443.3" y="203.1" text-anchor="end" font-size="11" font-weight="700" fill="#2563eb">2C + O₂ → 2CO (500 K: -317.5, 1500 K: -492.5)</text>
+        <text x="433.0" y="290" text-anchor="start" font-size="11" font-weight="700" fill="#0f172a">T_min = ?</text>
+        <text x="103.3" y="316" text-anchor="middle" font-size="10" fill="#475569">500</text>
+        <text x="220.0" y="316" text-anchor="middle" font-size="10" fill="#475569">1000</text>
+        <text x="336.7" y="316" text-anchor="middle" font-size="10" fill="#475569">1500</text>
+        <text x="453.3" y="316" text-anchor="middle" font-size="10" fill="#475569">2000</text>
+        <text x="72" y="56" text-anchor="end" font-size="10" fill="#475569">0</text>
+        <text x="72" y="179.0" text-anchor="end" font-size="10" fill="#475569">-450</text>
+        <text x="72" y="300" text-anchor="end" font-size="10" fill="#475569">-900</text>
+        
+</svg>

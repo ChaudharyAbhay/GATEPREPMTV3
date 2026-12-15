@@ -40,7 +40,7 @@ import {
   useSubmittedResults,
 } from "@/lib/exam-storage";
 import { formatMarks } from "@/lib/utils";
-import type { PaperCategory, PaperMetadata } from "@/types/exam";
+import type { MockDifficulty, PaperCategory, PaperMetadata } from "@/types/exam";
 
 interface MockCatalogClientProps {
   mocks: PaperMetadata[];
@@ -49,6 +49,19 @@ interface MockCatalogClientProps {
 type CategoryTab = "all" | "mock_full" | "mock_subject" | "mock_topic";
 
 const PAGE_SIZE = 24;
+
+function getDifficultyBadge(difficulty?: MockDifficulty) {
+  switch (difficulty) {
+    case "standard":
+      return { label: "Standard GATE", variant: "secondary" as const };
+    case "tough":
+      return { label: "IIT Tough", variant: "warning" as const };
+    case "rank_booster":
+      return { label: "Rank Booster", variant: "destructive" as const };
+    default:
+      return null;
+  }
+}
 
 function getCategoryBadge(category?: PaperCategory) {
   switch (category) {
@@ -66,6 +79,7 @@ function getCategoryBadge(category?: PaperCategory) {
 export function MockCatalogClient({ mocks }: MockCatalogClientProps) {
   const [tab, setTab] = useState<CategoryTab>("all");
   const [subject, setSubject] = useState<string>("all");
+  const [difficulty, setDifficulty] = useState<string>("all");
   const [search, setSearch] = useState("");
   const [page, setPage] = useState(1);
 
@@ -101,13 +115,14 @@ export function MockCatalogClient({ mocks }: MockCatalogClientProps) {
     return mocks.filter((m) => {
       if (tab !== "all" && m.category !== tab) return false;
       if (subject !== "all" && m.subject !== subject) return false;
+      if (difficulty !== "all" && m.difficulty !== difficulty) return false;
       if (q) {
-        const hay = `${m.id} ${m.title} ${m.subject} ${m.topicFocus ?? ""}`.toLowerCase();
+        const hay = `${m.id} ${m.title} ${m.subject} ${m.topicFocus ?? ""} ${m.difficulty ?? ""}`.toLowerCase();
         if (!hay.includes(q)) return false;
       }
       return true;
     });
-  }, [mocks, tab, subject, search]);
+  }, [mocks, tab, subject, difficulty, search]);
 
   const totalPages = Math.max(1, Math.ceil(filtered.length / PAGE_SIZE));
   const safePage = Math.min(page, totalPages);
@@ -116,7 +131,7 @@ export function MockCatalogClient({ mocks }: MockCatalogClientProps) {
     [filtered, safePage]
   );
 
-  const hasFilters = tab !== "all" || subject !== "all" || search.trim().length > 0;
+  const hasFilters = tab !== "all" || subject !== "all" || difficulty !== "all" || search.trim().length > 0;
 
   return (
     <div className="space-y-6">
@@ -281,6 +296,24 @@ export function MockCatalogClient({ mocks }: MockCatalogClientProps) {
               </SelectContent>
             </Select>
 
+            <Select
+              value={difficulty}
+              onValueChange={(v) => {
+                setDifficulty(v);
+                setPage(1);
+              }}
+            >
+              <SelectTrigger className="w-full sm:w-44" aria-label="Filter by difficulty">
+                <SelectValue placeholder="All Difficulty Tiers" />
+              </SelectTrigger>
+              <SelectContent>
+                <SelectItem value="all">All Difficulty Tiers</SelectItem>
+                <SelectItem value="standard">Standard GATE</SelectItem>
+                <SelectItem value="tough">IIT Tough</SelectItem>
+                <SelectItem value="rank_booster">Rank Booster</SelectItem>
+              </SelectContent>
+            </Select>
+
             {hasFilters && (
               <Button
                 type="button"
@@ -289,6 +322,7 @@ export function MockCatalogClient({ mocks }: MockCatalogClientProps) {
                 onClick={() => {
                   setTab("all");
                   setSubject("all");
+                  setDifficulty("all");
                   setSearch("");
                   setPage(1);
                 }}
@@ -328,6 +362,7 @@ export function MockCatalogClient({ mocks }: MockCatalogClientProps) {
               onClick={() => {
                 setTab("all");
                 setSubject("all");
+                setDifficulty("all");
                 setSearch("");
                 setPage(1);
               }}
@@ -340,6 +375,7 @@ export function MockCatalogClient({ mocks }: MockCatalogClientProps) {
         <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
           {paginated.map((mock) => {
             const cat = getCategoryBadge(mock.category);
+            const diffBadge = getDifficultyBadge(mock.difficulty);
             const inProgress = activeMockIds.has(mock.id);
             return (
               <Card
@@ -351,8 +387,9 @@ export function MockCatalogClient({ mocks }: MockCatalogClientProps) {
                     <span className="font-mono text-xs font-medium text-muted-foreground">
                       {mock.id}
                     </span>
-                    <div className="flex items-center gap-1.5">
+                    <div className="flex flex-wrap items-center justify-end gap-1">
                       {inProgress && <Badge variant="warning">In Progress</Badge>}
+                      {diffBadge && <Badge variant={diffBadge.variant}>{diffBadge.label}</Badge>}
                       <Badge variant={cat.variant}>{cat.label}</Badge>
                     </div>
                   </div>
@@ -399,14 +436,21 @@ export function MockCatalogClient({ mocks }: MockCatalogClientProps) {
                     </div>
                   </div>
 
-                  <div className="flex items-center gap-1.5 text-[11px] text-emerald-700 dark:text-emerald-400">
-                    <KeyRound className="h-3.5 w-3.5 shrink-0" />
-                    <span>
-                      <strong>
-                        {mock.verifiedKeysCount ?? mock.totalQuestions}/{mock.totalQuestions}
-                      </strong>{" "}
-                      verified keys &amp; explanations
+                  <div className="flex items-center justify-between gap-2 text-[11px] text-emerald-700 dark:text-emerald-400">
+                    <span className="flex items-center gap-1.5">
+                      <KeyRound className="h-3.5 w-3.5 shrink-0" />
+                      <span>
+                        <strong>
+                          {mock.verifiedKeysCount ?? mock.totalQuestions}/{mock.totalQuestions}
+                        </strong>{" "}
+                        verified keys
+                      </span>
                     </span>
+                    {typeof mock.diagramCount === "number" && mock.diagramCount > 0 && (
+                      <span className="font-mono text-muted-foreground">
+                        {mock.diagramCount} diagram{mock.diagramCount > 1 ? "s" : ""}
+                      </span>
+                    )}
                   </div>
                 </CardContent>
 

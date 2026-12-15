@@ -42,6 +42,15 @@ async function MockInstructionsContent({
   const mcqCount = paper.questions.filter((q) => q.type === "MCQ").length;
   const msqCount = paper.questions.filter((q) => q.type === "MSQ").length;
   const natCount = paper.questions.filter((q) => q.type === "NAT").length;
+  const diagCount = paper.questions.filter((q) => (q.content.images?.length ?? 0) > 0).length;
+  const diffLabel =
+    paper.difficulty === "rank_booster"
+      ? "Rank Booster"
+      : paper.difficulty === "tough"
+        ? "IIT Tough"
+        : paper.difficulty === "standard"
+          ? "Standard GATE"
+          : null;
 
   return (
     <>
@@ -72,6 +81,24 @@ async function MockInstructionsContent({
               <Badge variant="secondary" className="font-mono">
                 {paper.id}
               </Badge>
+              {diffLabel && (
+                <Badge
+                  variant={
+                    paper.difficulty === "rank_booster"
+                      ? "destructive"
+                      : paper.difficulty === "tough"
+                        ? "warning"
+                        : "info"
+                  }
+                >
+                  {diffLabel}
+                </Badge>
+              )}
+              {diagCount > 0 && (
+                <Badge variant="outline" className="font-mono">
+                  {diagCount} Diagrams
+                </Badge>
+              )}
               <Badge variant="success">
                 100% Verified Keys &amp; Solutions
               </Badge>

@@ -19,6 +19,8 @@ def make_nat(
     precision: int = 2,
     explanation: str = "",
     unit: str | None = None,
+    images: list[dict] | None = None,
+    difficulty: int = 2,
 ) -> dict:
     section = "GA" if subject == "General Aptitude" else "MT"
     val = round(float(exact), precision)
@@ -43,6 +45,10 @@ def make_nat(
     if unit:
         nat_ans["unit"] = unit
 
+    content: dict = {"format": "latex", "text": text}
+    if images:
+        content["images"] = images
+
     return {
         "id": qid,
         "paperId": "MOCK-POOL",
@@ -53,8 +59,9 @@ def make_nat(
         "marks": marks,
         "subject": subject,
         "topic": topic,
+        "difficulty": difficulty,
         "templateId": template_id,
-        "content": {"format": "latex", "text": text},
+        "content": content,
         "answer": nat_ans,
         "explanation": explanation.strip(),
         "verificationStatus": "verified",
@@ -72,6 +79,8 @@ def make_mcq(
     distractors: list[str],
     explanation: str,
     rng: random.Random,
+    images: list[dict] | None = None,
+    difficulty: int = 2,
 ) -> dict:
     section = "GA" if subject == "General Aptitude" else "MT"
     unique_distractors: list[str] = []
@@ -90,6 +99,10 @@ def make_mcq(
     options = [{"id": labels[i], "text": pool[i]} for i in range(4)]
     ans_id = labels[pool.index(correct_text.strip())]
 
+    content: dict = {"format": "latex", "text": text}
+    if images:
+        content["images"] = images
+
     return {
         "id": qid,
         "paperId": "MOCK-POOL",
@@ -100,8 +113,9 @@ def make_mcq(
         "marks": marks,
         "subject": subject,
         "topic": topic,
+        "difficulty": difficulty,
         "templateId": template_id,
-        "content": {"format": "latex", "text": text},
+        "content": content,
         "options": options,
         "answer": [ans_id],
         "explanation": explanation.strip(),
@@ -121,6 +135,8 @@ def make_num_mcq(
     fmt: Callable[[float], str],
     explanation: str,
     rng: random.Random,
+    images: list[dict] | None = None,
+    difficulty: int = 2,
 ) -> dict:
     correct_str = fmt(exact)
     dists: list[str] = []
@@ -139,7 +155,7 @@ def make_num_mcq(
         if cand not in seen:
             seen.add(cand)
             dists.append(cand)
-    return make_mcq(qid, template_id, marks, subject, topic, text, correct_str, dists[:3], explanation, rng)
+    return make_mcq(qid, template_id, marks, subject, topic, text, correct_str, dists[:3], explanation, rng, images=images, difficulty=difficulty)
 
 
 def make_msq(
@@ -152,6 +168,8 @@ def make_msq(
     statements_with_truth: list[tuple[str, bool]],
     explanation: str,
     rng: random.Random,
+    images: list[dict] | None = None,
+    difficulty: int = 2,
 ) -> dict:
     if len(statements_with_truth) != 4:
         raise ValueError(f"{qid}: MSQ must have exactly 4 options")
@@ -167,6 +185,10 @@ def make_msq(
     if len(set(o["text"] for o in options)) != 4:
         raise ValueError(f"{qid}: duplicate MSQ option text")
 
+    content: dict = {"format": "latex", "text": text}
+    if images:
+        content["images"] = images
+
     return {
         "id": qid,
         "paperId": "MOCK-POOL",
@@ -177,8 +199,9 @@ def make_msq(
         "marks": marks,
         "subject": subject,
         "topic": topic,
+        "difficulty": difficulty,
         "templateId": template_id,
-        "content": {"format": "latex", "text": text},
+        "content": content,
         "options": options,
         "answer": ans,
         "explanation": explanation.strip(),

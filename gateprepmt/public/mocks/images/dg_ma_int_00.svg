@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 540 290" width="540" height="290" font-family="system-ui, -apple-system, Segoe UI, Arial, sans-serif">
+  <rect width="540" height="290" fill="#ffffff" rx="8"/>
+
+        <polygon points="75,250 205,186 335,186 465,218 465,250" fill="rgba(37,99,235,0.16)" stroke="none"/>
+        <polyline points="75,250 205,186 335,186 465,218" fill="none" stroke="#2563eb" stroke-width="2.8"/>
+        <line x1="65" y1="250" x2="495" y2="250" stroke="#0f172a" stroke-width="2"/>
+        <line x1="75" y1="45" x2="75" y2="265" stroke="#0f172a" stroke-width="2"/>
+        <circle cx="205" cy="186" r="4" fill="#dc2626"/>
+        <circle cx="335" cy="186" r="4" fill="#dc2626"/>
+        <circle cx="465" cy="218" r="4" fill="#dc2626"/>
+        <text x="275" y="28" text-anchor="middle" font-size="14" font-weight="700" fill="#0f172a">Piecewise Linear Function y = f(x)</text>
+        <text x="205" y="266" text-anchor="middle" font-size="11" fill="#0f172a">2</text>
+        <text x="335" y="266" text-anchor="middle" font-size="11" fill="#0f172a">4</text>
+        <text x="465" y="266" text-anchor="middle" font-size="11" fill="#0f172a">6</text>
+        <text x="205" y="176" text-anchor="middle" font-size="11" font-weight="700" fill="#dc2626">(2, 2)</text>
+        <text x="335" y="176" text-anchor="middle" font-size="11" font-weight="700" fill="#dc2626">(4, 2)</text>
+        <text x="459" y="208" text-anchor="middle" font-size="11" font-weight="700" fill="#dc2626">(6, 1)</text>
+        <text x="485" y="266" font-size="12" font-weight="600" fill="#0f172a">x</text>
+        <text x="63" y="55" font-size="12" font-weight="600" fill="#0f172a">y</text>
+        
+</svg>

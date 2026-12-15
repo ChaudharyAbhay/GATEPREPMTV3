@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 540 295" width="540" height="295" font-family="system-ui, -apple-system, Segoe UI, Arial, sans-serif">
+  <rect width="540" height="295" fill="#ffffff" rx="8"/>
+
+        <rect x="170" y="55" width="200" height="200" fill="#93c5fd" stroke="#0f172a" stroke-width="2.5"/>
+        <circle cx="270" cy="155" r="100" fill="#ffffff" stroke="#0f172a" stroke-width="2.2"/>
+        <text x="270" y="30" text-anchor="middle" font-size="14" font-weight="700" fill="#0f172a">Shaded Corner Regions Around Inscribed Circle</text>
+        <text x="270" y="278" text-anchor="middle" font-size="12" font-weight="700" fill="#0f172a">Square Side a = 10 cm</text>
+        <text x="270" y="160" text-anchor="middle" font-size="12" fill="#475569">Inscribed Circle (Unshaded)</text>
+        
+</svg>

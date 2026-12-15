@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 540 345" width="540" height="345" font-family="system-ui, -apple-system, Segoe UI, Arial, sans-serif">
+  <rect width="540" height="345" fill="#ffffff" rx="8"/>
+
+        <rect x="65" y="45" width="440" height="250" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1"/>
+        <!-- C-curve nose -->
+        <path d="M 380,75 Q 170,155 340,225" fill="none" stroke="#0f172a" stroke-width="2.4"/>
+        <path d="M 460,75 Q 245,155 430,225" fill="none" stroke="#0f172a" stroke-width="2.4" stroke-dasharray="5,4"/>
+        <!-- Ms & Mf -->
+        <line x1="65" y1="240" x2="505" y2="240" stroke="#7c3aed" stroke-width="1.5" stroke-dasharray="4,3"/>
+        <text x="498" y="236" text-anchor="end" font-size="10" font-weight="600" fill="#7c3aed">Ms (220°C)</text>
+        <line x1="65" y1="75" x2="505" y2="75" stroke="#475569" stroke-width="1.2" stroke-dasharray="3,3"/>
+        <text x="498" y="71" text-anchor="end" font-size="10" fill="#475569">Ae₁ (727°C)</text>
+        <!-- Cooling path in red -->
+        <path d="M 90,62 L 210,120 L 310,120 L 310,290" fill="none" stroke="#dc2626" stroke-width="3"/>
+        <circle cx="310" cy="120" r="4.5" fill="#dc2626"/>
+        <line x1="65" y1="295" x2="505" y2="295" stroke="#0f172a" stroke-width="2"/>
+        <line x1="65" y1="45" x2="65" y2="295" stroke="#0f172a" stroke-width="2"/>
+        <text x="285" y="26" text-anchor="middle" font-size="14" font-weight="700" fill="#0f172a">Eutectoid Steel TTT Diagram &amp; Cooling Path</text>
+        <text x="285" y="330" text-anchor="middle" font-size="12" font-weight="600" fill="#0f172a">log₁₀(Time in s)</text>
+        <text x="20" y="170" text-anchor="middle" font-size="12" font-weight="600" fill="#0f172a" transform="rotate(-90 20 170)">Temperature (°C)</text>
+        <text x="115" y="130" font-size="11" font-weight="700" fill="#334155">A (γ)</text>
+        <text x="255" y="160" font-size="11" font-weight="600" fill="#0f172a">Start / Finish</text>
+        
+</svg>

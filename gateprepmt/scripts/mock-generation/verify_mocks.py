@@ -106,6 +106,13 @@ def main() -> None:
             if len(tids) != len(set(tids)):
                 errors.append(f"{mid}: duplicate templateId inside test")
 
+        # Verify every referenced SVG/image file exists under public/
+        for x in qs:
+            for img in (x.get("content") or {}).get("images") or []:
+                img_path = os.path.join(PROJECT_ROOT, "public", img["src"].lstrip("/"))
+                if not os.path.exists(img_path):
+                    errors.append(f"{mid}/{x['id']}: missing image file {img_path}")
+
         if m["category"] == "mock_full":
             if len(qs) != 65 or marks_sum != 100:
                 errors.append(f"{mid}: full mock must be 65Q/100M, got {len(qs)}Q/{marks_sum}M")
@@ -115,6 +122,11 @@ def main() -> None:
                 errors.append(f"{mid}: Q1-Q10 must all be General Aptitude")
             if sum(x["marks"] for x in ga) != 15 or sum(x["marks"] for x in mt) != 85:
                 errors.append(f"{mid}: GA/MT mark split must be 15/85")
+            if m.get("difficulty") not in ("standard", "tough", "rank_booster"):
+                errors.append(f"{mid}: invalid difficulty {m.get('difficulty')}")
+            d_cnt = sum(1 for x in qs if (x.get("content") or {}).get("images"))
+            if d_cnt < 7:
+                errors.append(f"{mid}: expected >=7 diagram questions, got {d_cnt}")
             full_sets.append(set(qids))
 
     # Measure max/avg overlap between consecutive full mocks & first 15 full mocks

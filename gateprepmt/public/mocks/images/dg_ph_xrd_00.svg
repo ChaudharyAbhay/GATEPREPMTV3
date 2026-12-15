@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 540 345" width="540" height="345" font-family="system-ui, -apple-system, Segoe UI, Arial, sans-serif">
+  <rect width="540" height="345" fill="#ffffff" rx="8"/>
+
+        <rect x="65" y="60" width="440" height="230" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1"/>
+        <path d="M 130.2,290 L 138.2,100 L 146.2,290" fill="#93c5fd" stroke="#1d4ed8" stroke-width="2"/>
+<text x="138.2" y="92" text-anchor="middle" font-size="11" font-weight="700" fill="#dc2626">2θ=43.32°</text>
+<text x="138.2" y="305" text-anchor="middle" font-size="10" fill="#0f172a">Peak 1</text>
+<path d="M 169.5,290 L 177.5,180 L 185.5,290" fill="#93c5fd" stroke="#1d4ed8" stroke-width="2"/>
+<text x="177.5" y="172" text-anchor="middle" font-size="11" font-weight="700" fill="#dc2626">2θ=50.45°</text>
+<text x="177.5" y="305" text-anchor="middle" font-size="10" fill="#0f172a">Peak 2</text>
+<path d="M 299.7,290 L 307.7,205 L 315.7,290" fill="#93c5fd" stroke="#1d4ed8" stroke-width="2"/>
+<text x="307.7" y="197" text-anchor="middle" font-size="11" font-weight="700" fill="#dc2626">2θ=74.13°</text>
+<text x="307.7" y="305" text-anchor="middle" font-size="10" fill="#0f172a">Peak 3</text>
+
+        <line x1="65" y1="290" x2="505" y2="290" stroke="#0f172a" stroke-width="2"/>
+        <line x1="65" y1="60" x2="65" y2="290" stroke="#0f172a" stroke-width="2"/>
+        <text x="285" y="28" text-anchor="middle" font-size="14" font-weight="700" fill="#0f172a">X-Ray Diffraction Pattern (λ = 0.1541 nm)</text>
+        <text x="285" y="330" text-anchor="middle" font-size="12" font-weight="600" fill="#0f172a">Diffraction Angle 2θ (degrees)</text>
+        <text x="24" y="175" text-anchor="middle" font-size="12" font-weight="600" fill="#0f172a" transform="rotate(-90 24 175)">Intensity (a.u.)</text>
+        
+</svg>

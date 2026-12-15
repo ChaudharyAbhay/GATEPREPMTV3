@@ -1,4 +1,5 @@
 import type {
+  MockDifficulty,
   NatAnswerRange,
   PaperCategory,
   PaperMarkingScheme,
@@ -186,6 +187,13 @@ export function validatePaperMetadata(raw: unknown): PaperMetadata | null {
       ? raw.category
       : undefined;
 
+  const difficulty: MockDifficulty | undefined =
+    raw.difficulty === "standard" ||
+    raw.difficulty === "tough" ||
+    raw.difficulty === "rank_booster"
+      ? raw.difficulty
+      : undefined;
+
   return {
     id: raw.id,
     year: raw.year,
@@ -202,6 +210,8 @@ export function validatePaperMetadata(raw: unknown): PaperMetadata | null {
     ...(category ? { category } : {}),
     ...(typeof raw.mockNumber === "number" ? { mockNumber: raw.mockNumber } : {}),
     ...(typeof raw.topicFocus === "string" ? { topicFocus: raw.topicFocus } : {}),
+    ...(difficulty ? { difficulty } : {}),
+    ...(typeof raw.diagramCount === "number" ? { diagramCount: raw.diagramCount } : {}),
     isSampleFixture:
       typeof raw.isSampleFixture === "boolean" ? raw.isSampleFixture : false,
     sampleNotice:

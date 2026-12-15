@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 540 295" width="540" height="295" font-family="system-ui, -apple-system, Segoe UI, Arial, sans-serif">
+  <rect width="540" height="295" fill="#ffffff" rx="8"/>
+
+        <rect x="70" y="45" width="420" height="215" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1"/>
+        <rect x="120" y="180.0" width="36" height="80.0" fill="#3b82f6"/>
+<rect x="162" y="196.0" width="36" height="64.0" fill="#f59e0b"/>
+<text x="138" y="174.0" text-anchor="middle" font-size="11" font-weight="700" fill="#1d4ed8">50</text>
+<text x="180" y="190.0" text-anchor="middle" font-size="11" font-weight="700" fill="#b45309">40</text>
+<text x="159" y="278" text-anchor="middle" font-size="12" font-weight="600" fill="#0f172a">Q1</text>
+<rect x="245" y="148.0" width="36" height="112.0" fill="#3b82f6"/>
+<rect x="287" y="172.0" width="36" height="88.0" fill="#f59e0b"/>
+<text x="263" y="142.0" text-anchor="middle" font-size="11" font-weight="700" fill="#1d4ed8">70</text>
+<text x="305" y="166.0" text-anchor="middle" font-size="11" font-weight="700" fill="#b45309">55</text>
+<text x="284" y="278" text-anchor="middle" font-size="12" font-weight="600" fill="#0f172a">Q2</text>
+<rect x="370" y="132.0" width="36" height="128.0" fill="#3b82f6"/>
+<rect x="412" y="92.0" width="36" height="168.0" fill="#f59e0b"/>
+<text x="388" y="126.0" text-anchor="middle" font-size="11" font-weight="700" fill="#1d4ed8">80</text>
+<text x="430" y="86.0" text-anchor="middle" font-size="11" font-weight="700" fill="#b45309">105</text>
+<text x="409" y="278" text-anchor="middle" font-size="12" font-weight="600" fill="#0f172a">Q3</text>
+
+        <line x1="70" y1="260" x2="490" y2="260" stroke="#0f172a" stroke-width="2"/>
+        <line x1="70" y1="45" x2="70" y2="260" stroke="#0f172a" stroke-width="2"/>
+        <text x="280" y="25" text-anchor="middle" font-size="14" font-weight="700" fill="#0f172a">Quarterly Alloy Output (tonnes)</text>
+        <rect x="330" y="56" width="12" height="12" fill="#3b82f6"/><text x="347" y="66" font-size="11" fill="#0f172a">Plant A</text>
+        <rect x="415" y="56" width="12" height="12" fill="#f59e0b"/><text x="432" y="66" font-size="11" fill="#0f172a">Plant B</text>
+        
+</svg>

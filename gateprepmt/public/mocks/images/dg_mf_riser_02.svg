@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 540 270" width="540" height="270" font-family="system-ui, -apple-system, Segoe UI, Arial, sans-serif">
+  <rect width="540" height="270" fill="#ffffff" rx="8"/>
+
+        <!-- Plate -->
+        <rect x="55" y="135" width="185" height="90" fill="#e2e8f0" stroke="#0f172a" stroke-width="2"/>
+        <text x="147" y="178" text-anchor="middle" font-size="13" font-weight="700" fill="#0f172a">Plate Casting</text>
+        <text x="147" y="198" text-anchor="middle" font-size="11" fill="#334155">30 × 16 × 6 cm</text>
+        <!-- Riser -->
+        <rect x="340" y="95" width="90" height="140" rx="4" fill="#fde68a" stroke="#b45309" stroke-width="2"/>
+        <ellipse cx="385" cy="95" rx="45" ry="12" fill="#fef3c7" stroke="#b45309" stroke-width="2"/>
+        <text x="385" y="165" text-anchor="middle" font-size="13" font-weight="700" fill="#92400e">Riser</text>
+        <text x="385" y="185" text-anchor="middle" font-size="11" fill="#92400e">D = 12 cm, H = 12 cm</text>
+        <text x="270" y="32" text-anchor="middle" font-size="14" font-weight="700" fill="#0f172a">Sand-Casting Plate &amp; Cylindrical Riser Geometry</text>
+        
+</svg>
