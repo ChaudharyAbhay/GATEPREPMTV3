@@ -4,6 +4,7 @@ import React, { useMemo, useState } from "react";
 import Link from "next/link";
 import { useRouter } from "next/navigation";
 import {
+  AlertCircle,
   ArrowRight,
   CheckCircle2,
   History,
@@ -108,7 +109,10 @@ export function ProfileClient({ questions }: ProfileClientProps) {
   const [updatingPassword, setUpdatingPassword] = useState(false);
   const [saving, setSaving] = useState(false);
   const [syncing, setSyncing] = useState(false);
-  const [statusMsg, setStatusMsg] = useState<string | null>(null);
+  const [statusMsg, setStatusMsg] = useState<{
+    text: string;
+    isError: boolean;
+  } | null>(null);
 
   const fullName = draftName ?? profile?.full_name ?? "";
   const targetYear = draftYear ?? String(profile?.target_year ?? 2026);
@@ -171,7 +175,7 @@ export function ProfileClient({ questions }: ProfileClientProps) {
     setSaving(false);
 
     if (error) {
-      setStatusMsg(error.message);
+      setStatusMsg({ text: error.message, isError: true });
       toast.error(error.message);
       return;
     }
@@ -179,7 +183,7 @@ export function ProfileClient({ questions }: ProfileClientProps) {
     await refreshProfile();
     setDraftName(null);
     setDraftYear(null);
-    setStatusMsg("Profile saved.");
+    setStatusMsg({ text: "Profile saved.", isError: false });
     toast.success("Student profile saved");
   };
 
@@ -191,7 +195,10 @@ export function ProfileClient({ questions }: ProfileClientProps) {
       refreshProfile(),
     ]);
     setSyncing(false);
-    setStatusMsg("Progress, bookmarks, and score history synced.");
+    setStatusMsg({
+      text: "Progress, bookmarks, and score history synced.",
+      isError: false,
+    });
     toast.success("Cloud data synced");
   };
 
@@ -289,9 +296,20 @@ export function ProfileClient({ questions }: ProfileClientProps) {
 
             <div className="sm:col-span-2 flex flex-wrap items-center justify-between gap-3 pt-1">
               {statusMsg ? (
-                <span className="inline-flex items-center gap-1.5 text-xs text-emerald-600 dark:text-emerald-400">
-                  <CheckCircle2 className="h-3.5 w-3.5" />
-                  {statusMsg}
+                <span
+                  className={cn(
+                    "inline-flex items-center gap-1.5 text-xs",
+                    statusMsg.isError
+                      ? "text-destructive"
+                      : "text-emerald-600 dark:text-emerald-400"
+                  )}
+                >
+                  {statusMsg.isError ? (
+                    <AlertCircle className="h-3.5 w-3.5" />
+                  ) : (
+                    <CheckCircle2 className="h-3.5 w-3.5" />
+                  )}
+                  {statusMsg.text}
                 </span>
               ) : (
                 <span className="text-xs text-muted-foreground">
