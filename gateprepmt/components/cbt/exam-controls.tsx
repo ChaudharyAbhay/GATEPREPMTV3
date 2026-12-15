@@ -32,7 +32,7 @@ export function ExamControls({
   onOpenSubmit,
 }: ExamControlsProps) {
   return (
-    <div className="flex flex-wrap items-center justify-between gap-2.5 border-t border-border bg-card px-4 py-3 sm:px-6">
+    <div className="flex shrink-0 flex-wrap items-center justify-between gap-2 border-t border-border bg-card px-3 py-2.5 sm:gap-2.5 sm:px-6 sm:py-3">
       <div className="flex flex-wrap items-center gap-2">
         <Button
           type="button"

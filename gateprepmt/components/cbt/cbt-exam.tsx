@@ -579,7 +579,7 @@ function CBTExamSession({ paper }: CBTExamProps) {
   }
 
   return (
-    <div className="flex min-h-screen flex-col bg-background">
+    <div className="flex h-dvh flex-col overflow-hidden bg-background">
       <ExamHeader
         year={paper.year}
         paperId={paper.id}
@@ -597,13 +597,13 @@ function CBTExamSession({ paper }: CBTExamProps) {
         onToggleMobilePalette={() => setMobilePaletteOpen(true)}
       />
 
-      <div className="mx-auto flex w-full max-w-[1600px] flex-1 flex-col lg:flex-row">
+      <div className="mx-auto flex w-full max-w-[1600px] flex-1 min-h-0 flex-col overflow-hidden lg:flex-row">
         <section
           aria-label="Question area"
-          className="flex flex-1 flex-col justify-between min-w-0"
+          className="flex flex-1 flex-col min-h-0 min-w-0 overflow-hidden"
         >
           {sections.length > 1 && (
-            <div className="border-b border-border bg-muted/40 px-4 py-2 sm:px-6">
+            <div className="shrink-0 border-b border-border bg-muted/40 px-4 py-2 sm:px-6">
               <div className="mx-auto flex max-w-4xl items-center gap-2 overflow-x-auto no-scrollbar">
                 <span className="text-[11px] font-medium uppercase tracking-wider text-muted-foreground shrink-0">
                   Sections:
@@ -638,7 +638,7 @@ function CBTExamSession({ paper }: CBTExamProps) {
             </div>
           )}
 
-          <div className="flex-1 overflow-y-auto p-4 sm:p-6">
+          <div className="flex-1 min-h-0 overflow-y-auto p-4 sm:p-6">
             <div className="mx-auto max-w-4xl">
               <QuestionDisplay
                 question={currentQuestion}
@@ -669,7 +669,7 @@ function CBTExamSession({ paper }: CBTExamProps) {
 
         <aside
           aria-label="Question navigation palette"
-          className="hidden w-80 shrink-0 border-l border-border bg-card p-4 lg:block"
+          className="hidden w-80 shrink-0 border-l border-border bg-card p-4 lg:flex lg:flex-col lg:min-h-0 lg:overflow-hidden"
         >
           <QuestionPalette
             questions={paper.questions}
@@ -681,11 +681,11 @@ function CBTExamSession({ paper }: CBTExamProps) {
       </div>
 
       <Sheet open={mobilePaletteOpen} onOpenChange={setMobilePaletteOpen}>
-        <SheetContent side="right" className="w-80 p-4">
+        <SheetContent side="right" className="flex w-80 flex-col p-4">
           <SheetHeader className="sr-only">
             <SheetTitle>Question Palette</SheetTitle>
           </SheetHeader>
-          <div className="flex-1 overflow-hidden pt-4">
+          <div className="flex flex-1 min-h-0 flex-col overflow-hidden pt-4">
             <QuestionPalette
               questions={paper.questions}
               currentIndex={attempt.currentQuestionIndex}

@@ -66,8 +66,8 @@ export function QuestionPalette({
   }
 
   return (
-    <div className="flex h-full flex-col gap-4">
-      <div>
+    <div className="flex h-full min-h-0 flex-col gap-3">
+      <div className="shrink-0">
         <h2 className="text-sm font-semibold text-foreground">
           Question Palette
         </h2>
@@ -76,11 +76,13 @@ export function QuestionPalette({
         </p>
       </div>
 
-      <QuestionStatusLegend compact />
+      <div className="shrink-0">
+        <QuestionStatusLegend compact />
+      </div>
 
-      <Separator />
+      <Separator className="shrink-0" />
 
-      <div className="grid grid-cols-5 gap-2 overflow-y-auto pr-1">
+      <div className="grid flex-1 min-h-0 grid-cols-5 content-start gap-2 overflow-y-auto pr-1">
         {questions.map((q, idx) => {
           const st = statuses[q.id] ?? "not_visited";
           const isCurrent = idx === currentIndex;
@@ -108,9 +110,9 @@ export function QuestionPalette({
         })}
       </div>
 
-      <Separator />
+      <Separator className="shrink-0" />
 
-      <div className="grid grid-cols-2 gap-x-3 gap-y-1 text-xs text-muted-foreground">
+      <div className="grid shrink-0 grid-cols-2 gap-x-3 gap-y-1 text-xs text-muted-foreground">
         <span>
           Answered:{" "}
           <strong className="font-mono text-foreground">
