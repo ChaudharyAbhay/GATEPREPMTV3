@@ -12,18 +12,21 @@ create table if not exists public.profiles (
 
 alter table public.profiles enable row level security;
 
+drop policy if exists "Users can view own profile" on public.profiles;
 create policy "Users can view own profile"
   on public.profiles for select
-  using (auth.uid() = id);
+  using ((select auth.uid()) = id);
 
+drop policy if exists "Users can insert own profile" on public.profiles;
 create policy "Users can insert own profile"
   on public.profiles for insert
-  with check (auth.uid() = id);
+  with check ((select auth.uid()) = id);
 
+drop policy if exists "Users can update own profile" on public.profiles;
 create policy "Users can update own profile"
   on public.profiles for update
-  using (auth.uid() = id)
-  with check (auth.uid() = id);
+  using ((select auth.uid()) = id)
+  with check ((select auth.uid()) = id);
 
 -- 2. Compact Question Progress
 -- outcome codes: 0 = attempted, 1 = correct, 2 = incorrect, 3 = completed
@@ -38,22 +41,26 @@ create table if not exists public.question_progress (
 
 alter table public.question_progress enable row level security;
 
+drop policy if exists "Users can view own progress" on public.question_progress;
 create policy "Users can view own progress"
   on public.question_progress for select
-  using (auth.uid() = user_id);
+  using ((select auth.uid()) = user_id);
 
+drop policy if exists "Users can upsert own progress" on public.question_progress;
 create policy "Users can upsert own progress"
   on public.question_progress for insert
-  with check (auth.uid() = user_id);
+  with check ((select auth.uid()) = user_id);
 
+drop policy if exists "Users can update own progress" on public.question_progress;
 create policy "Users can update own progress"
   on public.question_progress for update
-  using (auth.uid() = user_id)
-  with check (auth.uid() = user_id);
+  using ((select auth.uid()) = user_id)
+  with check ((select auth.uid()) = user_id);
 
+drop policy if exists "Users can delete own progress" on public.question_progress;
 create policy "Users can delete own progress"
   on public.question_progress for delete
-  using (auth.uid() = user_id);
+  using ((select auth.uid()) = user_id);
 
 -- 3. Auto-create Student Profile on Email or Google Sign-Up
 create or replace function public.handle_new_user()
