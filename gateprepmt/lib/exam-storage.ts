@@ -3,6 +3,7 @@ import {
   recordCloudAttemptFromResult,
   removeCloudAttempt,
 } from "@/lib/cloud-attempts-store";
+import { recordStreakTestCompleted } from "@/lib/streak-store";
 import type {
   ExamAttemptState,
   ExamQuestionPayload,
@@ -185,6 +186,9 @@ export function saveEvaluatedResult(result: ExamResultSummary): void {
   try {
     window.localStorage.setItem(RESULT_KEY(result.attemptId), JSON.stringify(result));
     recordCloudAttemptFromResult(result);
+    if (!result.paper.isSampleFixture) {
+      recordStreakTestCompleted(result.attemptId);
+    }
     notifyExamStorageChanged();
   } catch {
     // Ignore

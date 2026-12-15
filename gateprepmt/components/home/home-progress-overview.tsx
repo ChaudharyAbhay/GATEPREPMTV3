@@ -9,6 +9,7 @@ import { ProgressRing } from "@/components/ui/progress-ring";
 import { Badge } from "@/components/ui/badge";
 import { Button } from "@/components/ui/button";
 import { useQuestionProgress } from "@/lib/progress-store";
+import { StreakWidget } from "@/components/streak/streak-widget";
 import { getSubjectStyle } from "@/lib/subject-theme";
 import { cn } from "@/lib/utils";
 
@@ -129,6 +130,8 @@ export function HomeProgressOverview({
           </Link>
         </Button>
       </div>
+
+      <StreakWidget mode="compact" />
 
       <Card className="shadow-xs">
         <CardContent className="pt-5 space-y-5">

@@ -60,6 +60,7 @@ import { cn, formatMarks } from "@/lib/utils";
 import { useSubmittedResults } from "@/lib/exam-storage";
 import { useCloudAttemptHistory } from "@/lib/cloud-attempts-store";
 import { useBookmarks } from "@/lib/bookmarks-store";
+import { StreakWidget } from "@/components/streak/streak-widget";
 import { predictGatePerformance } from "@/lib/gate-predictor";
 import { useAuth } from "@/components/auth/auth-provider";
 import { createSupabaseBrowserClient } from "@/lib/supabase/client";
@@ -560,6 +561,9 @@ export function ProfileClient({ questions }: ProfileClientProps) {
           </div>
         </Card>
       </div>
+
+      {/* Daily Study Streak & Rules */}
+      <StreakWidget mode="full" />
 
       {/* Subject Mastery Grid + Smart Study Recommendation */}
       <Card>

@@ -44,6 +44,7 @@ import {
   useQuestionProgress,
 } from "@/lib/progress-store";
 import { useBookmarks } from "@/lib/bookmarks-store";
+import { StreakWidget } from "@/components/streak/streak-widget";
 import type { Question } from "@/types/exam";
 
 interface QuestionBankClientProps {
@@ -398,6 +399,8 @@ export function QuestionBankClient({ questions }: QuestionBankClientProps) {
           </div>
         </div>
 
+        <StreakWidget mode="compact" />
+
         <SubjectSelector
           subjects={subjectSummaries}
           totalQuestions={questions.length}
@@ -458,6 +461,8 @@ export function QuestionBankClient({ questions }: QuestionBankClientProps) {
           </BreadcrumbItem>
         </BreadcrumbList>
       </Breadcrumb>
+
+      <StreakWidget mode="compact" />
 
       <div className="rounded-xl border border-border bg-card p-4 shadow-xs space-y-3">
         <div className="flex flex-wrap items-center justify-between gap-3">

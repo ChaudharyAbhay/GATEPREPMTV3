@@ -21,6 +21,10 @@ import {
   mergeCloudBookmarks,
 } from "@/lib/bookmarks-store";
 import { mergeCloudAttempts } from "@/lib/cloud-attempts-store";
+import {
+  flushStreakToSupabase,
+  mergeCloudStreak,
+} from "@/lib/streak-store";
 
 const PROFILE_CACHE_PREFIX = "gate_mt_profile_cache_v1";
 const PROFILE_CACHE_TTL_MS = 15 * 60 * 1000;
@@ -127,7 +131,7 @@ export function AuthProvider({ children }: { children: React.ReactNode }) {
       let rowData: Record<string, unknown> | null = null;
       const { data: fullData, error: fullErr } = await supabase
         .from("profiles")
-        .select("id, full_name, target_year, bookmarks, attempt_history")
+        .select("id, full_name, target_year, bookmarks, attempt_history, streak")
         .eq("id", u.id)
         .maybeSingle();
 
@@ -162,6 +166,9 @@ export function AuthProvider({ children }: { children: React.ReactNode }) {
         }
         if (rowData.attempt_history !== undefined) {
           await mergeCloudAttempts(u.id, rowData.attempt_history);
+        }
+        if (rowData.streak !== undefined) {
+          await mergeCloudStreak(u.id, rowData.streak);
         }
       } else {
         const fallbackName =
@@ -224,6 +231,7 @@ export function AuthProvider({ children }: { children: React.ReactNode }) {
     await Promise.allSettled([
       flushPendingProgress(),
       flushBookmarksToSupabase(),
+      flushStreakToSupabase(),
     ]);
     const supabase = createSupabaseBrowserClient();
     if (supabase) {

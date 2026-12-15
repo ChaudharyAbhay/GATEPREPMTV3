@@ -1,7 +1,9 @@
 "use client";
 
 import { useSyncExternalStore } from "react";
+import { toast } from "sonner";
 import { createSupabaseBrowserClient } from "@/lib/supabase/client";
+import { recordStreakPyqSolve } from "@/lib/streak-store";
 import type { ExamResultSummary, Question } from "@/types/exam";
 import type {
   OverallProgressStats,
@@ -453,6 +455,13 @@ export function recordQuestionProgress(
       outcome: OUTCOME_TO_CODE[outcome],
       updatedAt: new Date(record.updatedAt).toISOString(),
     });
+  }
+
+  const streakRes = recordStreakPyqSolve(question.id);
+  if (streakRes.newlyQualifiedToday) {
+    toast.success(
+      `Daily streak active: ${streakRes.currentStreak}-day study streak!`
+    );
   }
 }
 
