@@ -139,7 +139,8 @@ export function ProfileClient({ questions }: ProfileClientProps) {
     profile?.full_name?.trim() ||
     user?.email?.split("@")[0] ||
     "GATE MT Aspirant";
-  const currentTargetYear = profile?.target_year ?? 2026;
+  const rawTargetYear = profile?.target_year ?? 2027;
+  const currentTargetYear = rawTargetYear < 2027 ? 2027 : rawTargetYear;
   const fullName = draftName ?? displayName;
   const targetYear = draftYear ?? String(currentTargetYear);
 
@@ -297,7 +298,7 @@ export function ProfileClient({ questions }: ProfileClientProps) {
     const { error } = await supabase.from("profiles").upsert({
       id: user.id,
       full_name: fullName.trim() || user.email?.split("@")[0] || "Student",
-      target_year: Number(targetYear) || 2026,
+      target_year: Number(targetYear) || 2027,
       updated_at: new Date().toISOString(),
     });
     setSaving(false);
@@ -935,9 +936,11 @@ export function ProfileClient({ questions }: ProfileClientProps) {
                   <SelectValue placeholder="Target year" />
                 </SelectTrigger>
                 <SelectContent>
-                  <SelectItem value="2026">GATE 2026</SelectItem>
-                  <SelectItem value="2027">GATE 2027</SelectItem>
-                  <SelectItem value="2028">GATE 2028</SelectItem>
+                  {[2027, 2028, 2029, 2030, 2031].map((yr) => (
+                    <SelectItem key={yr} value={String(yr)}>
+                      GATE {yr}
+                    </SelectItem>
+                  ))}
                 </SelectContent>
               </Select>
             </div>

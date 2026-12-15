@@ -6,7 +6,7 @@
 create table if not exists public.profiles (
   id uuid primary key references auth.users (id) on delete cascade,
   full_name text,
-  target_year smallint not null default 2026,
+  target_year smallint not null default 2027,
   bookmarks text[] not null default '{}',
   attempt_history jsonb not null default '[]'::jsonb,
   streak jsonb not null default '{}'::jsonb,

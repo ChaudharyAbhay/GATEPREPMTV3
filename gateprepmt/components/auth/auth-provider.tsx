@@ -166,7 +166,7 @@ export function AuthProvider({ children }: { children: React.ReactNode }) {
           full_name:
             typeof rowData.full_name === "string" ? rowData.full_name : null,
           target_year:
-            typeof rowData.target_year === "number" ? rowData.target_year : 2026,
+            typeof rowData.target_year === "number" ? rowData.target_year : 2027,
         };
         writeCachedProfile(loaded);
         setProfile(loaded);
@@ -198,7 +198,7 @@ export function AuthProvider({ children }: { children: React.ReactNode }) {
         const fallback: StudentProfile = {
           id: u.id,
           full_name: fallbackName,
-          target_year: 2026,
+          target_year: 2027,
         };
         writeCachedProfile(fallback);
         setProfile(fallback);
