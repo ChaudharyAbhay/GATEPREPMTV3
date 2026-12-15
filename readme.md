@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="GATEPREPMTV3/gateprepmt/public/logo-mark.png" alt="GATE MT Logo" width="76" height="76" />
+<img src="gateprepmt/public/logo-mark.png" alt="GATE MT Logo" width="76" height="76" />
 
 # GATE MT — Practice & CBT Simulator Platform
 
