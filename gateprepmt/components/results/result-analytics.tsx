@@ -129,6 +129,17 @@ export function ResultAnalytics({ result }: ResultAnalyticsProps) {
       };
     }, [result.evaluations, result.attemptedQuestions, result.totalTimeSpentSeconds]);
 
+  const strongestSubject = useMemo(() => {
+    const candidates = subjects.filter((s) => s.attempted > 0 && s.marksObtained > 0);
+    if (candidates.length === 0) return null;
+    return [...candidates].sort((a, b) => {
+      const aRatio = a.maxMarks > 0 ? a.marksObtained / a.maxMarks : 0;
+      const bRatio = b.maxMarks > 0 ? b.marksObtained / b.maxMarks : 0;
+      if (bRatio !== aRatio) return bRatio - aRatio;
+      return b.accuracy - a.accuracy;
+    })[0];
+  }, [subjects]);
+
   const weakestSubject = useMemo(() => {
     const candidates = subjects.filter(
       (s) => s.incorrect > 0 || (s.attempted > 0 && s.accuracy < 65)
@@ -145,10 +156,17 @@ export function ResultAnalytics({ result }: ResultAnalyticsProps) {
       <Card>
         <CardHeader className="border-b border-border pb-3">
           <div className="flex flex-wrap items-center justify-between gap-2">
-            <CardTitle className="flex items-center gap-2 text-base sm:text-lg">
-              <BarChart3 className="h-4 w-4 text-primary" />
-              Subject-Wise Performance Breakdown
-            </CardTitle>
+            <div className="flex flex-wrap items-center gap-2">
+              <CardTitle className="flex items-center gap-2 text-base sm:text-lg">
+                <BarChart3 className="h-4 w-4 text-primary" />
+                Subject-Wise Performance Breakdown
+              </CardTitle>
+              {strongestSubject && (
+                <Badge variant="success" className="text-[11px]">
+                  Strongest: {strongestSubject.subject}
+                </Badge>
+              )}
+            </div>
             <div className="flex flex-wrap items-center gap-2">
               {result.incorrectCount > 0 && (
                 <Button asChild size="sm" variant="outline" className="h-8 text-xs">
