@@ -381,7 +381,7 @@
       },
       {
         "id": "D",
-        "text": "is identical\n2013                                                                                                                                                                METALLURGICAL ENGINEERING  -  MT"
+        "text": "is identical"
       }
     ]
   },
@@ -783,7 +783,7 @@
       },
       {
         "id": "D",
-        "text": "pulverized coal injection through the tuyeres\n2013                                                                                                                                                                METALLURGICAL ENGINEERING  -  MT"
+        "text": "pulverized coal injection through the tuyeres"
       }
     ]
   },
@@ -1231,7 +1231,7 @@
       },
       {
         "id": "D",
-        "text": "1.15\n2013                                                                                                                                                                METALLURGICAL ENGINEERING  -  MT"
+        "text": "1.15"
       }
     ]
   },
@@ -1525,7 +1525,7 @@
       },
       {
         "id": "D",
-        "text": "P-2, Q-1, R-4, S-3\n2013                                                                                                                                                                METALLURGICAL ENGINEERING  -  MT"
+        "text": "P-2, Q-1, R-4, S-3"
       }
     ]
   },
@@ -1743,7 +1743,7 @@
       },
       {
         "id": "D",
-        "text": "both a and r are true, but r is not the reason for a\n2013                                                                                                                                                                METALLURGICAL ENGINEERING  -  MT"
+        "text": "both a and r are true, but r is not the reason for a"
       }
     ]
   },
@@ -1875,15 +1875,8 @@
     "topic": "Crystal Structures & Phase Diagrams",
     "content": {
       "format": "latex",
-      "text": "Ladle deoxidation of liquid steel is done at 1600°C by adding ferro-aluminium. By assuming\nStokes law behaviour, time (in s) required for alumina particles of 50 μm diameter to float to the\nsurface from a depth of 2 m would be__________\n[Given: density of steel = 7000 kg/m^{3}, density of alumina = 3650 kg/m^{3},\nviscosity of steel = 6×10^{-3} kg/m/s]\nCommon Data Questions\nCommon Data for Questions 48 and 49:\nA steel specimen containing 0.2 wt.% C is carburized in an atmosphere that maintains a carbon content of\n1.2 wt.% C at the surface of the specimen.\nGiven:\nFor carbon diffusion in austenite: D0=2.0×10^{-5} m^{2}/s\nActivation energy for diffusion, Q=142 kJ/mol\n[Equation / expression shown in attached figure]",
-      "images": [
-        {
-          "src": "/questions/2013/images/q47_p9_clip1.webp",
-          "alt": "GATE MT 2013 Question 47 (Page 9)",
-          "width": 1411,
-          "height": 698
-        }
-      ]
+      "text": "Ladle deoxidation of liquid steel is done at $1600\\ ^\\circ\\text{C}$ by adding ferro-aluminium. By assuming Stokes law behaviour, time (in s) required for alumina particles of $50\\ \\mu\\text{m}$ diameter to float to the surface from a depth of $2\\text{ m}$ would be __________\n\n[Given: density of steel $= 7000\\text{ kg/m}^3$, density of alumina $= 3650\\text{ kg/m}^3$, viscosity of steel $= 6\\times 10^{-3}\\text{ kg/(m}\\cdot\\text{s)}$]",
+      "images": []
     },
     "answer": {
       "min": 2626.0,
@@ -1908,7 +1901,7 @@
     "topic": "Core Metallurgy",
     "content": {
       "format": "latex",
-      "text": "What is the depth (in μm) from the surface of the specimen at which a composition of 0.4 wt.% C is\nobtained after carburizing at 870°C for 10 h?"
+      "text": "[Common Data for Questions 48 and 49: A steel specimen containing $0.2\\text{ wt.}\\%$ C is carburized in an atmosphere that maintains a carbon content of $1.2\\text{ wt.}\\%$ C at the surface of the specimen. Given for carbon diffusion in austenite: $D_0 = 2.0\\times 10^{-5}\\text{ m}^2/\\text{s}$, activation energy $Q = 142\\text{ kJ/mol}$, and $\\operatorname{erf}(0.85)=0.7707$, $\\operatorname{erf}(0.90)=0.7970$, $\\operatorname{erf}(0.95)=0.8209$.]\n\nWhat is the depth (in $\\mu\\text{m}$) from the surface of the specimen at which a composition of $0.4\\text{ wt.}\\%$ C is obtained after carburizing at $870\\ ^\\circ\\text{C}$ for $10\\text{ h}$?"
     },
     "answer": [
       "D"
@@ -1950,21 +1943,8 @@
     "topic": "Core Metallurgy",
     "content": {
       "format": "latex",
-      "text": "How long (in h) will it take to double the depth at which 0.4 wt.% C is reached?",
-      "images": [
-        {
-          "src": "/questions/2013/images/q49_p9_clip1.webp",
-          "alt": "GATE MT 2013 Question 49 (Page 9)",
-          "width": 1411,
-          "height": 203
-        },
-        {
-          "src": "/questions/2013/images/q49_p10_clip2.webp",
-          "alt": "GATE MT 2013 Question 49 (Page 10)",
-          "width": 1411,
-          "height": 246
-        }
-      ]
+      "text": "[Common Data for Questions 48 and 49: A steel specimen containing $0.2\\text{ wt.}\\%$ C is carburized in an atmosphere that maintains a carbon content of $1.2\\text{ wt.}\\%$ C at the surface of the specimen. Given for carbon diffusion in austenite: $D_0 = 2.0\\times 10^{-5}\\text{ m}^2/\\text{s}$, activation energy $Q = 142\\text{ kJ/mol}$, and $\\operatorname{erf}(0.85)=0.7707$, $\\operatorname{erf}(0.90)=0.7970$, $\\operatorname{erf}(0.95)=0.8209$.]\n\nHow long (in h) will it take to double the depth at which $0.4\\text{ wt.}\\%$ C is reached?",
+      "images": []
     },
     "answer": [
       "A"
@@ -1990,7 +1970,7 @@
       },
       {
         "id": "D",
-        "text": "14\n2013                                                                                                                                                                METALLURGICAL ENGINEERING  -  MT\nCommon Data for Questions 50 and 51:\nIntegral enthalpy of mixing (in J/mol) of liquid (Cu, Zn) solution can be approximated by\n[Equation / expression shown in attached figure]\n= -19250xCuxZn"
+        "text": "14"
       }
     ]
   },
@@ -2006,15 +1986,8 @@
     "topic": "Metallurgical Thermodynamics",
     "content": {
       "format": "latex",
-      "text": "The corresponding partial molar enthalpy of mixing (in J/mol) for Cu is",
-      "images": [
-        {
-          "src": "/questions/2013/images/q50_p10_clip1.webp",
-          "alt": "GATE MT 2013 Question 50 (Page 10)",
-          "width": 1411,
-          "height": 213
-        }
-      ]
+      "text": "[Common Data for Questions 50 and 51: Integral enthalpy of mixing (in J/mol) of liquid $(\\text{Cu}, \\text{Zn})$ solution can be approximated by $\\Delta H_{\\text{m}}^{\\text{mix}} = -19250\\,x_{\\text{Cu}}x_{\\text{Zn}}$.]\n\nThe corresponding partial molar enthalpy of mixing (in J/mol) for Cu is",
+      "images": []
     },
     "answer": [
       "D"
@@ -2028,19 +2001,19 @@
     "options": [
       {
         "id": "A",
-        "text": "19250"
+        "text": "$19250\\,x_{\\text{Zn}}^2$"
       },
       {
         "id": "B",
-        "text": "-19250"
+        "text": "$-19250\\,x_{\\text{Cu}}^2$"
       },
       {
         "id": "C",
-        "text": "38500xZn-19250\n-19250"
+        "text": "$38500\\,x_{\\text{Zn}} - 19250\\,x_{\\text{Zn}}^2 - 19250$"
       },
       {
         "id": "D",
-        "text": "-19250"
+        "text": "$-19250\\,x_{\\text{Zn}}^2$"
       }
     ]
   },
@@ -2056,15 +2029,8 @@
     "topic": "Core Metallurgy",
     "content": {
       "format": "latex",
-      "text": "Assuming regular solution behaviour, the solution parameter (in J/mol) is",
-      "images": [
-        {
-          "src": "/questions/2013/images/q51_p10_clip1.webp",
-          "alt": "GATE MT 2013 Question 51 (Page 10)",
-          "width": 1411,
-          "height": 462
-        }
-      ]
+      "text": "[Common Data for Questions 50 and 51: Integral enthalpy of mixing (in J/mol) of liquid $(\\text{Cu}, \\text{Zn})$ solution can be approximated by $\\Delta H_{\\text{m}}^{\\text{mix}} = -19250\\,x_{\\text{Cu}}x_{\\text{Zn}}$.]\n\nAssuming regular solution behaviour, the solution parameter (in J/mol) is",
+      "images": []
     },
     "answer": [
       "A"
@@ -2090,7 +2056,7 @@
       },
       {
         "id": "D",
-        "text": "2315.4\nLinked Answer Questions\nStatement for Linked Answer Questions 52 and 53:\nThe density and associated crystallinity for two polypropylene samples are as follows:\ndensity, g/cm^{3}\ncrystallinity, %\n[Equation / expression shown in attached figure]"
+        "text": "2315.4"
       }
     ]
   },
@@ -2106,7 +2072,7 @@
     "topic": "Core Metallurgy",
     "content": {
       "format": "latex",
-      "text": "Density of totally amorphous polypropylene is"
+      "text": "[Statement for Linked Answer Questions 52 and 53: The density and associated crystallinity for two polypropylene samples are: $1.20\\text{ g/cm}^3$ at $50\\%$ crystallinity, and $1.44\\text{ g/cm}^3$ at $80\\%$ crystallinity.]\n\nDensity of totally amorphous polypropylene is"
     },
     "answer": [
       "D"
@@ -2148,7 +2114,7 @@
     "topic": "Crystal Structures & Phase Diagrams",
     "content": {
       "format": "latex",
-      "text": "The percent crystallinity of polypropylene sample having a density of 1.3 g/cm^{3} is"
+      "text": "[Statement for Linked Answer Questions 52 and 53: The density and associated crystallinity for two polypropylene samples are: $1.20\\text{ g/cm}^3$ at $50\\%$ crystallinity, and $1.44\\text{ g/cm}^3$ at $80\\%$ crystallinity.]\n\nThe percent crystallinity of polypropylene sample having a density of $1.3\\text{ g/cm}^3$ is"
     },
     "answer": [
       "B"
@@ -2174,7 +2140,7 @@
       },
       {
         "id": "D",
-        "text": "84\nStatement for Linked Answer Questions 54 and 55:\nAn edge dislocation is present in α-Fe.  Atomic diameter of iron atom is 0.25 nm and its shear modulus is\n70 GPa."
+        "text": "84"
       }
     ]
   },
@@ -2190,7 +2156,7 @@
     "topic": "Crystal Structures & Phase Diagrams",
     "content": {
       "format": "latex",
-      "text": "Modulus of the Burgers vector (in nm) is"
+      "text": "[Statement for Linked Answer Questions 54 and 55: An edge dislocation is present in $\\alpha$-Fe. Atomic diameter of iron atom is $0.25\\text{ nm}$ and its shear modulus is $70\\text{ GPa}$.]\n\nModulus of the Burgers vector (in nm) is"
     },
     "answer": [
       "B"
@@ -2232,7 +2198,7 @@
     "topic": "Crystal Structures & Phase Diagrams",
     "content": {
       "format": "latex",
-      "text": "Energy (in J/m) of the dislocation is"
+      "text": "[Statement for Linked Answer Questions 54 and 55: An edge dislocation is present in $\\alpha$-Fe. Atomic diameter of iron atom is $0.25\\text{ nm}$ and its shear modulus is $70\\text{ GPa}$.]\n\nEnergy (in J/m) of the dislocation is"
     },
     "answer": [
       "C"
@@ -2246,19 +2212,19 @@
     "options": [
       {
         "id": "A",
-        "text": "0.5 × 10^{-9}"
+        "text": "$0.5 \\times 10^{-9}$"
       },
       {
         "id": "B",
-        "text": "1.1 × 10^{-9}"
+        "text": "$1.1 \\times 10^{-9}$"
       },
       {
         "id": "C",
-        "text": "2.2 × 10^{-9}"
+        "text": "$2.2 \\times 10^{-9}$"
       },
       {
         "id": "D",
-        "text": "4.4 × 10^{-9}\n2013                                                                                                                                                                METALLURGICAL ENGINEERING  -  MT\nGeneral Aptitude (GA) Questions"
+        "text": "$4.4 \\times 10^{-9}$"
       }
     ]
   },
@@ -2576,7 +2542,7 @@
       },
       {
         "id": "D",
-        "text": "2/3, 9\n2013                                                                                                                                                                METALLURGICAL ENGINEERING  -  MT"
+        "text": "2/3, 9"
       }
     ]
   },

@@ -599,7 +599,7 @@
     "topic": "Linear Algebra, Calculus & Numerical Methods",
     "content": {
       "format": "latex",
-      "text": "The directional derivative of 𝜙= x^{2} + y along the unit vector û =\n5 (3î + 4ĵ)^{at}\n(1,1) is _____________."
+      "text": "The directional derivative of $\\phi = x^2 + y$ along the unit vector $\\hat{u} = \\frac{1}{5}(3\\hat{i} + 4\\hat{j})$ at $(1,1)$ is _____________."
     },
     "answer": [
       "B"
@@ -2014,7 +2014,7 @@
     "topic": "Core Metallurgy",
     "content": {
       "format": "latex",
-      "text": "Numerical value of work done (rounded off to the nearest integer) by a position-\ndependent force\n[Equation / expression shown in attached figure]\n(where ˆi and ˆj are unit vectors) along the path,\n[Equation / expression shown in attached figure]\n, from (0,0) to (2,2) in the xy plane is _______________.",
+      "text": "Numerical value of work done (rounded off to the nearest integer) by a position-dependent force $\\vec{F} = x\\hat{i} + 5xy\\hat{j}$ (where $\\hat{i}$ and $\\hat{j}$ are unit vectors) along the path, $y = \\frac{x^2}{2}$, from $(0,0)$ to $(2,2)$ in the $xy$ plane is _______________.",
       "images": [
         {
           "src": "/questions/2019/images/q48_fig.webp",

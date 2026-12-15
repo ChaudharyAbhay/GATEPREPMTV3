@@ -1457,7 +1457,7 @@
     "topic": "Crystal Structures & Phase Diagrams",
     "content": {
       "format": "latex",
-      "text": "Match the transport processes in Column I with the relationships in Column II.\n\nColumn I | Column II\n(P) Molecular momentum transport | (1) Stefan-Boltzmann law\n(Q) Molecular mass transport | (2) Newton’s law of viscosity\n(R) Molecular energy transport              (3) Fick’s law | (4) Fourier law\n(S) Radiation energy transport |"
+      "text": "Match the transport processes in Column I with the relationships in Column II.\n\nColumn I | Column II\n(P) Molecular momentum transport | (1) Stefan-Boltzmann law\n(Q) Molecular mass transport | (2) Newton’s law of viscosity\n(R) Molecular energy transport | (3) Fick’s law\n(S) Radiation energy transport | (4) Fourier law"
     },
     "answer": [
       "A"
@@ -2075,7 +2075,7 @@
     "topic": "Crystal Structures & Phase Diagrams",
     "content": {
       "format": "latex",
-      "text": "A dislocation loop PQRSTU is on the (111) plane of a cubic single crystal with\n1\n6 [1̅21̅]. The dislocation segments 𝐏𝐔⃗⃗⃗⃗⃗  and 𝐏𝐐⃗⃗⃗⃗⃗  are parallel to [01̅1]\nBurgers vector\nand [11̅0] directions, respectively.\nThe correct statement(s) is/are\nDislocation segment PQ is mixed in character.",
+      "text": "A dislocation loop $PQRSTU$ is on the $(111)$ plane of a cubic single crystal with Burgers vector $\\mathbf{b} = \\frac{1}{6}[\\bar{1}2\\bar{1}]$. The dislocation segments $\\vec{PU}$ and $\\vec{PQ}$ are parallel to $[0\\bar{1}1]$ and $[1\\bar{1}0]$ directions, respectively.\n\nThe correct statement(s) is/are",
       "images": [
         {
           "src": "/questions/2023/images/q51_p32_1.webp",
@@ -2090,7 +2090,7 @@
       "B",
       "C"
     ],
-    "explanation": "With $\\mathbf{b} = \\frac{1}{6}[\\bar{1}2\\bar{1}]$, the dot products with $\\vec{PU} \\parallel [0\\bar{1}1]$ and $\\vec{PQ} \\parallel [1\\bar{1}0]$ are nonzero and not parallel to $\\mathbf{b}$ ($\\cos\\theta = \\frac{\\sqrt{3}}{2}$, $\\theta = 30^\\circ$), so both $PU$ (Option B) and $PQ$ (printed in the stem due to PDF option-shift) are mixed dislocations. From the hexagon geometry, the horizontal segments $UT$ and $QR$ bisect the $60^\\circ$ angle between $\\vec{PU}$ and $\\vec{PQ}$, placing them along $[0\\bar{1}1] + [1\\bar{1}0] = [1\\bar{2}1] \\parallel \\mathbf{b}$; hence both $UT$ (Option A) and $QR$ are screw in character (so the statement \"QR is edge\" in Option C is physically false, reflecting the option-shift from original GATE key A, B, C).",
+    "explanation": "With $\\mathbf{b} = \\frac{1}{6}[\\bar{1}2\\bar{1}]$, the dot products with $\\vec{PU} \\parallel [0\\bar{1}1]$ and $\\vec{PQ} \\parallel [1\\bar{1}0]$ are nonzero and not parallel to $\\mathbf{b}$ ($\\cos\\theta = \\frac{\\sqrt{3}}{2}$, $\\theta = 30^\\circ$), so both $PU$ (Option B) and $PQ$ (Option C) are mixed dislocations. From the hexagon geometry, the horizontal segments $UT$ and $QR$ bisect the $60^\\circ$ angle between $\\vec{PU}$ and $\\vec{PQ}$, placing them along $[0\\bar{1}1] + [1\\bar{1}0] = [1\\bar{2}1] \\parallel \\mathbf{b}$; hence both $UT$ (Option A) and $QR$ are screw in character (so Option D, claiming $QR$ is edge in character, is false). Therefore, options **(A), (B), and (C)** are correct.",
     "verificationStatus": "verified",
     "source": {
       "pdf": "/papers/2023.pdf",
@@ -2107,11 +2107,11 @@
       },
       {
         "id": "C",
-        "text": "Dislocation segment QR is edge in character."
+        "text": "Dislocation segment PQ is mixed in character."
       },
       {
         "id": "D",
-        "text": ""
+        "text": "Dislocation segment QR is edge in character."
       }
     ]
   },

@@ -1303,7 +1303,15 @@
     "topic": "Crystal Structures & Phase Diagrams",
     "content": {
       "format": "latex",
-      "text": "What is the requirement for equilibrium at a triple junction as shown in the schematic, with\nγ12 , γ23 and γ13 as grain boundary tensions and θ1 , θ2 and θ3 as dihedral angles?\n[Equation / expression shown in attached figure]"
+      "text": "What is the requirement for equilibrium at a triple junction as shown in the schematic, with $\\gamma_{12}$, $\\gamma_{23}$ and $\\gamma_{13}$ as grain boundary tensions and $\\theta_1$, $\\theta_2$ and $\\theta_3$ as dihedral angles?",
+      "images": [
+        {
+          "src": "/questions/2018/images/q31_triple_junction.webp",
+          "alt": "Grain boundary triple junction schematic showing tensions gamma_12, gamma_23, gamma_13 and dihedral angles theta_1, theta_2, theta_3",
+          "width": 409,
+          "height": 413
+        }
+      ]
     },
     "answer": [
       "B"
@@ -1317,19 +1325,19 @@
     "options": [
       {
         "id": "A",
-        "text": "[Equation / expression shown in attached figure]"
+        "text": "$\\frac{\\gamma_{23}}{\\cos(\\theta_1)} = \\frac{\\gamma_{13}}{\\cos(\\theta_2)} = \\frac{\\gamma_{12}}{\\cos(\\theta_3)}$"
       },
       {
         "id": "B",
-        "text": "𝛾23\nsin(𝜃2).sin (𝜃3) =\n𝛾13\nsin(𝜃1).sin (𝜃3) =\n𝛾12\nsin(𝜃1).sin (𝜃2)"
+        "text": "$\\frac{\\gamma_{23}}{\\sin(\\theta_1)} = \\frac{\\gamma_{13}}{\\sin(\\theta_2)} = \\frac{\\gamma_{12}}{\\sin(\\theta_3)}$"
       },
       {
         "id": "C",
-        "text": ""
+        "text": "$\\frac{\\gamma_{23}}{\\sin(\\theta_2)\\sin(\\theta_3)} = \\frac{\\gamma_{13}}{\\sin(\\theta_1)\\sin(\\theta_3)} = \\frac{\\gamma_{12}}{\\sin(\\theta_1)\\sin(\\theta_2)}$"
       },
       {
         "id": "D",
-        "text": "𝛾23sin (𝜃1) = 𝛾13sin (𝜃2) = 𝛾12sin (𝜃3)"
+        "text": "$\\gamma_{23}\\sin(\\theta_1) = \\gamma_{13}\\sin(\\theta_2) = \\gamma_{12}\\sin(\\theta_3)$"
       }
     ]
   },
@@ -2449,7 +2457,7 @@
     "topic": "Linear Algebra, Calculus & Numerical Methods",
     "content": {
       "format": "latex",
-      "text": "Using the trapezoidal rule with two equal intervals (n = 2, Δx= 1), the definite integral\n4\n2\n dx=______________ (to two decimal places).\n1\n∫\nln (x)"
+      "text": "Using the trapezoidal rule with two equal intervals ($n = 2$, $\\Delta x = 1$), the definite integral\n\n$$\\int_2^4 \\frac{1}{\\ln(x)}\\,dx = \\text{\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_} \\quad (\\text{to two decimal places}).$$"
     },
     "answer": {
       "min": 1.95,
