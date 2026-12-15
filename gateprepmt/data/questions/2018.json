@@ -443,8 +443,8 @@
     "section": "MT",
     "type": "MCQ",
     "marks": 1,
-    "subject": "Metallurgical Engineering",
-    "topic": "Core Metallurgy",
+    "subject": "Thermodynamics & Rate Processes",
+    "topic": "Heat Transfer",
     "content": {
       "format": "latex",
       "text": "For a laminar flow of a liquid metal over a flat plate, the thicknesses of the velocity and\nthermal boundary layers are 𝛿v and 𝛿t respectively. Kinematic viscosity\n(viscosity/density) of liquid metal is significantly lower than its thermal diffusivity\n[thermal conductivity / (density × specific heat)]. Based on this information, pick the\ncorrect option.\n(Note: The temperature of the liquid metal is different from that of the plate)."
@@ -485,8 +485,8 @@
     "section": "MT",
     "type": "MCQ",
     "marks": 1,
-    "subject": "Metallurgical Engineering",
-    "topic": "Core Metallurgy",
+    "subject": "Extractive Metallurgy",
+    "topic": "Ironmaking",
     "content": {
       "format": "latex",
       "text": "What is the most-abundant anion in a 2CaO.SiO2 melt?"
@@ -527,8 +527,8 @@
     "section": "MT",
     "type": "MCQ",
     "marks": 1,
-    "subject": "Metallurgical Engineering",
-    "topic": "Core Metallurgy",
+    "subject": "Thermodynamics & Rate Processes",
+    "topic": "Fluid Flow",
     "content": {
       "format": "latex",
       "text": "Analysis of a flow phenomenon in a system requires the following variables:\ni.\nPressure [M L^{-1} T ^{-2}]\nii.\nVelocity of the fluid [L T ^{-1}]\niii.\nSize of the system [L]\niv.\nDensity of the fluid [M L^{-3}]\nv.\nViscosity of the fluid [M L^{-1} T ^{-1}]\nAccording to Buckingham Pi theorem (dimensional analysis) what is the number of\nindependent DIMENSIONLESS variables needed to describe this system?"
@@ -871,8 +871,8 @@
     "section": "MT",
     "type": "MCQ",
     "marks": 1,
-    "subject": "Metallurgical Engineering",
-    "topic": "Core Metallurgy",
+    "subject": "Thermodynamics & Rate Processes",
+    "topic": "Metallurgical Thermodynamics",
     "content": {
       "format": "latex",
       "text": "At equilibrium, the maximum number of phases in a three-component system at\nCONSTANT PRESSURE is:"
@@ -955,8 +955,8 @@
     "section": "MT",
     "type": "MCQ",
     "marks": 1,
-    "subject": "Metallurgical Engineering",
-    "topic": "Core Metallurgy",
+    "subject": "Physical Metallurgy",
+    "topic": "Crystal Structures",
     "content": {
       "format": "latex",
       "text": "For intrinsic Si at room temperature, the electron concentration = the hole\nconcentration = 1 × 10^{16}m^{-3}, and the electron and hole mobilities are\n0.1 and 0.2 m^{2}. V^{-1}. s^{-1} respectively. What is the room temperature electrical\nconductivity?\nThe charge of an electron is 1.6 × 10^{-19}C."
@@ -1081,8 +1081,8 @@
     "section": "MT",
     "type": "MCQ",
     "marks": 1,
-    "subject": "Metallurgical Engineering",
-    "topic": "Core Metallurgy",
+    "subject": "Manufacturing Processes",
+    "topic": "Welding Metallurgy",
     "content": {
       "format": "latex",
       "text": "Which of the following categories of materials is suitable as a filler for brazing of steel\nsheets?"
@@ -1165,8 +1165,8 @@
     "section": "MT",
     "type": "MCQ",
     "marks": 1,
-    "subject": "Metallurgical Engineering",
-    "topic": "Core Metallurgy",
+    "subject": "Physical Metallurgy",
+    "topic": "Heat Treatment",
     "content": {
       "format": "latex",
       "text": "In a Jominy end-quench test of the eutectoid plain-carbon steel, which of the following\nrepresents the sequence of microstructures observed from the quenched end of the\nspecimen?",
@@ -1215,8 +1215,8 @@
     "section": "MT",
     "type": "MCQ",
     "marks": 1,
-    "subject": "Metallurgical Engineering",
-    "topic": "Core Metallurgy",
+    "subject": "Mechanical Metallurgy",
+    "topic": "Mechanical Testing",
     "content": {
       "format": "latex",
       "text": "A long oil pipeline made of steel is suspected to have developed a scale on the inner\nsurface due to corrosion. Which of the following non-destructive techniques is the most\nsuitable for detecting and quantifying such a defect?"
@@ -1457,8 +1457,8 @@
     "section": "MT",
     "type": "MCQ",
     "marks": 2,
-    "subject": "Metallurgical Engineering",
-    "topic": "Core Metallurgy",
+    "subject": "Thermodynamics & Rate Processes",
+    "topic": "Solution Thermodynamics",
     "content": {
       "format": "latex",
       "text": "The molar free energy (J mol^{-1}) of a liquid solution of a binary A-B alloy as a function of\ntemperature ( T ) and composition (x, the mole fraction of B) is given by:\n0,L+ xGB\n0,L+ RT[xln x+ (1 -x) ln(1 -x)] + 4000x(1 -x).\nG^{L}(T, x) = (1 -x)GA\nwhere GA\n0,L and GB\n0,L are the molar free energies of pure liquid A and pure liquid B.\nWhat is the excess molar free energy, G^{XS,L}, for an alloy with x= 0.5 at T= 1000 K?\nGiven: Gas constant R = 8.314 J K^{-1}mol^{-1}"
@@ -1767,8 +1767,8 @@
     "section": "MT",
     "type": "MCQ",
     "marks": 2,
-    "subject": "Metallurgical Engineering",
-    "topic": "Core Metallurgy",
+    "subject": "Extractive Metallurgy",
+    "topic": "Ironmaking",
     "content": {
       "format": "latex",
       "text": "Fe is produced in a reactor using pure Fe2O3, C and O2. For every mole of Fe produced,\n2.38 moles of C is used.  The exit gas from the reactor contains CO and CO2 in the molar\nratio of 1:1.  How many moles of O2 is consumed for every mole of Fe produced?"
@@ -1855,7 +1855,15 @@
     "topic": "Linear Algebra, Calculus & Numerical Methods",
     "content": {
       "format": "latex",
-      "text": "Consider the following Ordinary Differential Equation:\nd\ndx[cdc\ndx] = 0\nIn a domain 0 ≤x≤t, with boundary conditions c(0) = 0.5 and c(t) = 1.0, pick the\nappropriate choice for  c(x) from the following options:"
+      "text": "Consider the following Ordinary Differential Equation:\n\n$$\\frac{d}{dx}\\left[c\\frac{dc}{dx}\\right] = 0$$\n\nIn a domain $0 \\le x \\le t$, with boundary conditions $c(0) = 0.5$ and $c(t) = 1.0$, pick the appropriate choice for $c(x)$ from the following options:",
+      "images": [
+        {
+          "src": "/questions/2018/images/q45_ode_curves.webp",
+          "alt": "Solution curves P, Q, R, S for ODE d/dx(c dc/dx) = 0 from x=0 (c=0.5) to x=t (c=1.0)",
+          "width": 615,
+          "height": 596
+        }
+      ]
     },
     "answer": [
       "B"
@@ -2028,8 +2036,8 @@
     "section": "MT",
     "type": "MCQ",
     "marks": 2,
-    "subject": "Metallurgical Engineering",
-    "topic": "Core Metallurgy",
+    "subject": "Physical Metallurgy",
+    "topic": "Solidification",
     "content": {
       "format": "latex",
       "text": "If the solid-liquid interfacial energy increases by 10%, the energy barrier for homogeneous\nnucleation of a spherical solid from the liquid, will change by:"
@@ -2170,8 +2178,8 @@
     "section": "MT",
     "type": "NAT",
     "marks": 2,
-    "subject": "Metallurgical Engineering",
-    "topic": "Core Metallurgy",
+    "subject": "Manufacturing Processes",
+    "topic": "Casting",
     "content": {
       "format": "latex",
       "text": "As shown in schematic below, an alloy is cast as a rectangular slab between two thick\nmould walls that differ in their thermal conductivities. Shrinkage defects are found at a\ndistance L1 from Mould-1 with thermal conductivity k1 and distance L2 from Mould-2\nwith thermal conductivity k2. If the ratio L1:L2 = 3:2, and assuming 1-D heat transfer, the\nratio  (k^{1} k2\n⁄\n) is ________ (to two decimal places)",
@@ -2228,8 +2236,8 @@
     "section": "MT",
     "type": "NAT",
     "marks": 2,
-    "subject": "Metallurgical Engineering",
-    "topic": "Core Metallurgy",
+    "subject": "Thermodynamics & Rate Processes",
+    "topic": "Fluid Flow",
     "content": {
       "format": "latex",
       "text": "The terminal velocity (v) of a spherical inclusion of diameter D = 50 micrometers rising in\nliquid steel is __________ (in mm s^{-1}to two decimal places)\nAssume Stokes law; i.e., drag force Fd= 3𝜋𝜇Dv, where 𝜇 is the viscosity of steel.\nGiven: Density of liquid steel = 7900 kg m^{-3}; Viscosity of liquid steel = 0.0079 Pa s;\nDensity of the inclusion = 2500 kg m^{-3}; Acceleration due to gravity = 9.8 m s^{-2}\nGATE 2018                                                                                                                                                                                    Metallurgical Engineering"

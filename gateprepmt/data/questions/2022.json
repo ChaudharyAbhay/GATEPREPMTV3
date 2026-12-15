@@ -504,8 +504,8 @@
     "section": "MT",
     "type": "MCQ",
     "marks": 1,
-    "subject": "Metallurgical Engineering",
-    "topic": "Core Metallurgy",
+    "subject": "Thermodynamics & Rate Processes",
+    "topic": "Solution Thermodynamics",
     "content": {
       "format": "latex",
       "text": "According to Sieverts’ law, the equilibrium solubility of $\\text{N}_2$ (gas) in molten steel is proportional to _________\n\nGiven: Equilibrium partial pressure of $\\text{N}_2$ (gas) is $p_{\\text{N}_2}$"
@@ -590,8 +590,8 @@
     "section": "MT",
     "type": "MCQ",
     "marks": 1,
-    "subject": "Metallurgical Engineering",
-    "topic": "Core Metallurgy",
+    "subject": "Manufacturing Processes",
+    "topic": "Casting",
     "content": {
       "format": "latex",
       "text": "Magnesium treatment is carried out to produce ___________ cast iron."
@@ -762,8 +762,8 @@
     "section": "MT",
     "type": "MCQ",
     "marks": 1,
-    "subject": "Metallurgical Engineering",
-    "topic": "Core Metallurgy",
+    "subject": "Thermodynamics & Rate Processes",
+    "topic": "Fluid Flow",
     "content": {
       "format": "latex",
       "text": "In fluid flow, the dimensionless number that describes the transition from\nlaminar to turbulent flow is _______"
@@ -848,8 +848,8 @@
     "section": "MT",
     "type": "MCQ",
     "marks": 1,
-    "subject": "Metallurgical Engineering",
-    "topic": "Core Metallurgy",
+    "subject": "Physical Metallurgy",
+    "topic": "Crystal Structures",
     "content": {
       "format": "latex",
       "text": "Match the nature of bonding (Column I) with material (Column II)\n\nColumn I | Column II\n(P) Ionic | (1) Diamond\n(Q) Covalent | (2) Silver\n(R) Metallic | (3) NaCl\n(S) Secondary | (4) Solid argon"
@@ -891,8 +891,8 @@
     "section": "MT",
     "type": "MCQ",
     "marks": 1,
-    "subject": "Metallurgical Engineering",
-    "topic": "Core Metallurgy",
+    "subject": "Manufacturing Processes",
+    "topic": "Welding Metallurgy",
     "content": {
       "format": "latex",
       "text": "Which one of the following figures illustrates a lap joint with fillet weld?",
@@ -942,8 +942,8 @@
     "section": "MT",
     "type": "MCQ",
     "marks": 1,
-    "subject": "Metallurgical Engineering",
-    "topic": "Core Metallurgy",
+    "subject": "Physical Metallurgy",
+    "topic": "Phase Transformations",
     "content": {
       "format": "latex",
       "text": "The CCT diagram of a eutectoid steel with a superimposed cooling curve is\nshown in the figure. The microstructure at room temperature (RT) after this heat\ntreatment is ____________",
@@ -1339,8 +1339,8 @@
     "section": "MT",
     "type": "MSQ",
     "marks": 1,
-    "subject": "Metallurgical Engineering",
-    "topic": "Core Metallurgy",
+    "subject": "Physical Metallurgy",
+    "topic": "Heat Treatment",
     "content": {
       "format": "latex",
       "text": "Identify the correct statement(s) with respect to the role of nickel as an alloying\nelement in steels."
@@ -1662,8 +1662,8 @@
     "section": "MT",
     "type": "MCQ",
     "marks": 2,
-    "subject": "Metallurgical Engineering",
-    "topic": "Core Metallurgy",
+    "subject": "Physical Metallurgy",
+    "topic": "Crystal Structures",
     "content": {
       "format": "latex",
       "text": "Figures P, Q, R and S schematically show the atomic dipole moments in the\nabsence of external magnetic field. Which one of the following is the correct\nmapping of nature of magnetism to atomic dipole moments?",
@@ -1842,8 +1842,8 @@
     "section": "MT",
     "type": "MSQ",
     "marks": 2,
-    "subject": "Metallurgical Engineering",
-    "topic": "Core Metallurgy",
+    "subject": "Thermodynamics & Rate Processes",
+    "topic": "Heat Transfer",
     "content": {
       "format": "latex",
       "text": "Which of the following statement(s) is(are) TRUE about black body radiation?"
@@ -1931,8 +1931,8 @@
     "section": "MT",
     "type": "MSQ",
     "marks": 2,
-    "subject": "Metallurgical Engineering",
-    "topic": "Core Metallurgy",
+    "subject": "Thermodynamics & Rate Processes",
+    "topic": "Fluid Flow",
     "content": {
       "format": "latex",
       "text": "A non-rotating smooth solid spherical object is fixed in the stream of an inviscid\nincompressible fluid of density 𝜌 (see figure). The flow is horizontal, slow, steady,\nand fully developed far from the object as shown by the streamline arrows near\npoint O. Which of the following statement(s) is(are) TRUE?\n(Note: B is the center of the sphere and the straight horizontal line OAB intersects\nthe surface of the sphere at the point A.)",
@@ -2011,8 +2011,8 @@
     "section": "MT",
     "type": "NAT",
     "marks": 2,
-    "subject": "Metallurgical Engineering",
-    "topic": "Core Metallurgy",
+    "subject": "Thermodynamics & Rate Processes",
+    "topic": "Metallurgical Thermodynamics",
     "content": {
       "format": "latex",
       "text": "A spherical gas bubble of radius $0.01\\text{ mm}$ is entrapped in molten steel held at $1773\\text{ K}$. If the pressure outside the bubble is $1.5\\text{ bar}$, the pressure inside the bubble is _____ bar *(round off to 1 decimal place)*.\n\n*Given: $1\\text{ bar} = 10^5\\text{ Pa}$ and the surface tension of the steel at $1773\\text{ K}$ is $1.4\\text{ N}\\cdot\\text{m}^{-1}$.*"
@@ -2038,8 +2038,8 @@
     "section": "MT",
     "type": "NAT",
     "marks": 2,
-    "subject": "Metallurgical Engineering",
-    "topic": "Core Metallurgy",
+    "subject": "Thermodynamics & Rate Processes",
+    "topic": "Metallurgical Thermodynamics",
     "content": {
       "format": "latex",
       "text": "What is the equilibrium $\\dfrac{p_{\\text{CO}}}{p_{\\text{CO}_2}}$ ratio for the given reaction at $1873\\text{ K}$? *(round off to 2 decimal places)*\n\n$$\\text{Mo(s)} + \\text{O}_2\\text{(g)} \\rightleftharpoons \\text{MoO}_2\\text{(s)}$$\n\nGiven: $\\Delta_f G^\\circ_{1873} = -262300\\text{ J}$; $a_{\\text{MoO}_2(\\text{s})} = 0.5$ and $\\Delta_r G^\\circ_{1873} = -120860\\text{ J}$ for the reaction $\\text{CO(g)} + 0.5\\,\\text{O}_2\\text{(g)} \\rightleftharpoons \\text{CO}_2\\text{(g)}$; $R = 8.314\\text{ J}\\cdot\\text{K}^{-1}\\cdot\\text{mol}^{-1}$."
@@ -2208,8 +2208,8 @@
     "section": "MT",
     "type": "NAT",
     "marks": 2,
-    "subject": "Metallurgical Engineering",
-    "topic": "Core Metallurgy",
+    "subject": "Thermodynamics & Rate Processes",
+    "topic": "Heat Transfer",
     "content": {
       "format": "latex",
       "text": "A rectangular block made of Material I and Material II of identical cross sections\n(as shown in the figure) has a temperature (T) of 435 K and 400 K at the bottom\nand top surfaces, respectively. Assuming purely steady state conductive heat\ntransfer, the temperature at the interface is _______ K (round off to nearest\ninteger).\n(Given: The two parts of the block made of Material I and Material II have equal\nthickness of 25 mm each. The thermal conductivities of Material I and Material II\nare 50 W·m^{-1}·K^{-1} and 200 W·m^{-1}·K^{-1}, respectively.)",
@@ -2297,8 +2297,8 @@
     "section": "MT",
     "type": "NAT",
     "marks": 2,
-    "subject": "Metallurgical Engineering",
-    "topic": "Core Metallurgy",
+    "subject": "Thermodynamics & Rate Processes",
+    "topic": "Metallurgical Thermodynamics",
     "content": {
       "format": "latex",
       "text": "Assuming that Dulong-Petit law is valid for a monoatomic solid, the ratio of heat capacities $\\dfrac{C_p}{C_v}$ at $500\\text{ K}$ is _______ *(round off to 3 decimals)*.\n\nGiven: molar volume $= 7 \\times 10^{-6}\\text{ m}^3\\cdot\\text{mol}^{-1}$, isothermal compressibility $= 8 \\times 10^{-12}\\text{ Pa}^{-1}$, isobaric expansivity $= 6 \\times 10^{-5}\\text{ K}^{-1}$ and $R = 8.314\\text{ J}\\cdot\\text{K}^{-1}\\cdot\\text{mol}^{-1}$."
@@ -2324,8 +2324,8 @@
     "section": "MT",
     "type": "NAT",
     "marks": 2,
-    "subject": "Metallurgical Engineering",
-    "topic": "Core Metallurgy",
+    "subject": "Extractive Metallurgy",
+    "topic": "Mineral Processing",
     "content": {
       "format": "latex",
       "text": "A sieve made of steel wire of diameter 53 µm has an aperture size of 74 µm. Its\nmesh number is ______ (round off to the nearest integer)."
@@ -2378,8 +2378,8 @@
     "section": "MT",
     "type": "NAT",
     "marks": 2,
-    "subject": "Metallurgical Engineering",
-    "topic": "Core Metallurgy",
+    "subject": "Manufacturing Processes",
+    "topic": "Metal Forming",
     "content": {
       "format": "latex",
       "text": "A cylindrical specimen of an Al alloy with diameter of $30\\text{ mm}$ is cold extruded to a diameter of $20\\text{ mm}$. If the flow behavior of the alloy is expressed by the equation, $\\sigma = 350\\,\\epsilon^{0.3}\\text{ MPa}$, the ideal plastic work of deformation per unit volume is ________ $\\times 10^6\\text{ J}$ *(answer rounded off to the nearest integer)*."
@@ -2513,8 +2513,8 @@
     "section": "MT",
     "type": "NAT",
     "marks": 2,
-    "subject": "Metallurgical Engineering",
-    "topic": "Core Metallurgy",
+    "subject": "Physical Metallurgy",
+    "topic": "Phase Diagrams",
     "content": {
       "format": "latex",
       "text": "The equilibrium microstructure of an alloy A-B consists of two phases α and β in\nthe molar proportion 2:1. If the overall composition of the alloy is 70 mol% B and\nthe composition of β is 90 mol% B, the composition of α is  ______ (in mol% B)\n(round off to the nearest integer)."

@@ -5,7 +5,6 @@ import React, {
   useEffect,
   useMemo,
   useState,
-  useSyncExternalStore,
 } from "react";
 import {
   AlertTriangle,
@@ -27,43 +26,11 @@ import {
   type StudySubject,
 } from "@/lib/study-data";
 import { getSubjectStyle } from "@/lib/subject-theme";
+import {
+  toggleMasteredFlashcard,
+  useMasteredFlashcards,
+} from "@/lib/flashcards-store";
 import { cn } from "@/lib/utils";
-
-const MASTERED_STORAGE_KEY = "gate_mt_flashcards_mastered_v1";
-const MASTERED_EVENT = "gate-mt-flashcards-mastered-change";
-const EMPTY_MASTERED: string[] = [];
-let cachedMasteredRaw: string | null = null;
-let cachedMasteredList: string[] = EMPTY_MASTERED;
-
-function readMasteredSnapshot(): string[] {
-  if (typeof window === "undefined") return EMPTY_MASTERED;
-  try {
-    const raw = window.localStorage.getItem(MASTERED_STORAGE_KEY);
-    if (raw === cachedMasteredRaw) return cachedMasteredList;
-    cachedMasteredRaw = raw;
-    if (!raw) {
-      cachedMasteredList = EMPTY_MASTERED;
-      return cachedMasteredList;
-    }
-    const parsed = JSON.parse(raw) as unknown;
-    cachedMasteredList = Array.isArray(parsed)
-      ? parsed.filter((x): x is string => typeof x === "string")
-      : EMPTY_MASTERED;
-    return cachedMasteredList;
-  } catch {
-    return EMPTY_MASTERED;
-  }
-}
-
-function subscribeMastered(cb: () => void): () => void {
-  if (typeof window === "undefined") return () => {};
-  window.addEventListener("storage", cb);
-  window.addEventListener(MASTERED_EVENT, cb);
-  return () => {
-    window.removeEventListener("storage", cb);
-    window.removeEventListener(MASTERED_EVENT, cb);
-  };
-}
 
 export function FlashcardsClient() {
   const [subjectFilter, setSubjectFilter] = useState<StudySubject | "all">("all");
@@ -71,11 +38,7 @@ export function FlashcardsClient() {
   const [shuffledOrder, setShuffledOrder] = useState<string[] | null>(null);
   const [index, setIndex] = useState(0);
   const [flipped, setFlipped] = useState(false);
-  const masteredIds = useSyncExternalStore(
-    subscribeMastered,
-    readMasteredSnapshot,
-    () => EMPTY_MASTERED
-  );
+  const masteredIds = useMasteredFlashcards();
 
   const masteredSet = useMemo(() => new Set(masteredIds), [masteredIds]);
 
@@ -128,18 +91,7 @@ export function FlashcardsClient() {
   }, [goNext, goPrev]);
 
   const toggleMastered = (id: string) => {
-    const next = masteredSet.has(id)
-      ? masteredIds.filter((x) => x !== id)
-      : [...masteredIds, id];
-    try {
-      const raw = JSON.stringify(next);
-      cachedMasteredRaw = raw;
-      cachedMasteredList = next;
-      window.localStorage.setItem(MASTERED_STORAGE_KEY, raw);
-      window.dispatchEvent(new Event(MASTERED_EVENT));
-    } catch {
-      // Ignore storage failures
-    }
+    toggleMasteredFlashcard(id);
   };
 
   const handleShuffle = () => {

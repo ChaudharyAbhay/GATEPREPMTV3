@@ -401,8 +401,8 @@
     "section": "MT",
     "type": "MCQ",
     "marks": 1,
-    "subject": "Metallurgical Engineering",
-    "topic": "Core Metallurgy",
+    "subject": "Extractive Metallurgy",
+    "topic": "Mineral Processing",
     "content": {
       "format": "latex",
       "text": "Floatation beneficiation is based on the principle of"
@@ -485,8 +485,8 @@
     "section": "MT",
     "type": "MCQ",
     "marks": 1,
-    "subject": "Metallurgical Engineering",
-    "topic": "Core Metallurgy",
+    "subject": "Extractive Metallurgy",
+    "topic": "Mineral Processing",
     "content": {
       "format": "latex",
       "text": "Which one is NOT an agglomeration process?"
@@ -527,8 +527,8 @@
     "section": "MT",
     "type": "MCQ",
     "marks": 1,
-    "subject": "Metallurgical Engineering",
-    "topic": "Core Metallurgy",
+    "subject": "Extractive Metallurgy",
+    "topic": "Steelmaking",
     "content": {
       "format": "latex",
       "text": "During LD blow in steelmaking the impurity that gets removed first is"
@@ -653,8 +653,8 @@
     "section": "MT",
     "type": "MCQ",
     "marks": 1,
-    "subject": "Metallurgical Engineering",
-    "topic": "Core Metallurgy",
+    "subject": "Physical Metallurgy",
+    "topic": "X-ray Diffraction",
     "content": {
       "format": "latex",
       "text": "If d is the inter-planar spacing of the planes {h k l}, the inter-planar spacing of the planes\n{nh nk nl}, n being an integer, is"
@@ -695,8 +695,8 @@
     "section": "MT",
     "type": "MCQ",
     "marks": 1,
-    "subject": "Metallurgical Engineering",
-    "topic": "Core Metallurgy",
+    "subject": "Physical Metallurgy",
+    "topic": "Crystal Structures",
     "content": {
       "format": "latex",
       "text": "As temperature increases, the electrical resistivities of pure metals (ρm) and intrinsic\nsemiconductors (ρs) vary as follows"
@@ -779,8 +779,8 @@
     "section": "MT",
     "type": "MCQ",
     "marks": 1,
-    "subject": "Metallurgical Engineering",
-    "topic": "Core Metallurgy",
+    "subject": "Mechanical Metallurgy",
+    "topic": "Elasticity",
     "content": {
       "format": "latex",
       "text": "The property of a material that CANNOT be significantly changed by heat treatment is"
@@ -963,8 +963,8 @@
     "section": "MT",
     "type": "MCQ",
     "marks": 1,
-    "subject": "Metallurgical Engineering",
-    "topic": "Core Metallurgy",
+    "subject": "Manufacturing Processes",
+    "topic": "Powder Metallurgy",
     "content": {
       "format": "latex",
       "text": "Tungsten filament used in electric bulb is processed by"
@@ -1090,8 +1090,8 @@
     "section": "MT",
     "type": "MCQ",
     "marks": 2,
-    "subject": "Metallurgical Engineering",
-    "topic": "Core Metallurgy",
+    "subject": "Engineering Mathematics",
+    "topic": "Calculus",
     "content": {
       "format": "latex",
       "text": "At x = 0.5, the polynomial x^{2}(1-x)^{2} has"
@@ -1366,8 +1366,8 @@
     "section": "MT",
     "type": "MCQ",
     "marks": 2,
-    "subject": "Metallurgical Engineering",
-    "topic": "Core Metallurgy",
+    "subject": "Thermodynamics & Rate Processes",
+    "topic": "Reaction Kinetics",
     "content": {
       "format": "latex",
       "text": "Identify the correct combination of the following statements\nP. Hydrogen electrode is a standard used to measure redox potentials\nQ. Activation polarization refers to electrochemical processes controlled by reaction sequence at\nmetal-solution interface\nR. Potential-pH diagrams can be used to predict corrosion rates of metals\nS. Cathodic protection can use sacrificial anodes such as magnesium"
@@ -1711,8 +1711,8 @@
     "section": "MT",
     "type": "MCQ",
     "marks": 2,
-    "subject": "Metallurgical Engineering",
-    "topic": "Core Metallurgy",
+    "subject": "Physical Metallurgy",
+    "topic": "Heat Treatment",
     "content": {
       "format": "latex",
       "text": "Arrange the following in terms of increasing severity of quench\nP.  Oil quenching\nQ. Water quenching\nR. Water quenching with agitation\nS.  Brine quenching"
@@ -1795,8 +1795,8 @@
     "section": "MT",
     "type": "MCQ",
     "marks": 2,
-    "subject": "Metallurgical Engineering",
-    "topic": "Core Metallurgy",
+    "subject": "Thermodynamics & Rate Processes",
+    "topic": "Metallurgical Thermodynamics",
     "content": {
       "format": "latex",
       "text": "A liquid droplet (β) is on a substrate (δ) and is surrounded by air (α), as shown below. The angle of\ncontact (θ) is determined using the following expression:\nγ αβ\n[Equation / expression shown in attached figure]\nγ βδ\nγ αδ\n[Equation / expression shown in attached figure]",
@@ -2055,8 +2055,8 @@
     "section": "MT",
     "type": "MCQ",
     "marks": 2,
-    "subject": "Metallurgical Engineering",
-    "topic": "Core Metallurgy",
+    "subject": "Thermodynamics & Rate Processes",
+    "topic": "Fluid Flow",
     "content": {
       "format": "latex",
       "text": "[Common Data for Questions 48 and 49: A steel ball (density $\\rho_{\\text{steel}} = 7200\\text{ kg/m}^3$) is placed in an upward moving liquid Al (density $\\rho_{\\text{Al}} = 2360\\text{ kg/m}^3$, viscosity $\\mu_{\\text{Al}} = 1\\times 10^{-3}\\text{ Pa}\\cdot\\text{s}$ and Reynolds number $= 5\\times 10^5$). The force ($F$) exerted on the steel ball is expressed as $F = f\\pi R^2(\\rho_{\\text{Al}}v^2/2)$, where $f$ is friction factor ($= 0.2$), $v$ is the velocity of liquid Al and $R$ is the radius of steel ball.]\n\nThe force exerted on the steel ball is"
@@ -2097,8 +2097,8 @@
     "section": "MT",
     "type": "MCQ",
     "marks": 2,
-    "subject": "Metallurgical Engineering",
-    "topic": "Core Metallurgy",
+    "subject": "Thermodynamics & Rate Processes",
+    "topic": "Fluid Flow",
     "content": {
       "format": "latex",
       "text": "[Common Data for Questions 48 and 49: A steel ball (density $\\rho_{\\text{steel}} = 7200\\text{ kg/m}^3$) is placed in an upward moving liquid Al (density $\\rho_{\\text{Al}} = 2360\\text{ kg/m}^3$, viscosity $\\mu_{\\text{Al}} = 1\\times 10^{-3}\\text{ Pa}\\cdot\\text{s}$ and Reynolds number $= 5\\times 10^5$). The force ($F$) exerted on the steel ball is expressed as $F = f\\pi R^2(\\rho_{\\text{Al}}v^2/2)$, where $f$ is friction factor ($= 0.2$), $v$ is the velocity of liquid Al and $R$ is the radius of steel ball.]\n\nThe terminal velocity of a fine spherical steel particle having diameter $d_p$, in $\\mu\\text{m}$ range, if allowed to fall in a quiescent liquid Al bath, is",
@@ -2190,8 +2190,8 @@
     "section": "MT",
     "type": "MCQ",
     "marks": 2,
-    "subject": "Metallurgical Engineering",
-    "topic": "Core Metallurgy",
+    "subject": "Mechanical Metallurgy",
+    "topic": "Fatigue",
     "content": {
       "format": "latex",
       "text": "[Common Data for Questions 50 and 51: For the stress cycle shown in the attached figure:]\n\nAmplitude ratio is",

@@ -553,8 +553,8 @@
     "section": "MT",
     "type": "MCQ",
     "marks": 1,
-    "subject": "Metallurgical Engineering",
-    "topic": "Core Metallurgy",
+    "subject": "Engineering Mathematics",
+    "topic": "Calculus",
     "content": {
       "format": "latex",
       "text": "The smallest period of function $f(x) = \\sin\\left(\\dfrac{nx}{k}\\right)$ is ______________."
@@ -679,8 +679,8 @@
     "section": "MT",
     "type": "MCQ",
     "marks": 1,
-    "subject": "Metallurgical Engineering",
-    "topic": "Core Metallurgy",
+    "subject": "Thermodynamics & Rate Processes",
+    "topic": "Metallurgical Thermodynamics",
     "content": {
       "format": "latex",
       "text": "The variation of standard free energies for two oxides AO and BO with temperature are\nshown below.\nThe correct statement with reference to the above figure is ___________.",
@@ -729,8 +729,8 @@
     "section": "MT",
     "type": "MCQ",
     "marks": 1,
-    "subject": "Metallurgical Engineering",
-    "topic": "Core Metallurgy",
+    "subject": "Thermodynamics & Rate Processes",
+    "topic": "Fluid Flow",
     "content": {
       "format": "latex",
       "text": "Terminal rise velocity of a spherical shaped solid in a liquid obeys the following\nfunctional relationship:\n( ,\n, , )\nU\nf d W μρ\n=\nWhere, U is the terminal rise velocity, d is the diameter of the solid, W is the\napparent weight of the solid, µ is the viscosity of liquid and ρ is the density of\nliquid.\nAccording to Buckingham Π theorem, the number of independent dimensionless variables\nneeded to describe the phenomenon is _______________."
@@ -897,8 +897,8 @@
     "section": "MT",
     "type": "MCQ",
     "marks": 1,
-    "subject": "Metallurgical Engineering",
-    "topic": "Core Metallurgy",
+    "subject": "Extractive Metallurgy",
+    "topic": "Mineral Processing",
     "content": {
       "format": "latex",
       "text": "Coarse suspended particles are to be separated from a flowing gas in a dust catcher. All\nfactors remaining same, maximum gas-solid separation is expected from the dust catcher\n_____________ shown below.",
@@ -947,8 +947,8 @@
     "section": "MT",
     "type": "MCQ",
     "marks": 1,
-    "subject": "Metallurgical Engineering",
-    "topic": "Core Metallurgy",
+    "subject": "Extractive Metallurgy",
+    "topic": "Ironmaking",
     "content": {
       "format": "latex",
       "text": "The Boudouard (or, carbon gasification) reaction is_____________________.",
@@ -997,8 +997,8 @@
     "section": "MT",
     "type": "MCQ",
     "marks": 1,
-    "subject": "Metallurgical Engineering",
-    "topic": "Core Metallurgy",
+    "subject": "Physical Metallurgy",
+    "topic": "Crystal Defects",
     "content": {
       "format": "latex",
       "text": "The fastest diffusing element in iron at 1100 °C is ____________."
@@ -1039,8 +1039,8 @@
     "section": "MT",
     "type": "MCQ",
     "marks": 1,
-    "subject": "Metallurgical Engineering",
-    "topic": "Core Metallurgy",
+    "subject": "Physical Metallurgy",
+    "topic": "Crystal Structures",
     "content": {
       "format": "latex",
       "text": "Hydrogen bonds are stronger than _______________."
@@ -1081,8 +1081,8 @@
     "section": "MT",
     "type": "MCQ",
     "marks": 1,
-    "subject": "Metallurgical Engineering",
-    "topic": "Core Metallurgy",
+    "subject": "Manufacturing Processes",
+    "topic": "Welding Metallurgy",
     "content": {
       "format": "latex",
       "text": "The carbide that is primarily responsible for intergranular corrosion in austenitic stainless\nsteel is __________________."
@@ -1359,8 +1359,8 @@
     "section": "MT",
     "type": "MCQ",
     "marks": 1,
-    "subject": "Metallurgical Engineering",
-    "topic": "Core Metallurgy",
+    "subject": "Mechanical Metallurgy",
+    "topic": "Mechanical Testing",
     "content": {
       "format": "latex",
       "text": "The most suitable non-destructive testing method for detecting small internal flaws in a\ndense bulk material is ______________."
@@ -1401,8 +1401,8 @@
     "section": "MT",
     "type": "MCQ",
     "marks": 1,
-    "subject": "Metallurgical Engineering",
-    "topic": "Core Metallurgy",
+    "subject": "Manufacturing Processes",
+    "topic": "Metal Forming",
     "content": {
       "format": "latex",
       "text": "Alligatoring is a defect commonly observed in _________________."
@@ -1443,8 +1443,8 @@
     "section": "MT",
     "type": "NAT",
     "marks": 1,
-    "subject": "Metallurgical Engineering",
-    "topic": "Core Metallurgy",
+    "subject": "Engineering Mathematics",
+    "topic": "Probability & Statistics",
     "content": {
       "format": "latex",
       "text": "The standard deviation (rounded off to one decimal place) of the following set of five\nnumbers  is _________.\n6,  8,  8,  9,  9"
@@ -1493,8 +1493,8 @@
     "section": "MT",
     "type": "NAT",
     "marks": 1,
-    "subject": "Metallurgical Engineering",
-    "topic": "Core Metallurgy",
+    "subject": "Manufacturing Processes",
+    "topic": "Metal Forming",
     "content": {
       "format": "latex",
       "text": "A plate of width 100 cm and thickness 5 cm is rolled to a thickness of 3 cm. If the entry\nvelocity is 10 cm. s^{-1}, the exit velocity of the plate (in cm. s^{-1}, rounded off to one decimal\nplace) is __________.\nAssume no change in the width of the plate.\nGATE 2019                                                                                                                                                                                     Metallurgical Engineering"
@@ -1686,8 +1686,8 @@
     "section": "MT",
     "type": "MCQ",
     "marks": 2,
-    "subject": "Metallurgical Engineering",
-    "topic": "Core Metallurgy",
+    "subject": "Physical Metallurgy",
+    "topic": "X-ray Diffraction",
     "content": {
       "format": "latex",
       "text": "In a typical scanning electron microscope (SEM) image, information about topography and\natomic contrast are obtained from ________________."
@@ -1728,8 +1728,8 @@
     "section": "MT",
     "type": "MCQ",
     "marks": 2,
-    "subject": "Metallurgical Engineering",
-    "topic": "Core Metallurgy",
+    "subject": "Physical Metallurgy",
+    "topic": "Crystal Structures",
     "content": {
       "format": "latex",
       "text": "Match the ceramics in Column I with corresponding application in Column II.\n\nColumn I: Ceramics | Column II: Application\n(P) Mullite | (1) Cutting tools\n(Q) Spinel ferrites | (2) Refractories\n(R) Tungsten carbide | (3) Piezoelectric\n(S) Barium titanate | (4) Soft magnet"
@@ -1960,8 +1960,8 @@
     "section": "MT",
     "type": "NAT",
     "marks": 2,
-    "subject": "Metallurgical Engineering",
-    "topic": "Core Metallurgy",
+    "subject": "Engineering Mathematics",
+    "topic": "Calculus",
     "content": {
       "format": "latex",
       "text": "A 50 cm long rod is placed against a vertical wall such that the bottom of the rod is 30 cm\naway from the wall. If the bottom of the rod is pulled horizontally away from the wall at\n4 cm. s^{-1}, the top of the rod starts sliding down the wall with an instantaneous velocity\n(in cm. s^{-1}, rounded off to two decimal places) of magnitude _______________.\nGATE 2019                                                                                                                                                                                     Metallurgical Engineering"
@@ -2010,8 +2010,8 @@
     "section": "MT",
     "type": "NAT",
     "marks": 2,
-    "subject": "Metallurgical Engineering",
-    "topic": "Core Metallurgy",
+    "subject": "Engineering Mathematics",
+    "topic": "Vector Calculus",
     "content": {
       "format": "latex",
       "text": "Numerical value of work done (rounded off to the nearest integer) by a position-dependent force $\\vec{F} = x\\hat{i} + 5xy\\hat{j}$ (where $\\hat{i}$ and $\\hat{j}$ are unit vectors) along the path, $y = \\frac{x^2}{2}$, from $(0,0)$ to $(2,2)$ in the $xy$ plane is _______________.",
@@ -2118,8 +2118,8 @@
     "section": "MT",
     "type": "NAT",
     "marks": 2,
-    "subject": "Metallurgical Engineering",
-    "topic": "Core Metallurgy",
+    "subject": "Thermodynamics & Rate Processes",
+    "topic": "Mass Transfer",
     "content": {
       "format": "latex",
       "text": "A 50 mm (diameter) sphere of solid nickel is oxidized in a gas mixture containing 60%\nargon and 40% oxygen by volume. The rate of oxidation of nickel is controlled by the rate\nof transport of oxygen through the concentration boundary layer. The rate of oxidation (in\nmoles of nickel per minute (mol/min), rounded off to two decimal places)\nis_______________.\nGiven: Total pressure = 1atm.; Temperature = 1173 K; Concentration of oxygen at the\nsurface of the solid = 0; Boundary layer mass transfer coefficient = 0.03 m. s^{-1}; Universal\ngas constant, R= 8.205 × 10^{-5} m^{3}. atm. K^{-1}. mol^{-1} . Assume ideal gas behavior."

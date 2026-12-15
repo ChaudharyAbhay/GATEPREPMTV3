@@ -10,6 +10,7 @@ create table if not exists public.profiles (
   bookmarks text[] not null default '{}',
   attempt_history jsonb not null default '[]'::jsonb,
   streak jsonb not null default '{}'::jsonb,
+  flashcards text[] not null default '{}',
   updated_at timestamptz not null default now()
 );
 
@@ -17,7 +18,8 @@ create table if not exists public.profiles (
 alter table public.profiles
   add column if not exists bookmarks text[] not null default '{}',
   add column if not exists attempt_history jsonb not null default '[]'::jsonb,
-  add column if not exists streak jsonb not null default '{}'::jsonb;
+  add column if not exists streak jsonb not null default '{}'::jsonb,
+  add column if not exists flashcards text[] not null default '{}';
 
 alter table public.profiles enable row level security;
 

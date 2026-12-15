@@ -435,8 +435,8 @@
     "section": "MT",
     "type": "MCQ",
     "marks": 1,
-    "subject": "Metallurgical Engineering",
-    "topic": "Core Metallurgy",
+    "subject": "Thermodynamics & Rate Processes",
+    "topic": "Metallurgical Thermodynamics",
     "content": {
       "format": "latex",
       "text": "When two phases α and β in an alloy are in thermodynamic equilibrium, then",
@@ -485,8 +485,8 @@
     "section": "MT",
     "type": "MCQ",
     "marks": 1,
-    "subject": "Metallurgical Engineering",
-    "topic": "Core Metallurgy",
+    "subject": "Thermodynamics & Rate Processes",
+    "topic": "Metallurgical Thermodynamics",
     "content": {
       "format": "latex",
       "text": "Isothermal compressibility of a material is given by\n[Equation / expression shown in attached figure]",
@@ -585,8 +585,8 @@
     "section": "MT",
     "type": "MCQ",
     "marks": 1,
-    "subject": "Metallurgical Engineering",
-    "topic": "Core Metallurgy",
+    "subject": "Thermodynamics & Rate Processes",
+    "topic": "Reaction Kinetics",
     "content": {
       "format": "latex",
       "text": "Which one of the following can give information about the corrosion rate?"
@@ -795,8 +795,8 @@
     "section": "MT",
     "type": "MCQ",
     "marks": 1,
-    "subject": "Metallurgical Engineering",
-    "topic": "Core Metallurgy",
+    "subject": "Manufacturing Processes",
+    "topic": "Welding Metallurgy",
     "content": {
       "format": "latex",
       "text": "For a good quality brazing, the molten filler alloy should have"
@@ -879,8 +879,8 @@
     "section": "MT",
     "type": "NAT",
     "marks": 1,
-    "subject": "Metallurgical Engineering",
-    "topic": "Core Metallurgy",
+    "subject": "Engineering Mathematics",
+    "topic": "Vector Calculus",
     "content": {
       "format": "latex",
       "text": "For scalar fields φ and y, the value of ∇·(∇φ×∇y) is ______"
@@ -905,8 +905,8 @@
     "section": "MT",
     "type": "NAT",
     "marks": 1,
-    "subject": "Metallurgical Engineering",
-    "topic": "Core Metallurgy",
+    "subject": "Physical Metallurgy",
+    "topic": "Crystal Structures",
     "content": {
       "format": "latex",
       "text": "The atomic packing fraction of diamond cubic structure is __________"
@@ -930,8 +930,8 @@
     "section": "MT",
     "type": "NAT",
     "marks": 1,
-    "subject": "Metallurgical Engineering",
-    "topic": "Core Metallurgy",
+    "subject": "Thermodynamics & Rate Processes",
+    "topic": "Heat Transfer",
     "content": {
       "format": "latex",
       "text": "The total number of possible heat transfer mode(s) is __________"
@@ -1008,8 +1008,8 @@
     "section": "MT",
     "type": "MCQ",
     "marks": 2,
-    "subject": "Metallurgical Engineering",
-    "topic": "Core Metallurgy",
+    "subject": "Engineering Mathematics",
+    "topic": "Calculus",
     "content": {
       "format": "latex",
       "text": "Which one of the following series is divergent?\n[Equation / expression shown in attached figure]",
@@ -1159,8 +1159,8 @@
     "section": "MT",
     "type": "MCQ",
     "marks": 2,
-    "subject": "Metallurgical Engineering",
-    "topic": "Core Metallurgy",
+    "subject": "Physical Metallurgy",
+    "topic": "Crystal Structures",
     "content": {
       "format": "latex",
       "text": "A unit cell of an element has maximum linear density along the [110] direction.  The packing\ndensity of its (100) plane is"
@@ -1285,8 +1285,8 @@
     "section": "MT",
     "type": "MCQ",
     "marks": 2,
-    "subject": "Metallurgical Engineering",
-    "topic": "Core Metallurgy",
+    "subject": "Extractive Metallurgy",
+    "topic": "Mineral Processing",
     "content": {
       "format": "latex",
       "text": "Match the metal in Group I with its corresponding ore in Group II\n\nGroup I | Group II\n(P) Ni | (1) Monazite\n(Q) Th | (2) Cassiterite\n(R) Pb | (3) Penlandite\n(S) Sn | (4) Galena"
@@ -1755,8 +1755,8 @@
     "section": "MT",
     "type": "NAT",
     "marks": 2,
-    "subject": "Metallurgical Engineering",
-    "topic": "Core Metallurgy",
+    "subject": "Extractive Metallurgy",
+    "topic": "Mineral Processing",
     "content": {
       "format": "latex",
       "text": "The aperture size (in μm) of a 200 mesh sieve having a wire diameter of 53 µm is __________"
@@ -1780,8 +1780,8 @@
     "section": "MT",
     "type": "NAT",
     "marks": 2,
-    "subject": "Metallurgical Engineering",
-    "topic": "Core Metallurgy",
+    "subject": "Engineering Mathematics",
+    "topic": "Calculus",
     "content": {
       "format": "latex",
       "text": "From a 2 m × 1.2 m sheet, squares are cut out from each of the four corners as shown in the figure\nand then the sides are bent to form an open box. The maximum possible volume (in m^{3}) of the box\nis __________",
@@ -1813,8 +1813,8 @@
     "section": "MT",
     "type": "NAT",
     "marks": 2,
-    "subject": "Metallurgical Engineering",
-    "topic": "Core Metallurgy",
+    "subject": "Engineering Mathematics",
+    "topic": "Numerical Methods",
     "content": {
       "format": "latex",
       "text": "Applying the secant method, the first approximation to the root of 1 ln \n, starting\nwith function values at x = 0.3 and x = 0.4, is_______",
@@ -1897,8 +1897,8 @@
     "section": "MT",
     "type": "MCQ",
     "marks": 2,
-    "subject": "Metallurgical Engineering",
-    "topic": "Core Metallurgy",
+    "subject": "Thermodynamics & Rate Processes",
+    "topic": "Mass Transfer",
     "content": {
       "format": "latex",
       "text": "[Common Data for Questions 48 and 49: A steel specimen containing $0.2\\text{ wt.}\\%$ C is carburized in an atmosphere that maintains a carbon content of $1.2\\text{ wt.}\\%$ C at the surface of the specimen. Given for carbon diffusion in austenite: $D_0 = 2.0\\times 10^{-5}\\text{ m}^2/\\text{s}$, activation energy $Q = 142\\text{ kJ/mol}$, and $\\operatorname{erf}(0.85)=0.7707$, $\\operatorname{erf}(0.90)=0.7970$, $\\operatorname{erf}(0.95)=0.8209$.]\n\nWhat is the depth (in $\\mu\\text{m}$) from the surface of the specimen at which a composition of $0.4\\text{ wt.}\\%$ C is obtained after carburizing at $870\\ ^\\circ\\text{C}$ for $10\\text{ h}$?"
@@ -1939,8 +1939,8 @@
     "section": "MT",
     "type": "MCQ",
     "marks": 2,
-    "subject": "Metallurgical Engineering",
-    "topic": "Core Metallurgy",
+    "subject": "Thermodynamics & Rate Processes",
+    "topic": "Mass Transfer",
     "content": {
       "format": "latex",
       "text": "[Common Data for Questions 48 and 49: A steel specimen containing $0.2\\text{ wt.}\\%$ C is carburized in an atmosphere that maintains a carbon content of $1.2\\text{ wt.}\\%$ C at the surface of the specimen. Given for carbon diffusion in austenite: $D_0 = 2.0\\times 10^{-5}\\text{ m}^2/\\text{s}$, activation energy $Q = 142\\text{ kJ/mol}$, and $\\operatorname{erf}(0.85)=0.7707$, $\\operatorname{erf}(0.90)=0.7970$, $\\operatorname{erf}(0.95)=0.8209$.]\n\nHow long (in h) will it take to double the depth at which $0.4\\text{ wt.}\\%$ C is reached?",
@@ -2025,8 +2025,8 @@
     "section": "MT",
     "type": "MCQ",
     "marks": 2,
-    "subject": "Metallurgical Engineering",
-    "topic": "Core Metallurgy",
+    "subject": "Thermodynamics & Rate Processes",
+    "topic": "Solution Thermodynamics",
     "content": {
       "format": "latex",
       "text": "[Common Data for Questions 50 and 51: Integral enthalpy of mixing (in J/mol) of liquid $(\\text{Cu}, \\text{Zn})$ solution can be approximated by $\\Delta H_{\\text{m}}^{\\text{mix}} = -19250\\,x_{\\text{Cu}}x_{\\text{Zn}}$.]\n\nAssuming regular solution behaviour, the solution parameter (in J/mol) is",
@@ -2068,8 +2068,8 @@
     "section": "MT",
     "type": "MCQ",
     "marks": 2,
-    "subject": "Metallurgical Engineering",
-    "topic": "Core Metallurgy",
+    "subject": "Physical Metallurgy",
+    "topic": "Crystal Structures",
     "content": {
       "format": "latex",
       "text": "[Statement for Linked Answer Questions 52 and 53: The density and associated crystallinity for two polypropylene samples are: $1.20\\text{ g/cm}^3$ at $50\\%$ crystallinity, and $1.44\\text{ g/cm}^3$ at $80\\%$ crystallinity.]\n\nDensity of totally amorphous polypropylene is"

@@ -446,8 +446,8 @@
     "section": "MT",
     "type": "MCQ",
     "marks": 1,
-    "subject": "Metallurgical Engineering",
-    "topic": "Core Metallurgy",
+    "subject": "Thermodynamics & Rate Processes",
+    "topic": "Metallurgical Thermodynamics",
     "content": {
       "format": "latex",
       "text": "At one atmosphere pressure, α-Fe transforms to γ-Fe above 912 ^{o}C. Density of\nγ-Fe is more than that of α-Fe. Choose the correct statement."
@@ -488,8 +488,8 @@
     "section": "MT",
     "type": "MCQ",
     "marks": 1,
-    "subject": "Metallurgical Engineering",
-    "topic": "Core Metallurgy",
+    "subject": "Thermodynamics & Rate Processes",
+    "topic": "Solution Thermodynamics",
     "content": {
       "format": "latex",
       "text": "Formation of an ideal solution leads to"
@@ -572,8 +572,8 @@
     "section": "MT",
     "type": "MCQ",
     "marks": 1,
-    "subject": "Metallurgical Engineering",
-    "topic": "Core Metallurgy",
+    "subject": "Thermodynamics & Rate Processes",
+    "topic": "Metallurgical Thermodynamics",
     "content": {
       "format": "latex",
       "text": "At one atmosphere pressure, iron (Fe) and nickel (Ni) oxidize as\n2Fe+ O2 ↔2FeO              ∆G^{o}= -527400 + 128 T Joules\n2Ni+ O2 ↔2NiO              ∆G^{o}= -471200 + 172 T Joules\nIdentify the correct statement.\nGiven: Temperature, T is in Kelvin"
@@ -614,8 +614,8 @@
     "section": "MT",
     "type": "MCQ",
     "marks": 1,
-    "subject": "Metallurgical Engineering",
-    "topic": "Core Metallurgy",
+    "subject": "Thermodynamics & Rate Processes",
+    "topic": "Fluid Flow",
     "content": {
       "format": "latex",
       "text": "For laminar fluid flow through a smooth circular tube, the relation between\nfriction factor ( f  ) and Reynolds number (Re) is"
@@ -656,8 +656,8 @@
     "section": "MT",
     "type": "MCQ",
     "marks": 1,
-    "subject": "Metallurgical Engineering",
-    "topic": "Core Metallurgy",
+    "subject": "Extractive Metallurgy",
+    "topic": "Non-Ferrous Extraction",
     "content": {
       "format": "latex",
       "text": "Among the following options, a process for liquid-liquid separation is"
@@ -698,8 +698,8 @@
     "section": "MT",
     "type": "MCQ",
     "marks": 1,
-    "subject": "Metallurgical Engineering",
-    "topic": "Core Metallurgy",
+    "subject": "Extractive Metallurgy",
+    "topic": "Mineral Processing",
     "content": {
       "format": "latex",
       "text": "The most effective concentration step for sulfide ores is"
@@ -782,8 +782,8 @@
     "section": "MT",
     "type": "MCQ",
     "marks": 1,
-    "subject": "Metallurgical Engineering",
-    "topic": "Core Metallurgy",
+    "subject": "Physical Metallurgy",
+    "topic": "Crystal Structures",
     "content": {
       "format": "latex",
       "text": "Diamond has low"
@@ -958,8 +958,8 @@
     "section": "MT",
     "type": "MCQ",
     "marks": 1,
-    "subject": "Metallurgical Engineering",
-    "topic": "Core Metallurgy",
+    "subject": "Engineering Mathematics",
+    "topic": "Calculus",
     "content": {
       "format": "latex",
       "text": "The value of $\\displaystyle \\lim_{x \\to 1} \\frac{7x^7 - 20x^5 + 13x}{3x^3 + x - 4}$ is"
@@ -1084,8 +1084,8 @@
     "section": "MT",
     "type": "MSQ",
     "marks": 1,
-    "subject": "Metallurgical Engineering",
-    "topic": "Core Metallurgy",
+    "subject": "Mechanical Metallurgy",
+    "topic": "Fracture Mechanics",
     "content": {
       "format": "latex",
       "text": "When cracks propagate in a brittle material, the following option(s) is/are correct"
@@ -1170,8 +1170,8 @@
     "section": "MT",
     "type": "MSQ",
     "marks": 1,
-    "subject": "Metallurgical Engineering",
-    "topic": "Core Metallurgy",
+    "subject": "Mechanical Metallurgy",
+    "topic": "Mechanical Testing",
     "content": {
       "format": "latex",
       "text": "The non-destructive testing technique(s) for detecting internal defects in a steel\ncomponent is/are"
@@ -1214,8 +1214,8 @@
     "section": "MT",
     "type": "MSQ",
     "marks": 1,
-    "subject": "Metallurgical Engineering",
-    "topic": "Core Metallurgy",
+    "subject": "Physical Metallurgy",
+    "topic": "Phase Diagrams",
     "content": {
       "format": "latex",
       "text": "The condition(s) for high degree of mutual substitutional solid solubility for two\nmetals is/are"
@@ -1309,8 +1309,8 @@
     "section": "MT",
     "type": "NAT",
     "marks": 1,
-    "subject": "Metallurgical Engineering",
-    "topic": "Core Metallurgy",
+    "subject": "Thermodynamics & Rate Processes",
+    "topic": "Metallurgical Thermodynamics",
     "content": {
       "format": "latex",
       "text": "Maximum number of phases that can be in equilibrium for a 5-component system\nat constant temperature and pressure is _________ (in integer)."
@@ -1335,8 +1335,8 @@
     "section": "MT",
     "type": "NAT",
     "marks": 1,
-    "subject": "Metallurgical Engineering",
-    "topic": "Core Metallurgy",
+    "subject": "Thermodynamics & Rate Processes",
+    "topic": "Fluid Flow",
     "content": {
       "format": "latex",
       "text": "A liquid of density 900 kg m^{-3} is flowing over a flat plate with a free stream\nvelocity of 0.1 m s^{-1}. The laminar boundary layer thickness at a distance of 0.2 m\nfrom the leading edge of the plate is 0.007 m. The viscosity of the liquid in\ncentipoise is __________ (round off to 2 decimal places).\nGiven: 1 centipoise = 10^{-3} kg m^{-1}s^{-1}"
@@ -1385,8 +1385,8 @@
     "section": "MT",
     "type": "NAT",
     "marks": 1,
-    "subject": "Metallurgical Engineering",
-    "topic": "Core Metallurgy",
+    "subject": "Engineering Mathematics",
+    "topic": "Calculus",
     "content": {
       "format": "latex",
       "text": "The maximum value of function f(x) = 4x^{3} -24x^{2} + 36  in the domain [-1, 5]\nis __________   (round off to nearest integer)."
@@ -1537,8 +1537,8 @@
     "section": "MT",
     "type": "MCQ",
     "marks": 2,
-    "subject": "Metallurgical Engineering",
-    "topic": "Core Metallurgy",
+    "subject": "Extractive Metallurgy",
+    "topic": "Mineral Processing",
     "content": {
       "format": "latex",
       "text": "Elutriator is used to separate particles based on their sizes in flowing air as shown in\nthe figure.\nAssuming spherical particles, the diameter (D50) of the suspended particles which\nhave 50% chance to report to overflow by turbulent air flow is expressed as",
@@ -1629,8 +1629,8 @@
     "section": "MT",
     "type": "MCQ",
     "marks": 2,
-    "subject": "Metallurgical Engineering",
-    "topic": "Core Metallurgy",
+    "subject": "Engineering Mathematics",
+    "topic": "Vector Calculus",
     "content": {
       "format": "latex",
       "text": "Given, 𝜑̅ = xy î + yz ĵ + xz k̂ . S is a surface bounded by the planes x= 0 ,\ny= 0 , z= 0 , x= 3 , y= 2 , and z= 1 . If  n̂ is the unit vector normal to S, then\n∬\n𝜑̅\nS\n. n̂ dS  is"
@@ -1755,8 +1755,8 @@
     "section": "MT",
     "type": "MCQ",
     "marks": 2,
-    "subject": "Metallurgical Engineering",
-    "topic": "Core Metallurgy",
+    "subject": "Engineering Mathematics",
+    "topic": "Calculus",
     "content": {
       "format": "latex",
       "text": "Match the plots in **Section I** with the corresponding functions in **Section II**.\n\n**Section II**\n(1) $y = \\dfrac{\\sin^2 x}{x}$ \\qquad (2) $y = x\\sin^2 x$\n(3) $y = \\dfrac{\\sin x}{x}$ \\qquad (4) $y = x\\sin x$",
@@ -1976,8 +1976,8 @@
     "section": "MT",
     "type": "MSQ",
     "marks": 2,
-    "subject": "Metallurgical Engineering",
-    "topic": "Core Metallurgy",
+    "subject": "Extractive Metallurgy",
+    "topic": "Ironmaking",
     "content": {
       "format": "latex",
       "text": "Identify the INCORRECT statement(s)"
@@ -2019,8 +2019,8 @@
     "section": "MT",
     "type": "MSQ",
     "marks": 2,
-    "subject": "Metallurgical Engineering",
-    "topic": "Core Metallurgy",
+    "subject": "Physical Metallurgy",
+    "topic": "Phase Transformations",
     "content": {
       "format": "latex",
       "text": "For the given schematic TTT diagram of an eutectoid steel, the following\nstatement(s) is/are true for the heat treatment schedules HT-1, HT-2, and HT-3.",
@@ -2208,8 +2208,8 @@
     "section": "MT",
     "type": "NAT",
     "marks": 2,
-    "subject": "Metallurgical Engineering",
-    "topic": "Core Metallurgy",
+    "subject": "Engineering Mathematics",
+    "topic": "Linear Algebra",
     "content": {
       "format": "latex",
       "text": "For the equation\n$$\\begin{vmatrix} x + 3 & -2 & -3 \\\\ 3x + 4 & -3 & -4 \\\\ 4x + 5 & -4 & -5 \\end{vmatrix} = 0$$\nthe value of $x$ is ____________ *(in integer)*."
@@ -2284,8 +2284,8 @@
     "section": "MT",
     "type": "NAT",
     "marks": 2,
-    "subject": "Metallurgical Engineering",
-    "topic": "Core Metallurgy",
+    "subject": "Thermodynamics & Rate Processes",
+    "topic": "Fluid Flow",
     "content": {
       "format": "latex",
       "text": "A chimney as shown in the figure requires to have natural draft (pressure difference\nbetween the furnace and the bottom of chimney, P0 - P1) of 1.0133 × 10^{3} Pa.\nGiven: acceleration due to gravity, g = 9.81 m s^{-2}\nAssume densities of air and flue do not change along the chimney height. Neglect\nfrictional energy loss and kinetic energy difference at the bottom and top of the\nchimney.\nIf the density difference between the air and flue is 0.5 kg m^{-3}, the minimum\nheight (h) of the chimney in meters is____________ (round off to nearest integer).",
@@ -2317,8 +2317,8 @@
     "section": "MT",
     "type": "NAT",
     "marks": 2,
-    "subject": "Metallurgical Engineering",
-    "topic": "Core Metallurgy",
+    "subject": "Thermodynamics & Rate Processes",
+    "topic": "Heat Transfer",
     "content": {
       "format": "latex",
       "text": "Two circular surfaces A and B with the values of emissivity ε, temperature T, and\nrespective view factors are shown in the figure. Consider heat radiation only\nbetween surfaces A and B.\nGiven: Stefan-Boltzmann constant, 𝜎= 5.67 × 10^{-8} Wm^{-2}K^{-4}\nNet heat flow rate by radiation from surface A in kW is____________\n(round off to 1 decimal place).",
