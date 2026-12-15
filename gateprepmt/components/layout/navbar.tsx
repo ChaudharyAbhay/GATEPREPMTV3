@@ -270,15 +270,11 @@ export function Navbar() {
                   type="button"
                   variant="ghost"
                   size="icon"
-                  className="relative rounded-full"
+                  className="rounded-full"
                   aria-label="Appearance and theme settings"
                   title="Appearance & Theme"
                 >
                   <Palette className="h-4 w-4" />
-                  <span
-                    className="absolute right-1.5 bottom-1.5 h-2 w-2 rounded-full ring-2 ring-card"
-                    style={{ backgroundColor: "var(--primary)" }}
-                  />
                 </Button>
               </DropdownMenuTrigger>
               <DropdownMenuContent align="end" className="w-64 rounded-2xl p-2">
