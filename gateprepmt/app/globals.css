@@ -3,7 +3,7 @@
 
 @custom-variant dark (&:where(.dark, .dark *));
 
-/* Default: Forge & Steel Academic Theme */
+/* 1. Default: Forge & Steel Academic Theme */
 :root {
   --background: #fafaf9;
   --foreground: #0f172a;
@@ -26,7 +26,7 @@
   --border: #e5e4e0;
   --input: #d6d3cd;
   --ring: #2563eb;
-  --radius: 0.5rem;
+  --radius: 0.6rem;
 }
 
 .dark {
@@ -53,7 +53,7 @@
   --ring: #3b82f6;
 }
 
-/* Classic Slate Theme (Restorable Anytime) */
+/* 2. Classic Slate Theme */
 :root.theme-classic {
   --background: #f8fafc;
   --foreground: #0f172a;
@@ -96,14 +96,14 @@
   --input: #334155;
 }
 
-/* Obsidian Glass Theme (True Jet-Black OLED + Frosted Glass) */
+/* 3. Obsidian Glass Theme (True Jet-Black OLED + Frosted Glass) */
 :root.theme-obsidian,
 .dark.theme-obsidian {
   --background: #000000;
   --foreground: #fafafa;
   --card: rgba(14, 15, 20, 0.72);
   --card-foreground: #fafafa;
-  --popover: rgba(10, 11, 16, 0.9);
+  --popover: rgba(10, 11, 16, 0.92);
   --popover-foreground: #fafafa;
   --primary: #60a5fa;
   --primary-foreground: #030712;
@@ -120,6 +120,186 @@
   --border: rgba(255, 255, 255, 0.11);
   --input: rgba(255, 255, 255, 0.16);
   --ring: #60a5fa;
+}
+
+/* 4. Emerald Crucible Theme (Forest Mint & Gold) */
+:root.theme-emerald {
+  --background: #f4faf7;
+  --foreground: #072219;
+  --card: #ffffff;
+  --card-foreground: #072219;
+  --popover: #ffffff;
+  --popover-foreground: #072219;
+  --primary: #059669;
+  --primary-foreground: #ffffff;
+  --secondary: #e7f4ee;
+  --secondary-foreground: #064e3b;
+  --muted: #ecf6f1;
+  --muted-foreground: #4c7062;
+  --accent: #d1fae5;
+  --accent-foreground: #065f46;
+  --copper: #d97706;
+  --copper-foreground: #ffffff;
+  --border: #d0e7dc;
+  --input: #b6d9c9;
+  --ring: #059669;
+}
+
+.dark.theme-emerald {
+  --background: #06110d;
+  --foreground: #ecfdf5;
+  --card: #0c1d16;
+  --card-foreground: #ecfdf5;
+  --popover: #0e241b;
+  --popover-foreground: #ecfdf5;
+  --primary: #10b981;
+  --primary-foreground: #022c22;
+  --secondary: #132a21;
+  --secondary-foreground: #d1fae5;
+  --muted: #10241c;
+  --muted-foreground: #86b3a1;
+  --accent: rgba(16, 185, 129, 0.16);
+  --accent-foreground: #6ee7b7;
+  --copper: #fbbf24;
+  --copper-foreground: #06110d;
+  --border: #19382c;
+  --input: #234b3c;
+  --ring: #10b981;
+}
+
+/* 5. Molten Crimson Theme (Volcanic Basalt & Ruby Ember) */
+:root.theme-crimson {
+  --background: #fdf7f7;
+  --foreground: #1f0d11;
+  --card: #ffffff;
+  --card-foreground: #1f0d11;
+  --popover: #ffffff;
+  --popover-foreground: #1f0d11;
+  --primary: #e11d48;
+  --primary-foreground: #ffffff;
+  --secondary: #fbecef;
+  --secondary-foreground: #4c0519;
+  --muted: #f9eef0;
+  --muted-foreground: #7a545d;
+  --accent: #ffe4e6;
+  --accent-foreground: #9f1239;
+  --copper: #ea580c;
+  --copper-foreground: #ffffff;
+  --border: #efd7dc;
+  --input: #e2bfc7;
+  --ring: #e11d48;
+}
+
+.dark.theme-crimson {
+  --background: #10070b;
+  --foreground: #fff1f2;
+  --card: #1a0d13;
+  --card-foreground: #fff1f2;
+  --popover: #201017;
+  --popover-foreground: #fff1f2;
+  --primary: #fb7185;
+  --primary-foreground: #2d0611;
+  --secondary: #28141c;
+  --secondary-foreground: #ffe4e6;
+  --muted: #221118;
+  --muted-foreground: #b88b96;
+  --accent: rgba(244, 63, 94, 0.16);
+  --accent-foreground: #fda4af;
+  --copper: #fb923c;
+  --copper-foreground: #10070b;
+  --border: #331924;
+  --input: #472432;
+  --ring: #fb7185;
+}
+
+/* 6. Quantum Violet Theme (Midnight Indigo & Iris Glass) */
+:root.theme-violet {
+  --background: #f9f7ff;
+  --foreground: #17102b;
+  --card: #ffffff;
+  --card-foreground: #17102b;
+  --popover: #ffffff;
+  --popover-foreground: #17102b;
+  --primary: #7c3aed;
+  --primary-foreground: #ffffff;
+  --secondary: #f1ecfe;
+  --secondary-foreground: #2e1065;
+  --muted: #f3effd;
+  --muted-foreground: #685c88;
+  --accent: #ede9fe;
+  --accent-foreground: #5b21b6;
+  --copper: #ec4899;
+  --copper-foreground: #ffffff;
+  --border: #e3dbf8;
+  --input: #d1c4f3;
+  --ring: #7c3aed;
+}
+
+.dark.theme-violet {
+  --background: #0a0714;
+  --foreground: #f5f3ff;
+  --card: rgba(20, 15, 38, 0.86);
+  --card-foreground: #f5f3ff;
+  --popover: #161029;
+  --popover-foreground: #f5f3ff;
+  --primary: #a78bfa;
+  --primary-foreground: #160936;
+  --secondary: #20183a;
+  --secondary-foreground: #ede9fe;
+  --muted: #1b1431;
+  --muted-foreground: #a497c9;
+  --accent: rgba(139, 92, 246, 0.18);
+  --accent-foreground: #ddd6fe;
+  --copper: #f472b6;
+  --copper-foreground: #0a0714;
+  --border: rgba(167, 139, 250, 0.18);
+  --input: rgba(167, 139, 250, 0.25);
+  --ring: #a78bfa;
+}
+
+/* 7. Nordic Arctic Theme (Glacier Cyan & Deep Fjord) */
+:root.theme-nordic {
+  --background: #f2f8fc;
+  --foreground: #082032;
+  --card: #ffffff;
+  --card-foreground: #082032;
+  --popover: #ffffff;
+  --popover-foreground: #082032;
+  --primary: #0284c7;
+  --primary-foreground: #ffffff;
+  --secondary: #e5f1fa;
+  --secondary-foreground: #0c4a6e;
+  --muted: #eaf3fa;
+  --muted-foreground: #4e6f88;
+  --accent: #e0f2fe;
+  --accent-foreground: #075985;
+  --copper: #14b8a6;
+  --copper-foreground: #ffffff;
+  --border: #cfe3f2;
+  --input: #b3d2e9;
+  --ring: #0284c7;
+}
+
+.dark.theme-nordic {
+  --background: #061019;
+  --foreground: #f0f9ff;
+  --card: #0c1b29;
+  --card-foreground: #f0f9ff;
+  --popover: #0f2132;
+  --popover-foreground: #f0f9ff;
+  --primary: #38bdf8;
+  --primary-foreground: #042437;
+  --secondary: #13283c;
+  --secondary-foreground: #e0f2fe;
+  --muted: #102334;
+  --muted-foreground: #7fa7c4;
+  --accent: rgba(56, 189, 248, 0.15);
+  --accent-foreground: #7dd3fc;
+  --copper: #2dd4bf;
+  --copper-foreground: #061019;
+  --border: #19344c;
+  --input: #234766;
+  --ring: #38bdf8;
 }
 
 @theme inline {
@@ -162,6 +342,7 @@
     font-family: var(--font-sans);
     -webkit-font-smoothing: antialiased;
     -moz-osx-font-smoothing: grayscale;
+    transition: background-color 220ms ease, color 180ms ease;
   }
 }
 
@@ -177,11 +358,19 @@
   background-image: none;
 }
 
+/* Subtle ambient canvas gradients synced cleanly to each active theme */
+:is(.dark.theme-emerald, .dark.theme-crimson, .dark.theme-violet, .dark.theme-nordic) body {
+  background-image:
+    radial-gradient(ellipse 70% 45% at 15% -5%, color-mix(in srgb, var(--primary) 13%, transparent), transparent 65%),
+    radial-gradient(ellipse 55% 40% at 88% 0%, color-mix(in srgb, var(--copper) 8%, transparent), transparent 60%);
+  background-attachment: fixed;
+}
+
 .theme-obsidian body {
   background-color: #000000;
   background-image:
-    radial-gradient(ellipse 65% 45% at 15% -5%, rgba(59, 130, 246, 0.12), transparent 65%),
-    radial-gradient(ellipse 55% 40% at 85% 0%, rgba(245, 158, 11, 0.07), transparent 60%);
+    radial-gradient(ellipse 65% 45% at 15% -5%, rgba(59, 130, 246, 0.14), transparent 65%),
+    radial-gradient(ellipse 55% 40% at 85% 0%, rgba(245, 158, 11, 0.08), transparent 60%);
   background-attachment: fixed;
 }
 
@@ -194,7 +383,8 @@
 }
 
 .theme-obsidian .bg-card,
-.theme-obsidian [role="dialog"] {
+.theme-obsidian [role="dialog"],
+.dark.theme-violet .bg-card {
   backdrop-filter: blur(18px) saturate(140%);
   -webkit-backdrop-filter: blur(18px) saturate(140%);
   box-shadow:
@@ -203,7 +393,7 @@
 }
 
 .theme-obsidian header > div {
-  background-color: rgba(8, 9, 13, 0.68);
+  background-color: rgba(8, 9, 13, 0.72);
   border-color: rgba(255, 255, 255, 0.13);
   box-shadow:
     inset 0 1px 0 rgba(255, 255, 255, 0.08),

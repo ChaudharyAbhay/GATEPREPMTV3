@@ -61,6 +61,8 @@ export const viewport: Viewport = {
   ],
 };
 
+const THEME_INIT_SCRIPT = `(function(){try{var d=localStorage.getItem('gate_mt_theme')==='dark';var p=localStorage.getItem('gate_mt_palette')||'forge';var r=document.documentElement;r.classList.toggle('dark',d);['classic','obsidian','emerald','crimson','violet','nordic'].forEach(function(t){r.classList.toggle('theme-'+t,p===t);});}catch(e){}})();`;
+
 export default function RootLayout({ children }: LayoutProps<"/">) {
   return (
     <html
@@ -69,6 +71,7 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
       suppressHydrationWarning
     >
       <body className="min-h-full flex flex-col bg-background text-foreground">
+        <script dangerouslySetInnerHTML={{ __html: THEME_INIT_SCRIPT }} />
         <AuthProvider>
           <TooltipProvider delayDuration={200}>
             <Suspense fallback={<div className="h-14 border-b border-border bg-card" />}>

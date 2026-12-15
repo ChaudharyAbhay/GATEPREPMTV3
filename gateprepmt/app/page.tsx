@@ -24,6 +24,7 @@ import {
 import { getMockCounts } from "@/lib/mocks";
 import { FORMULAS } from "@/lib/study-data";
 import { HomeProgressOverview } from "@/components/home/home-progress-overview";
+import { DailyFormulaSpotlight } from "@/components/home/daily-formula-spotlight";
 
 export default function HomePage() {
   const stats = getPlatformStats();
@@ -47,8 +48,16 @@ export default function HomePage() {
   return (
     <main className="mx-auto w-full max-w-6xl flex-1 space-y-8 px-4 py-8 sm:px-6 sm:py-10">
       {/* Minimalist Hero */}
-      <section className="relative overflow-hidden rounded-2xl border border-border bg-card p-6 shadow-xs sm:p-8">
+      <section className="relative overflow-hidden rounded-2xl border border-border/80 bg-card p-6 shadow-xs sm:p-8">
         <div className="bg-engineering-grid pointer-events-none absolute inset-0 opacity-40" />
+        <div
+          className="pointer-events-none absolute -top-20 -right-16 h-64 w-64 rounded-full opacity-15 blur-3xl"
+          style={{ background: "var(--primary)" }}
+        />
+        <div
+          className="pointer-events-none absolute -bottom-24 -left-16 h-56 w-56 rounded-full opacity-10 blur-3xl"
+          style={{ background: "var(--copper)" }}
+        />
         <div className="relative flex flex-col gap-6 lg:flex-row lg:items-center lg:justify-between">
           <div className="max-w-2xl space-y-3">
             <div className="flex flex-wrap items-center gap-2">
@@ -324,6 +333,9 @@ export default function HomePage() {
         questionIndex={questionIndex}
         mode="full-section"
       />
+
+      {/* Interactive Daily Formula & Trap Spotlight */}
+      <DailyFormulaSpotlight />
     </main>
   );
 }

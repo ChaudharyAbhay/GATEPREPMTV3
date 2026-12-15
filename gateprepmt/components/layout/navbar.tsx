@@ -42,7 +42,46 @@ const NAV_LINKS = [
 ];
 
 const THEME_EVENT = "gate-mt-theme-change";
-type ThemePalette = "forge" | "classic" | "obsidian";
+type ThemePalette =
+  | "forge"
+  | "classic"
+  | "obsidian"
+  | "emerald"
+  | "crimson"
+  | "violet"
+  | "nordic";
+
+const THEME_CLASSES = [
+  "theme-classic",
+  "theme-obsidian",
+  "theme-emerald",
+  "theme-crimson",
+  "theme-violet",
+  "theme-nordic",
+] as const;
+
+const PALETTE_OPTIONS: Array<{
+  id: ThemePalette;
+  name: string;
+  desc: string;
+  swatchA: string;
+  swatchB: string;
+}> = [
+  { id: "forge", name: "Forge & Steel", desc: "Academic blue & amber", swatchA: "#2563eb", swatchB: "#d97706" },
+  { id: "obsidian", name: "Obsidian Glass", desc: "Pure OLED frosted black", swatchA: "#000000", swatchB: "#60a5fa" },
+  { id: "emerald", name: "Emerald Crucible", desc: "Forest mint & gold", swatchA: "#059669", swatchB: "#f59e0b" },
+  { id: "crimson", name: "Molten Crimson", desc: "Volcanic ruby & ember", swatchA: "#e11d48", swatchB: "#ea580c" },
+  { id: "violet", name: "Quantum Violet", desc: "Midnight indigo glass", swatchA: "#7c3aed", swatchB: "#ec4899" },
+  { id: "nordic", name: "Nordic Arctic", desc: "Glacier cyan & teal", swatchA: "#0284c7", swatchB: "#14b8a6" },
+  { id: "classic", name: "Classic Slate", desc: "Minimal clinical slate", swatchA: "#1d4ed8", swatchB: "#64748b" },
+];
+
+function applyPaletteClasses(palette: ThemePalette) {
+  const root = document.documentElement;
+  for (const cls of THEME_CLASSES) {
+    root.classList.toggle(cls, cls === `theme-${palette}`);
+  }
+}
 
 function subscribeTheme(callback: () => void) {
   window.addEventListener("storage", callback);
@@ -59,7 +98,16 @@ function getDarkSnapshot(): boolean {
 
 function getPaletteSnapshot(): ThemePalette {
   const saved = window.localStorage.getItem("gate_mt_palette");
-  if (saved === "classic" || saved === "obsidian") return saved;
+  if (
+    saved === "classic" ||
+    saved === "obsidian" ||
+    saved === "emerald" ||
+    saved === "crimson" ||
+    saved === "violet" ||
+    saved === "nordic"
+  ) {
+    return saved;
+  }
   return "forge";
 }
 
@@ -81,14 +129,7 @@ export function Navbar() {
 
   useEffect(() => {
     document.documentElement.classList.toggle("dark", dark);
-    document.documentElement.classList.toggle(
-      "theme-classic",
-      palette === "classic"
-    );
-    document.documentElement.classList.toggle(
-      "theme-obsidian",
-      palette === "obsidian"
-    );
+    applyPaletteClasses(palette);
   }, [dark, palette]);
 
   useEffect(() => {
@@ -130,14 +171,7 @@ export function Navbar() {
 
   const setThemePalette = (nextPalette: ThemePalette) => {
     window.localStorage.setItem("gate_mt_palette", nextPalette);
-    document.documentElement.classList.toggle(
-      "theme-classic",
-      nextPalette === "classic"
-    );
-    document.documentElement.classList.toggle(
-      "theme-obsidian",
-      nextPalette === "obsidian"
-    );
+    applyPaletteClasses(nextPalette);
     if (nextPalette === "obsidian") {
       window.localStorage.setItem("gate_mt_theme", "dark");
       document.documentElement.classList.add("dark");
@@ -236,54 +270,91 @@ export function Navbar() {
                   type="button"
                   variant="ghost"
                   size="icon"
-                  className="rounded-full"
+                  className="relative rounded-full"
                   aria-label="Appearance and theme settings"
                   title="Appearance & Theme"
                 >
                   <Palette className="h-4 w-4" />
+                  <span
+                    className="absolute right-1.5 bottom-1.5 h-2 w-2 rounded-full ring-2 ring-card"
+                    style={{ backgroundColor: "var(--primary)" }}
+                  />
                 </Button>
               </DropdownMenuTrigger>
-              <DropdownMenuContent align="end" className="w-52 rounded-xl">
-                <div className="px-2 py-1.5 text-[11px] font-semibold uppercase tracking-wider text-muted-foreground">
-                  Color Mode
+              <DropdownMenuContent align="end" className="w-64 rounded-2xl p-2">
+                <div className="px-1 pb-2">
+                  <div className="mb-1.5 text-[10px] font-semibold uppercase tracking-wider text-muted-foreground">
+                    Appearance Mode
+                  </div>
+                  <div className="grid grid-cols-2 gap-1 rounded-xl bg-muted/70 p-1">
+                    <button
+                      type="button"
+                      onClick={() => setDarkMode(false)}
+                      className={cn(
+                        "flex items-center justify-center gap-1.5 rounded-lg py-1.5 text-xs font-medium transition-all cursor-pointer",
+                        !dark
+                          ? "bg-card text-foreground shadow-xs"
+                          : "text-muted-foreground hover:text-foreground"
+                      )}
+                    >
+                      <Sun className="h-3.5 w-3.5" />
+                      Light
+                    </button>
+                    <button
+                      type="button"
+                      onClick={() => setDarkMode(true)}
+                      className={cn(
+                        "flex items-center justify-center gap-1.5 rounded-lg py-1.5 text-xs font-medium transition-all cursor-pointer",
+                        dark
+                          ? "bg-card text-foreground shadow-xs"
+                          : "text-muted-foreground hover:text-foreground"
+                      )}
+                    >
+                      <Moon className="h-3.5 w-3.5" />
+                      Dark
+                    </button>
+                  </div>
                 </div>
-                <DropdownMenuItem onClick={() => setDarkMode(false)}>
-                  <Sun className="h-4 w-4" />
-                  <span className="flex-1">Light Mode</span>
-                  {!dark && <Check className="h-3.5 w-3.5 text-primary" />}
-                </DropdownMenuItem>
-                <DropdownMenuItem onClick={() => setDarkMode(true)}>
-                  <Moon className="h-4 w-4" />
-                  <span className="flex-1">Dark Mode</span>
-                  {dark && <Check className="h-3.5 w-3.5 text-primary" />}
-                </DropdownMenuItem>
 
                 <Separator className="my-1" />
 
-                <div className="px-2 py-1.5 text-[11px] font-semibold uppercase tracking-wider text-muted-foreground">
-                  Theme Style
+                <div className="px-1.5 py-1 text-[10px] font-semibold uppercase tracking-wider text-muted-foreground">
+                  Color Themes ({PALETTE_OPTIONS.length})
                 </div>
-                <DropdownMenuItem onClick={() => setThemePalette("forge")}>
-                  <span className="h-3 w-3 rounded-full bg-amber-500 ring-1 ring-border" />
-                  <span className="flex-1">Forge &amp; Steel</span>
-                  {palette === "forge" && (
-                    <Check className="h-3.5 w-3.5 text-primary" />
-                  )}
-                </DropdownMenuItem>
-                <DropdownMenuItem onClick={() => setThemePalette("classic")}>
-                  <span className="h-3 w-3 rounded-full bg-blue-600 ring-1 ring-border" />
-                  <span className="flex-1">Classic Slate</span>
-                  {palette === "classic" && (
-                    <Check className="h-3.5 w-3.5 text-primary" />
-                  )}
-                </DropdownMenuItem>
-                <DropdownMenuItem onClick={() => setThemePalette("obsidian")}>
-                  <span className="h-3 w-3 rounded-full bg-black ring-1 ring-white/40" />
-                  <span className="flex-1">Obsidian Glass</span>
-                  {palette === "obsidian" && (
-                    <Check className="h-3.5 w-3.5 text-primary" />
-                  )}
-                </DropdownMenuItem>
+                <div className="space-y-0.5">
+                  {PALETTE_OPTIONS.map((opt) => (
+                    <DropdownMenuItem
+                      key={opt.id}
+                      onClick={() => setThemePalette(opt.id)}
+                      className={cn(
+                        "flex items-center gap-2.5 rounded-xl px-2 py-2 cursor-pointer",
+                        palette === opt.id && "bg-accent/70"
+                      )}
+                    >
+                      <span className="flex shrink-0 -space-x-1">
+                        <span
+                          className="h-3.5 w-3.5 rounded-full ring-2 ring-popover"
+                          style={{ backgroundColor: opt.swatchA }}
+                        />
+                        <span
+                          className="h-3.5 w-3.5 rounded-full ring-2 ring-popover"
+                          style={{ backgroundColor: opt.swatchB }}
+                        />
+                      </span>
+                      <div className="min-w-0 flex-1">
+                        <p className="truncate text-xs font-medium text-foreground">
+                          {opt.name}
+                        </p>
+                        <p className="truncate text-[10px] text-muted-foreground">
+                          {opt.desc}
+                        </p>
+                      </div>
+                      {palette === opt.id && (
+                        <Check className="h-3.5 w-3.5 shrink-0 text-primary" />
+                      )}
+                    </DropdownMenuItem>
+                  ))}
+                </div>
               </DropdownMenuContent>
             </DropdownMenu>
 
