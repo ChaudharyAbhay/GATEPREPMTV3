@@ -142,7 +142,7 @@ export function ProfileClient({ questions }: ProfileClientProps) {
   const handleSyncNow = async () => {
     setSyncing(true);
     setStatusMsg(null);
-    await syncProgressWithSupabase(user.id);
+    await syncProgressWithSupabase(user.id, { force: true });
     setSyncing(false);
     setStatusMsg("Progress synced with Supabase.");
     toast.success("Progress synced with cloud");

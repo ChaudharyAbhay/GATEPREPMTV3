@@ -22,6 +22,7 @@ import {
   saveEvaluatedResult,
 } from "@/lib/exam-storage";
 import { isResponseProvided } from "@/lib/marking";
+import { evaluatePaperClientSide } from "@/lib/client-evaluate";
 import { useIsClient } from "@/lib/use-is-client";
 import type {
   ExamAttemptState,
@@ -156,14 +157,19 @@ function CBTExamSession({ paper }: CBTExamProps) {
       saveActiveAttempt(locked);
 
       try {
-        const res = await fetch("/api/evaluate", {
-          method: "POST",
-          headers: { "Content-Type": "application/json" },
-          body: JSON.stringify({ attempt: locked }),
-        });
-        if (res.ok) {
-          const summary = (await res.json()) as ExamResultSummary;
-          saveEvaluatedResult(summary);
+        const localSummary = await evaluatePaperClientSide(paper, locked);
+        if (localSummary) {
+          saveEvaluatedResult(localSummary);
+        } else {
+          const res = await fetch("/api/evaluate", {
+            method: "POST",
+            headers: { "Content-Type": "application/json" },
+            body: JSON.stringify({ attempt: locked }),
+          });
+          if (res.ok) {
+            const summary = (await res.json()) as ExamResultSummary;
+            saveEvaluatedResult(summary);
+          }
         }
       } catch {
         // Results page will re-evaluate from localStorage if needed
@@ -171,7 +177,7 @@ function CBTExamSession({ paper }: CBTExamProps) {
 
       router.replace(`/results/${locked.attemptId}`);
     },
-    [consumeElapsedSeconds, paper.questions, router]
+    [consumeElapsedSeconds, paper, router]
   );
 
   useEffect(() => {

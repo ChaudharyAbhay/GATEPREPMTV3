@@ -3,7 +3,11 @@ import Link from "next/link";
 import { notFound } from "next/navigation";
 import { AlertTriangle, ArrowLeft } from "lucide-react";
 import { toExamPaperPayload } from "@/lib/data";
-import { getMockPaperById } from "@/lib/mocks";
+import { getMockCatalog, getMockPaperById } from "@/lib/mocks";
+
+export function generateStaticParams() {
+  return getMockCatalog().map((m) => ({ mockId: m.id }));
+}
 import { CBTExam } from "@/components/cbt/cbt-exam";
 import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
 import { Button } from "@/components/ui/button";

@@ -2,7 +2,11 @@ import { Suspense } from "react";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { ArrowLeft, CheckCircle2, Play } from "lucide-react";
-import { getMockPaperById } from "@/lib/mocks";
+import { getMockCatalog, getMockPaperById } from "@/lib/mocks";
+
+export function generateStaticParams() {
+  return getMockCatalog().map((m) => ({ mockId: m.id }));
+}
 import {
   Card,
   CardContent,

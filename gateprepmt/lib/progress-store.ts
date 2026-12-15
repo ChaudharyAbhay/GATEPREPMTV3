@@ -13,13 +13,28 @@ import type {
 } from "@/types/progress";
 
 const STORAGE_KEY_PREFIX = "gate_mt_question_progress_v1";
+const PENDING_QUEUE_PREFIX = "gate_mt_pending_sync_v1";
+const SYNC_META_PREFIX = "gate_mt_sync_meta_v1";
 const PROGRESS_EVENT = "gate-mt-progress-change";
+const SYNC_TTL_MS = 5 * 60 * 1000;
+const FLUSH_DEBOUNCE_MS = 8000;
+
+interface PendingSyncOp {
+  kind: "upsert" | "delete";
+  outcome?: number;
+  updatedAt: string;
+}
+
+type PendingQueueMap = Record<string, PendingSyncOp>;
 
 const EMPTY_PROGRESS: ProgressMap = {};
 let activeUserId = "guest";
 let cachedUserKey = "";
 let cachedRaw: string | null = null;
 let cachedSnapshot: ProgressMap = EMPTY_PROGRESS;
+let flushTimer: number | null = null;
+let lifecycleListenersRegistered = false;
+const inFlightSyncs = new Map<string, Promise<ProgressMap>>();
 
 const OUTCOME_TO_CODE: Record<QuestionAttemptOutcome, number> = {
   attempted: 0,
@@ -160,77 +175,258 @@ export function useQuestionProgress(): ProgressMap {
   );
 }
 
-/**
- * Pull compact progress rows from Supabase (`question_id`, `outcome`, `updated_at`),
- * merge with any local guest progress, and cache under `userId`.
- */
-export async function syncProgressWithSupabase(
-  userId: string
-): Promise<ProgressMap> {
-  setActiveProgressUser(userId);
+function readLastSyncAt(userId: string): number {
+  if (!isBrowser()) return 0;
+  try {
+    const raw = window.localStorage.getItem(`${SYNC_META_PREFIX}_${userId}`);
+    if (!raw) return 0;
+    const parsed = Number(raw);
+    return Number.isFinite(parsed) ? parsed : 0;
+  } catch {
+    return 0;
+  }
+}
+
+function writeLastSyncAt(userId: string, ts: number): void {
+  if (!isBrowser()) return;
+  try {
+    window.localStorage.setItem(`${SYNC_META_PREFIX}_${userId}`, String(ts));
+  } catch {
+    // Ignore storage quota failures
+  }
+}
+
+function readPendingQueue(userId: string): PendingQueueMap {
+  if (!isBrowser() || userId === "guest") return {};
+  try {
+    const raw = window.localStorage.getItem(`${PENDING_QUEUE_PREFIX}_${userId}`);
+    if (!raw) return {};
+    const parsed = JSON.parse(raw) as unknown;
+    return typeof parsed === "object" && parsed !== null && !Array.isArray(parsed)
+      ? (parsed as PendingQueueMap)
+      : {};
+  } catch {
+    return {};
+  }
+}
+
+function writePendingQueue(userId: string, queue: PendingQueueMap): void {
+  if (!isBrowser() || userId === "guest") return;
+  try {
+    const key = `${PENDING_QUEUE_PREFIX}_${userId}`;
+    if (Object.keys(queue).length === 0) {
+      window.localStorage.removeItem(key);
+    } else {
+      window.localStorage.setItem(key, JSON.stringify(queue));
+    }
+  } catch {
+    // Ignore storage quota failures
+  }
+}
+
+export async function flushPendingProgress(userId = activeUserId): Promise<void> {
+  if (!isBrowser() || userId === "guest") return;
+  if (flushTimer !== null) {
+    window.clearTimeout(flushTimer);
+    flushTimer = null;
+  }
+
+  const queue = readPendingQueue(userId);
+  const entries = Object.entries(queue);
+  if (entries.length === 0) return;
+
   const supabase = createSupabaseBrowserClient();
-  if (!supabase) {
-    return readProgressSnapshot(userId);
-  }
+  if (!supabase) return;
 
-  const { data, error } = await supabase
-    .from("question_progress")
-    .select("question_id, outcome, updated_at")
-    .eq("user_id", userId);
-
-  if (error) {
-    return readProgressSnapshot(userId);
-  }
-
-  const remoteMap: ProgressMap = {};
-  for (const row of data ?? []) {
-    const qId = String(row.question_id);
-    const outcome = CODE_TO_OUTCOME[Number(row.outcome)] ?? "attempted";
-    const updatedAt = row.updated_at ? Date.parse(String(row.updated_at)) : Date.now();
-    remoteMap[qId] = {
-      questionId: qId,
-      year: 0,
-      subject: "",
-      topic: "",
-      outcome,
-      updatedAt: Number.isFinite(updatedAt) ? updatedAt : Date.now(),
-    };
-  }
-
-  // Merge any guest or unsynced local rows up to Supabase
-  const guestMap = readProgressSnapshot("guest");
-  const userLocalMap = readProgressSnapshot(userId);
-  const merged: ProgressMap = { ...remoteMap };
-  const toUpload: Array<{
+  const upserts: Array<{
     user_id: string;
     question_id: string;
     outcome: number;
     updated_at: string;
   }> = [];
+  const deletes: string[] = [];
 
-  for (const source of [guestMap, userLocalMap]) {
-    for (const [qId, rec] of Object.entries(source)) {
-      const existing = merged[qId];
-      if (!existing || rec.updatedAt > existing.updatedAt) {
-        merged[qId] = rec;
-        toUpload.push({
-          user_id: userId,
-          question_id: qId,
-          outcome: OUTCOME_TO_CODE[rec.outcome],
-          updated_at: new Date(rec.updatedAt).toISOString(),
-        });
-      }
+  for (const [qId, op] of entries) {
+    if (op.kind === "delete") {
+      deletes.push(qId);
+    } else if (typeof op.outcome === "number") {
+      upserts.push({
+        user_id: userId,
+        question_id: qId,
+        outcome: op.outcome,
+        updated_at: op.updatedAt,
+      });
     }
   }
 
-  if (toUpload.length > 0) {
-    await supabase
-      .from("question_progress")
-      .upsert(toUpload, { onConflict: "user_id,question_id" });
+  // Clear queue optimistically while capturing snapshot; restore failed entries on error
+  writePendingQueue(userId, {});
+
+  try {
+    if (upserts.length > 0) {
+      const { error } = await supabase
+        .from("question_progress")
+        .upsert(upserts, { onConflict: "user_id,question_id" });
+      if (error) throw error;
+    }
+    if (deletes.length > 0) {
+      const { error } = await supabase
+        .from("question_progress")
+        .delete()
+        .eq("user_id", userId)
+        .in("question_id", deletes);
+      if (error) throw error;
+    }
+    writeLastSyncAt(userId, Date.now());
+  } catch {
+    // Re-queue failed ops so nothing is silently lost
+    const latest = readPendingQueue(userId);
+    writePendingQueue(userId, { ...queue, ...latest });
+  }
+}
+
+function ensureLifecycleFlushListeners(): void {
+  if (!isBrowser() || lifecycleListenersRegistered) return;
+  lifecycleListenersRegistered = true;
+
+  const flushOnHide = () => {
+    if (activeUserId !== "guest") {
+      void flushPendingProgress(activeUserId);
+    }
+  };
+  document.addEventListener("visibilitychange", () => {
+    if (document.visibilityState === "hidden") {
+      flushOnHide();
+    }
+  });
+  window.addEventListener("pagehide", flushOnHide);
+}
+
+function enqueueSyncOp(userId: string, questionId: string, op: PendingSyncOp): void {
+  if (!isBrowser() || userId === "guest") return;
+  ensureLifecycleFlushListeners();
+
+  const queue = readPendingQueue(userId);
+  queue[questionId] = op;
+  writePendingQueue(userId, queue);
+
+  if (flushTimer !== null) {
+    window.clearTimeout(flushTimer);
+  }
+  flushTimer = window.setTimeout(() => {
+    flushTimer = null;
+    void flushPendingProgress(userId);
+  }, FLUSH_DEBOUNCE_MS);
+}
+
+/**
+ * Pull compact delta progress rows from Supabase (`question_id`, `outcome`, `updated_at`),
+ * respecting a 5-minute TTL cache so reloads and tab switches burn zero DB calls.
+ */
+export async function syncProgressWithSupabase(
+  userId: string,
+  options?: { force?: boolean }
+): Promise<ProgressMap> {
+  setActiveProgressUser(userId);
+  const existingPromise = inFlightSyncs.get(userId);
+  if (existingPromise && !options?.force) {
+    return existingPromise;
   }
 
-  writeProgressSnapshot(merged, userId);
-  return merged;
+  const runSync = async (): Promise<ProgressMap> => {
+    const supabase = createSupabaseBrowserClient();
+    if (!supabase) {
+      return readProgressSnapshot(userId);
+    }
+
+    await flushPendingProgress(userId);
+
+    const lastSyncAt = readLastSyncAt(userId);
+    const localExisting = readProgressSnapshot(userId);
+    const hasLocalData = Object.keys(localExisting).length > 0;
+
+    if (
+      !options?.force &&
+      lastSyncAt > 0 &&
+      hasLocalData &&
+      Date.now() - lastSyncAt < SYNC_TTL_MS
+    ) {
+      return localExisting;
+    }
+
+    const useDelta = !options?.force && lastSyncAt > 0;
+    let query = supabase
+      .from("question_progress")
+      .select("question_id, outcome, updated_at")
+      .eq("user_id", userId);
+
+    if (useDelta) {
+      const sinceIso = new Date(Math.max(0, lastSyncAt - 5000)).toISOString();
+      query = query.gte("updated_at", sinceIso);
+    }
+
+    const { data, error } = await query;
+
+    if (error) {
+      return localExisting;
+    }
+
+    const baseMap: ProgressMap = useDelta ? { ...localExisting } : {};
+    for (const row of data ?? []) {
+      const qId = String(row.question_id);
+      const outcome = CODE_TO_OUTCOME[Number(row.outcome)] ?? "attempted";
+      const updatedAt = row.updated_at ? Date.parse(String(row.updated_at)) : Date.now();
+      baseMap[qId] = {
+        questionId: qId,
+        year: 0,
+        subject: "",
+        topic: "",
+        outcome,
+        updatedAt: Number.isFinite(updatedAt) ? updatedAt : Date.now(),
+      };
+    }
+
+    // Merge any guest or unsynced local rows up to Supabase
+    const guestMap = readProgressSnapshot("guest");
+    const merged: ProgressMap = { ...baseMap };
+    const toUpload: Array<{
+      user_id: string;
+      question_id: string;
+      outcome: number;
+      updated_at: string;
+    }> = [];
+
+    for (const source of [guestMap, localExisting]) {
+      for (const [qId, rec] of Object.entries(source)) {
+        const existing = merged[qId];
+        if (!existing || rec.updatedAt > existing.updatedAt) {
+          merged[qId] = rec;
+          toUpload.push({
+            user_id: userId,
+            question_id: qId,
+            outcome: OUTCOME_TO_CODE[rec.outcome],
+            updated_at: new Date(rec.updatedAt).toISOString(),
+          });
+        }
+      }
+    }
+
+    if (toUpload.length > 0) {
+      await supabase
+        .from("question_progress")
+        .upsert(toUpload, { onConflict: "user_id,question_id" });
+    }
+
+    writeLastSyncAt(userId, Date.now());
+    writeProgressSnapshot(merged, userId);
+    return merged;
+  };
+
+  const promise = runSync().finally(() => {
+    inFlightSyncs.delete(userId);
+  });
+  inFlightSyncs.set(userId, promise);
+  return promise;
 }
 
 export function recordQuestionProgress(
@@ -252,18 +448,11 @@ export function recordQuestionProgress(
   void localProgressAdapter.upsert(record, userId);
 
   if (userId !== "guest") {
-    const supabase = createSupabaseBrowserClient();
-    if (supabase) {
-      void supabase.from("question_progress").upsert(
-        {
-          user_id: userId,
-          question_id: question.id,
-          outcome: OUTCOME_TO_CODE[outcome],
-          updated_at: new Date(record.updatedAt).toISOString(),
-        },
-        { onConflict: "user_id,question_id" }
-      );
-    }
+    enqueueSyncOp(userId, question.id, {
+      kind: "upsert",
+      outcome: OUTCOME_TO_CODE[outcome],
+      updatedAt: new Date(record.updatedAt).toISOString(),
+    });
   }
 }
 
@@ -358,14 +547,10 @@ export function clearQuestionProgress(questionId: string): void {
   void localProgressAdapter.remove(questionId, userId);
 
   if (userId !== "guest") {
-    const supabase = createSupabaseBrowserClient();
-    if (supabase) {
-      void supabase
-        .from("question_progress")
-        .delete()
-        .eq("user_id", userId)
-        .eq("question_id", questionId);
-    }
+    enqueueSyncOp(userId, questionId, {
+      kind: "delete",
+      updatedAt: new Date().toISOString(),
+    });
   }
 }
 

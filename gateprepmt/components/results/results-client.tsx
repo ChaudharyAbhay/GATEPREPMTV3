@@ -2,6 +2,7 @@
 
 import React, { useEffect, useState } from "react";
 import Link from "next/link";
+import { useParams } from "next/navigation";
 import { AlertCircle, ArrowLeft } from "lucide-react";
 import { ResultSummary } from "@/components/results/result-summary";
 import { ResultAnalytics } from "@/components/results/result-analytics";
@@ -17,10 +18,12 @@ import { syncExamResultToProgress } from "@/lib/progress-store";
 import type { ExamResultSummary } from "@/types/exam";
 
 interface ResultsClientProps {
-  attemptId: string;
+  attemptId?: string;
 }
 
-export function ResultsClient({ attemptId }: ResultsClientProps) {
+export function ResultsClient({ attemptId: propAttemptId }: ResultsClientProps) {
+  const routeParams = useParams<{ attemptId: string }>();
+  const attemptId = propAttemptId ?? routeParams?.attemptId ?? "";
   const [result, setResult] = useState<ExamResultSummary | null>(null);
   const [loading, setLoading] = useState(true);
   const [error, setError] = useState<string | null>(null);
