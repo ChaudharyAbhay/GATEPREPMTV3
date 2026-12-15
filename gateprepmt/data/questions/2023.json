@@ -98,7 +98,7 @@
       "text": "In the given figure, PQRS is a parallelogram with $PS = 7\\text{ cm}$, $PT = 4\\text{ cm}$ and $PV = 5\\text{ cm}$. What is the length of $RS$ in cm? *(The diagram is representative.)*",
       "images": [
         {
-          "src": "/questions/2023/images/q03_fig.png",
+          "src": "/questions/2023/images/q03_fig.webp",
           "alt": "Parallelogram PQRS with altitudes PT and PV",
           "width": 862,
           "height": 362
@@ -190,7 +190,7 @@
       "text": "A line of symmetry is defined as a line that divides a figure into two parts in a way\nsuch that each part is a mirror image of the other part about that line.\nThe given figure consists of 16 unit squares arranged as shown. In addition to the\nthree black squares, what is the minimum number of squares that must be coloured\nblack, such that both PQ and MN form lines of symmetry? (The figure is\nrepresentative)",
       "images": [
         {
-          "src": "/questions/2023/images/q05_fig.png",
+          "src": "/questions/2023/images/q05_fig.webp",
           "alt": "4x4 grid with symmetry lines PQ and MN",
           "width": 828,
           "height": 762
@@ -915,7 +915,7 @@
       "text": "The mechanism of creep for a single crystal as depicted in the schematic is",
       "images": [
         {
-          "src": "/questions/2023/images/q22_fig.png",
+          "src": "/questions/2023/images/q22_fig.webp",
           "alt": "Single crystal creep schematic with vacancy and mass flux arrows",
           "width": 926,
           "height": 979
@@ -1544,7 +1544,7 @@
       "text": "Elutriator is used to separate particles based on their sizes in flowing air as shown in\nthe figure.\nAssuming spherical particles, the diameter (D50) of the suspended particles which\nhave 50% chance to report to overflow by turbulent air flow is expressed as",
       "images": [
         {
-          "src": "/questions/2023/images/q39_fig.png",
+          "src": "/questions/2023/images/q39_fig.webp",
           "alt": "Elutriator separating fine and coarse particles in flowing air",
           "width": 1225,
           "height": 834
@@ -1762,7 +1762,7 @@
       "text": "Match the plots in **Section I** with the corresponding functions in **Section II**.\n\n**Section II**\n(1) $y = \\dfrac{\\sin^2 x}{x}$ \\qquad (2) $y = x\\sin^2 x$\n(3) $y = \\dfrac{\\sin x}{x}$ \\qquad (4) $y = x\\sin x$",
       "images": [
         {
-          "src": "/questions/2023/images/q44_plots.png",
+          "src": "/questions/2023/images/q44_plots.webp",
           "alt": "Section I plots P, Q, R, and S",
           "width": 1300,
           "height": 771
@@ -2026,7 +2026,7 @@
       "text": "For the given schematic TTT diagram of an eutectoid steel, the following\nstatement(s) is/are true for the heat treatment schedules HT-1, HT-2, and HT-3.",
       "images": [
         {
-          "src": "/questions/2023/images/q50_p31_1.jpeg",
+          "src": "/questions/2023/images/q50_p31_1.webp",
           "alt": "Diagram for GATE MT 2023 Question 50",
           "width": 769,
           "height": 771
@@ -2078,7 +2078,7 @@
       "text": "A dislocation loop PQRSTU is on the (111) plane of a cubic single crystal with\n1\n6 [1̅21̅]. The dislocation segments 𝐏𝐔⃗⃗⃗⃗⃗  and 𝐏𝐐⃗⃗⃗⃗⃗  are parallel to [01̅1]\nBurgers vector\nand [11̅0] directions, respectively.\nThe correct statement(s) is/are\nDislocation segment PQ is mixed in character.",
       "images": [
         {
-          "src": "/questions/2023/images/q51_p32_1.jpeg",
+          "src": "/questions/2023/images/q51_p32_1.webp",
           "alt": "Diagram for GATE MT 2023 Question 51",
           "width": 993,
           "height": 362
@@ -2291,7 +2291,7 @@
       "text": "A chimney as shown in the figure requires to have natural draft (pressure difference\nbetween the furnace and the bottom of chimney, P0 - P1) of 1.0133 × 10^{3} Pa.\nGiven: acceleration due to gravity, g = 9.81 m s^{-2}\nAssume densities of air and flue do not change along the chimney height. Neglect\nfrictional energy loss and kinetic energy difference at the bottom and top of the\nchimney.\nIf the density difference between the air and flue is 0.5 kg m^{-3}, the minimum\nheight (h) of the chimney in meters is____________ (round off to nearest integer).",
       "images": [
         {
-          "src": "/questions/2023/images/q57_fig.png",
+          "src": "/questions/2023/images/q57_fig.webp",
           "alt": "Furnace and chimney schematic showing P0, P1, and height h",
           "width": 702,
           "height": 749
@@ -2324,7 +2324,7 @@
       "text": "Two circular surfaces A and B with the values of emissivity ε, temperature T, and\nrespective view factors are shown in the figure. Consider heat radiation only\nbetween surfaces A and B.\nGiven: Stefan-Boltzmann constant, 𝜎= 5.67 × 10^{-8} Wm^{-2}K^{-4}\nNet heat flow rate by radiation from surface A in kW is____________\n(round off to 1 decimal place).",
       "images": [
         {
-          "src": "/questions/2023/images/q58_fig.png",
+          "src": "/questions/2023/images/q58_fig.webp",
           "alt": "Two circular radiative surfaces A and B separated by 2 m",
           "width": 912,
           "height": 467
@@ -2407,7 +2407,7 @@
       "text": "The alloy A (given in the phase diagram) is cooled slowly from the liquid state to\njust below the eutectic temperature. The ratio of weight fractions of pro-eutectic α\nto eutectic α is ____________ (round off to 1 decimal place).",
       "images": [
         {
-          "src": "/questions/2023/images/q61_p37_1.jpeg",
+          "src": "/questions/2023/images/q61_p37_1.webp",
           "alt": "Diagram for GATE MT 2023 Question 61",
           "width": 842,
           "height": 745
@@ -2490,7 +2490,7 @@
       "text": "A specimen containing maximum initial surface crack of size 1.5 mm is subjected to\ncyclic loading with 𝜎max= 300 MPa and 𝜎min= 0 MPa. Assuming specimen\ngeometric factor of 1, and referring to the given figure, the crack growth rate\nin µm cycle^{-1} is ____________ (round off to nearest integer).\nGiven: N = number of cycles\n            a = crack length\n            R = stress ratio\n           ΔK = stress intensity range",
       "images": [
         {
-          "src": "/questions/2023/images/q64_p38_1.jpeg",
+          "src": "/questions/2023/images/q64_p38_1.webp",
           "alt": "Diagram for GATE MT 2023 Question 64",
           "width": 918,
           "height": 676

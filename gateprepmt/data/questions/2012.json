@@ -56,7 +56,7 @@
       "text": "A is a 2 × 2 matrix given below:\n[Equation / expression shown in attached figure]\nThe eigenvalues of A are",
       "images": [
         {
-          "src": "/questions/2012/images/q02_p2_clip1.png",
+          "src": "/questions/2012/images/q02_p2_clip1.webp",
           "alt": "GATE MT 2012 Question 2 (Page 2)",
           "width": 1371,
           "height": 218
@@ -190,7 +190,7 @@
       "text": "How many boundary conditions are required to solve the following equation?\n[Equation / expression shown in attached figure]",
       "images": [
         {
-          "src": "/questions/2012/images/q05_p2_clip1.png",
+          "src": "/questions/2012/images/q05_p2_clip1.webp",
           "alt": "GATE MT 2012 Question 5 (Page 2)",
           "width": 1371,
           "height": 269
@@ -828,7 +828,7 @@
       "text": "A unit dislocation splits into two partial dislocations. The correct combination of the Burgers\nvectors of the partial dislocations for a given unit dislocation having Burgers vector [\n[Equation / expression shown in attached figure]",
       "images": [
         {
-          "src": "/questions/2012/images/q20_p4_clip1.png",
+          "src": "/questions/2012/images/q20_p4_clip1.webp",
           "alt": "GATE MT 2012 Question 20 (Page 4)",
           "width": 1371,
           "height": 292
@@ -878,7 +878,7 @@
       "text": "A polymer matrix composite is reinforced with long continuous ceramic fibres aligned in one\ndirection. The Young’s moduli of the matrix and fibres are Em and Ef respectively, and the volume\nfraction of the fibres is f. Assuming iso-stress condition, Young’s modulus of the composite EC in a\ndirection perpendicular to the length of fibres, is given by the expression",
       "images": [
         {
-          "src": "/questions/2012/images/q21_p4_clip1.png",
+          "src": "/questions/2012/images/q21_p4_clip1.webp",
           "alt": "GATE MT 2012 Question 21 (Page 4)",
           "width": 1371,
           "height": 289
@@ -1181,7 +1181,7 @@
       "text": "The temperature field of a slab is given by T = 400 - 50z exp (-t - x^{2} - y^{2}). The temperature\ngradient in y-direction is",
       "images": [
         {
-          "src": "/questions/2012/images/q28_p5_clip1.png",
+          "src": "/questions/2012/images/q28_p5_clip1.webp",
           "alt": "GATE MT 2012 Question 28 (Page 5)",
           "width": 1371,
           "height": 289
@@ -1231,7 +1231,7 @@
       "text": "What does the solution of the following ordinary differential equation represent?\n[Equation / expression shown in attached figure]",
       "images": [
         {
-          "src": "/questions/2012/images/q29_p5_clip1.png",
+          "src": "/questions/2012/images/q29_p5_clip1.webp",
           "alt": "GATE MT 2012 Question 29 (Page 5)",
           "width": 1371,
           "height": 181
@@ -1281,7 +1281,7 @@
       "text": "A thin layer of material B (of total amount $m$) is plated on the end faces of two long rods of material A. These are then joined together on the plated side *(see the figure below)* and heated to a high temperature. Assuming the diffusion coefficient of B in A is $D$, the composition profile $c_B$ along the rod axis $x$ after a time $t$ is described by",
       "images": [
         {
-          "src": "/questions/2012/images/q30_bar.png",
+          "src": "/questions/2012/images/q30_bar.webp",
           "alt": "Thin film B sandwiched between two long rods of material A along x-axis",
           "width": 1466,
           "height": 264
@@ -1541,7 +1541,7 @@
       "text": "The sulphide capacity (CS) of liquid slag of composition 55 wt.% CaO, 20 wt.% SiO2, 15 wt.%\nAl2O3, and 10 wt.% MgO is given by the following equation\nlog CS = 3.44 (\nCaO\nX\n+ 0.1\nMgO\nX\n- 0.8\n[Equation / expression shown in attached figure]\n) - (9894/T) + 2.05\nwhere, X is mole fraction of the respective components. Atomic weights of Ca, Mg, Si, Al and O\nare 40, 24, 28, 27 and 16 respectively.\nThe value of CS at 1900 K is",
       "images": [
         {
-          "src": "/questions/2012/images/q36_p6_clip1.png",
+          "src": "/questions/2012/images/q36_p6_clip1.webp",
           "alt": "GATE MT 2012 Question 36 (Page 6)",
           "width": 1371,
           "height": 468
@@ -1802,7 +1802,7 @@
       "text": "A liquid droplet (β) is on a substrate (δ) and is surrounded by air (α), as shown below. The angle of\ncontact (θ) is determined using the following expression:\nγ αβ\n[Equation / expression shown in attached figure]\nγ βδ\nγ αδ\n[Equation / expression shown in attached figure]",
       "images": [
         {
-          "src": "/questions/2012/images/q42_p8_clip1.png",
+          "src": "/questions/2012/images/q42_p8_clip1.webp",
           "alt": "GATE MT 2012 Question 42 (Page 8)",
           "width": 1371,
           "height": 532
@@ -2104,7 +2104,7 @@
       "text": "The terminal velocity of a fine spherical steel particle having diameter dp, in μm range, if allowed\nto fall in a quiescent liquid Al bath, is",
       "images": [
         {
-          "src": "/questions/2012/images/q49_p9_clip1.png",
+          "src": "/questions/2012/images/q49_p9_clip1.webp",
           "alt": "GATE MT 2012 Question 49 (Page 9)",
           "width": 1371,
           "height": 593
@@ -2407,7 +2407,7 @@
       "text": "Which one of the following options is the closest in meaning to the word given below?\nLatitude",
       "images": [
         {
-          "src": "/questions/2012/images/q56_p11_clip1.png",
+          "src": "/questions/2012/images/q56_p11_clip1.webp",
           "alt": "GATE MT 2012 Question 56 (Page 11)",
           "width": 1371,
           "height": 172
@@ -2457,7 +2457,7 @@
       "text": "Choose the most appropriate word from the options given below to complete the following\nsentence:\nGiven the seriousness of the situation that he had to face, his ___ was impressive.",
       "images": [
         {
-          "src": "/questions/2012/images/q57_p11_clip1.png",
+          "src": "/questions/2012/images/q57_p11_clip1.webp",
           "alt": "GATE MT 2012 Question 57 (Page 11)",
           "width": 1371,
           "height": 187
@@ -2507,7 +2507,7 @@
       "text": "Choose the most appropriate alternative from the options given below to complete the following\nsentence:\nIf the tired soldier wanted to lie down, he ___ the mattress out on the balcony.",
       "images": [
         {
-          "src": "/questions/2012/images/q58_p11_clip1.png",
+          "src": "/questions/2012/images/q58_p11_clip1.webp",
           "alt": "GATE MT 2012 Question 58 (Page 11)",
           "width": 1371,
           "height": 276
@@ -2599,7 +2599,7 @@
       "text": "One of the parts (A, B, C, D) in the sentence given below contains an ERROR. Which one of the\nfollowing is INCORRECT?\nI requested that he should be given the driving test today instead of tomorrow.",
       "images": [
         {
-          "src": "/questions/2012/images/q60_p11_clip1.png",
+          "src": "/questions/2012/images/q60_p11_clip1.webp",
           "alt": "GATE MT 2012 Question 60 (Page 11)",
           "width": 1371,
           "height": 384
@@ -2649,7 +2649,7 @@
       "text": "The data given in the following table summarizes the monthly budget of an average household.\n[Equation / expression shown in attached figure]\nOther expenses\n1800\nThe approximate percentage of the monthly budget NOT spent on savings is",
       "images": [
         {
-          "src": "/questions/2012/images/q61_p11_clip1.png",
+          "src": "/questions/2012/images/q61_p11_clip1.webp",
           "alt": "GATE MT 2012 Question 61 (Page 11)",
           "width": 1371,
           "height": 518

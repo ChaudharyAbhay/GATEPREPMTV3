@@ -98,7 +98,7 @@
       "text": "For 0 ≤x≤2𝜋, sin x and cos x are both decreasing functions in the interval ________.\n[Equation / expression shown in attached figure]",
       "images": [
         {
-          "src": "/questions/2018/images/q03_p1_clip1.png",
+          "src": "/questions/2018/images/q03_p1_clip1.webp",
           "alt": "GATE MT 2018 Question 3 (Page 1)",
           "width": 1371,
           "height": 206
@@ -400,7 +400,7 @@
       "text": "In a detailed study of annual crow births in India, it was found that there was relatively no\ngrowth during the period 2002 to 2004 and a sudden spike from 2004 to 2005. In another\nunrelated study, it was found that the revenue from cracker sales in India which remained\nfairly flat from 2002 to 2004, saw a sudden spike in 2005 before declining again in 2006.\nThe solid line in the graph below refers to annual sale of crackers and the dashed line refers\nto the annual crow births in India. Choose the most appropriate inference from the above\ndata.",
       "images": [
         {
-          "src": "/questions/2018/images/q10_p2_1.jpeg",
+          "src": "/questions/2018/images/q10_p2_1.webp",
           "alt": "Diagram for GATE MT 2018 Question 10",
           "width": 480,
           "height": 432
@@ -660,7 +660,7 @@
       "text": "During decarburization in a steel bath at 1550 ^{o}C, the compositions of dissolved C (wt.%C)\nand dissolved O (wt.%O) follow the relation:\n(wt.%C)(wt.%O) = K\nWhen the partial pressure of CO (pCO) is 1 atm, K =  0.002.\nIf pCO = 0.1 atm, what is the value of K, at the same temperature?\nNote: Assume Henry’s law is applicable.",
       "images": [
         {
-          "src": "/questions/2018/images/q16_p5_1.jpeg",
+          "src": "/questions/2018/images/q16_p5_1.webp",
           "alt": "Diagram for GATE MT 2018 Question 16",
           "width": 371,
           "height": 371
@@ -1172,7 +1172,7 @@
       "text": "In a Jominy end-quench test of the eutectoid plain-carbon steel, which of the following\nrepresents the sequence of microstructures observed from the quenched end of the\nspecimen?",
       "images": [
         {
-          "src": "/questions/2018/images/q28_p8_clip1.png",
+          "src": "/questions/2018/images/q28_p8_clip1.webp",
           "alt": "GATE MT 2018 Question 28 (Page 8)",
           "width": 1371,
           "height": 595
@@ -1306,7 +1306,7 @@
       "text": "What is the requirement for equilibrium at a triple junction as shown in the schematic, with\nγ12 , γ23 and γ13 as grain boundary tensions and θ1 , θ2 and θ3 as dihedral angles?\n[Equation / expression shown in attached figure]",
       "images": [
         {
-          "src": "/questions/2018/images/q31_p10_1.jpeg",
+          "src": "/questions/2018/images/q31_p10_1.webp",
           "alt": "Diagram for GATE MT 2018 Question 31",
           "width": 375,
           "height": 308
@@ -1356,7 +1356,7 @@
       "text": "In the A-rich end of the A-B binary eutectic phase diagram (shown below), the solidus and\nliquidus are straight lines.\nThe freezing range of the alloy with 16% B is _________ (in ^{o}C to one decimal place)",
       "images": [
         {
-          "src": "/questions/2018/images/q32_fig.png",
+          "src": "/questions/2018/images/q32_fig.webp",
           "alt": "Diagram for GATE MT 2018 Question 32",
           "width": 914,
           "height": 761
@@ -1632,7 +1632,7 @@
       "text": "Two equal and opposite point charges + Q and  - Q are located as shown in the figure\nabove. A surface integral, Fi is defined on surface Si of a sphere of radius ri as follows:\nFi= ∮(E⃗⃗∙n̂)dS\nSi\n,\nwhere E⃗⃗ is the electric field, and n̂ is the unit normal to the surface of integration.\nIf r1: r2: r3 are in the ratio 1: 2: 5, use the Gauss divergence theorem to determine the ratio\nF1: F2: F3 .",
       "images": [
         {
-          "src": "/questions/2018/images/q40_fig.png",
+          "src": "/questions/2018/images/q40_fig.webp",
           "alt": "Diagram for GATE MT 2018 Question 40",
           "width": 774,
           "height": 775
@@ -1682,7 +1682,7 @@
       "text": "Match the four tensile stress-strain curves (P,Q, R, S) with the materials listed in the box:\n1. Polyester (PET)\n2. High purity Copper\n3. Mild Steel\n4. Soda-lime Glass",
       "images": [
         {
-          "src": "/questions/2018/images/q41_fig.png",
+          "src": "/questions/2018/images/q41_fig.webp",
           "alt": "Diagram for GATE MT 2018 Question 41",
           "width": 922,
           "height": 885
@@ -1943,7 +1943,7 @@
       "text": "Consider a dilute substitutional solid solution of X in a metal A. The powder diffraction\npattern of this alloy reveals that all the peaks have shifted to the left when compared to\nthose for pure A (with no splitting of peaks). If such a solute interacts and segregates to an\nedge dislocation, which of the following positions around the dislocation will it\npreferentially occupy?",
       "images": [
         {
-          "src": "/questions/2018/images/q47_fig.png",
+          "src": "/questions/2018/images/q47_fig.webp",
           "alt": "Diagram for GATE MT 2018 Question 47",
           "width": 815,
           "height": 800
@@ -2077,7 +2077,7 @@
       "text": "Consider the following stress state imposed on a material:\n[Equation / expression shown in attached figure]\n] MPa.\n𝜎= [\nIf the material responds elastically with a volumetric strain  𝛥= 3.5 × 10^{-4}, what is its\nbulk modulus?",
       "images": [
         {
-          "src": "/questions/2018/images/q50_p20_clip1.png",
+          "src": "/questions/2018/images/q50_p20_clip1.webp",
           "alt": "GATE MT 2018 Question 50 (Page 20)",
           "width": 1371,
           "height": 459
@@ -2152,7 +2152,7 @@
       "text": "Pure iron transforms from body centered cubic (BCC) to face centered cubic (FCC) crystal\nstructure at 912 °C. If the lattice parameter of the BCC phase is 0.293 nm and that of the\nFCC phase is 0.363 nm, the associated volume change is  _______ (in % to one decimal\nplace)\nGATE 2018                                                                                                                                                                                    Metallurgical Engineering",
       "images": [
         {
-          "src": "/questions/2018/images/q52_p21_1.jpeg",
+          "src": "/questions/2018/images/q52_p21_1.webp",
           "alt": "Diagram for GATE MT 2018 Question 52",
           "width": 264,
           "height": 229

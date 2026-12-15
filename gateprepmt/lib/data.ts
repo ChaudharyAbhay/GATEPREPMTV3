@@ -34,9 +34,31 @@ function readJsonSafe(filePath: string): unknown | null {
   }
 }
 
+const DEFAULT_VERCEL_PDF_CDN_BASE =
+  "https://cdn.jsdelivr.net/gh/ChaudharyAbhay/GATEPREPMTV3@main/gateprepmt/public/papers";
+
+function getPdfCdnBase(): string | null {
+  const configured = process.env.NEXT_PUBLIC_PDF_CDN_BASE_URL?.trim();
+  if (configured) {
+    return configured.replace(/\/+$/, "");
+  }
+  if (process.env.VERCEL === "1") {
+    return DEFAULT_VERCEL_PDF_CDN_BASE;
+  }
+  return null;
+}
+
+function toServingPdfUrl(localPdfUrl: string | null): string | null {
+  if (!localPdfUrl) return null;
+  const cdnBase = getPdfCdnBase();
+  if (!cdnBase) return localPdfUrl;
+  const match = /^\/papers\/(.+\.pdf)$/i.exec(localPdfUrl);
+  return match ? `${cdnBase}/${match[1]}` : localPdfUrl;
+}
+
 function resolvePdfUrlForYear(year: number): string | null {
   const candidate = path.join(PUBLIC_PAPERS_DIR, `${year}.pdf`);
-  return fs.existsSync(candidate) ? `/papers/${year}.pdf` : null;
+  return fs.existsSync(candidate) ? toServingPdfUrl(`/papers/${year}.pdf`) : null;
 }
 
 export function getQuestionsForYear(year: number): Question[] {
@@ -71,7 +93,7 @@ export function getPaperCatalog(): PaperMetadata[] {
         catalog.push({
           ...meta,
           verifiedKeysCount,
-          pdfUrl: meta.pdfUrl ?? pdfUrl,
+          pdfUrl: toServingPdfUrl(meta.pdfUrl ?? pdfUrl),
         });
         continue;
       }
@@ -108,19 +130,22 @@ export function getPaperForEvaluation(year: number): PaperWithQuestions | null {
     return null;
   }
 
+  const resolvedBaseMeta = meta ?? {
+    id: `GATE-MT-${year}`,
+    year,
+    title: `GATE Metallurgical Engineering (MT) ${year}`,
+    subject: "Metallurgical Engineering",
+    durationMinutes: 180,
+    totalQuestions: questions.length,
+    totalMarks: questions.reduce((sum, q) => sum + q.marks, 0),
+    pdfUrl: `/papers/${year}.pdf`,
+    availabilityStatus: "available" as const,
+    markingScheme: DEFAULT_MARKING_SCHEME,
+  };
+
   return {
-    ...(meta ?? {
-      id: `GATE-MT-${year}`,
-      year,
-      title: `GATE Metallurgical Engineering (MT) ${year}`,
-      subject: "Metallurgical Engineering",
-      durationMinutes: 180,
-      totalQuestions: questions.length,
-      totalMarks: questions.reduce((sum, q) => sum + q.marks, 0),
-      pdfUrl: `/papers/${year}.pdf`,
-      availabilityStatus: "available",
-      markingScheme: DEFAULT_MARKING_SCHEME,
-    }),
+    ...resolvedBaseMeta,
+    pdfUrl: toServingPdfUrl(resolvedBaseMeta.pdfUrl),
     questions,
   };
 }

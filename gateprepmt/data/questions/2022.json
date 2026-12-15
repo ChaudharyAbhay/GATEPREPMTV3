@@ -143,7 +143,7 @@
       "text": "The figure shows a grid formed by a collection of unit squares. The unshaded\nunit square in the grid represents a hole.\nWhat is the maximum number of squares without a “hole in the interior” that\ncan be formed within the 4 × 4 grid using the unit squares as building blocks?",
       "images": [
         {
-          "src": "/questions/2022/images/q04_p3_1.jpeg",
+          "src": "/questions/2022/images/q04_p3_1.webp",
           "alt": "Diagram for GATE MT 2022 Question 4",
           "width": 737,
           "height": 745
@@ -194,7 +194,7 @@
       "text": "An art gallery engages a security guard to ensure that the items displayed are\nprotected. The diagram below represents the plan of the gallery where the\nboundary walls are opaque. The location the security guard posted is identified\nsuch that all the inner space (shaded region in the plan) of the gallery is within\nthe line of sight of the security guard.\nIf the security guard does not move around the posted location and has a 360^{o}\nview, which one of the following correctly represents the set of ALL possible\nlocations among the locations P, Q, R and S, where the security guard can be\nposted to watch over the entire inner space of the gallery.",
       "images": [
         {
-          "src": "/questions/2022/images/q05_p4_1.jpeg",
+          "src": "/questions/2022/images/q05_p4_1.webp",
           "alt": "Diagram for GATE MT 2022 Question 5",
           "width": 644,
           "height": 642
@@ -417,7 +417,7 @@
       "text": "Consider the following square with the four corners and the\ncenter marked as P, Q, R, S and T respectively.\nLet X, Y and Z represent the following operations:\nX: rotation of the square by 180 degree with respect to the\nS-Q axis.\nY: rotation of the square by 180 degree with respect to the P-R axis.\nZ: rotation of the square by 90 degree clockwise with respect to the axis\nperpendicular, going into the screen and passing through the point T.\nConsider the following three distinct sequences of operation (which are applied\nin the left to right order).\n(1) XYZZ\n(2) XY\n(3) ZZZZ\nWhich one of the following statements is correct as per the information\nprovided above?",
       "images": [
         {
-          "src": "/questions/2022/images/q10_p8_1.jpeg",
+          "src": "/questions/2022/images/q10_p8_1.webp",
           "alt": "Diagram for GATE MT 2022 Question 10",
           "width": 362,
           "height": 362
@@ -898,7 +898,7 @@
       "text": "Which one of the following figures illustrates a lap joint with fillet weld?",
       "images": [
         {
-          "src": "/questions/2022/images/q21_joints.png",
+          "src": "/questions/2022/images/q21_joints.webp",
           "alt": "Four weld joint geometries labelled (I), (II), (III), and (IV)",
           "width": 1198,
           "height": 1009
@@ -949,7 +949,7 @@
       "text": "The CCT diagram of a eutectoid steel with a superimposed cooling curve is\nshown in the figure. The microstructure at room temperature (RT) after this heat\ntreatment is ____________",
       "images": [
         {
-          "src": "/questions/2022/images/q22_cct.png",
+          "src": "/questions/2022/images/q22_cct.webp",
           "alt": "CCT diagram of eutectoid steel with superimposed cooling curve",
           "width": 1058,
           "height": 1127
@@ -1505,7 +1505,7 @@
       "text": "A Newtonian incompressible liquid is contained between two parallel metal plates separated by $10^{-3}\\text{ m}$ (see figure). A stress of $5\\text{ Pa}$ is required to maintain the upper plate in motion with a constant speed of $2\\text{ m}\\cdot\\text{s}^{-1}$ in the horizontal direction relative to the bottom plate.\n\nThe viscosity of liquid contained between the plates is ________ $\\times 10^{-3}\\text{ Pa}\\cdot\\text{s}$ *(answer rounded off to 1 decimal place)*.",
       "images": [
         {
-          "src": "/questions/2022/images/q35_plates.png",
+          "src": "/questions/2022/images/q35_plates.webp",
           "alt": "Two parallel plates separated by 10^-3 m with liquid in between",
           "width": 720,
           "height": 322
@@ -1669,7 +1669,7 @@
       "text": "Figures P, Q, R and S schematically show the atomic dipole moments in the\nabsence of external magnetic field. Which one of the following is the correct\nmapping of nature of magnetism to atomic dipole moments?",
       "images": [
         {
-          "src": "/questions/2022/images/q39_dipoles.png",
+          "src": "/questions/2022/images/q39_dipoles.webp",
           "alt": "Atomic dipole moment schematics P, Q, R, and S",
           "width": 996,
           "height": 1130
@@ -1938,7 +1938,7 @@
       "text": "A non-rotating smooth solid spherical object is fixed in the stream of an inviscid\nincompressible fluid of density 𝜌 (see figure). The flow is horizontal, slow, steady,\nand fully developed far from the object as shown by the streamline arrows near\npoint O. Which of the following statement(s) is(are) TRUE?\n(Note: B is the center of the sphere and the straight horizontal line OAB intersects\nthe surface of the sphere at the point A.)",
       "images": [
         {
-          "src": "/questions/2022/images/q45_sphere.png",
+          "src": "/questions/2022/images/q45_sphere.webp",
           "alt": "Inviscid fluid streamlines around sphere at points O, A, and B",
           "width": 1007,
           "height": 482
@@ -2153,7 +2153,7 @@
       "text": "High cycle fatigue data for an alloy at various alternating stresses, $\\sigma_a$ *(see figure)* is given below\n\nStress, $\\sigma_a$ (MPa) | $N_f$, Number of cycles to failure\n500 | 1000\n400 | 10000\n300 | 100000\n200 | 1000000\n\nA specimen of this alloy is subjected to multiple stress cycles sequentially in the following order: (i) first $5000$ cycles at $\\sigma_a = 400\\text{ MPa}$ followed by (ii) $25000$ cycles at $\\sigma_a = 300\\text{ MPa}$ and finally (iii) at $\\sigma_a = 500\\text{ MPa}$. Assuming that Miner’s law is obeyed, the number of cycles to failure at the final applied stress of $500\\text{ MPa}$ is _________.",
       "images": [
         {
-          "src": "/questions/2022/images/q52_waveform.png",
+          "src": "/questions/2022/images/q52_waveform.webp",
           "alt": "Alternating stress sigma_a sinusoidal cycle diagram",
           "width": 539,
           "height": 344
@@ -2215,7 +2215,7 @@
       "text": "A rectangular block made of Material I and Material II of identical cross sections\n(as shown in the figure) has a temperature (T) of 435 K and 400 K at the bottom\nand top surfaces, respectively. Assuming purely steady state conductive heat\ntransfer, the temperature at the interface is _______ K (round off to nearest\ninteger).\n(Given: The two parts of the block made of Material I and Material II have equal\nthickness of 25 mm each. The thermal conductivities of Material I and Material II\nare 50 W·m^{-1}·K^{-1} and 200 W·m^{-1}·K^{-1}, respectively.)",
       "images": [
         {
-          "src": "/questions/2022/images/q54_block.png",
+          "src": "/questions/2022/images/q54_block.webp",
           "alt": "Composite rectangular block of Material I and Material II at 435 K and 400 K",
           "width": 774,
           "height": 561

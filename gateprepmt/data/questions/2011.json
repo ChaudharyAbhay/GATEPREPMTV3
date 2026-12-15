@@ -1395,7 +1395,7 @@
       "text": "If $k$ is the rate constant for a reaction and $T$ is the absolute temperature in the given figure [Figure on PDF page 5], the activation energy for the reaction is",
       "images": [
         {
-          "src": "/questions/2011/images/q31_p5.png",
+          "src": "/questions/2011/images/q31_p5.webp",
           "alt": "GATE MT 2011 Question 31 Arrhenius Plot",
           "width": 540,
           "height": 399
@@ -2875,7 +2875,7 @@
       "text": "The fuel consumed by a motorcycle during a journey while traveling at various speeds is indicated in the graph below [Figure on PDF page 11].\n\nThe distances covered during four laps of the journey are listed in the table below\n\n$$\\begin{array}{|c|c|c|} \\hline \\textbf{Lap} & \\textbf{Distance (kilometres)} & \\textbf{Average speed (kilometres per hour)} \\\\ \\hline \\textbf{P} & 15 & 15 \\\\ \\hline \\textbf{Q} & 75 & 45 \\\\ \\hline \\textbf{R} & 40 & 75 \\\\ \\hline \\textbf{S} & 10 & 10 \\\\ \\hline \\end{array}$$\n\nFrom the given data, we can conclude that the fuel consumed per kilometre was least during the lap",
       "images": [
         {
-          "src": "/questions/2011/images/q63_p11.png",
+          "src": "/questions/2011/images/q63_p11.webp",
           "alt": "GATE MT 2011 Question 63 Fuel Consumption Graph & Table",
           "width": 1108,
           "height": 837

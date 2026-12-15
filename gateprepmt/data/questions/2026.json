@@ -101,7 +101,7 @@
       "images": [
         {
           "alt": "Sequence of 4x3 grids with moving circle and triangle",
-          "src": "/questions/2026/images/q03_seq.png",
+          "src": "/questions/2026/images/q03_seq.webp",
           "width": 979,
           "height": 295
         }
@@ -121,22 +121,22 @@
       {
         "id": "A",
         "text": "Option A",
-        "image": "/questions/2026/images/q03_optA.png"
+        "image": "/questions/2026/images/q03_optA.webp"
       },
       {
         "id": "B",
         "text": "Option B",
-        "image": "/questions/2026/images/q03_optB.png"
+        "image": "/questions/2026/images/q03_optB.webp"
       },
       {
         "id": "C",
         "text": "Option C",
-        "image": "/questions/2026/images/q03_optC.png"
+        "image": "/questions/2026/images/q03_optC.webp"
       },
       {
         "id": "D",
         "text": "Option D",
-        "image": "/questions/2026/images/q03_optD.png"
+        "image": "/questions/2026/images/q03_optD.webp"
       }
     ]
   },
@@ -328,7 +328,7 @@
       "images": [
         {
           "alt": "String P and String K in Figure (i) semicircle and Figure (ii) full circle",
-          "src": "/questions/2026/images/q08_fig.png",
+          "src": "/questions/2026/images/q08_fig.webp",
           "width": 1110,
           "height": 566
         }
@@ -379,7 +379,7 @@
       "images": [
         {
           "alt": "2x2 Seating Arrangement grid with Row 1, Row 2, Column 1, Column 2",
-          "src": "/questions/2026/images/q09_grid.png",
+          "src": "/questions/2026/images/q09_grid.webp",
           "width": 669,
           "height": 623
         }
@@ -430,7 +430,7 @@
       "images": [
         {
           "alt": "Tiled black-and-white geometric pattern generated from one base tile",
-          "src": "/questions/2026/images/q10_target.png",
+          "src": "/questions/2026/images/q10_target.webp",
           "width": 908,
           "height": 324
         }
@@ -450,22 +450,22 @@
       {
         "id": "A",
         "text": "P",
-        "image": "/questions/2026/images/q10_P.png"
+        "image": "/questions/2026/images/q10_P.webp"
       },
       {
         "id": "B",
         "text": "Q",
-        "image": "/questions/2026/images/q10_Q.png"
+        "image": "/questions/2026/images/q10_Q.webp"
       },
       {
         "id": "C",
         "text": "R",
-        "image": "/questions/2026/images/q10_R.png"
+        "image": "/questions/2026/images/q10_R.webp"
       },
       {
         "id": "D",
         "text": "S",
-        "image": "/questions/2026/images/q10_S.png"
+        "image": "/questions/2026/images/q10_S.webp"
       }
     ]
   },
@@ -1444,7 +1444,7 @@
       "images": [
         {
           "alt": "Isomorphous binary A-B phase diagram with point X inside the Liquid + Solid two-phase region",
-          "src": "/questions/2026/images/q34_phase_diagram.png",
+          "src": "/questions/2026/images/q34_phase_diagram.webp",
           "width": 546,
           "height": 420
         }
@@ -1679,7 +1679,7 @@
       "images": [
         {
           "alt": "Cylindrical horizontal tube showing r, z coordinates and Fluid Flow Direction",
-          "src": "/questions/2026/images/q40_tube_flow.png",
+          "src": "/questions/2026/images/q40_tube_flow.webp",
           "width": 342,
           "height": 157
         }
@@ -2286,7 +2286,7 @@
       "images": [
         {
           "alt": "Cylindrical furnace schematic showing Surfaces 1, 2, 3, dimensions 0.1 m x 0.2 m, and heat loss q",
-          "src": "/questions/2026/images/q59_furnace.png",
+          "src": "/questions/2026/images/q59_furnace.webp",
           "width": 314,
           "height": 387
         }

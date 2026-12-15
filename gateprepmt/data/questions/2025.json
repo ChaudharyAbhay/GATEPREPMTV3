@@ -140,7 +140,7 @@
       "text": "The paper as shown in the figure is folded to make a cube where each square\ncorresponds to a particular face of the cube. Which one of the following options\ncorrectly represents the cube?\nNote: The figures shown are representative.",
       "images": [
         {
-          "src": "/questions/2025/images/q04_net.png",
+          "src": "/questions/2025/images/q04_net.webp",
           "alt": "Cube net diagram for GATE MT 2025 Question 4",
           "width": 491,
           "height": 377
@@ -160,22 +160,22 @@
       {
         "id": "A",
         "text": "Cube (A)",
-        "image": "/questions/2025/images/q04_optA.png"
+        "image": "/questions/2025/images/q04_optA.webp"
       },
       {
         "id": "B",
         "text": "Cube (B)",
-        "image": "/questions/2025/images/q04_optB.png"
+        "image": "/questions/2025/images/q04_optB.webp"
       },
       {
         "id": "C",
         "text": "Cube (C)",
-        "image": "/questions/2025/images/q04_optC.png"
+        "image": "/questions/2025/images/q04_optC.webp"
       },
       {
         "id": "D",
         "text": "Cube (D)",
-        "image": "/questions/2025/images/q04_optD.png"
+        "image": "/questions/2025/images/q04_optD.webp"
       }
     ]
   },
@@ -362,7 +362,7 @@
       "text": "In the given figure, PQRS is a square of side $2\\text{ cm}$ and PLMN is a rectangle. The corner L of the rectangle is on the side QR. Side MN of the rectangle passes through the corner S of the square.\n\nWhat is the area (in $\\text{cm}^2$) of the rectangle PLMN?\n\nNote: The figure shown is representative.",
       "images": [
         {
-          "src": "/questions/2025/images/q09_fig.png",
+          "src": "/questions/2025/images/q09_fig.webp",
           "alt": "Square PQRS and rectangle PLMN geometry figure",
           "width": 402,
           "height": 391
@@ -412,7 +412,7 @@
       "text": "The diagram below shows a river system consisting of 7 segments, marked P, Q, R,\nS, T, U, and V. It splits the land into 5 zones, marked Z1, Z2, Z3, Z4, and Z5. We\nneed to connect these zones using the least number of bridges. Out of the following\noptions, which one is correct?\nNote: The figure shown is representative.",
       "images": [
         {
-          "src": "/questions/2025/images/q10_fig.png",
+          "src": "/questions/2025/images/q10_fig.webp",
           "alt": "River system with segments P-V and land zones Z1-Z5",
           "width": 916,
           "height": 562
@@ -1498,7 +1498,7 @@
       "text": "Consider the phase diagram of a one component system given below. Vα, Vβ, and\nVLiquid are the molar volumes of α, β, and liquid phases, respectively.\nWhich one of the following statements is TRUE?\nGiven: The change in molar enthalpies, ∆H^{𝛼→𝛽} and ∆H𝛽→Liquid, are positive.",
       "images": [
         {
-          "src": "/questions/2025/images/q37_fig.png",
+          "src": "/questions/2025/images/q37_fig.webp",
           "alt": "One-component P-T phase diagram with alpha, beta, Liquid, Vapour phases",
           "width": 758,
           "height": 697

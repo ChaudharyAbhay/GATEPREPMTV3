@@ -14,7 +14,7 @@
       "text": "Degree and order of the differential equation\n\n60, respectively, are\n3",
       "images": [
         {
-          "src": "/questions/2013/images/q01_p4_clip1.png",
+          "src": "/questions/2013/images/q01_p4_clip1.webp",
           "alt": "GATE MT 2013 Question 1 (Page 4)",
           "width": 1411,
           "height": 180
@@ -442,7 +442,7 @@
       "text": "When two phases α and β in an alloy are in thermodynamic equilibrium, then",
       "images": [
         {
-          "src": "/questions/2013/images/q11_p5_clip1.png",
+          "src": "/questions/2013/images/q11_p5_clip1.webp",
           "alt": "GATE MT 2013 Question 11 (Page 5)",
           "width": 1411,
           "height": 124
@@ -492,7 +492,7 @@
       "text": "Isothermal compressibility of a material is given by\n[Equation / expression shown in attached figure]",
       "images": [
         {
-          "src": "/questions/2013/images/q12_p5_clip1.png",
+          "src": "/questions/2013/images/q12_p5_clip1.webp",
           "alt": "GATE MT 2013 Question 12 (Page 5)",
           "width": 1411,
           "height": 243
@@ -542,7 +542,7 @@
       "text": "In the Ellingham diagram for oxides, C-CO line cuts the M-MO line at temperature T1 and the\nM′-M′O line at a higher temperature T2.  At a temperature greater than T1 and less than T2, carbon\ncan reduce",
       "images": [
         {
-          "src": "/questions/2013/images/q13_p5_clip1.png",
+          "src": "/questions/2013/images/q13_p5_clip1.webp",
           "alt": "GATE MT 2013 Question 13 (Page 5)",
           "width": 1411,
           "height": 197
@@ -1015,7 +1015,7 @@
       "text": "Which one of the following series is divergent?\n[Equation / expression shown in attached figure]",
       "images": [
         {
-          "src": "/questions/2013/images/q26_p6_clip1.png",
+          "src": "/questions/2013/images/q26_p6_clip1.webp",
           "alt": "GATE MT 2013 Question 26 (Page 6)",
           "width": 1411,
           "height": 153
@@ -1065,7 +1065,7 @@
       "text": "Taylor series expansion of the function \n around x = 0 will be",
       "images": [
         {
-          "src": "/questions/2013/images/q27_p6_clip1.png",
+          "src": "/questions/2013/images/q27_p6_clip1.webp",
           "alt": "GATE MT 2013 Question 27 (Page 6)",
           "width": 1411,
           "height": 165
@@ -1115,7 +1115,7 @@
       "text": "Which one of the following attributes is NOT correct for the matrix?\n[Equation / expression shown in attached figure]\n, where θ = 60°\n[Equation / expression shown in attached figure]",
       "images": [
         {
-          "src": "/questions/2013/images/q28_p6_clip1.png",
+          "src": "/questions/2013/images/q28_p6_clip1.webp",
           "alt": "GATE MT 2013 Question 28 (Page 6)",
           "width": 1411,
           "height": 295
@@ -1628,7 +1628,7 @@
       "text": "For the following electrochemical reaction Sn + 2H^{+} = Sn^{2+} + H2, if the solution has Sn^{2+}\nconcentration 10^{-2} M and pH 5 at 298 K, which of the following is true?\nGiven: standard reduction potential for Sn^{2+} + 2e^{-} → Sn is -0.136 V versus SHE;\n[Equation / expression shown in attached figure]",
       "images": [
         {
-          "src": "/questions/2013/images/q40_p8_clip1.png",
+          "src": "/questions/2013/images/q40_p8_clip1.webp",
           "alt": "GATE MT 2013 Question 40 (Page 8)",
           "width": 1411,
           "height": 216
@@ -1720,7 +1720,7 @@
       "text": "Determine the correctness or otherwise of the following Assertion (a) and Reason (r).\nAssertion: For the extraction of metal values from their sulphide concentrates by\nhydrometallurgical route, leaching with oxygen under high pressure is used.\nReason:  Presence of oxygen under high pressure causes roasting of sulphides, which helps in\nleaching of the values.",
       "images": [
         {
-          "src": "/questions/2013/images/q42_p9_1.png",
+          "src": "/questions/2013/images/q42_p9_1.webp",
           "alt": "Diagram for GATE MT 2013 Question 42",
           "width": 367,
           "height": 273
@@ -1795,7 +1795,7 @@
       "text": "From a 2 m × 1.2 m sheet, squares are cut out from each of the four corners as shown in the figure\nand then the sides are bent to form an open box. The maximum possible volume (in m^{3}) of the box\nis __________",
       "images": [
         {
-          "src": "/questions/2013/images/q44_p9_clip1.png",
+          "src": "/questions/2013/images/q44_p9_clip1.webp",
           "alt": "GATE MT 2013 Question 44 (Page 9)",
           "width": 1411,
           "height": 395
@@ -1828,7 +1828,7 @@
       "text": "Applying the secant method, the first approximation to the root of 1 ln \n, starting\nwith function values at x = 0.3 and x = 0.4, is_______",
       "images": [
         {
-          "src": "/questions/2013/images/q45_p9_clip1.png",
+          "src": "/questions/2013/images/q45_p9_clip1.webp",
           "alt": "GATE MT 2013 Question 45 (Page 9)",
           "width": 1411,
           "height": 115
@@ -1886,7 +1886,7 @@
       "text": "Ladle deoxidation of liquid steel is done at 1600°C by adding ferro-aluminium. By assuming\nStokes law behaviour, time (in s) required for alumina particles of 50 μm diameter to float to the\nsurface from a depth of 2 m would be__________\n[Given: density of steel = 7000 kg/m^{3}, density of alumina = 3650 kg/m^{3},\nviscosity of steel = 6×10^{-3} kg/m/s]\nCommon Data Questions\nCommon Data for Questions 48 and 49:\nA steel specimen containing 0.2 wt.% C is carburized in an atmosphere that maintains a carbon content of\n1.2 wt.% C at the surface of the specimen.\nGiven:\nFor carbon diffusion in austenite: D0=2.0×10^{-5} m^{2}/s\nActivation energy for diffusion, Q=142 kJ/mol\n[Equation / expression shown in attached figure]",
       "images": [
         {
-          "src": "/questions/2013/images/q47_p9_clip1.png",
+          "src": "/questions/2013/images/q47_p9_clip1.webp",
           "alt": "GATE MT 2013 Question 47 (Page 9)",
           "width": 1411,
           "height": 698
@@ -1961,13 +1961,13 @@
       "text": "How long (in h) will it take to double the depth at which 0.4 wt.% C is reached?",
       "images": [
         {
-          "src": "/questions/2013/images/q49_p9_clip1.png",
+          "src": "/questions/2013/images/q49_p9_clip1.webp",
           "alt": "GATE MT 2013 Question 49 (Page 9)",
           "width": 1411,
           "height": 203
         },
         {
-          "src": "/questions/2013/images/q49_p10_clip2.png",
+          "src": "/questions/2013/images/q49_p10_clip2.webp",
           "alt": "GATE MT 2013 Question 49 (Page 10)",
           "width": 1411,
           "height": 246
@@ -2017,7 +2017,7 @@
       "text": "The corresponding partial molar enthalpy of mixing (in J/mol) for Cu is",
       "images": [
         {
-          "src": "/questions/2013/images/q50_p10_clip1.png",
+          "src": "/questions/2013/images/q50_p10_clip1.webp",
           "alt": "GATE MT 2013 Question 50 (Page 10)",
           "width": 1411,
           "height": 213
@@ -2067,7 +2067,7 @@
       "text": "Assuming regular solution behaviour, the solution parameter (in J/mol) is",
       "images": [
         {
-          "src": "/questions/2013/images/q51_p10_clip1.png",
+          "src": "/questions/2013/images/q51_p10_clip1.webp",
           "alt": "GATE MT 2013 Question 51 (Page 10)",
           "width": 1411,
           "height": 462
@@ -2369,7 +2369,7 @@
       "text": "Which of the following options is the closest in meaning to the word given below:\nPrimeval",
       "images": [
         {
-          "src": "/questions/2013/images/q58_p11_clip1.png",
+          "src": "/questions/2013/images/q58_p11_clip1.webp",
           "alt": "GATE MT 2013 Question 58 (Page 11)",
           "width": 1411,
           "height": 206
@@ -2503,7 +2503,7 @@
       "text": "X and Y are two positive real numbers such that 2\n\n6 and\n2\n8. For which of the\nfollowing values of , the function ,3\n6 will give maximum value?",
       "images": [
         {
-          "src": "/questions/2013/images/q61_p11_clip1.png",
+          "src": "/questions/2013/images/q61_p11_clip1.webp",
           "alt": "GATE MT 2013 Question 61 (Page 11)",
           "width": 1411,
           "height": 307
@@ -2553,7 +2553,7 @@
       "text": "If |4\n7| 5 then the values of 2 || | \n| is:",
       "images": [
         {
-          "src": "/questions/2013/images/q62_p11_clip1.png",
+          "src": "/questions/2013/images/q62_p11_clip1.webp",
           "alt": "GATE MT 2013 Question 62 (Page 11)",
           "width": 1411,
           "height": 307

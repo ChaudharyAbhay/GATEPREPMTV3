@@ -323,7 +323,7 @@
       "text": "[Figure on PDF page 4]\n\nThe ratio of the area of the inscribed circle to the area of the circumscribed circle of an equilateral triangle is",
       "images": [
         {
-          "src": "/questions/2021/images/q08_p4.png",
+          "src": "/questions/2021/images/q08_p4.webp",
           "alt": "GATE MT 2021 Question 8 Equilateral Triangle & Circles",
           "width": 476,
           "height": 396
@@ -598,22 +598,22 @@
       {
         "id": "A",
         "text": "Defect schematic (A)",
-        "image": "/questions/2021/images/q14_optA.png"
+        "image": "/questions/2021/images/q14_optA.webp"
       },
       {
         "id": "B",
         "text": "Defect schematic (B)",
-        "image": "/questions/2021/images/q14_optB.png"
+        "image": "/questions/2021/images/q14_optB.webp"
       },
       {
         "id": "C",
         "text": "Defect schematic (C)",
-        "image": "/questions/2021/images/q14_optC.png"
+        "image": "/questions/2021/images/q14_optC.webp"
       },
       {
         "id": "D",
         "text": "Defect schematic (D)",
-        "image": "/questions/2021/images/q14_optD.png"
+        "image": "/questions/2021/images/q14_optD.webp"
       }
     ],
     "answer": [
@@ -1319,7 +1319,7 @@
       "text": "Water flows over a plate of finite length. At $x = x_1$ from the leading edge, the velocity of the flow is $V_x = 0.5y - 0.5y^3$. The thickness, $\\delta$ (in meter) of the boundary layer at $x = x_1$ is: \\_\\_\\_\\_\\_\\_\\_\\_\\_\\_ (round off to $2$ decimal places).\n\nGiven: $V_\\infty$ is the free stream velocity. [Figure on PDF page 14]",
       "images": [
         {
-          "src": "/questions/2021/images/q34_p14.png",
+          "src": "/questions/2021/images/q34_p14.webp",
           "alt": "GATE MT 2021 Question 34 Boundary Layer Flow",
           "width": 901,
           "height": 418
@@ -1427,7 +1427,7 @@
       "text": "Match the forming process (in Column I) with its name (in Column II):\n\nColumn I | Column II\n(P) Punch forcing sheet metal into a cup-shaped die cavity *(see figure)* | (1) Extrusion\n(Q) Ram pushing billet inside a container through a die opening *(see figure)* | (2) Rolling\n(R) Flat platens compressing a cylindrical workpiece *(see figure)* | (3) Deep Drawing\n(S) Workpiece passing between two counter-rotating rolls *(see figure)* | (4) Open Die Forging",
       "images": [
         {
-          "src": "/questions/2021/images/q37_p16_clean.png",
+          "src": "/questions/2021/images/q37_p16_clean.webp",
           "alt": "Forming process schematics P, Q, R, S matched to Column II",
           "width": 1229,
           "height": 1486
@@ -1567,7 +1567,7 @@
       "text": "The condition for getting the binary phase diagram of A–B (shown below [Figure on PDF page 18]) is:\n\nGiven:\n$\\Delta H_{\\text{mix}}^{\\text{solid}}$ – Enthalpy of mixing of solid\n$\\Delta H_{\\text{mix}}^{\\text{liquid}}$ – Enthalpy of mixing of liquid",
       "images": [
         {
-          "src": "/questions/2021/images/q40_p18.png",
+          "src": "/questions/2021/images/q40_p18.webp",
           "alt": "GATE MT 2021 Question 40 Binary Phase Diagram",
           "width": 561,
           "height": 462
@@ -1707,7 +1707,7 @@
       "text": "One-dimensional steady-state temperature distribution in two adjacent refractory blocks (with thermal conductivities, $k_1$ and $k_2$) of unit cross-sectional area are shown below [Figure on PDF page 19]. The temperature $T_1$ and thermal contact resistance of the interface, respectively, are:",
       "images": [
         {
-          "src": "/questions/2021/images/q43_p19.png",
+          "src": "/questions/2021/images/q43_p19.webp",
           "alt": "GATE MT 2021 Question 43 Refractory Temperature Profile",
           "width": 867,
           "height": 572
@@ -1759,7 +1759,7 @@
       "text": "For a fully developed $1$-D flow of a Newtonian fluid through a horizontal pipe of radius $R$ (see figure [Figure on PDF page 20]), the axial velocity ($v_z$) is given by:\n$$v_z = \\left[\\frac{\\Delta P}{L}\\right]\\left(\\frac{R^2 - r^2}{4\\mu}\\right),$$\nwhere, $\\Delta P$ is the pressure difference $(P_1 - P_2)$, $\\mu$ is the viscosity, $r$ is the radial distance from the axis and $L$ is the length of the tube. The shear stress exerted by the fluid on the tube wall is:",
       "images": [
         {
-          "src": "/questions/2021/images/q44_p20.png",
+          "src": "/questions/2021/images/q44_p20.webp",
           "alt": "GATE MT 2021 Question 44 Horizontal Pipe Flow",
           "width": 527,
           "height": 308
@@ -2133,7 +2133,7 @@
       "text": "The figure [Figure on PDF page 23] shows the entropy versus temperature ($S\\text{-}T$) plot of a reversible cycle of an engine. If $T_1 = 200\\text{ K}$ and $T_2 = 600\\text{ K}$ the efficiency of the engine (in percent) is: \\_\\_\\_\\_\\_\\_\\_\\_\\_\\_ (round off to $2$ decimal places).",
       "images": [
         {
-          "src": "/questions/2021/images/q55_p23.png",
+          "src": "/questions/2021/images/q55_p23.webp",
           "alt": "GATE MT 2021 Question 55 Reversible S-T Cycle",
           "width": 510,
           "height": 440
@@ -2169,7 +2169,7 @@
       "text": "Two dislocation lines parallel to $z$-axis lying in the $x\\text{-}z$ plane are shown in the figure [Figure on PDF page 24]. The glide force (in Newton) exerted by the edge dislocation on the screw dislocation is: \\_\\_\\_\\_\\_\\_\\_\\_\\_\\_ (round off to nearest integer).\n\nFor the edge, the shear stress component is given by:\n$$\\tau_{xy} = \\frac{Gb}{2\\pi(1 - \\nu)} \\frac{x(x^2 - y^2)}{(x^2 + y^2)^2}$$\nGiven: Shear modulus, $G = 28\\text{ GPa}$, Poisson's ratio, $\\nu = 0.3$, Burgers vector, $b = 0.29\\text{ nm}$, Distance between the two dislocations $= 0.5\\text{ nm}$.",
       "images": [
         {
-          "src": "/questions/2021/images/q56_p24.png",
+          "src": "/questions/2021/images/q56_p24.webp",
           "alt": "GATE MT 2021 Question 56 Edge and Screw Dislocations",
           "width": 816,
           "height": 478
@@ -2289,7 +2289,7 @@
       "text": "A hypothetical binary eutectic phase diagram of $\\text{A} - \\text{B}$ is shown below [Figure on PDF page 25]. An alloy with $5\\text{ wt.}\\%\\text{ B}$ solidifies with no convection. Assuming steady state, the critical temperature gradient (in $\\text{K mm}^{-1}$) required to maintain planar solidification front is: \\_\\_\\_\\_\\_\\_\\_\\_\\_\\_ (round off to nearest integer).\n\nGiven:\nDiffusivity of $\\text{B}$ in liquid $= 10^{-9}\\text{ m}^2\\text{s}^{-1}$\nVelocity of solidification front $= 4\\text{ }\\mu\\text{m s}^{-1}$",
       "images": [
         {
-          "src": "/questions/2021/images/q60_p25.png",
+          "src": "/questions/2021/images/q60_p25.webp",
           "alt": "GATE MT 2021 Question 60 Hypothetical Eutectic Diagram",
           "width": 765,
           "height": 451
@@ -2437,7 +2437,7 @@
       "text": "A solid sphere ($0.5\\text{ m}$ radius) is enclosed within a larger hollow sphere ($1\\text{ m}$ radius), as shown in figure [Figure on PDF page 27]. The radiation exchange takes place between the outer surface (surface $1$) of the small sphere and the inner surface (surface $2$) of the bigger sphere. The value of the view factor, $F_{22}$ is: \\_\\_\\_\\_\\_\\_\\_\\_\\_\\_ (round off to $2$ decimal places).\n\nGiven: View factor ($F_{ij}$) is the fraction of the radiation leaving surface $i$ that is intercepted by surface $j$.",
       "images": [
         {
-          "src": "/questions/2021/images/q65_p27.png",
+          "src": "/questions/2021/images/q65_p27.webp",
           "alt": "GATE MT 2021 Question 65 Concentric Spheres View Factor",
           "width": 476,
           "height": 418

@@ -843,7 +843,7 @@
       "text": "A square of $9\\text{ mm}^2$ area is subjected to simple shear displacement $\\sqrt{3}\\text{ mm}$ along $x$-direction, as shown below [Figure on PDF page 3]. The shear strain imparted will be",
       "images": [
         {
-          "src": "/questions/2010/images/q19_p3.png",
+          "src": "/questions/2010/images/q19_p3.webp",
           "alt": "GATE MT 2010 Question 19 Simple Shear Square",
           "width": 299,
           "height": 206
@@ -2185,7 +2185,7 @@
       "text": "[Common Data / Linked Statement: In the hypothetical binary eutectic phase diagram shown in Figure on PDF page 7, the melting point of each pure component is $1000\\text{ K}$ and the eutectic temperature is $800\\text{ K}$. The eutectic is located at the equi-atomic composition ($N_B = 0.5$). The maximum solid solubility in $\\alpha$ phase is given by mole fraction $N_B = 0.1$ and in $\\beta$ phase by $N_B = 0.9$.]\n\nThe freezing range (in $\\text{K}$) of the alloy with composition $N_B = 0.1$ is",
       "images": [
         {
-          "src": "/questions/2010/images/q48_49_p7.png",
+          "src": "/questions/2010/images/q48_49_p7.webp",
           "alt": "GATE MT 2010 Questions 48-49 Eutectic Phase Diagram",
           "width": 975,
           "height": 527
@@ -2239,7 +2239,7 @@
       "text": "[Common Data / Linked Statement: In the hypothetical binary eutectic phase diagram shown in Figure on PDF page 7, the melting point of each pure component is $1000\\text{ K}$ and the eutectic temperature is $800\\text{ K}$. The eutectic is located at the equi-atomic composition ($N_B = 0.5$). The maximum solid solubility in $\\alpha$ phase is given by mole fraction $N_B = 0.1$ and in $\\beta$ phase by $N_B = 0.9$.]\n\nOn cooling an alloy of composition $N_B = 0.2$, the fraction of pro-eutectic $\\alpha$ phase at the eutectic temperature is",
       "images": [
         {
-          "src": "/questions/2010/images/q48_49_p7.png",
+          "src": "/questions/2010/images/q48_49_p7.webp",
           "alt": "GATE MT 2010 Questions 48-49 Eutectic Phase Diagram",
           "width": 975,
           "height": 527
@@ -2477,7 +2477,7 @@
       "text": "[Common Data / Linked Statement: The diffusion couple shown in Figure on PDF page 8 is made from two $\\text{A-B}$ alloys. The initial compositions of the two alloys are $N_B = 0.4$ for $x < 0$ and $N_B = 0.5$ for $x > 0$. The centreline is at $x = 0$. The couple is held at an elevated temperature for $40\\text{ hours}$. Diffusivity $D = 3 \\times 10^{-11}\\text{ m}^2\\text{s}^{-1}$. Assume the diffusion couple to be infinitely long.]\n\nWhich of the parameters give the composition profile in the following form?\n$$C(x,t) = C_1 + C_2\\,\\text{erf}\\left(\\frac{x}{2\\sqrt{Dt}}\\right)$$",
       "images": [
         {
-          "src": "/questions/2010/images/q54_55_p8.png",
+          "src": "/questions/2010/images/q54_55_p8.webp",
           "alt": "GATE MT 2010 Questions 54-55 Diffusion Couple",
           "width": 1174,
           "height": 235
@@ -2531,7 +2531,7 @@
       "text": "[Common Data / Linked Statement: The diffusion couple shown in Figure on PDF page 8 is made from two $\\text{A-B}$ alloys. The initial compositions of the two alloys are $N_B = 0.4$ for $x < 0$ and $N_B = 0.5$ for $x > 0$. The centreline is at $x = 0$. The couple is held at an elevated temperature for $40\\text{ hours}$. Diffusivity $D = 3 \\times 10^{-11}\\text{ m}^2\\text{s}^{-1}$. Assume the diffusion couple to be infinitely long.]\n\nThe composition at a distance $x = 2\\text{ mm}$ is approximately (assuming $\\text{erf}(x) \\approx x$ for small $x$)",
       "images": [
         {
-          "src": "/questions/2010/images/q54_55_p8.png",
+          "src": "/questions/2010/images/q54_55_p8.webp",
           "alt": "GATE MT 2010 Questions 54-55 Diffusion Couple",
           "width": 1174,
           "height": 235

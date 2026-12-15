@@ -25,6 +25,32 @@ export function PdfViewerButton({
   size = "sm",
 }: PdfViewerButtonProps) {
   const [open, setOpen] = useState(false);
+  const [downloading, setDownloading] = useState(false);
+
+  const handleDownloadPdf = async (e: React.MouseEvent<HTMLAnchorElement>) => {
+    if (!pdfUrl.startsWith("http")) return;
+    e.preventDefault();
+    if (downloading) return;
+
+    setDownloading(true);
+    try {
+      const res = await fetch(pdfUrl);
+      if (!res.ok) throw new Error("Failed to fetch PDF");
+      const blob = await res.blob();
+      const blobUrl = URL.createObjectURL(blob);
+      const link = document.createElement("a");
+      link.href = blobUrl;
+      link.download = `GATE-MT-${year}.pdf`;
+      document.body.appendChild(link);
+      link.click();
+      link.remove();
+      window.setTimeout(() => URL.revokeObjectURL(blobUrl), 10000);
+    } catch {
+      window.open(pdfUrl, "_blank", "noopener,noreferrer");
+    } finally {
+      setDownloading(false);
+    }
+  };
 
   return (
     <>
@@ -43,10 +69,13 @@ export function PdfViewerButton({
           <a
             href={pdfUrl}
             download={`GATE-MT-${year}.pdf`}
+            onClick={handleDownloadPdf}
             title={`Download GATE MT ${year} PDF`}
           >
             <Download className="h-3.5 w-3.5" />
-            <span className="sr-only sm:not-sr-only">PDF</span>
+            <span className="sr-only sm:not-sr-only">
+              {downloading ? "Saving..." : "PDF"}
+            </span>
           </a>
         </Button>
       </div>
@@ -68,9 +97,13 @@ export function PdfViewerButton({
                 </a>
               </Button>
               <Button asChild size="sm">
-                <a href={pdfUrl} download={`GATE-MT-${year}.pdf`}>
+                <a
+                  href={pdfUrl}
+                  download={`GATE-MT-${year}.pdf`}
+                  onClick={handleDownloadPdf}
+                >
                   <Download className="h-3.5 w-3.5" />
-                  Download
+                  {downloading ? "Saving..." : "Download"}
                 </a>
               </Button>
             </div>

@@ -323,7 +323,7 @@
       "text": "The pie chart presents the percentage contribution of different macronutrients to a typical $2,000\\text{ kcal}$ diet of a person. The typical energy density ($\\text{kcal/g}$) of these macronutrients is given in the table:\n- Carbohydrates: $4$\n- Proteins: $4$\n- Unsaturated fat: $9$\n- Saturated fat: $9$\n- Trans fat: $9$\n\nThe total fat (all three types), in grams, this person consumes is",
       "images": [
         {
-          "src": "/questions/2024/images/q08_p6_chart.png",
+          "src": "/questions/2024/images/q08_p6_chart.webp",
           "alt": "GATE MT 2024 Question 8 Macronutrient Pie Chart",
           "width": 1109,
           "height": 597
@@ -419,7 +419,7 @@
       "text": "The least number of squares to be added in the figure to make $AB$ a line of symmetry is",
       "images": [
         {
-          "src": "/questions/2024/images/q10_p7.png",
+          "src": "/questions/2024/images/q10_p7.webp",
           "alt": "GATE MT 2024 Question 10 Symmetry Grid",
           "width": 564,
           "height": 188
@@ -559,7 +559,7 @@
       "text": "Consider the normal (Gaussian) distributions $a, b, c$ shown in the figure.\n$\\sigma_p$ and $\\mu_p$ are the standard deviation and mean of a distribution $p$, respectively, and the means are positive. Which one of the following deductions is correct?",
       "images": [
         {
-          "src": "/questions/2024/images/q13_p9.png",
+          "src": "/questions/2024/images/q13_p9.webp",
           "alt": "GATE MT 2024 Question 13 Gaussian Distributions",
           "width": 547,
           "height": 410
@@ -655,7 +655,7 @@
       "text": "As shown in the figure, two rods of different metals of equal lengths $\\frac{L}{2}$, diameter $d$ ($d \\ll L$), and constant thermal conductivities $k_1$ and $k_2$ (with $k_1 > k_2$) are connected perfectly (i.e., zero interface thermal resistance).\nThe left and right ends of the connected rod are maintained at temperatures $T_1$ and $T_2$ ($T_1 > T_2$). Assume that the rods are insulated from the environment, apart from the two flat ends.\nWhich one of the following graphs represents the temperature distribution at steady-state? The thickest line shows the temperature profile. The horizontal axis shows the distance from the left end of the rod to the right and the vertical axis denotes temperature.",
       "images": [
         {
-          "src": "/questions/2024/images/q15_p11_rod.png",
+          "src": "/questions/2024/images/q15_p11_rod.webp",
           "alt": "GATE MT 2024 Question 15 Composite Rod",
           "width": 580,
           "height": 153
@@ -676,22 +676,22 @@
       {
         "id": "A",
         "text": "Graph (A)",
-        "image": "/questions/2024/images/q15_optA.png"
+        "image": "/questions/2024/images/q15_optA.webp"
       },
       {
         "id": "B",
         "text": "Graph (B)",
-        "image": "/questions/2024/images/q15_optB.png"
+        "image": "/questions/2024/images/q15_optB.webp"
       },
       {
         "id": "C",
         "text": "Graph (C)",
-        "image": "/questions/2024/images/q15_optC.png"
+        "image": "/questions/2024/images/q15_optC.webp"
       },
       {
         "id": "D",
         "text": "Graph (D)",
-        "image": "/questions/2024/images/q15_optD.png"
+        "image": "/questions/2024/images/q15_optD.webp"
       }
     ]
   },
@@ -988,22 +988,22 @@
       {
         "id": "A",
         "text": "Schematic (A)",
-        "image": "/questions/2024/images/q22_optA.png"
+        "image": "/questions/2024/images/q22_optA.webp"
       },
       {
         "id": "B",
         "text": "Schematic (B)",
-        "image": "/questions/2024/images/q22_optB.png"
+        "image": "/questions/2024/images/q22_optB.webp"
       },
       {
         "id": "C",
         "text": "Schematic (C)",
-        "image": "/questions/2024/images/q22_optC.png"
+        "image": "/questions/2024/images/q22_optC.webp"
       },
       {
         "id": "D",
         "text": "Schematic (D)",
-        "image": "/questions/2024/images/q22_optD.png"
+        "image": "/questions/2024/images/q22_optD.webp"
       }
     ]
   },
@@ -1067,7 +1067,7 @@
       "text": "The figure shows a dislocation loop (shown by the solid circle), whose Burgers vector is $\\mathbf{b}$ (shown by the horizontal arrow inside the dislocation loop). Identify the nature of the dislocation segment at locations $p$, $q$ and $r$.\nThe dash-dot lines show the horizontal and vertical diameters of the loop, and the arrow along the dislocation loop indicates the line vector.",
       "images": [
         {
-          "src": "/questions/2024/images/q24_p17.png",
+          "src": "/questions/2024/images/q24_p17.webp",
           "alt": "GATE MT 2024 Question 24 Dislocation Loop",
           "width": 447,
           "height": 434
@@ -1443,7 +1443,7 @@
       "text": "For a solid embryo in contact with a perfectly flat mould wall as shown in the schematic, the wetting angle $\\theta$ is ________ degrees. (Round off to one decimal place).\n\nGiven:\n- Surface tension between liquid and mould wall $= 0.35\\text{ J m}^{-2}$\n- Surface tension between solid and mould wall $= 0.02\\text{ J m}^{-2}$\n- Surface tension between liquid and solid $= 0.40\\text{ J m}^{-2}$",
       "images": [
         {
-          "src": "/questions/2024/images/q33_p22.png",
+          "src": "/questions/2024/images/q33_p22.webp",
           "alt": "GATE MT 2024 Question 33 Solid Embryo Wetting Angle",
           "width": 564,
           "height": 258
@@ -1626,7 +1626,7 @@
       "text": "As shown in the figure, the right end of a slender, long solid cylindrical metal rod of thermal conductivity $k$, length $L$ and diameter $d$ ($d \\ll L$) is in contact with an infinite liquid heat sink. At steady-state, the temperatures of the right end of the rod and the heat sink are $T_2$ and $T_0$, respectively. If the convection heat transfer coefficient between the liquid heat sink and the right end of the rod is $h$, then what would be the temperature of the left end of the rod, $T_1$, at steady-state? Assume that there is no other heat loss.",
       "images": [
         {
-          "src": "/questions/2024/images/q38_p24.png",
+          "src": "/questions/2024/images/q38_p24.webp",
           "alt": "GATE MT 2024 Question 38 Rod and Heat Sink",
           "width": 596,
           "height": 176
@@ -1766,7 +1766,7 @@
       "text": "The constitutional undercooling condition for a hypothetical binary alloy of A with solute B during solidification is shown in the figure along with its binary phase diagram. Based on these two schematics, one can conclude that the solute concentration in region X will be ____________ the average composition of the initial liquid phase.",
       "images": [
         {
-          "src": "/questions/2024/images/q41_p26.png",
+          "src": "/questions/2024/images/q41_p26.webp",
           "alt": "GATE MT 2024 Question 41 Constitutional Undercooling",
           "width": 894,
           "height": 398
@@ -1818,7 +1818,7 @@
       "text": "The microstructures of a quenched steel tempered at three temperatures $T_1 < T_2 < T_3$ for a fixed time are schematically illustrated. The solid circles represent cementite particles in ferrite matrix; $\\bar{r}_1, \\bar{r}_2$ and $\\bar{r}_3$ are average radii of cementite particles, and $V_1, V_2$ and $V_3$ are volume fractions of cementite at temperatures $T_1, T_2$ and $T_3$, respectively.\nIf the cementite in steel is more noble than ferrite, then which one of the three microstructures will have the highest corrosion rate when exposed to an aqueous solution of $3.5\\text{ wt. }\\%\\text{ NaCl}$?",
       "images": [
         {
-          "src": "/questions/2024/images/q42_p27.png",
+          "src": "/questions/2024/images/q42_p27.webp",
           "alt": "GATE MT 2024 Question 42 Tempered Microstructures",
           "width": 911,
           "height": 340
@@ -1870,7 +1870,7 @@
       "text": "An isotropic metallic cuboid block shown in the figure has a coefficient of linear thermal expansion $\\alpha$, Young's modulus $E$ and Poisson's ratio $\\nu$. The dimensions of the cuboid are $a, b$ and $c$ in the $X, Y$ and $Z$ directions, respectively. It is rigidly constrained against expansion in the $X$ direction. However, it is free to expand in the $Y$ and $Z$ directions. It is initially stress-free. Subsequently, it is heated so that its temperature increases by $\\Delta T$. What would be the CHANGE in the dimension of the cuboid in the $Y$ direction?\nAssume linear elasticity, and that thermal as well as mechanical strains are infinitesimally small.",
       "images": [
         {
-          "src": "/questions/2024/images/q43_p28.png",
+          "src": "/questions/2024/images/q43_p28.webp",
           "alt": "GATE MT 2024 Question 43 Constrained Cuboid",
           "width": 398,
           "height": 340
@@ -1979,22 +1979,22 @@
       {
         "id": "A",
         "text": "Graph (A)",
-        "image": "/questions/2024/images/q45_optA.png"
+        "image": "/questions/2024/images/q45_optA.webp"
       },
       {
         "id": "B",
         "text": "Graph (B)",
-        "image": "/questions/2024/images/q45_optB.png"
+        "image": "/questions/2024/images/q45_optB.webp"
       },
       {
         "id": "C",
         "text": "Graph (C)",
-        "image": "/questions/2024/images/q45_optC.png"
+        "image": "/questions/2024/images/q45_optC.webp"
       },
       {
         "id": "D",
         "text": "Graph (D)",
-        "image": "/questions/2024/images/q45_optD.png"
+        "image": "/questions/2024/images/q45_optD.webp"
       }
     ]
   },
@@ -2522,7 +2522,7 @@
       "text": "$800\\text{ grams}$ of A–B alloy containing $20\\text{ wt.}\\%\\text{ B}$ is held at temperature $T_1$. The weight of B dissolved in $\\alpha$ at that temperature is ________ $\\text{grams}$. (Round off to the nearest integer).",
       "images": [
         {
-          "src": "/questions/2024/images/q61_p36.png",
+          "src": "/questions/2024/images/q61_p36.webp",
           "alt": "GATE MT 2024 Question 61 A-B Phase Diagram",
           "width": 480,
           "height": 399

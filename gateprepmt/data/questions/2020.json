@@ -359,7 +359,7 @@
       "text": "Select the graph that schematically represents BOTH $y = x^m$ and $y = x^{1/m}$ properly in the interval $0 \\le x \\le 1$, for integer values of $m$, where $m > 1$.",
       "images": [
         {
-          "src": "/questions/2020/images/fig_q09.png",
+          "src": "/questions/2020/images/fig_q09.webp",
           "alt": "Four plots (A)-(D) of y = x^m and y = x^(1/m) on [0,1]",
           "width": 842,
           "height": 756
@@ -410,7 +410,7 @@
       "text": "The bar graph shows the data of the students who appeared and passed in an examination for four schools $P$, $Q$, $R$ and $S$. The average of success rates (in percentage) of these four schools is ______.",
       "images": [
         {
-          "src": "/questions/2020/images/fig_q10.png",
+          "src": "/questions/2020/images/fig_q10.webp",
           "alt": "Bar graph of appeared and passed students in schools P, Q, R, S",
           "width": 1046,
           "height": 644
@@ -935,7 +935,7 @@
       "text": "Select the correct spectra (shown on a log-log scale in the figures) for emission from a gray surface and a black body, both maintained at $1000\\text{ K}$.",
       "images": [
         {
-          "src": "/questions/2020/images/fig_q22.png",
+          "src": "/questions/2020/images/fig_q22.webp",
           "alt": "Four spectral emissive power vs wavelength plots (A)-(D) for black and gray surfaces",
           "width": 1050,
           "height": 655
@@ -1330,7 +1330,7 @@
       "text": "For the function $f(x)$ given in the figure, the value of $\\int_0^1 (1 - f(x))\\,dx$ is ______ *(round off to one decimal place)*.",
       "images": [
         {
-          "src": "/questions/2020/images/fig_q31.png",
+          "src": "/questions/2020/images/fig_q31.webp",
           "alt": "Linear function f(x) from x=0 to x=1",
           "width": 861,
           "height": 705
@@ -1470,7 +1470,7 @@
       "text": "In the edge dislocation configuration given in the figure, dislocations $X$ and $Y$ are fixed and separated by a distance $2h$ on the same slip plane. Dislocation $Z$ is free to glide on a parallel slip plane. The two slip planes are separated by a distance $h$. Which one of the following statements is TRUE regarding the stability of dislocation $Z$ at positions $1$, $2$ and $3$?\n\n*Assume all dislocations have identical Burgers vector.*",
       "images": [
         {
-          "src": "/questions/2020/images/fig_q36.png",
+          "src": "/questions/2020/images/fig_q36.webp",
           "alt": "Edge dislocations X, Y fixed and Z on parallel slip plane at positions 1, 2, 3",
           "width": 917,
           "height": 614
@@ -2247,7 +2247,7 @@
       "text": "Figure shows schematic of a venturimeter. The cross sectional area is $100\\text{ mm}^2$ at $A$ and is $50\\text{ mm}^2$ at $B$. If air is flowing through the venturimeter at a flow rate of $10^{-3}\\text{ m}^3\\text{s}^{-1}$, the height $H$ in the air-over-water manometer is ______ mm *(round off to the nearest integer)*.\n\n*Assume:*\n*1. Incompressible flow with no friction losses.*\n*2. Density of air is $1\\text{ kg m}^{-3}$.*\n*3. Density of water is $1000\\text{ kg m}^{-3}$.*\n*4. Acceleration due to gravity is $9.8\\text{ m s}^{-2}$.*",
       "images": [
         {
-          "src": "/questions/2020/images/fig_q56.png",
+          "src": "/questions/2020/images/fig_q56.webp",
           "alt": "Schematic of venturimeter with air-over-water manometer",
           "width": 810,
           "height": 609
@@ -2281,7 +2281,7 @@
       "text": "For effective communition in a ball mill, it is desired that the balls travelling along the mill wall leave the wall at point $C$ and travel freely in air along the path $CDA$, as shown in the figure. If $\\angle BOC$ is $120^\\circ$, the rotational speed of the mill is ______ rpm *(rounded off to one decimal place)* by performing suitable force balance at point $C$.\n\n*Assume:*\n*1. There is no slip between the ball and mill wall.*\n*2. $O$ is the rotational axis of the mill and $OB$ is parallel to the vector $\\mathbf{g}$.*\n*3. Inner diameter of ball mill is $3.26\\text{ m}$.*\n*4. Acceleration due to gravity $g$ is $9.8\\text{ m s}^{-2}$.*",
       "images": [
         {
-          "src": "/questions/2020/images/fig_q57.png",
+          "src": "/questions/2020/images/fig_q57.webp",
           "alt": "Ball mill rotational schematic showing angle BOC = 120 degrees and trajectory CDA",
           "width": 349,
           "height": 327

@@ -98,7 +98,7 @@
       "text": "Choose the most appropriate set of words from the options given below to complete the following\nsentence.\n_________    ___________ is a will, _________ is a way.",
       "images": [
         {
-          "src": "/questions/2016/images/q03_p1_clip1.png",
+          "src": "/questions/2016/images/q03_p1_clip1.webp",
           "alt": "GATE MT 2016 Question 3 (Page 1)",
           "width": 1371,
           "height": 329
@@ -232,7 +232,7 @@
       "text": "Two finance companies, P and Q, declared fixed annual rates of interest on the amounts invested with them. The rates of interest offered by these companies may differ from year to year. Year-wise annual rates of interest offered by these companies are shown by the line graph provided below.\n\nIf the amounts invested in the companies, P and Q, in 2006 are in the ratio $8:9$, then the amounts received after one year as interests from companies P and Q would be in the ratio:",
       "images": [
         {
-          "src": "/questions/2016/images/q06_graph.png",
+          "src": "/questions/2016/images/q06_graph.webp",
           "alt": "Year-wise annual interest rate line graph for companies P and Q (2000-2006)",
           "width": 1335,
           "height": 641
@@ -450,7 +450,7 @@
       "text": "For the transformation shown below, if one of the eigenvalues is 6, the other eigenvalue of\nthe matrix is ______\n[Equation / expression shown in attached figure]",
       "images": [
         {
-          "src": "/questions/2016/images/q11_p4_clip1.png",
+          "src": "/questions/2016/images/q11_p4_clip1.webp",
           "alt": "GATE MT 2016 Question 11 (Page 4)",
           "width": 1411,
           "height": 199
@@ -483,7 +483,7 @@
       "text": "The solution of the differential equation\n\n  is",
       "images": [
         {
-          "src": "/questions/2016/images/q12_p4_clip1.png",
+          "src": "/questions/2016/images/q12_p4_clip1.webp",
           "alt": "GATE MT 2016 Question 12 (Page 4)",
           "width": 1411,
           "height": 306
@@ -533,7 +533,7 @@
       "text": "If Ԧ      , the divergence of Ԧ is",
       "images": [
         {
-          "src": "/questions/2016/images/q13_p4_clip1.png",
+          "src": "/questions/2016/images/q13_p4_clip1.webp",
           "alt": "GATE MT 2016 Question 13 (Page 4)",
           "width": 1411,
           "height": 217
@@ -625,7 +625,7 @@
       "text": "In a typical Ellingham diagram for the oxides, the C + O2 = CO2 line is nearly horizontal\nbecause",
       "images": [
         {
-          "src": "/questions/2016/images/q15_p4_clip1.png",
+          "src": "/questions/2016/images/q15_p4_clip1.webp",
           "alt": "GATE MT 2016 Question 15 (Page 4)",
           "width": 1411,
           "height": 427
@@ -675,7 +675,7 @@
       "text": "Activation energy of a chemical reaction, homogeneous or heterogeneous, is graphically\nestimated from a plot between",
       "images": [
         {
-          "src": "/questions/2016/images/q16_p5_clip1.png",
+          "src": "/questions/2016/images/q16_p5_clip1.webp",
           "alt": "GATE MT 2016 Question 16 (Page 5)",
           "width": 1411,
           "height": 239
@@ -1002,7 +1002,7 @@
       "text": "A schematic of X-ray diffraction pattern of a single phase cubic polycrystal is given below.\nThe miller indices of peak A is\n110\nIntensity (a.u.)\n[Equation / expression shown in attached figure]",
       "images": [
         {
-          "src": "/questions/2016/images/q24_p6_clip1.png",
+          "src": "/questions/2016/images/q24_p6_clip1.webp",
           "alt": "GATE MT 2016 Question 24 (Page 6)",
           "width": 1411,
           "height": 592
@@ -1052,7 +1052,7 @@
       "text": "Which of the following cooling curves *(shown in schematic)* in an eutectoid steel will produce $50\\%$ bainitic structure?",
       "images": [
         {
-          "src": "/questions/2016/images/q25_ttt.png",
+          "src": "/questions/2016/images/q25_ttt.webp",
           "alt": "Eutectoid steel isothermal/cooling transformation schematic with curves P, Q, R, and S",
           "width": 1302,
           "height": 896
@@ -1102,7 +1102,7 @@
       "text": "The Burger’s vector of a dislocation in a cubic crystal (with lattice parameter a) is\n110\nand dislocation line is along [112] direction. The angle (in degrees) between the dislocation\nline and its Burger’s vector is_______",
       "images": [
         {
-          "src": "/questions/2016/images/q26_p7_clip1.png",
+          "src": "/questions/2016/images/q26_p7_clip1.webp",
           "alt": "GATE MT 2016 Question 26 (Page 7)",
           "width": 1411,
           "height": 156
@@ -1135,7 +1135,7 @@
       "text": "For the tensile stress-strain curve of a material shown in the schematic, the resilience (in\nMPa) is _________\n[Equation / expression shown in attached figure]\nStress, MPa\n[Equation / expression shown in attached figure]",
       "images": [
         {
-          "src": "/questions/2016/images/q27_p7_clip1.png",
+          "src": "/questions/2016/images/q27_p7_clip1.webp",
           "alt": "GATE MT 2016 Question 27 (Page 7)",
           "width": 1411,
           "height": 588
@@ -1470,7 +1470,7 @@
       "text": "A hot body cools according to the following equation\n\nwhere, T is the instantaneous temperature at time t, and the constant c = 0.05 s^{-1}.  Reduce\nthe differential equation into its finite difference form using forward difference.  For\nmaintaining numerical stability, the maximum value of the time step Δt (in seconds) is\n________",
       "images": [
         {
-          "src": "/questions/2016/images/q36_p8_clip1.png",
+          "src": "/questions/2016/images/q36_p8_clip1.webp",
           "alt": "GATE MT 2016 Question 36 (Page 8)",
           "width": 1411,
           "height": 326
@@ -1503,7 +1503,7 @@
       "text": "Solve the equation e using Newton-Raphson method. Starting with an initial guess\nvalue x0 = 0, the value of x after the first iteration is ____________",
       "images": [
         {
-          "src": "/questions/2016/images/q37_p8_clip1.png",
+          "src": "/questions/2016/images/q37_p8_clip1.webp",
           "alt": "GATE MT 2016 Question 37 (Page 8)",
           "width": 1411,
           "height": 116
@@ -1561,7 +1561,7 @@
       "text": "The vector parallel to the plane 3x - 2y + z = -1 is",
       "images": [
         {
-          "src": "/questions/2016/images/q39_p9_clip1.png",
+          "src": "/questions/2016/images/q39_p9_clip1.webp",
           "alt": "GATE MT 2016 Question 39 (Page 9)",
           "width": 1411,
           "height": 218
@@ -1611,7 +1611,7 @@
       "text": "The value of the integral\n[Equation / expression shown in attached figure]",
       "images": [
         {
-          "src": "/questions/2016/images/q40_p9_clip1.png",
+          "src": "/questions/2016/images/q40_p9_clip1.webp",
           "alt": "GATE MT 2016 Question 40 (Page 9)",
           "width": 1411,
           "height": 193
@@ -1711,7 +1711,7 @@
       "text": "The following experimental data are available for a hypothetical binary liquid system A-B\nat 1073 K\nAtom fraction of A\n[Equation / expression shown in attached figure]\nPartial pressure of A (bar)\n[Equation / expression shown in attached figure]\nWhen the atom fraction of A is 0.4, the activity of A in the liquid is ______________",
       "images": [
         {
-          "src": "/questions/2016/images/q43_p9_clip1.png",
+          "src": "/questions/2016/images/q43_p9_clip1.webp",
           "alt": "GATE MT 2016 Question 43 (Page 9)",
           "width": 1411,
           "height": 783
@@ -1744,7 +1744,7 @@
       "text": "The lining of a box-type furnace is made up of a refractory layer and steel plate as shown in\nthe figure. Steady state temperature at the surface of the refractory is 1273 K and that at the\nouter steel surface is 473 K. If the steady-state heat flux through the refractory-steel plate\ncomposite is 1600 W.m^{-2}, and heat flow is along x-direction, the thermal contact resistance\n(W^{-1}.m^{2}.K) between refractory and steel is _____________\nrefractory\nsteel plate\n1273 K\n473 K\nFurnace\nAmbient\nx\nGiven data:\nThermal conductivity of refractory  = 1.2 W.m^{-1}K^{-1}\nThickness of refractory lining\n= 80 mm\nThermal conductivity of steel\n= 32 W.m^{-1}K^{-1}\nThickness of steel plate\n= 4 mm",
       "images": [
         {
-          "src": "/questions/2016/images/q44_p10_clip1.png",
+          "src": "/questions/2016/images/q44_p10_clip1.webp",
           "alt": "GATE MT 2016 Question 44 (Page 10)",
           "width": 1411,
           "height": 680
@@ -1869,7 +1869,7 @@
       "text": "Mould heat flux (qm) for billet casters is expressed (in SI unit) as a function of distance\nbelow the meniscus (z)\n[Equation / expression shown in attached figure]\nz ≤\n[Equation / expression shown in attached figure]\nIf mould length (Lm) is 0.8 m and casting speed (Uc) is 0.2 m.s^{-1}, the average mould flux\n(in MW.m^{-2}) is ________________",
       "images": [
         {
-          "src": "/questions/2016/images/q48_p11_clip1.png",
+          "src": "/questions/2016/images/q48_p11_clip1.webp",
           "alt": "GATE MT 2016 Question 48 (Page 11)",
           "width": 1411,
           "height": 357
@@ -1952,7 +1952,7 @@
       "text": "During isothermal phase transformation (in solid-state), fraction transformed is measured at\ntwo different transformation times:\n___________________________________________\nTransformation Time, t (s)\nFraction Transformed, f\n___________________________________________\n[Equation / expression shown in attached figure]\n                       ____________________________________________\nAssuming Avrami kinetics [f = 1 - exp (-kt^{n})], the fraction transformed in\n300 seconds is _______________",
       "images": [
         {
-          "src": "/questions/2016/images/q51_p11_clip1.png",
+          "src": "/questions/2016/images/q51_p11_clip1.webp",
           "alt": "GATE MT 2016 Question 51 (Page 11)",
           "width": 1411,
           "height": 428
@@ -1985,7 +1985,7 @@
       "text": "Zinc oxide is reduced at a constant temperature in a closed reactor using ZnO(s) and C(s)\nas the only starting materials. The following reactions are assumed to be at thermodynamic\nequilibrium:\nZnO(s) + C(s) = Zn(g) + CO(g)\n2CO(g)  = CO2(g) + C(s)\nAssume ideal gas behaviour. Based on mole balance, the relationship applicable to the\nsystem at equilibrium is",
       "images": [
         {
-          "src": "/questions/2016/images/q52_p11_clip1.png",
+          "src": "/questions/2016/images/q52_p11_clip1.webp",
           "alt": "GATE MT 2016 Question 52 (Page 11)",
           "width": 1411,
           "height": 623
@@ -2120,7 +2120,7 @@
       "text": "A simplified energy band-diagram of an intrinsic semiconductor at thermal equilibrium ($300\\text{ K}$) is shown. In the accompanying table, which one of the four columns correctly represents the listed parameters? Assume same effective mass for electrons and holes.\n\nParameter | Column 1 | Column 2 | Column 3 | Column 4\nBand-gap | $\\Delta E_2$ | $\\Delta E_1$ | $\\Delta E_2$ | $\\Delta E_1$\nElectron affinity | $\\Delta E_1 / 2$ | $\\Delta E_2 - \\Delta E_1$ | $\\Delta E_2 / 2$ | $\\Delta E_2 - (\\Delta E_1 / 2)$\nWork function | $\\Delta E_1 + \\Delta E_2$ | $\\Delta E_2 - (\\Delta E_1 / 2)$ | $\\Delta E_1 - \\Delta E_2 / 2$ | $\\Delta E_2 + (\\Delta E_1 / 2)$",
       "images": [
         {
-          "src": "/questions/2016/images/q55_band.png",
+          "src": "/questions/2016/images/q55_band.webp",
           "alt": "Simplified energy band diagram showing vacuum level, Fermi level, Delta E1, and Delta E2",
           "width": 861,
           "height": 731
@@ -2170,7 +2170,7 @@
       "text": "A binary phase diagram is shown in the schematic.\nL\nα+ L\nβ+ L\n[Equation / expression shown in attached figure]\nα+ β\nUpon complete solidification of a binary alloy system A-B, the fraction of pro-eutectic α-\nphase present is 0.50.  The alloy composition in terms of wt%. B is _________________\nA\nB\nWt% B",
       "images": [
         {
-          "src": "/questions/2016/images/q56_p13_clip1.png",
+          "src": "/questions/2016/images/q56_p13_clip1.webp",
           "alt": "GATE MT 2016 Question 56 (Page 13)",
           "width": 1411,
           "height": 807
@@ -2203,7 +2203,7 @@
       "text": "Fatigue behaviour of an aluminium alloy is shown in the S-N plot. A piston rod made of this material is subjected to: (i) $1000$ cycles at $420\\text{ MPa}$, followed by (ii) $1000$ cycles at $300\\text{ MPa}$. Using Miner’s rule of cumulative damage, the remaining fatigue life (in terms of number of cycles) at stress of $250\\text{ MPa}$ is ________________",
       "images": [
         {
-          "src": "/questions/2016/images/q57_sn.png",
+          "src": "/questions/2016/images/q57_sn.webp",
           "alt": "S-N fatigue curve showing 420 MPa at 2000 cycles, 300 MPa at 5000 cycles, and 250 MPa at 8800 cycles",
           "width": 1333,
           "height": 980

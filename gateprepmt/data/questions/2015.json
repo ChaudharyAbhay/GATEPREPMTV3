@@ -316,7 +316,7 @@
       "text": "In the given figure angle $Q$ is a right angle, $PS:QS = 3:1$, $RT:QT = 5:2$ and $PU:UR = 1:1$. If area of triangle $QTS$ is $20\\text{ cm}^2$, then the area of triangle $PQR$ in $\\text{cm}^2$ is ______.",
       "images": [
         {
-          "src": "/questions/2015/images/fig_q08.png",
+          "src": "/questions/2015/images/fig_q08.webp",
           "alt": "Right-angled triangle PQR with points S, T, U",
           "width": 350,
           "height": 241
@@ -635,7 +635,7 @@
       "text": "In froth flotation, hydrophobic mineral particles ascend with air bubbles preferentially over hydrophilic mineral particles. The figure below shows a schematic of a water droplet placed on the surfaces of two mineral $P$ and $Q$.\n\nGiven this information, pick the CORRECT statement from the following:",
       "images": [
         {
-          "src": "/questions/2015/images/fig_q16.png",
+          "src": "/questions/2015/images/fig_q16.webp",
           "alt": "Water droplets on Mineral P and Mineral Q surfaces",
           "width": 838,
           "height": 415
@@ -858,7 +858,7 @@
       "text": "Select the CORRECT plot of Gibbs free energy ($G$) vs. temperature ($T$) for a single component system from the following:",
       "images": [
         {
-          "src": "/questions/2015/images/fig_q21.png",
+          "src": "/questions/2015/images/fig_q21.webp",
           "alt": "Four G vs T plots P, Q, R, S",
           "width": 703,
           "height": 636
@@ -909,7 +909,7 @@
       "text": "If $\\Delta x$ represents adherent oxide layer thickness and $t$ is time, which of the following curves represents diffusion-controlled oxidation kinetics?",
       "images": [
         {
-          "src": "/questions/2015/images/fig_q22.png",
+          "src": "/questions/2015/images/fig_q22.webp",
           "alt": "Four oxide thickness vs time plots P, Q, R, S",
           "width": 770,
           "height": 690
@@ -1373,7 +1373,7 @@
       "text": "Which of the following Mohr's circles of a plane-stress condition corresponds to equi-biaxial tension?",
       "images": [
         {
-          "src": "/questions/2015/images/fig_q33.png",
+          "src": "/questions/2015/images/fig_q33.webp",
           "alt": "Four Mohr's circle plots P, Q, R, S",
           "width": 916,
           "height": 590
@@ -1756,7 +1756,7 @@
       "text": "The figure below shows water flowing through a pipe. The pressure difference between points $P$ and $Q$ measured using a water-over-mercury manometer is",
       "images": [
         {
-          "src": "/questions/2015/images/fig_q44.png",
+          "src": "/questions/2015/images/fig_q44.webp",
           "alt": "Pipe flow with water-over-mercury U-tube manometer",
           "width": 854,
           "height": 570
@@ -1850,7 +1850,7 @@
       "text": "The figure below shows the cumulative size distribution of particles of a crushed mineral. $10\\text{ kg}$ of this material is first passed through a sieve of size $400\\text{ micron}$ and then through a sieve of size $300\\text{ micron}$. The weight of mineral (in kg) that is retained on the $300\\text{ micron}$ sieve is ______.",
       "images": [
         {
-          "src": "/questions/2015/images/fig_q46.png",
+          "src": "/questions/2015/images/fig_q46.webp",
           "alt": "Cumulative particle size distribution curve",
           "width": 745,
           "height": 548
@@ -2076,7 +2076,7 @@
       "text": "Match the heat treatments for an eutectoid steel shown in the TTT diagram below (as $P$, $Q$, $R$ and $S$) with the resulting microstructures listed below:\n\n1. Fine pearlite\n2. Martensite\n3. Bainite\n4. Coarse pearlite",
       "images": [
         {
-          "src": "/questions/2015/images/fig_q53.png",
+          "src": "/questions/2015/images/fig_q53.webp",
           "alt": "TTT diagram for eutectoid steel showing cooling paths P, Q, R, S",
           "width": 849,
           "height": 718
@@ -2127,7 +2127,7 @@
       "text": "An alloy of overall composition $X_B = 0.7$ was equilibrated at temperature $T_1$. Microstructural analysis showed two phases, $\\alpha$ and $\\beta$, and that the phase fraction of $\\beta$ was $0.75$. Given that the equilibrium composition of $\\beta$ at $T_1$ is $0.9$ as shown in the phase diagram below, the maximum solubility of $B$ in $\\alpha$ (in mole fraction) at this temperature is ______.",
       "images": [
         {
-          "src": "/questions/2015/images/fig_q54.png",
+          "src": "/questions/2015/images/fig_q54.webp",
           "alt": "Binary eutectic phase diagram with alloy composition X_B = 0.7",
           "width": 620,
           "height": 486

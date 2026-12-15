@@ -140,7 +140,7 @@
       "text": "Five numbers 10, 7, 5, 4 and 2 are to be arranged in a sequence from left to right following\nthe directions given below:\n1. No two odd or even numbers are next to each other.\n2. The second number from the left is exactly half of the left-most number.\n3. The middle number is exactly twice the right-most number.\nWhich is the second number from the right?",
       "images": [
         {
-          "src": "/questions/2019/images/q04_p1_clip1.png",
+          "src": "/questions/2019/images/q04_p1_clip1.webp",
           "alt": "GATE MT 2019 Question 4 (Page 1)",
           "width": 1371,
           "height": 387
@@ -442,7 +442,7 @@
       "text": "One of the eigenvalues for the following matrix is _______________.\n[Equation / expression shown in attached figure]",
       "images": [
         {
-          "src": "/questions/2019/images/q11_p4_clip1.png",
+          "src": "/questions/2019/images/q11_p4_clip1.webp",
           "alt": "GATE MT 2019 Question 11 (Page 4)",
           "width": 1371,
           "height": 347
@@ -492,25 +492,25 @@
       "text": "The curl of vector fields shown below is not zero for _____________.",
       "images": [
         {
-          "src": "/questions/2019/images/q12_p4_1.png",
+          "src": "/questions/2019/images/q12_p4_1.webp",
           "alt": "Diagram for GATE MT 2019 Question 12",
           "width": 168,
           "height": 168
         },
         {
-          "src": "/questions/2019/images/q12_p4_2.png",
+          "src": "/questions/2019/images/q12_p4_2.webp",
           "alt": "Diagram for GATE MT 2019 Question 12",
           "width": 168,
           "height": 127
         },
         {
-          "src": "/questions/2019/images/q12_p4_3.png",
+          "src": "/questions/2019/images/q12_p4_3.webp",
           "alt": "Diagram for GATE MT 2019 Question 12",
           "width": 126,
           "height": 167
         },
         {
-          "src": "/questions/2019/images/q12_p4_4.png",
+          "src": "/questions/2019/images/q12_p4_4.webp",
           "alt": "Diagram for GATE MT 2019 Question 12",
           "width": 157,
           "height": 165
@@ -560,7 +560,7 @@
       "text": "The smallest period of function $f(x) = \\sin\\left(\\dfrac{nx}{k}\\right)$ is ______________.",
       "images": [
         {
-          "src": "/questions/2019/images/q13_p5_1.png",
+          "src": "/questions/2019/images/q13_p5_1.webp",
           "alt": "Diagram for GATE MT 2019 Question 13",
           "width": 494,
           "height": 332
@@ -694,7 +694,7 @@
       "text": "The variation of standard free energies for two oxides AO and BO with temperature are\nshown below.\nThe correct statement with reference to the above figure is ___________.",
       "images": [
         {
-          "src": "/questions/2019/images/q16_fig.png",
+          "src": "/questions/2019/images/q16_fig.webp",
           "alt": "Diagram for GATE MT 2019 Question 16",
           "width": 863,
           "height": 567
@@ -786,7 +786,7 @@
       "text": "Consider electrodeposition of copper on a copper electrode from an aqueous solution\ncontaining 0.5 × 10^{-3} mol. cm^{-3} CuSO4.\nGiven: Faraday constant, F= 96500 Coulomb per gram equivalent.\nAssume transport of reactant is rate limiting, and mass transfer coefficient is 10^{-4} cm. s^{-1}.\nThe limiting current density (in mA. cm^{-2}) is _______________.",
       "images": [
         {
-          "src": "/questions/2019/images/q18_p7_1.png",
+          "src": "/questions/2019/images/q18_p7_1.webp",
           "alt": "Diagram for GATE MT 2019 Question 18",
           "width": 506,
           "height": 313
@@ -920,7 +920,7 @@
       "text": "Coarse suspended particles are to be separated from a flowing gas in a dust catcher. All\nfactors remaining same, maximum gas-solid separation is expected from the dust catcher\n_____________ shown below.",
       "images": [
         {
-          "src": "/questions/2019/images/q21_fig.png",
+          "src": "/questions/2019/images/q21_fig.webp",
           "alt": "Diagram for GATE MT 2019 Question 21",
           "width": 1278,
           "height": 795
@@ -970,7 +970,7 @@
       "text": "The Boudouard (or, carbon gasification) reaction is_____________________.",
       "images": [
         {
-          "src": "/questions/2019/images/q22_p8_clip1.png",
+          "src": "/questions/2019/images/q22_p8_clip1.webp",
           "alt": "GATE MT 2019 Question 22 (Page 8)",
           "width": 1371,
           "height": 527
@@ -1272,25 +1272,25 @@
       "text": "The length of internal cracks in two samples of the same glass is measured to be\n𝜎1\n𝜎2) of the fracture strength of the two samples\nc1 = 0.5 mm and c2 = 2 mm. The ratio (\nis ________________.",
       "images": [
         {
-          "src": "/questions/2019/images/q29_p10_1.png",
+          "src": "/questions/2019/images/q29_p10_1.webp",
           "alt": "Diagram for GATE MT 2019 Question 29",
           "width": 300,
           "height": 124
         },
         {
-          "src": "/questions/2019/images/q29_p10_2.png",
+          "src": "/questions/2019/images/q29_p10_2.webp",
           "alt": "Diagram for GATE MT 2019 Question 29",
           "width": 300,
           "height": 126
         },
         {
-          "src": "/questions/2019/images/q29_p10_3.png",
+          "src": "/questions/2019/images/q29_p10_3.webp",
           "alt": "Diagram for GATE MT 2019 Question 29",
           "width": 301,
           "height": 146
         },
         {
-          "src": "/questions/2019/images/q29_p10_4.png",
+          "src": "/questions/2019/images/q29_p10_4.webp",
           "alt": "Diagram for GATE MT 2019 Question 29",
           "width": 301,
           "height": 146
@@ -1835,13 +1835,13 @@
       "text": "The correct Mohr’s circle construction for the stress state given below is ______________.",
       "images": [
         {
-          "src": "/questions/2019/images/q43_fig1.png",
+          "src": "/questions/2019/images/q43_fig1.webp",
           "alt": "Figure 1 for GATE MT 2019 Question 43",
           "width": 681,
           "height": 603
         },
         {
-          "src": "/questions/2019/images/q43_fig2.png",
+          "src": "/questions/2019/images/q43_fig2.webp",
           "alt": "Figure 2 for GATE MT 2019 Question 43",
           "width": 1446,
           "height": 1204
@@ -1933,7 +1933,7 @@
       "text": "The equilibrium constant for the following reaction at $300\\text{ K}$ is ____________.\n\n$$\\text{C (graphite)} + 2\\text{H}_2\\text{(g)} \\rightarrow \\text{CH}_4\\text{(g)}$$\n\nGiven: At $300\\text{ K}$, $\\Delta H^\\circ = -74,900\\text{ J}\\cdot\\text{mol}^{-1}$; $\\Delta S^\\circ = -80\\text{ J}\\cdot\\text{mol}^{-1}\\cdot\\text{K}^{-1}$; $R = 8.314\\text{ J}\\cdot\\text{mol}^{-1}\\text{K}^{-1}$.",
       "images": [
         {
-          "src": "/questions/2019/images/q45_p17_clip1.png",
+          "src": "/questions/2019/images/q45_p17_clip1.webp",
           "alt": "GATE MT 2019 Question 45 (Page 17)",
           "width": 1371,
           "height": 590
@@ -1983,7 +1983,7 @@
       "text": "A 50 cm long rod is placed against a vertical wall such that the bottom of the rod is 30 cm\naway from the wall. If the bottom of the rod is pulled horizontally away from the wall at\n4 cm. s^{-1}, the top of the rod starts sliding down the wall with an instantaneous velocity\n(in cm. s^{-1}, rounded off to two decimal places) of magnitude _______________.\nGATE 2019                                                                                                                                                                                     Metallurgical Engineering",
       "images": [
         {
-          "src": "/questions/2019/images/q46_p18_1.png",
+          "src": "/questions/2019/images/q46_p18_1.webp",
           "alt": "Diagram for GATE MT 2019 Question 46",
           "width": 388,
           "height": 408
@@ -2041,7 +2041,7 @@
       "text": "Numerical value of work done (rounded off to the nearest integer) by a position-\ndependent force\n[Equation / expression shown in attached figure]\n(where ˆi and ˆj are unit vectors) along the path,\n[Equation / expression shown in attached figure]\n, from (0,0) to (2,2) in the xy plane is _______________.",
       "images": [
         {
-          "src": "/questions/2019/images/q48_fig.png",
+          "src": "/questions/2019/images/q48_fig.webp",
           "alt": "Diagram for GATE MT 2019 Question 48",
           "width": 913,
           "height": 935
@@ -2174,7 +2174,7 @@
       "text": "Equilibrium concentration of dissolved nitrogen (in $\\text{wt.}\\%$, rounded off to **three** decimal places) in pure liquid iron, exposed to atmospheric air at $1873\\text{ K}$, is ___________.\n\n**Given:** Sieverts’ law constant as a function of temperature ($T$; in Kelvin) is\n\n$$\\log_{10} K_{[\\text{N}]} = \\left[-\\frac{518}{T} - 1.063\\right], \\quad \\text{where } K_{[\\text{N}]} \\text{ has the dimension of } \\text{atm}^{-1/2}.$$\n\nAssume $[h_{\\text{N}}] = [\\text{wt.}\\%\\ \\text{N}]$, where $[h_{\\text{N}}]$ is the activity of nitrogen with respect to $1\\text{ wt.}\\%$ Henrian standard state.",
       "images": [
         {
-          "src": "/questions/2019/images/q53_p20_clip1.png",
+          "src": "/questions/2019/images/q53_p20_clip1.webp",
           "alt": "GATE MT 2019 Question 53 (Page 20)",
           "width": 1371,
           "height": 601
@@ -2282,7 +2282,7 @@
       "text": "Cold working of iron leads to increase in dislocation density from 10^{10} to 10^{15} m^{-2}. The\nassociated stored energy (in 𝑴𝑱. 𝒎^{-𝟑}, rounded off to one decimal place) is\n________________.\nGiven: Shear modulus of iron = 82 GPa, Burger’s vector,\n[Equation / expression shown in attached figure]\na0 = 0.2856 nm.\nGATE 2019                                                                                                                                                                                     Metallurgical Engineering",
       "images": [
         {
-          "src": "/questions/2019/images/q57_p21_clip1.png",
+          "src": "/questions/2019/images/q57_p21_clip1.webp",
           "alt": "GATE MT 2019 Question 57 (Page 21)",
           "width": 1371,
           "height": 544
@@ -2340,7 +2340,7 @@
       "text": "A material, made up of alternating layers of metals A and B, is loaded as shown below. If\nthe volume % of B is 25%, the elastic modulus (in GPa, rounded off to one decimal place)\nof the material is __________________.\nGiven: Elastic moduli of A and B are 200 GPa and 100 GPa, respectively.\nGATE 2019                                                                                                                                                                                     Metallurgical Engineering",
       "images": [
         {
-          "src": "/questions/2019/images/q59_fig.png",
+          "src": "/questions/2019/images/q59_fig.webp",
           "alt": "Diagram for GATE MT 2019 Question 59",
           "width": 965,
           "height": 598
@@ -2373,7 +2373,7 @@
       "text": "The S-N curve for a steel is shown below. If the stress ratio, (𝜎min/𝜎max) = -0.8, the\nmaximum stress (in MPa, rounded off to the nearest integer) that the steel can withstand for\ninfinite fatigue life is ____________.",
       "images": [
         {
-          "src": "/questions/2019/images/q60_fig.png",
+          "src": "/questions/2019/images/q60_fig.webp",
           "alt": "Diagram for GATE MT 2019 Question 60",
           "width": 1266,
           "height": 813
@@ -2406,7 +2406,7 @@
       "text": "True stress - true strain behavior of a metal is given by the flow curve equation\n[Equation / expression shown in attached figure]\n, where σ is in MPa. The true stress at necking (in MPa, rounded off to the\nnearest integer) is ___________________.",
       "images": [
         {
-          "src": "/questions/2019/images/q61_p23_clip1.png",
+          "src": "/questions/2019/images/q61_p23_clip1.webp",
           "alt": "GATE MT 2019 Question 61 (Page 23)",
           "width": 1371,
           "height": 368
@@ -2439,7 +2439,7 @@
       "text": "In sand-mold casting of a metal, it takes 180 seconds for complete solidification of a\n27 cm^{3} cube-shaped casting. All other parameters remaining constant, the total\nsolidification time (in seconds, rounded off to one decimal place) for a cylinder-shaped\n[radius = 1 cm and height = 6 cm] casting of the same metal, is___________________.\nGATE 2019                                                                                                                                                                                     Metallurgical Engineering",
       "images": [
         {
-          "src": "/questions/2019/images/q62_p24_1.png",
+          "src": "/questions/2019/images/q62_p24_1.webp",
           "alt": "Diagram for GATE MT 2019 Question 62",
           "width": 372,
           "height": 401

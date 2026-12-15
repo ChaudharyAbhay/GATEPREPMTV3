@@ -56,7 +56,7 @@
       "text": "Choose the most appropriate word from the options given below to complete the following\nsentence.\nOne of his biggest ______ was his ability to forgive.",
       "images": [
         {
-          "src": "/questions/2014/images/q02_p5_clip1.png",
+          "src": "/questions/2014/images/q02_p5_clip1.webp",
           "alt": "GATE MT 2014 Question 2 (Page 5)",
           "width": 1371,
           "height": 203
@@ -258,7 +258,7 @@
       "text": "Anuj, Bhola, Chandan, Dilip, Eswar and Faisal live on different floors in a six-storeyed building\n(the ground floor is numbered 1, the floor above it 2, and so on). Anuj lives on an even-numbered\nfloor. Bhola does not live on an odd numbered floor. Chandan does not live on any of the floors\nbelow Faisal’s floor. Dilip does not live on floor number 2. Eswar does not live on a floor\nimmediately above or immediately below Bhola. Faisal lives three floors above Dilip. Which of the\nfollowing floor-person combinations is correct?\nAnuj\nBhola\nChandan\nDilip\nEswar\nFaisal",
       "images": [
         {
-          "src": "/questions/2014/images/q07_p6_1.png",
+          "src": "/questions/2014/images/q07_p6_1.webp",
           "alt": "Diagram for GATE MT 2014 Question 7",
           "width": 643,
           "height": 386
@@ -376,7 +376,7 @@
       "text": "The monthly rainfall chart based on 50 years of rainfall in Agra is shown in the following figure.\nWhich of the following are true? (k percentile is the value such that k percent of the data fall below\nthat value)\n(i) On average, it rains more in July than in December\n(ii) Every year, the amount of rainfall in August is more than that in January\n(iii) July rainfall can be estimated with better confidence than February rainfall\n(iv) In August, there is at least 500 mm of rainfall",
       "images": [
         {
-          "src": "/questions/2014/images/q10_rainfall.png",
+          "src": "/questions/2014/images/q10_rainfall.webp",
           "alt": "Monthly rainfall chart for Agra showing Average, 5 percentile, and 95 percentile",
           "width": 667,
           "height": 410
@@ -510,7 +510,7 @@
       "text": "Which one of the following plots relating shear stress with strain rate represents Newtonian\nbehaviour of a fluid?",
       "images": [
         {
-          "src": "/questions/2014/images/q13_p7_1.png",
+          "src": "/questions/2014/images/q13_p7_1.webp",
           "alt": "Diagram for GATE MT 2014 Question 13",
           "width": 479,
           "height": 371
@@ -1335,7 +1335,7 @@
       "text": "If a vector aa⃗ is defined as gradient of a scalar field 𝜑𝜑 such that aa⃗= ∇⃗φ , then which one of the\nfollowing is equal to the curl of aa⃗ ?",
       "images": [
         {
-          "src": "/questions/2014/images/q34_p10_clip1.png",
+          "src": "/questions/2014/images/q34_p10_clip1.webp",
           "alt": "GATE MT 2014 Question 34 (Page 10)",
           "width": 1371,
           "height": 209
@@ -1494,7 +1494,7 @@
       "text": "If rr⃗ is a position vector relative to the origin in three dimensional space, then ∇⃗∙r⃗ is",
       "images": [
         {
-          "src": "/questions/2014/images/q38_p10_clip1.png",
+          "src": "/questions/2014/images/q38_p10_clip1.webp",
           "alt": "GATE MT 2014 Question 38 (Page 10)",
           "width": 1371,
           "height": 172
@@ -1611,7 +1611,7 @@
       "text": "Dissociation of a dislocation into two partials in an FCC metal is given by the following equation.\n[Equation / expression shown in attached figure]\nOn which plane do these two partial dislocations lie?",
       "images": [
         {
-          "src": "/questions/2014/images/q41_p11_clip1.png",
+          "src": "/questions/2014/images/q41_p11_clip1.webp",
           "alt": "GATE MT 2014 Question 41 (Page 11)",
           "width": 1371,
           "height": 247
@@ -1795,7 +1795,7 @@
       "text": "What is the hydrostatic stress for the state of stress represented by σij given below? _______\n[Equation / expression shown in attached figure]",
       "images": [
         {
-          "src": "/questions/2014/images/q46_p12_clip1.png",
+          "src": "/questions/2014/images/q46_p12_clip1.webp",
           "alt": "GATE MT 2014 Question 46 (Page 12)",
           "width": 1371,
           "height": 229
@@ -1974,7 +1974,7 @@
       "text": "Match the following strengthening methods (Group I) in metallic alloys with typical mechanisms\nresponsible (Group II) for them.\n\nGroup I | Group II\n(P) Grain size strengthening | (1) Orowan looping\n(Q) Work hardening | (2) Suzuki interaction\n(R) Dispersion strengthening | (3) Lomer-Cottrell barrier\n(S) Solid solution hardening | (4) Dislocation pileup at grain boundaries",
       "images": [
         {
-          "src": "/questions/2014/images/q52_p13_1.png",
+          "src": "/questions/2014/images/q52_p13_1.webp",
           "alt": "Diagram for GATE MT 2014 Question 52",
           "width": 537,
           "height": 319
@@ -2108,7 +2108,7 @@
       "text": "Consider a steady state heat flux across a rectangular slab composed of two layers of equal width as\nshown in the figure below. The thermal conductivities are in the ratio of\nexperiences a temperature drop (TT1 -TT2) of 50 K, what is the temperature drop (TT2 -TT3), in K,\nacross the second layer? _______",
       "images": [
         {
-          "src": "/questions/2014/images/q55_p13_clip1.png",
+          "src": "/questions/2014/images/q55_p13_clip1.webp",
           "alt": "GATE MT 2014 Question 55 (Page 13)",
           "width": 1371,
           "height": 562
@@ -2360,7 +2360,7 @@
       "text": "The following power series PP(xx) will converge absolutely if |xx| is less than:\n∞\nPP(xx) = 4^{nn}xx^{nn}\nnn=0",
       "images": [
         {
-          "src": "/questions/2014/images/q62_p14_clip1.png",
+          "src": "/questions/2014/images/q62_p14_clip1.webp",
           "alt": "GATE MT 2014 Question 62 (Page 14)",
           "width": 1371,
           "height": 256
