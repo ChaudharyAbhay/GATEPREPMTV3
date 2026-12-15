@@ -4,6 +4,73 @@ import React from "react";
 import Link from "next/link";
 import Image from "next/image";
 import { usePathname } from "next/navigation";
+import { GitCommitHorizontal } from "lucide-react";
+
+const LAST_PATCH_SHA = process.env.NEXT_PUBLIC_LAST_PATCH_SHA ?? "";
+const LAST_PATCH_MSG = process.env.NEXT_PUBLIC_LAST_PATCH_MSG ?? "";
+const LAST_PATCH_DATE = process.env.NEXT_PUBLIC_LAST_PATCH_DATE ?? "";
+
+function formatPatchDate(iso: string): string | null {
+  if (!iso) return null;
+  const parsed = new Date(iso);
+  if (Number.isNaN(parsed.getTime())) return null;
+  return new Intl.DateTimeFormat("en-US", {
+    month: "short",
+    day: "numeric",
+    year: "numeric",
+    timeZone: "Asia/Kolkata",
+  }).format(parsed);
+}
+
+function LastPatchBadge({ compact = false }: { compact?: boolean }) {
+  if (!LAST_PATCH_SHA && !LAST_PATCH_MSG) return null;
+  const dateLabel = formatPatchDate(LAST_PATCH_DATE);
+  const commitUrl = LAST_PATCH_SHA
+    ? `https://github.com/ChaudharyAbhay/GATEPREPMTV3/commit/${LAST_PATCH_SHA}`
+    : null;
+
+  return (
+    <div
+      className={
+        compact
+          ? "flex flex-wrap items-center gap-1.5 text-[11px] text-muted-foreground"
+          : "flex flex-wrap items-center gap-x-2 gap-y-1 text-[11px] text-muted-foreground sm:justify-end"
+      }
+    >
+      <span className="inline-flex items-center gap-1 text-muted-foreground/80">
+        <GitCommitHorizontal className="h-3.5 w-3.5 text-primary/80" />
+        <span>Last Patch:</span>
+      </span>
+      {commitUrl && (
+        <a
+          href={commitUrl}
+          target="_blank"
+          rel="noopener noreferrer"
+          className="rounded border border-border bg-muted/60 px-1.5 py-0.5 font-mono text-[10px] font-medium text-foreground transition-colors hover:border-primary/50 hover:text-primary"
+          title={LAST_PATCH_MSG || `Commit ${LAST_PATCH_SHA}`}
+        >
+          {LAST_PATCH_SHA}
+        </a>
+      )}
+      {!compact && LAST_PATCH_MSG && (
+        <span
+          className="max-w-[260px] truncate text-muted-foreground sm:max-w-[320px]"
+          title={LAST_PATCH_MSG}
+        >
+          {LAST_PATCH_MSG}
+        </span>
+      )}
+      {dateLabel && (
+        <>
+          <span aria-hidden="true" className="text-border">
+            ·
+          </span>
+          <span>{dateLabel}</span>
+        </>
+      )}
+    </div>
+  );
+}
 
 const FOOTER_COLUMNS = [
   {
@@ -159,9 +226,10 @@ function LandingFooter() {
               </span>
               <span>
                 Contributor:{" "}
-                <span className="font-medium text-foreground">Arpit Singh</span>
+                <span className="font-medium text-foreground">Arpit Mishra</span>
               </span>
             </p>
+            <LastPatchBadge />
           </div>
         </div>
       </div>
@@ -199,8 +267,9 @@ export function Footer() {
               Creator:{" "}
               <span className="font-medium text-foreground">Abhay Singh</span>{" "}
               · Contributor:{" "}
-              <span className="font-medium text-foreground">Arpit Singh</span>
+              <span className="font-medium text-foreground">Arpit Mishra</span>
             </p>
+            <LastPatchBadge compact />
           </div>
         </div>
 

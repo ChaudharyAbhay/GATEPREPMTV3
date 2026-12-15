@@ -456,7 +456,7 @@ export function buildScorecardPdfBytes(
   // Bottom Footer (two clean non-overlapping lines)
   c.line(MARGIN_X, 46, PAGE_W - MARGIN_X, 46, borderCol, 0.75);
   c.text(
-    "Generated locally in browser by GATEPrepMT | Creator: Abhay Singh | Contributor: Arpit Singh",
+    "Generated locally in browser by GATEPrepMT | Creator: Abhay Singh | Contributor: Arpit Mishra",
     MARGIN_X,
     31,
     8,
