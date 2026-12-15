@@ -6,9 +6,11 @@ import { Command } from "cmdk";
 import {
   BookOpen,
   ClipboardList,
+  Compass,
   FileText,
   MonitorCheck,
   Search,
+  Sigma,
   User,
 } from "lucide-react";
 import { Dialog, DialogContent, DialogTitle } from "@/components/ui/dialog";
@@ -111,6 +113,20 @@ export function CommandPalette({ open, onOpenChange }: CommandPaletteProps) {
               >
                 <ClipboardList className="h-4 w-4 text-primary" />
                 Mock Tests
+              </Command.Item>
+              <Command.Item
+                onSelect={() => navigate("/study")}
+                className="flex cursor-pointer items-center gap-2 rounded-md px-2.5 py-2 text-sm text-foreground aria-selected:bg-accent aria-selected:text-accent-foreground"
+              >
+                <Compass className="h-4 w-4 text-primary" />
+                Study Hub (Formulas, Diagrams &amp; Flashcards)
+              </Command.Item>
+              <Command.Item
+                onSelect={() => navigate("/study/formulas")}
+                className="flex cursor-pointer items-center gap-2 rounded-md px-2.5 py-2 text-sm text-foreground aria-selected:bg-accent aria-selected:text-accent-foreground"
+              >
+                <Sigma className="h-4 w-4 text-primary" />
+                GATE MT Formula Vault
               </Command.Item>
               <Command.Item
                 onSelect={() => navigate("/profile")}

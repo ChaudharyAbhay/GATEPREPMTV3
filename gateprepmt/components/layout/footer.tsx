@@ -106,6 +106,7 @@ const FOOTER_COLUMNS = [
   {
     title: "Platform",
     items: [
+      { label: "Study Hub", href: "/study" },
       { label: "Student Profile", href: "/profile" },
       {
         label: "Bookmarked PYQs",

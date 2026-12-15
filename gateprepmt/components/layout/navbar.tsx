@@ -38,10 +38,11 @@ const NAV_LINKS = [
   { href: "/papers", label: "Previous Year Papers" },
   { href: "/questions", label: "Previous Year Questions" },
   { href: "/mock-tests", label: "Mock Tests" },
+  { href: "/study", label: "Study" },
 ];
 
 const THEME_EVENT = "gate-mt-theme-change";
-type ThemePalette = "forge" | "classic";
+type ThemePalette = "forge" | "classic" | "obsidian";
 
 function subscribeTheme(callback: () => void) {
   window.addEventListener("storage", callback);
@@ -57,9 +58,9 @@ function getDarkSnapshot(): boolean {
 }
 
 function getPaletteSnapshot(): ThemePalette {
-  return window.localStorage.getItem("gate_mt_palette") === "classic"
-    ? "classic"
-    : "forge";
+  const saved = window.localStorage.getItem("gate_mt_palette");
+  if (saved === "classic" || saved === "obsidian") return saved;
+  return "forge";
 }
 
 export function Navbar() {
@@ -83,6 +84,10 @@ export function Navbar() {
     document.documentElement.classList.toggle(
       "theme-classic",
       palette === "classic"
+    );
+    document.documentElement.classList.toggle(
+      "theme-obsidian",
+      palette === "obsidian"
     );
   }, [dark, palette]);
 
@@ -116,6 +121,10 @@ export function Navbar() {
   const setDarkMode = (nextDark: boolean) => {
     window.localStorage.setItem("gate_mt_theme", nextDark ? "dark" : "light");
     document.documentElement.classList.toggle("dark", nextDark);
+    if (!nextDark && palette === "obsidian") {
+      window.localStorage.setItem("gate_mt_palette", "forge");
+      document.documentElement.classList.remove("theme-obsidian");
+    }
     window.dispatchEvent(new Event(THEME_EVENT));
   };
 
@@ -125,6 +134,14 @@ export function Navbar() {
       "theme-classic",
       nextPalette === "classic"
     );
+    document.documentElement.classList.toggle(
+      "theme-obsidian",
+      nextPalette === "obsidian"
+    );
+    if (nextPalette === "obsidian") {
+      window.localStorage.setItem("gate_mt_theme", "dark");
+      document.documentElement.classList.add("dark");
+    }
     window.dispatchEvent(new Event(THEME_EVENT));
   };
 
@@ -257,6 +274,13 @@ export function Navbar() {
                   <span className="h-3 w-3 rounded-full bg-blue-600 ring-1 ring-border" />
                   <span className="flex-1">Classic Slate</span>
                   {palette === "classic" && (
+                    <Check className="h-3.5 w-3.5 text-primary" />
+                  )}
+                </DropdownMenuItem>
+                <DropdownMenuItem onClick={() => setThemePalette("obsidian")}>
+                  <span className="h-3 w-3 rounded-full bg-black ring-1 ring-white/40" />
+                  <span className="flex-1">Obsidian Glass</span>
+                  {palette === "obsidian" && (
                     <Check className="h-3.5 w-3.5 text-primary" />
                   )}
                 </DropdownMenuItem>

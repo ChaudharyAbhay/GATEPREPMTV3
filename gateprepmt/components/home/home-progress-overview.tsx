@@ -113,44 +113,26 @@ export function HomeProgressOverview({
 
   return (
     <section aria-label="Subject-wise question progress" className="space-y-4">
-      <div className="flex flex-col gap-2 sm:flex-row sm:items-end sm:justify-between">
-        <div>
-          <h2 className="text-lg font-semibold tracking-tight text-foreground sm:text-xl">
-            Subject-Wise Question Progress
-          </h2>
-          <p className="text-xs text-muted-foreground sm:text-sm">
-            Track which PYQs you have completed across each subject. Click any subject to continue practicing.
-          </p>
-        </div>
-
-        <Button asChild variant="ghost" size="sm" className="self-start sm:self-auto">
-          <Link href="/questions?subject=all">
-            View All Questions
-            <ArrowRight className="h-4 w-4" />
-          </Link>
-        </Button>
-      </div>
-
       <StreakWidget mode="compact" />
 
       <Card className="shadow-xs">
-        <CardContent className="pt-5 space-y-5">
-          <div className="flex flex-wrap items-center justify-between gap-4 border-b border-border pb-4">
-            <div className="flex items-center gap-4">
-              <ProgressRing value={summary.pct} size={58} strokeWidth={5} />
-              <div className="space-y-1">
+        <CardContent className="space-y-4 pt-5">
+          <div className="flex flex-wrap items-center justify-between gap-3 border-b border-border pb-3.5">
+            <div className="flex items-center gap-3.5">
+              <ProgressRing value={summary.pct} size={50} strokeWidth={5} />
+              <div className="space-y-0.5">
                 <div className="flex flex-wrap items-center gap-2 text-sm">
                   <span className="inline-flex items-center gap-1.5 font-semibold text-foreground">
                     <Layers className="h-4 w-4 text-primary" />
-                    Overall Completion
+                    PYQ Mastery
                   </span>
-                  <Badge variant="secondary" className="font-mono">
-                    {summary.attempted} / {summary.total} PYQs
+                  <Badge variant="secondary" className="font-mono text-[11px]">
+                    {summary.attempted} / {summary.total}
                   </Badge>
                   {summary.accuracy !== null && (
-                    <Badge variant="success" className="font-mono gap-1">
+                    <Badge variant="success" className="gap-1 font-mono text-[11px]">
                       <CheckCircle2 className="h-3 w-3" />
-                      {summary.accuracy}% Accuracy
+                      {summary.accuracy}% acc
                     </Badge>
                   )}
                 </div>
@@ -160,44 +142,37 @@ export function HomeProgressOverview({
                 </p>
               </div>
             </div>
+
+            <Button asChild variant="ghost" size="sm">
+              <Link href="/questions?subject=all">
+                All Questions
+                <ArrowRight className="h-4 w-4" />
+              </Link>
+            </Button>
           </div>
 
-          <div className="grid grid-cols-1 gap-3 sm:grid-cols-2 lg:grid-cols-4">
+          <div className="grid grid-cols-2 gap-2.5 sm:grid-cols-4">
             {summary.subjects.map((sub) => {
               const style = getSubjectStyle(sub.name);
               return (
                 <Link
                   key={sub.name}
                   href={`/questions?subject=${encodeURIComponent(sub.name)}`}
-                  className="group rounded-lg border border-border bg-background p-3.5 transition-all duration-150 hover:-translate-y-0.5 hover:border-primary/60 hover:shadow-sm"
+                  className="group rounded-lg border border-border bg-background/70 p-3 transition-colors hover:border-primary/60"
                 >
                   <div className="flex items-start justify-between gap-2">
-                    <p className="text-xs font-semibold leading-snug text-foreground group-hover:text-primary transition-colors line-clamp-2">
+                    <p className="line-clamp-1 text-xs font-medium text-foreground transition-colors group-hover:text-primary">
                       {sub.name}
                     </p>
-                    <span className="font-mono text-xs font-semibold text-muted-foreground shrink-0">
+                    <span className="shrink-0 font-mono text-[11px] font-semibold text-muted-foreground">
                       {sub.pct}%
                     </span>
                   </div>
-                  <div className="mt-2.5 h-1.5 w-full overflow-hidden rounded-full bg-secondary">
+                  <div className="mt-2 h-1.5 w-full overflow-hidden rounded-full bg-secondary">
                     <div
                       className={cn("h-full transition-all duration-300", style.barClass)}
                       style={{ width: `${sub.pct}%` }}
                     />
-                  </div>
-                  <div className="mt-2 flex items-center justify-between text-[11px] text-muted-foreground">
-                    <span className="font-mono">
-                      {sub.attempted}/{sub.total} done
-                    </span>
-                    {sub.correct > 0 ? (
-                      <span className="text-emerald-600 dark:text-emerald-400 font-medium">
-                        {sub.correct} solved
-                      </span>
-                    ) : (
-                      <span className="text-primary opacity-0 group-hover:opacity-100 transition-opacity">
-                        Practice →
-                      </span>
-                    )}
                   </div>
                 </Link>
               );
