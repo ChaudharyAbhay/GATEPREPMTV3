@@ -3,8 +3,11 @@
 import React, { useState } from "react";
 import {
   Bookmark,
+  Calculator,
   Check,
   CheckCircle2,
+  ChevronLeft,
+  ChevronRight,
   Eye,
   EyeOff,
   HelpCircle,
@@ -47,6 +50,15 @@ interface QuestionCardProps {
   question: Question;
   progressRecord?: QuestionProgressRecord;
   bookmarked?: boolean;
+  onOpenCalculator?: () => void;
+  fontSize?: "sm" | "base" | "lg";
+  questionOrderLabel?: string;
+  isActiveCard?: boolean;
+  onActivate?: () => void;
+  onPrevious?: () => void;
+  onNext?: () => void;
+  canGoPrevious?: boolean;
+  canGoNext?: boolean;
 }
 
 const DEFAULT_SCHEME: PaperMarkingScheme = {
@@ -68,10 +80,26 @@ function formatAnswerLabel(question: Question): string {
   return r.min === r.max ? String(r.min) : `${r.min} to ${r.max}`;
 }
 
+function formatNegativeLabel(question: Question): string {
+  if (question.type === "MCQ") {
+    return question.marks >= 2 ? "-0.67 neg" : "-0.33 neg";
+  }
+  return "0 neg";
+}
+
 export function QuestionCard({
   question,
   progressRecord,
   bookmarked = false,
+  onOpenCalculator,
+  fontSize = "base",
+  questionOrderLabel,
+  isActiveCard = false,
+  onActivate,
+  onPrevious,
+  onNext,
+  canGoPrevious = false,
+  canGoNext = false,
 }: QuestionCardProps) {
   const [response, setResponse] = useState<UserResponseValue | undefined>(
     undefined
@@ -126,22 +154,33 @@ export function QuestionCard({
 
   return (
     <Card
-      className={
-        progressRecord
-          ? "border-l-4 border-l-primary/70 transition-colors"
-          : undefined
-      }
+      data-pyq-card={question.id}
+      onMouseDown={onActivate}
+      onFocusCapture={onActivate}
+      className={cn(
+        "transition-all",
+        progressRecord && "border-l-4 border-l-primary/70",
+        isActiveCard && "ring-1 ring-primary/45 border-primary/50"
+      )}
     >
       <CardHeader className="border-b border-border bg-muted/30 px-5 py-3.5">
         <div className="flex flex-wrap items-center justify-between gap-2">
           <div className="flex flex-wrap items-center gap-2">
+            {questionOrderLabel && (
+              <Badge variant="outline" className="font-mono text-[11px]">
+                {questionOrderLabel}
+              </Badge>
+            )}
             <span className="font-mono text-xs font-semibold text-foreground">
               {question.id}
             </span>
             <Badge variant="outline">GATE {question.year}</Badge>
             <Badge variant="info">{question.type}</Badge>
             <Badge variant="success">
-              {question.marks} Mark{question.marks > 1 ? "s" : ""}
+              +{question.marks} Mark{question.marks > 1 ? "s" : ""}
+            </Badge>
+            <Badge variant="outline" className="font-mono text-[11px] text-muted-foreground">
+              {formatNegativeLabel(question)}
             </Badge>
             {progressRecord && (
               <Badge
@@ -173,8 +212,21 @@ export function QuestionCard({
             <Badge variant="outline" className="text-muted-foreground">
               {question.topic}
             </Badge>
+            {onOpenCalculator && (
+              <button
+                type="button"
+                onClick={onOpenCalculator}
+                aria-label="Open GATE scientific calculator"
+                title="Open GATE Scientific Calculator"
+                className="inline-flex h-7 items-center gap-1 rounded-md border border-border/70 bg-background/70 px-2 text-[11px] font-medium text-foreground transition-colors hover:border-primary/50 hover:bg-accent cursor-pointer"
+              >
+                <Calculator className="h-3.5 w-3.5 text-primary" />
+                <span className="hidden sm:inline">Calc</span>
+              </button>
+            )}
             <button
               type="button"
+              data-pyq-bookmark={question.id}
               onClick={handleToggleBookmark}
               aria-label={bookmarked ? "Remove bookmark" : "Bookmark question"}
               title={bookmarked ? "Bookmarked for revision" : "Bookmark for revision"}
@@ -201,7 +253,13 @@ export function QuestionCard({
                 question.content.text ||
                 `Question text pending verification (PDF Page ${question.source?.page ?? "?"}).`
               }
-              className="text-sm sm:text-base"
+              className={
+                fontSize === "sm"
+                  ? "text-sm leading-relaxed"
+                  : fontSize === "lg"
+                    ? "text-base sm:text-lg leading-relaxed"
+                    : "text-sm sm:text-base leading-relaxed"
+              }
             />
           )}
 
@@ -260,6 +318,7 @@ export function QuestionCard({
             <Button
               type="button"
               size="sm"
+              data-pyq-reveal={question.id}
               variant={revealed ? "secondary" : "default"}
               onClick={handleToggleReveal}
             >
@@ -279,6 +338,7 @@ export function QuestionCard({
             <Button
               type="button"
               size="sm"
+              data-pyq-done={question.id}
               variant={progressRecord ? "secondary" : "outline"}
               onClick={handleToggleDone}
             >
@@ -299,26 +359,57 @@ export function QuestionCard({
             )}
           </div>
 
-          {evaluation && (
-            <div className="flex items-center gap-1.5 text-xs font-medium">
-              {evaluation.status === "correct" ? (
-                <span className="inline-flex items-center gap-1 text-emerald-600 dark:text-emerald-400">
-                  <CheckCircle2 className="h-4 w-4" />
-                  Correct
-                </span>
-              ) : evaluation.status === "incorrect" ? (
-                <span className="inline-flex items-center gap-1 text-red-600 dark:text-red-400">
-                  <XCircle className="h-4 w-4" />
-                  Incorrect
-                </span>
-              ) : evaluation.status === "unverified" ? (
-                <span className="inline-flex items-center gap-1 text-amber-600 dark:text-amber-400">
-                  <HelpCircle className="h-4 w-4" />
-                  Key Unavailable
-                </span>
-              ) : null}
-            </div>
-          )}
+          <div className="flex flex-wrap items-center gap-2">
+            {evaluation && (
+              <div className="flex items-center gap-1.5 text-xs font-medium">
+                {evaluation.status === "correct" ? (
+                  <span className="inline-flex items-center gap-1 text-emerald-600 dark:text-emerald-400">
+                    <CheckCircle2 className="h-4 w-4" />
+                    Correct
+                  </span>
+                ) : evaluation.status === "incorrect" ? (
+                  <span className="inline-flex items-center gap-1 text-red-600 dark:text-red-400">
+                    <XCircle className="h-4 w-4" />
+                    Incorrect
+                  </span>
+                ) : evaluation.status === "unverified" ? (
+                  <span className="inline-flex items-center gap-1 text-amber-600 dark:text-amber-400">
+                    <HelpCircle className="h-4 w-4" />
+                    Key Unavailable
+                  </span>
+                ) : null}
+              </div>
+            )}
+
+            {(onPrevious || onNext) && (
+              <div className="flex items-center gap-1.5">
+                {onPrevious && (
+                  <Button
+                    type="button"
+                    size="sm"
+                    variant="outline"
+                    disabled={!canGoPrevious}
+                    onClick={onPrevious}
+                  >
+                    <ChevronLeft className="h-3.5 w-3.5" />
+                    Prev
+                  </Button>
+                )}
+                {onNext && (
+                  <Button
+                    type="button"
+                    size="sm"
+                    variant="success"
+                    disabled={!canGoNext}
+                    onClick={onNext}
+                  >
+                    Next
+                    <ChevronRight className="h-3.5 w-3.5" />
+                  </Button>
+                )}
+              </div>
+            )}
+          </div>
         </div>
 
         {revealed && (

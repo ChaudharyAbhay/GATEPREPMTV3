@@ -1,13 +1,27 @@
 "use client";
 
-import React, { useMemo, useState } from "react";
+import React, { useCallback, useEffect, useMemo, useState } from "react";
 import Link from "next/link";
 import { useSearchParams, useRouter } from "next/navigation";
-import { ArrowLeft, Bookmark, Trash2, X } from "lucide-react";
+import {
+  ArrowLeft,
+  Bookmark,
+  Calculator,
+  Focus,
+  List,
+  Pause,
+  Play,
+  RotateCcw,
+  Timer,
+  Trash2,
+  X,
+} from "lucide-react";
 import { toast } from "sonner";
 import { Button } from "@/components/ui/button";
 import { Badge } from "@/components/ui/badge";
 import { BackToTop } from "@/components/ui/back-to-top";
+import { ScientificCalculator } from "@/components/cbt/scientific-calculator";
+import { cn } from "@/lib/utils";
 import { Progress } from "@/components/ui/progress";
 import { ProgressRing } from "@/components/ui/progress-ring";
 import {
@@ -93,6 +107,12 @@ const SUBJECT_ORDER = [
 
 const PAGE_SIZE = 15;
 
+function formatStopwatch(sec: number): string {
+  const m = Math.floor(sec / 60);
+  const s = sec % 60;
+  return `${String(m).padStart(2, "0")}:${String(s).padStart(2, "0")}`;
+}
+
 export function QuestionBankClient({ questions }: QuestionBankClientProps) {
   const searchParams = useSearchParams();
   const router = useRouter();
@@ -135,6 +155,12 @@ export function QuestionBankClient({ questions }: QuestionBankClientProps) {
     progress: initialUrlProgress,
   }));
   const [visibleCount, setVisibleCount] = useState(PAGE_SIZE);
+  const [calcOpen, setCalcOpen] = useState(false);
+  const [viewMode, setViewMode] = useState<"list" | "exam">("list");
+  const [focusIdx, setFocusIdx] = useState(0);
+  const [fontSize, setFontSize] = useState<"sm" | "base" | "lg">("base");
+  const [elapsedSeconds, setElapsedSeconds] = useState(0);
+  const [timerPaused, setTimerPaused] = useState(false);
 
   const subjectSummaries = useMemo<SubjectSummary[]>(() => {
     const grouped = new Map<string, { count: number; topics: Set<string> }>();
@@ -264,19 +290,118 @@ export function QuestionBankClient({ questions }: QuestionBankClientProps) {
   const handleSelectSubject = (subjectId: string) => {
     setFilters(INITIAL_FILTERS);
     setVisibleCount(PAGE_SIZE);
+    setFocusIdx(0);
+    setElapsedSeconds(0);
     router.push(`/questions?subject=${encodeURIComponent(subjectId)}`);
   };
 
   const handleBackToSubjects = () => {
     setFilters(INITIAL_FILTERS);
     setVisibleCount(PAGE_SIZE);
+    setFocusIdx(0);
+    setElapsedSeconds(0);
     router.push("/questions");
   };
 
   const handleFiltersChange = (next: QuestionFilterState) => {
     setFilters(next);
     setVisibleCount(PAGE_SIZE);
+    setFocusIdx(0);
+    setElapsedSeconds(0);
   };
+
+  const safeFocusIdx =
+    filtered.length > 0 ? Math.min(focusIdx, filtered.length - 1) : 0;
+
+  const goToFocusIdx = useCallback(
+    (nextIdx: number) => {
+      if (nextIdx < 0 || nextIdx >= filtered.length) return;
+      setFocusIdx(nextIdx);
+      setElapsedSeconds(0);
+      if (viewMode === "list") {
+        if (nextIdx >= visibleCount) {
+          setVisibleCount((c) => Math.max(c + PAGE_SIZE, nextIdx + 1));
+        }
+        const targetId = filtered[nextIdx]?.id;
+        if (targetId) {
+          window.requestAnimationFrame(() => {
+            const el = document.querySelector(`[data-pyq-card="${targetId}"]`);
+            if (el instanceof HTMLElement) {
+              el.scrollIntoView({ behavior: "smooth", block: "center" });
+            }
+          });
+        }
+      }
+    },
+    [filtered, viewMode, visibleCount]
+  );
+
+  useEffect(() => {
+    if (selectedSubject === null || viewMode !== "exam" || timerPaused) {
+      return;
+    }
+    const id = window.setInterval(() => {
+      if (!document.hidden) {
+        setElapsedSeconds((s) => s + 1);
+      }
+    }, 1000);
+    return () => window.clearInterval(id);
+  }, [selectedSubject, viewMode, timerPaused]);
+
+  useEffect(() => {
+    if (selectedSubject === null) return;
+    const onKeyDown = (e: KeyboardEvent) => {
+      if (e.ctrlKey || e.metaKey || e.altKey) return;
+      const target = e.target as HTMLElement | null;
+      if (
+        target &&
+        (target.tagName === "INPUT" ||
+          target.tagName === "TEXTAREA" ||
+          target.tagName === "SELECT" ||
+          target.isContentEditable)
+      ) {
+        return;
+      }
+
+      if (e.key === "c" || e.key === "C") {
+        e.preventDefault();
+        setCalcOpen((o) => !o);
+        return;
+      }
+
+      if (calcOpen) return;
+
+      if (e.key === "ArrowRight" || e.key === "n" || e.key === "N") {
+        e.preventDefault();
+        goToFocusIdx(safeFocusIdx + 1);
+      } else if (e.key === "ArrowLeft" || e.key === "p" || e.key === "P") {
+        e.preventDefault();
+        goToFocusIdx(safeFocusIdx - 1);
+      } else if (e.key === "f" || e.key === "F") {
+        e.preventDefault();
+        setViewMode((m) => (m === "exam" ? "list" : "exam"));
+        setElapsedSeconds(0);
+      } else {
+        const activeId = filtered[safeFocusIdx]?.id;
+        if (!activeId) return;
+        if (e.key === "r" || e.key === "R") {
+          e.preventDefault();
+          const btn = document.querySelector(`[data-pyq-reveal="${activeId}"]`);
+          if (btn instanceof HTMLElement) btn.click();
+        } else if (e.key === "b" || e.key === "B") {
+          e.preventDefault();
+          const btn = document.querySelector(`[data-pyq-bookmark="${activeId}"]`);
+          if (btn instanceof HTMLElement) btn.click();
+        } else if (e.key === "d" || e.key === "D") {
+          e.preventDefault();
+          const btn = document.querySelector(`[data-pyq-done="${activeId}"]`);
+          if (btn instanceof HTMLElement) btn.click();
+        }
+      }
+    };
+    window.addEventListener("keydown", onKeyDown);
+    return () => window.removeEventListener("keydown", onKeyDown);
+  }, [selectedSubject, calcOpen, goToFocusIdx, safeFocusIdx, filtered]);
 
   if (selectedSubject === null) {
     return (
@@ -486,8 +611,43 @@ export function QuestionBankClient({ questions }: QuestionBankClientProps) {
             </div>
           </div>
 
-          {activeStats.attempted > 0 && (
-            <AlertDialog>
+          <div className="flex flex-wrap items-center gap-2">
+            <Button
+              type="button"
+              variant="outline"
+              size="sm"
+              className="h-8 gap-1.5 text-xs"
+              onClick={() => setCalcOpen(true)}
+            >
+              <Calculator className="h-3.5 w-3.5 text-primary" />
+              Calculator
+            </Button>
+
+            <div
+              className="inline-flex items-center rounded-lg border border-border bg-muted/50 p-0.5 text-xs"
+              role="group"
+              aria-label="Question text size"
+            >
+              {(["sm", "base", "lg"] as const).map((sz, i) => (
+                <button
+                  key={sz}
+                  type="button"
+                  onClick={() => setFontSize(sz)}
+                  className={cn(
+                    "rounded-md px-2 py-1 font-mono text-[11px] font-medium transition-colors cursor-pointer",
+                    fontSize === sz
+                      ? "bg-card text-foreground shadow-xs"
+                      : "text-muted-foreground hover:text-foreground"
+                  )}
+                  aria-label={`Font size ${sz}`}
+                >
+                  {i === 0 ? "A-" : i === 1 ? "A" : "A+"}
+                </button>
+              ))}
+            </div>
+
+            {activeStats.attempted > 0 && (
+              <AlertDialog>
               <AlertDialogTrigger asChild>
                 <Button
                   type="button"
@@ -528,7 +688,8 @@ export function QuestionBankClient({ questions }: QuestionBankClientProps) {
                 </AlertDialogFooter>
               </AlertDialogContent>
             </AlertDialog>
-          )}
+            )}
+          </div>
         </div>
 
         <div className="space-y-1.5">
@@ -664,11 +825,15 @@ export function QuestionBankClient({ questions }: QuestionBankClientProps) {
         </div>
       )}
 
-      <div className="flex items-center justify-between text-xs text-muted-foreground">
+      <div className="flex flex-wrap items-center justify-between gap-2 text-xs text-muted-foreground">
         <span>
           Showing{" "}
           <strong className="font-mono text-foreground">
-            {visibleQuestions.length}
+            {viewMode === "exam"
+              ? filtered.length > 0
+                ? `${safeFocusIdx + 1}`
+                : "0"
+              : visibleQuestions.length}
           </strong>{" "}
           of{" "}
           <strong className="font-mono text-foreground">
@@ -676,9 +841,43 @@ export function QuestionBankClient({ questions }: QuestionBankClientProps) {
           </strong>{" "}
           matching questions
         </span>
+
+        {filtered.length > 0 && (
+          <div className="inline-flex items-center rounded-lg border border-border bg-muted/50 p-0.5">
+            <button
+              type="button"
+              onClick={() => setViewMode("list")}
+              className={cn(
+                "inline-flex items-center gap-1.5 rounded-md px-2.5 py-1 text-xs font-medium transition-colors cursor-pointer",
+                viewMode === "list"
+                  ? "bg-card text-foreground shadow-xs"
+                  : "text-muted-foreground hover:text-foreground"
+              )}
+            >
+              <List className="h-3.5 w-3.5" />
+              Feed View
+            </button>
+            <button
+              type="button"
+              onClick={() => {
+                setViewMode("exam");
+                setElapsedSeconds(0);
+              }}
+              className={cn(
+                "inline-flex items-center gap-1.5 rounded-md px-2.5 py-1 text-xs font-medium transition-colors cursor-pointer",
+                viewMode === "exam"
+                  ? "bg-primary text-primary-foreground shadow-xs"
+                  : "text-muted-foreground hover:text-foreground"
+              )}
+            >
+              <Focus className="h-3.5 w-3.5" />
+              Exam Focus Mode
+            </button>
+          </div>
+        )}
       </div>
 
-      {visibleQuestions.length === 0 ? (
+      {filtered.length === 0 ? (
         <div className="rounded-lg border border-dashed border-border bg-card p-10 text-center">
           <p className="text-sm font-medium text-foreground">
             No questions match your current filters.
@@ -696,20 +895,153 @@ export function QuestionBankClient({ questions }: QuestionBankClientProps) {
             Clear Filters
           </Button>
         </div>
+      ) : viewMode === "exam" ? (
+        (() => {
+          const activeQ = filtered[safeFocusIdx];
+          if (!activeQ) return null;
+          const targetPace = activeQ.marks >= 2 ? 180 : 90;
+          const overPace = elapsedSeconds > targetPace;
+
+          return (
+            <div className="space-y-4">
+              {/* Exam Focus Control Strip */}
+              <div className="flex flex-col gap-3 rounded-xl border border-border bg-card p-3.5 shadow-xs sm:flex-row sm:items-center sm:justify-between">
+                <div className="flex flex-wrap items-center gap-2">
+                  <div
+                    className={cn(
+                      "inline-flex items-center gap-1.5 rounded-lg border px-2.5 py-1 font-mono text-xs font-semibold",
+                      overPace
+                        ? "border-amber-500/40 bg-amber-500/10 text-amber-700 dark:text-amber-300"
+                        : "border-border bg-muted/50 text-foreground"
+                    )}
+                    title={`Recommended GATE pace: ~${targetPace}s for ${activeQ.marks}M`}
+                  >
+                    <Timer className="h-3.5 w-3.5 text-primary" />
+                    <span>{formatStopwatch(elapsedSeconds)}</span>
+                    <span className="text-[10px] font-normal text-muted-foreground">
+                      / {formatStopwatch(targetPace)} pace
+                    </span>
+                  </div>
+
+                  <Button
+                    type="button"
+                    variant="ghost"
+                    size="icon"
+                    className="h-7 w-7 rounded-md"
+                    onClick={() => setTimerPaused((p) => !p)}
+                    aria-label={timerPaused ? "Resume stopwatch" : "Pause stopwatch"}
+                    title={timerPaused ? "Resume stopwatch" : "Pause stopwatch"}
+                  >
+                    {timerPaused ? (
+                      <Play className="h-3.5 w-3.5" />
+                    ) : (
+                      <Pause className="h-3.5 w-3.5" />
+                    )}
+                  </Button>
+                  <Button
+                    type="button"
+                    variant="ghost"
+                    size="icon"
+                    className="h-7 w-7 rounded-md"
+                    onClick={() => setElapsedSeconds(0)}
+                    aria-label="Reset question stopwatch"
+                    title="Reset stopwatch"
+                  >
+                    <RotateCcw className="h-3.5 w-3.5" />
+                  </Button>
+                </div>
+
+                {/* Horizontally Scrollable Question Number Jump Strip */}
+                <div
+                  className="flex items-center gap-1 overflow-x-auto pb-1 sm:max-w-md sm:pb-0 no-scrollbar"
+                  aria-label="Question jump strip"
+                >
+                  {filtered.slice(0, 60).map((item, idx) => {
+                    const rec = progress[item.id];
+                    const isCur = idx === safeFocusIdx;
+                    return (
+                      <button
+                        key={item.id}
+                        type="button"
+                        onClick={() => goToFocusIdx(idx)}
+                        className={cn(
+                          "h-7 min-w-7 shrink-0 rounded-md border px-1.5 font-mono text-[11px] font-semibold transition-colors cursor-pointer",
+                          isCur && "ring-2 ring-primary ring-offset-1 ring-offset-card",
+                          rec?.outcome === "correct"
+                            ? "border-emerald-600 bg-emerald-600 text-white"
+                            : rec?.outcome === "incorrect"
+                              ? "border-red-600 bg-red-600 text-white"
+                              : rec
+                                ? "border-primary/40 bg-primary/15 text-primary"
+                                : "border-border bg-muted/50 text-muted-foreground hover:text-foreground"
+                        )}
+                      >
+                        {idx + 1}
+                      </button>
+                    );
+                  })}
+                  {filtered.length > 60 && (
+                    <span className="px-1.5 font-mono text-[10px] text-muted-foreground shrink-0">
+                      +{filtered.length - 60}
+                    </span>
+                  )}
+                </div>
+              </div>
+
+              <QuestionCard
+                key={activeQ.id}
+                question={activeQ}
+                progressRecord={progress[activeQ.id]}
+                bookmarked={bookmarks.has(activeQ.id)}
+                onOpenCalculator={() => setCalcOpen(true)}
+                fontSize={fontSize}
+                questionOrderLabel={`Q ${safeFocusIdx + 1} / ${filtered.length}`}
+                canGoPrevious={safeFocusIdx > 0}
+                canGoNext={safeFocusIdx < filtered.length - 1}
+                onPrevious={() => goToFocusIdx(safeFocusIdx - 1)}
+                onNext={() => goToFocusIdx(safeFocusIdx + 1)}
+              />
+
+              <p className="text-center text-[11px] text-muted-foreground">
+                Shortcuts:{" "}
+                <kbd className="rounded border border-border px-1 py-0.5 font-mono">←</kbd>/<kbd className="rounded border border-border px-1 py-0.5 font-mono">→</kbd> or{" "}
+                <kbd className="rounded border border-border px-1 py-0.5 font-mono">P</kbd>/<kbd className="rounded border border-border px-1 py-0.5 font-mono">N</kbd> Prev/Next ·{" "}
+                <kbd className="rounded border border-border px-1 py-0.5 font-mono">R</kbd> Check/Reveal ·{" "}
+                <kbd className="rounded border border-border px-1 py-0.5 font-mono">C</kbd> Calculator ·{" "}
+                <kbd className="rounded border border-border px-1 py-0.5 font-mono">B</kbd> Bookmark ·{" "}
+                <kbd className="rounded border border-border px-1 py-0.5 font-mono">D</kbd> Mark Done ·{" "}
+                <kbd className="rounded border border-border px-1 py-0.5 font-mono">F</kbd> Mode
+              </p>
+            </div>
+          );
+        })()
       ) : (
         <div className="space-y-4">
-          {visibleQuestions.map((q) => (
+          {visibleQuestions.map((q, idx) => (
             <QuestionCard
               key={q.id}
               question={q}
               progressRecord={progress[q.id]}
               bookmarked={bookmarks.has(q.id)}
+              onOpenCalculator={() => setCalcOpen(true)}
+              fontSize={fontSize}
+              isActiveCard={idx === safeFocusIdx}
+              onActivate={() => setFocusIdx(idx)}
             />
           ))}
+          <p className="hidden sm:block text-center text-[11px] text-muted-foreground pt-1">
+            Shortcuts:{" "}
+            <kbd className="rounded border border-border px-1 py-0.5 font-mono">←</kbd>/<kbd className="rounded border border-border px-1 py-0.5 font-mono">→</kbd> or{" "}
+            <kbd className="rounded border border-border px-1 py-0.5 font-mono">P</kbd>/<kbd className="rounded border border-border px-1 py-0.5 font-mono">N</kbd> Jump Cards ·{" "}
+            <kbd className="rounded border border-border px-1 py-0.5 font-mono">R</kbd> Check/Reveal ·{" "}
+            <kbd className="rounded border border-border px-1 py-0.5 font-mono">C</kbd> Calculator ·{" "}
+            <kbd className="rounded border border-border px-1 py-0.5 font-mono">B</kbd> Bookmark ·{" "}
+            <kbd className="rounded border border-border px-1 py-0.5 font-mono">F</kbd> Exam Focus
+          </p>
         </div>
       )}
 
-      {hasMore && (
+      {viewMode === "list" && hasMore && (
         <div className="flex justify-center pt-2">
           <Button
             type="button"
@@ -721,6 +1053,19 @@ export function QuestionBankClient({ questions }: QuestionBankClientProps) {
           </Button>
         </div>
       )}
+
+      <Button
+        type="button"
+        size="sm"
+        onClick={() => setCalcOpen(true)}
+        className="fixed bottom-5 left-5 z-30 h-10 gap-1.5 rounded-full border border-border/80 bg-card/90 px-3.5 text-foreground shadow-lg backdrop-blur-md hover:border-primary/50 hover:bg-accent"
+        aria-label="Open GATE Scientific Calculator"
+      >
+        <Calculator className="h-4 w-4 text-primary" />
+        <span className="text-xs font-medium">Calculator</span>
+      </Button>
+
+      <ScientificCalculator open={calcOpen} onOpenChange={setCalcOpen} />
 
       <BackToTop />
     </div>
