@@ -15,8 +15,6 @@ import {
   Lock,
   RefreshCw,
   Search,
-  Shield,
-  ShieldAlert,
   ShieldCheck,
   Users,
 } from "lucide-react";
@@ -140,7 +138,6 @@ export function AdminConsoleClient({ questionMeta }: AdminConsoleClientProps) {
   const [diagLoading, setDiagLoading] = useState(false);
   const [rpcError, setRpcError] = useState<string | null>(null);
 
-  const [roleUpdatingId, setRoleUpdatingId] = useState<string | null>(null);
   const [inspectOpen, setInspectOpen] = useState(false);
   const [inspectLoading, setInspectLoading] = useState(false);
   const [studentDetail, setStudentDetail] =
@@ -288,33 +285,6 @@ export function AdminConsoleClient({ questionMeta }: AdminConsoleClientProps) {
 
     setStudentDetail(data as StudentDetailPayload);
     setInspectLoading(false);
-  };
-
-  const handleToggleRole = async (row: CohortRow) => {
-    if (!row.student_id) return;
-    const nextRole = row.role === "admin" ? "student" : "admin";
-    const supabase = createSupabaseBrowserClient();
-    if (!supabase) return;
-
-    setRoleUpdatingId(row.student_id);
-    const { error } = await supabase.rpc("admin_set_user_role", {
-      target_id: row.student_id,
-      new_role: nextRole,
-    });
-
-    if (error) {
-      toast.error(error.message);
-      setRoleUpdatingId(null);
-      return;
-    }
-
-    toast.success(`${row.display_name} is now ${nextRole}.`);
-    setRoleUpdatingId(null);
-    await loadTable();
-    await loadDiagnostics();
-    if (row.is_self) {
-      await refreshProfile();
-    }
   };
 
   const handleExportCsv = () => {
@@ -482,10 +452,10 @@ export function AdminConsoleClient({ questionMeta }: AdminConsoleClientProps) {
             )}
           </div>
           <h1 className="text-2xl font-bold tracking-tight text-foreground">
-            Student Progress &amp; Role Management
+            Student Progress Console
           </h1>
           <p className="text-xs text-muted-foreground sm:text-sm">
-            Inspect every student&apos;s PYQs, mock/paper attempts, streaks, weak questions, and manage admin privileges.
+            Inspect every student&apos;s PYQs, mock/paper attempts, streaks, and cohort weak questions.
           </p>
         </div>
 
@@ -574,7 +544,7 @@ export function AdminConsoleClient({ questionMeta }: AdminConsoleClientProps) {
         <TabsList>
           <TabsTrigger value="students" className="gap-1.5">
             <Users className="h-3.5 w-3.5" />
-            Students &amp; Roles
+            Students
           </TabsTrigger>
           <TabsTrigger value="diagnostics" className="gap-1.5">
             <AlertTriangle className="h-3.5 w-3.5" />
@@ -732,42 +702,18 @@ export function AdminConsoleClient({ questionMeta }: AdminConsoleClientProps) {
                             {row.flashcards_count}
                           </td>
                           <td className="px-3 py-3 text-right">
-                            <div className="inline-flex items-center gap-1.5">
-                              <Button
-                                type="button"
-                                size="sm"
-                                variant="outline"
-                                onClick={() =>
-                                  void handleInspectStudent(row.student_id)
-                                }
-                                className="h-7 px-2 text-xs"
-                              >
-                                <Eye className="mr-1 h-3.5 w-3.5" />
-                                Inspect
-                              </Button>
-                              <Button
-                                type="button"
-                                size="sm"
-                                variant={
-                                  row.role === "admin" ? "secondary" : "outline"
-                                }
-                                disabled={roleUpdatingId === row.student_id}
-                                onClick={() => void handleToggleRole(row)}
-                                className="h-7 px-2 text-xs"
-                              >
-                                {row.role === "admin" ? (
-                                  <>
-                                    <ShieldAlert className="mr-1 h-3.5 w-3.5" />
-                                    Demote
-                                  </>
-                                ) : (
-                                  <>
-                                    <Shield className="mr-1 h-3.5 w-3.5" />
-                                    Make Admin
-                                  </>
-                                )}
-                              </Button>
-                            </div>
+                            <Button
+                              type="button"
+                              size="sm"
+                              variant="outline"
+                              onClick={() =>
+                                void handleInspectStudent(row.student_id)
+                              }
+                              className="h-7 px-2.5 text-xs"
+                            >
+                              <Eye className="mr-1 h-3.5 w-3.5" />
+                              Inspect
+                            </Button>
                           </td>
                         </tr>
                       ))
