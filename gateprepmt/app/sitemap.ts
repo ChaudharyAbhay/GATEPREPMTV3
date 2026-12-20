@@ -6,7 +6,8 @@ import { STUDY_TRAILS } from "@/lib/study-trails";
 
 export default function sitemap(): MetadataRoute.Sitemap {
   const siteUrl = getSiteUrl();
-  const now = new Date();
+  const patchDate = process.env.NEXT_PUBLIC_LAST_PATCH_DATE;
+  const now = patchDate ? new Date(patchDate) : new Date("2026-12-20T00:00:00.000Z");
 
   const staticRoutes: MetadataRoute.Sitemap = [
     {
