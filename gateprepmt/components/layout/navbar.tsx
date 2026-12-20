@@ -12,6 +12,7 @@ import {
   Moon,
   Palette,
   Search,
+  ShieldCheck,
   Sun,
   User,
 } from "lucide-react";
@@ -40,6 +41,7 @@ const NAV_LINKS = [
   { href: "/questions", label: "Previous Year Questions" },
   { href: "/mock-tests", label: "Mock Tests" },
   { href: "/study", label: "Study" },
+  { href: "/cohort", label: "Cohort" },
 ];
 
 const THEME_EVENT = "gate-mt-theme-change";
@@ -404,6 +406,12 @@ export function Navbar() {
                     <User className="h-4 w-4" />
                     Student Profile
                   </DropdownMenuItem>
+                  {profile?.role === "admin" && (
+                    <DropdownMenuItem onClick={() => router.push("/admin")}>
+                      <ShieldCheck className="h-4 w-4 text-primary" />
+                      Admin Console
+                    </DropdownMenuItem>
+                  )}
                   <DropdownMenuItem
                     onClick={async () => {
                       await signOut();
@@ -501,6 +509,16 @@ export function Navbar() {
                   >
                     {user ? `Profile (${displayName})` : "Sign In"}
                   </Link>
+                  {profile?.role === "admin" && (
+                    <Link
+                      href="/admin"
+                      onClick={() => setMobileOpen(false)}
+                      className="flex items-center gap-2 rounded-full px-3.5 py-2 text-sm font-medium text-primary hover:bg-muted"
+                    >
+                      <ShieldCheck className="h-4 w-4" />
+                      Admin Console
+                    </Link>
+                  )}
                 </nav>
               </SheetContent>
             </Sheet>

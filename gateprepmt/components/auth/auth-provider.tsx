@@ -46,6 +46,7 @@ function readCachedProfile(userId: string): StudentProfile | null {
     const parsed = JSON.parse(raw) as CachedProfileEntry;
     if (
       parsed?.profile &&
+      typeof parsed.profile.role === "string" &&
       typeof parsed.cachedAt === "number" &&
       Date.now() - parsed.cachedAt < PROFILE_CACHE_TTL_MS
     ) {
@@ -77,6 +78,7 @@ export interface StudentProfile {
   id: string;
   full_name: string | null;
   target_year: number;
+  role: "student" | "admin";
 }
 
 interface AuthContextValue {
@@ -135,14 +137,14 @@ export function AuthProvider({ children }: { children: React.ReactNode }) {
       let rowData: Record<string, unknown> | null = null;
       const { data: fullData, error: fullErr } = await supabase
         .from("profiles")
-        .select("id, full_name, target_year, bookmarks, attempt_history, streak, flashcards")
+        .select("id, full_name, target_year, role, bookmarks, attempt_history, streak, flashcards")
         .eq("id", u.id)
         .maybeSingle();
 
       if (!fullErr) {
         rowData = fullData as Record<string, unknown> | null;
       } else {
-        // Fallback cleanly if newer optional columns (e.g. flashcards) aren't migrated yet
+        // Fallback cleanly if newer optional columns (e.g. role, flashcards) aren't migrated yet
         const { data: coreData, error: coreErr } = await supabase
           .from("profiles")
           .select("id, full_name, target_year, bookmarks, attempt_history, streak")
@@ -167,6 +169,7 @@ export function AuthProvider({ children }: { children: React.ReactNode }) {
             typeof rowData.full_name === "string" ? rowData.full_name : null,
           target_year:
             typeof rowData.target_year === "number" ? rowData.target_year : 2027,
+          role: rowData.role === "admin" ? "admin" : "student",
         };
         writeCachedProfile(loaded);
         setProfile(loaded);
@@ -199,6 +202,7 @@ export function AuthProvider({ children }: { children: React.ReactNode }) {
           id: u.id,
           full_name: fallbackName,
           target_year: 2027,
+          role: "student",
         };
         writeCachedProfile(fallback);
         setProfile(fallback);

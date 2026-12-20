@@ -25,6 +25,7 @@ import { getMockCounts } from "@/lib/mocks";
 import { FORMULAS } from "@/lib/study-data";
 import { HomeProgressOverview } from "@/components/home/home-progress-overview";
 import { DailyFormulaSpotlight } from "@/components/home/daily-formula-spotlight";
+import { StreakLeaderboard } from "@/components/home/streak-leaderboard";
 import { StreakWidget } from "@/components/streak/streak-widget";
 
 export default function HomePage() {
@@ -151,6 +152,9 @@ export default function HomePage() {
 
       {/* Elevated Daily Study Streak */}
       <StreakWidget mode="compact" />
+
+      {/* Homepage-Only Streak Leaderboard */}
+      <StreakLeaderboard />
 
       {/* Symmetrical 2x2 Primary Platform Pillars */}
       <section aria-label="Primary sections" className="grid gap-5 sm:grid-cols-2">
