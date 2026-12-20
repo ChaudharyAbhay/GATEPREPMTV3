@@ -2,6 +2,7 @@ import type { MetadataRoute } from "next";
 import { getPaperCatalog } from "@/lib/data";
 import { getMockCatalog } from "@/lib/mocks";
 import { getSiteUrl } from "@/lib/site-url";
+import { STUDY_TRAILS } from "@/lib/study-trails";
 
 export default function sitemap(): MetadataRoute.Sitemap {
   const siteUrl = getSiteUrl();
@@ -68,7 +69,20 @@ export default function sitemap(): MetadataRoute.Sitemap {
       changeFrequency: "monthly",
       priority: 0.7,
     },
+    {
+      url: `${siteUrl}/cohort`,
+      lastModified: now,
+      changeFrequency: "daily",
+      priority: 0.7,
+    },
   ];
+
+  const trailRoutes: MetadataRoute.Sitemap = STUDY_TRAILS.map((trail) => ({
+    url: `${siteUrl}/study/trail/${trail.slug}`,
+    lastModified: now,
+    changeFrequency: "monthly",
+    priority: 0.85,
+  }));
 
   const paperRoutes: MetadataRoute.Sitemap = getPaperCatalog().flatMap((paper) => {
     const entries: MetadataRoute.Sitemap = [
@@ -100,5 +114,5 @@ export default function sitemap(): MetadataRoute.Sitemap {
     priority: 0.5,
   }));
 
-  return [...staticRoutes, ...paperRoutes, ...mockRoutes];
+  return [...staticRoutes, ...trailRoutes, ...paperRoutes, ...mockRoutes];
 }
