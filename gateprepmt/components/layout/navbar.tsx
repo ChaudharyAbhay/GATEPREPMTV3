@@ -41,7 +41,6 @@ const NAV_LINKS = [
   { href: "/questions", label: "Previous Year Questions" },
   { href: "/mock-tests", label: "Mock Tests" },
   { href: "/study", label: "Study" },
-  { href: "/cohort", label: "Cohort" },
 ];
 
 const THEME_EVENT = "gate-mt-theme-change";
@@ -212,7 +211,7 @@ export function Navbar() {
                 priority
                 className="h-8 w-8 shrink-0 rounded-lg object-cover shadow-xs ring-1 ring-border/50"
               />
-              <span className="text-sm sm:text-base">GATE MT</span>
+              <span className="whitespace-nowrap text-sm sm:text-base">GATE MT</span>
             </Link>
 
             <nav
@@ -228,7 +227,7 @@ export function Navbar() {
                     key={item.href}
                     href={item.href}
                     className={cn(
-                      "rounded-full px-3.5 py-1.5 text-sm font-medium transition-colors",
+                      "whitespace-nowrap rounded-full px-3.5 py-1.5 text-sm font-medium transition-colors",
                       active
                         ? "bg-accent text-accent-foreground shadow-xs"
                         : "text-muted-foreground hover:bg-muted/80 hover:text-foreground"
