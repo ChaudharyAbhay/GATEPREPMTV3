@@ -1,6 +1,6 @@
 "use client";
 
-import React, { useEffect, useMemo, useRef, useState } from "react";
+import React, { useCallback, useEffect, useMemo, useState } from "react";
 import Link from "next/link";
 import { useRouter, useSearchParams } from "next/navigation";
 import {
@@ -57,7 +57,6 @@ export function VolumeReaderClient({
   const searchParams = useSearchParams();
   const requestedChapterId = searchParams.get("ch");
   const progress = useTextbookProgress();
-  const topRef = useRef<HTMLDivElement | null>(null);
 
   const completedSet = useMemo(
     () => new Set(progress.completedChapterIds),
@@ -116,12 +115,50 @@ export function VolumeReaderClient({
   ).length;
   const volPct = Math.round((doneCount / meta.chapterTitles.length) * 100);
 
-  const handleSelectChapter = (chapterId: string) => {
-    setMobileTocOpen(false);
-    markChapterVisited(meta.slug, chapterId);
-    router.replace(`/study/${meta.slug}?ch=${chapterId}`, { scroll: false });
-    topRef.current?.scrollIntoView({ behavior: "smooth", block: "start" });
-  };
+  const handleSelectChapter = useCallback(
+    (chapterId: string) => {
+      setMobileTocOpen(false);
+      markChapterVisited(meta.slug, chapterId);
+      router.replace(`/study/${meta.slug}?ch=${chapterId}`, { scroll: false });
+      window.scrollTo({ top: 0, behavior: "smooth" });
+    },
+    [meta.slug, router]
+  );
+
+  // Pre-warm the next chapter silently once active chapter renders
+  useEffect(() => {
+    if (!activeChapter || activeIdx < 0 || activeIdx >= meta.chapterTitles.length - 1) {
+      return;
+    }
+    const nextId = meta.chapterTitles[activeIdx + 1]?.id;
+    if (!nextId || loadedMap[nextId]) return;
+    const timer = window.setTimeout(() => {
+      void loadStudyChapter(meta.slug, nextId).then((ch) => {
+        if (ch) {
+          setLoadedMap((prev) => (prev[ch.id] ? prev : { ...prev, [ch.id]: ch }));
+        }
+      });
+    }, 300);
+    return () => window.clearTimeout(timer);
+  }, [activeChapter, activeIdx, loadedMap, meta.chapterTitles, meta.slug]);
+
+  // Subtle chapter keyboard navigation: [ previous, ] next
+  useEffect(() => {
+    const onKeyDown = (e: KeyboardEvent) => {
+      if (e.metaKey || e.ctrlKey || e.altKey) return;
+      const tag = (e.target as HTMLElement | null)?.tagName;
+      if (tag === "INPUT" || tag === "TEXTAREA" || tag === "SELECT") return;
+      if (e.key === "[" && activeIdx > 0) {
+        e.preventDefault();
+        handleSelectChapter(meta.chapterTitles[activeIdx - 1].id);
+      } else if (e.key === "]" && activeIdx >= 0 && activeIdx < meta.chapterTitles.length - 1) {
+        e.preventDefault();
+        handleSelectChapter(meta.chapterTitles[activeIdx + 1].id);
+      }
+    };
+    window.addEventListener("keydown", onKeyDown);
+    return () => window.removeEventListener("keydown", onKeyDown);
+  }, [activeIdx, handleSelectChapter, meta.chapterTitles]);
 
   const chapterQuiz = activeChapter ? quizAnswers[activeChapter.id] ?? {} : {};
   const answeredCount = activeChapter
@@ -243,7 +280,7 @@ export function VolumeReaderClient({
   };
 
   return (
-    <div ref={topRef} className="space-y-5">
+    <div className="space-y-5">
       {/* Minimal Volume Switcher Strip */}
       <div className="flex flex-wrap items-center justify-between gap-3 border-b border-border/70 pb-4">
         <div className="min-w-0">
@@ -685,6 +722,9 @@ export function VolumeReaderClient({
                   >
                     <ArrowLeft className="mr-1.5 h-3.5 w-3.5" />
                     Previous
+                    <kbd className="ml-2 hidden rounded border border-border bg-muted/60 px-1 font-mono text-[10px] text-muted-foreground sm:inline">
+                      [
+                    </kbd>
                   </Button>
 
                   <Button asChild size="sm" variant="outline" className="gap-1.5">
@@ -711,6 +751,9 @@ export function VolumeReaderClient({
                     }}
                   >
                     Next Chapter
+                    <kbd className="ml-2 hidden rounded border border-primary-foreground/30 bg-primary-foreground/15 px-1 font-mono text-[10px] sm:inline">
+                      ]
+                    </kbd>
                     <ArrowRight className="ml-1.5 h-3.5 w-3.5" />
                   </Button>
                 </div>

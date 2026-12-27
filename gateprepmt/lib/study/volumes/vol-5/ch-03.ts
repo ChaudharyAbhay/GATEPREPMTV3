@@ -45,6 +45,13 @@ export const CHAPTER: StudyChapter = {
           ["**Depressant**", "Renders an unwanted sulphide temporarily **hydrophilic** for selective separation", "**$\\text{NaCN}$** depresses pyrite ($\\text{FeS}_2$) & sphalerite ($\\text{ZnS}$) while floating galena ($\\text{PbS}$) or chalcopyrite"],
         ],
       },
+      diagram: {
+        id: "froth-flotation",
+        title: "Interactive Differential Froth Flotation Cell Explorer",
+        source: "H.S. Ray Ch. 3 Part II",
+        caption:
+          "Switch reagent stages across bulk xanthate collection, NaCN depression, and CuSO4 activation in a complex sulphide circuit.",
+      },
     },
   ],
   workedExamples: [

@@ -40,7 +40,6 @@ export interface CohortRow {
   best_gate_score: number;
   current_streak: number;
   best_streak: number;
-  flashcards_count: number;
   last_active_at: string;
   is_self: boolean;
 }
@@ -144,7 +143,6 @@ export function CohortTableClient() {
           best_gate_score: Number(r.best_gate_score ?? 0),
           current_streak: Number(r.current_streak ?? 0),
           best_streak: Number(r.best_streak ?? 0),
-          flashcards_count: Number(r.flashcards_count ?? 0),
           last_active_at:
             typeof r.last_active_at === "string" ? r.last_active_at : "",
           is_self: Boolean(r.is_self),
@@ -295,7 +293,6 @@ export function CohortTableClient() {
                         {renderSortIcon("current_streak")}
                       </button>
                     </th>
-                    <th className="px-3 py-3">Flashcards</th>
                     <th className="px-3 py-3">
                       <button
                         type="button"
@@ -312,7 +309,7 @@ export function CohortTableClient() {
                   {loading ? (
                     Array.from({ length: 6 }).map((_, idx) => (
                       <tr key={idx}>
-                        <td colSpan={8} className="px-3 py-3">
+                        <td colSpan={7} className="px-3 py-3">
                           <div className="h-6 w-full animate-pulse rounded bg-muted/40" />
                         </td>
                       </tr>
@@ -320,7 +317,7 @@ export function CohortTableClient() {
                   ) : rows.length === 0 ? (
                     <tr>
                       <td
-                        colSpan={8}
+                        colSpan={7}
                         className="px-4 py-8 text-center text-sm text-muted-foreground"
                       >
                         No matching students found.
@@ -390,9 +387,6 @@ export function CohortTableClient() {
                             <div className="mt-0.5 text-[11px] text-muted-foreground">
                               Best {row.best_streak}d
                             </div>
-                          </td>
-                          <td className="px-3 py-3 font-mono text-xs text-foreground">
-                            {row.flashcards_count}
                           </td>
                           <td className="px-3 py-3 text-xs text-muted-foreground">
                             {formatRelativeTime(row.last_active_at)}

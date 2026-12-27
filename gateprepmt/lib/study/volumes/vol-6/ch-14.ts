@@ -31,6 +31,13 @@ export const CHAPTER: StudyChapter = {
         "$$\\sigma_d = \\bar{\\sigma}_0\\left(\\frac{1 + B}{B}\\right)\\left[1 - \\left(\\frac{A_f}{A_0}\\right)^B\\right], \\qquad B = \\frac{\\mu}{\\tan\\alpha}$$",
         "- **Why an Optimal Die Angle $\\alpha^*$ Exists:** Too small $\\alpha$ makes contact length huge $\\implies$ **die friction blows up**; too large $\\alpha$ makes metal bend sharply $\\implies$ **redundant shear blows up** (and risks **center-burst / chevron defects** at small reduction + wide $\\alpha$!). Minimum draw stress sits at $\\alpha^* \\approx 6^\\circ\\text{–}12^\\circ$!",
       ],
+      diagram: {
+        id: "wire-drawing-fld",
+        title: "Interactive Wire-Drawing Die Half-Angle Optimization",
+        source: "Dieter Ch. 21",
+        caption:
+          "Inspect the trade-off between sliding die friction ($\\propto 1/\\alpha$) and internal redundant shear ($\\propto \\alpha$) defining optimal draw angle $\\alpha^*$.",
+      },
     },
   ],
   workedExamples: [

@@ -19,6 +19,13 @@ export const CHAPTER: StudyChapter = {
         "Stretching an unconstrained Zn single crystal pulls it out cleanly like a tilted deck of cards along parallel basal $(0001)$ **slip steps**. Notice what happens in a real tensile machine whose rigid grips keep the pull axis collinear: because the active slip plane shears diagonally while ends stay aligned, **the slip direction progressively rotates *toward* the tensile axis** (altering $\\phi$ and $\\lambda$ dynamically during pulling—causing **geometrical softening** or **overshoot** onto conjugate slip systems!).",
         "Resolved shear stress obeys Schmid's Law $\\tau_R = \\sigma\\cos\\phi\\cos\\lambda$, activating first when $\\tau_R = \\tau_{\\text{crss}}$. Note **Schmid's Law** assumes non-glide stress components don't affect $\\tau_{\\text{crss}}$—which works beautifully for FCC crystals yet breaks subtly in BCC due to non-planar $1/2\\langle 111\\rangle$ screw cores (**tension–compression asymmetry**!).",
       ],
+      diagram: {
+        id: "schmid-slip-twin",
+        title: "Interactive Single-Crystal Schmid Factor Geometry",
+        source: "Dieter Ch. 4 / Callister §7.5",
+        caption:
+          "Adjust slip plane normal angle $\\phi$ to observe how resolved shear stress $\\tau_R = \\sigma\\cos\\phi\\cos\\lambda$ peaks at $45^\\circ$ and drops to zero at $0^\\circ$ or $90^\\circ$.",
+      },
     },
     {
       id: "me04-s2",

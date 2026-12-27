@@ -24,6 +24,13 @@ export const CHAPTER: StudyChapter = {
         "$$\\frac{dP}{dT} = \\frac{\\Delta S}{\\Delta V} = \\frac{\\Delta H}{T\\,\\Delta V}$$",
         "Notice what this immediately predicts about **melting under pressure**: metals expand slightly on melting ($\\Delta V = V_L - V_S > 0$), so $dP/dT > 0$ (pressure *raises* $T_m$). Only anomalies that contract upon melting—water/ice, silicon, bismuth, gallium—have $\\Delta V < 0$ and negative melting slopes $dP/dT < 0$!",
       ],
+      diagram: {
+        id: "carnot-clausius-pt",
+        title: "Interactive Unitary P–T Phase Diagram & Clapeyron Slope",
+        source: "Gaskell Ch. 7 / Blundell Ch. 28",
+        caption:
+          "Toggle $\\Delta V_{\\text{melt}} > 0$ (normal metals) versus $\\Delta V_{\\text{melt}} < 0$ ($\\text{Bi, Si, H}_2\\text{O}$) to inspect the melting-line slope $dP/dT = \\Delta H/(T\\Delta V)$.",
+      },
     },
     {
       id: "th07-s2",

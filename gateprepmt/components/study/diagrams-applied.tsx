@@ -438,3 +438,158 @@ export function ChvorinovSupercoolingDiagram() {
     </div>
   );
 }
+
+/* 20. Interactive Unreacted Shrinking-Core Reduction Model */
+export function ShrinkingCoreDiagram() {
+  const [regime, setRegime] = useState<"film" | "ash" | "chem">("chem");
+  const [tRatio, setTRatio] = useState(0.5);
+
+  const xb = useMemo(() => {
+    if (regime === "film") return tRatio;
+    if (regime === "chem") return 1 - Math.pow(1 - tRatio, 3);
+    // Approximate ash diffusion conversion inverse cleanly for visual preview
+    let best = 0;
+    for (let x = 0; x <= 1; x += 0.005) {
+      const f = 1 - 3 * Math.pow(1 - x, 2 / 3) + 2 * (1 - x);
+      if (f <= tRatio) best = x;
+    }
+    return best;
+  }, [regime, tRatio]);
+
+  const rcPx = 55 * Math.pow(Math.max(0, 1 - xb), 1 / 3);
+
+  return (
+    <div className="space-y-3">
+      <div className="flex flex-wrap items-center justify-between gap-2">
+        <div className="flex flex-wrap gap-1.5">
+          <Button type="button" size="sm" variant={regime === "film" ? "default" : "outline"} onClick={() => setRegime("film")}>
+            Gas Film (t/τ = X_B)
+          </Button>
+          <Button type="button" size="sm" variant={regime === "ash" ? "default" : "outline"} onClick={() => setRegime("ash")}>
+            Ash Diffusion (τ ∝ R²)
+          </Button>
+          <Button type="button" size="sm" variant={regime === "chem" ? "default" : "outline"} onClick={() => setRegime("chem")}>
+            Chemical Interface (τ ∝ R)
+          </Button>
+        </div>
+        <Badge variant="outline" className="font-mono">X_B = {(xb * 100).toFixed(0)}%</Badge>
+      </div>
+
+      <label className="flex items-center justify-between gap-2 text-xs text-muted-foreground">
+        <span>Dimensionless Time t / τ ({tRatio.toFixed(2)}):</span>
+        <input type="range" min="0" max="1" step="0.02" value={tRatio} onChange={(e) => setTRatio(Number(e.target.value))} className="w-44 accent-primary" />
+      </label>
+
+      <svg viewBox="0 0 520 175" className="w-full rounded-xl border border-border bg-muted/20">
+        {/* Pellet outer radius & shrinking unreacted core */}
+        <circle cx="135" cy="88" r="55" className="fill-emerald-500/20 stroke-emerald-500" strokeWidth="2" />
+        <circle cx="135" cy="88" r={rcPx} className="fill-amber-500/45 stroke-amber-500" strokeWidth="2" />
+        <text x="135" y="160" textAnchor="middle" fontSize="10" className="fill-muted-foreground font-mono">
+          Core r_c/R = {Math.pow(Math.max(0, 1 - xb), 1 / 3).toFixed(2)}
+        </text>
+        <text x="235" y="65" fontSize="11" className="fill-foreground font-semibold">
+          {regime === "film" ? "External Film Control: τ ∝ R¹·⁵" : regime === "ash" ? "Porous Shell Diffusion: τ ∝ R²" : "Surface Chemical Control: τ ∝ R"}
+        </text>
+        <text x="235" y="88" fontSize="10" className="fill-muted-foreground font-mono">
+          Porous product shell (green) grows inward over oxide core (amber)
+        </text>
+        <text x="235" y="110" fontSize="10" className="fill-primary font-mono">
+          Halving pellet R cuts τ by {regime === "ash" ? "4×" : regime === "chem" ? "2×" : "~2.8×"}
+        </text>
+      </svg>
+    </div>
+  );
+}
+
+/* 21. Interactive Froth Flotation Selectivity Diagram */
+export function FrothFlotationDiagram() {
+  const [stage, setStage] = useState<"bulk" | "depress" | "activate">("depress");
+
+  return (
+    <div className="space-y-3">
+      <div className="flex flex-wrap items-center justify-between gap-2">
+        <div className="flex flex-wrap gap-1.5">
+          <Button type="button" size="sm" variant={stage === "bulk" ? "default" : "outline"} onClick={() => setStage("bulk")}>
+            Xanthate Collector Only
+          </Button>
+          <Button type="button" size="sm" variant={stage === "depress" ? "default" : "outline"} onClick={() => setStage("depress")}>
+            + NaCN Depressant
+          </Button>
+          <Button type="button" size="sm" variant={stage === "activate" ? "default" : "outline"} onClick={() => setStage("activate")}>
+            + CuSO₄ Activator (Zn Circuit)
+          </Button>
+        </div>
+      </div>
+
+      <svg viewBox="0 0 520 185" className="w-full rounded-xl border border-border bg-muted/20">
+        <rect x="65" y="55" width="390" height="105" rx="8" className="fill-primary/8 stroke-border" strokeWidth="1.5" />
+        <rect x="65" y="25" width="390" height="30" rx="6" className="fill-amber-500/20 stroke-amber-500/50" />
+        <text x="260" y="44" textAnchor="middle" fontSize="11" className="fill-amber-600 dark:fill-amber-300 font-bold">
+          {stage === "bulk"
+            ? "Froth Concentrate: PbS + ZnS + FeS₂ (all hydrophobic)"
+            : stage === "depress"
+              ? "Froth Concentrate: PbS Floats Cleanly (Hydrophobic)"
+              : "Froth Concentrate: Activated ZnS Floats Cleanly"}
+        </text>
+        <text x="260" y="112" textAnchor="middle" fontSize="10.5" className="fill-muted-foreground font-mono">
+          Rising Air Bubbles + Frother (Pine oil / MIBC)
+        </text>
+        <text x="260" y="146" textAnchor="middle" fontSize="10.5" className="fill-foreground font-semibold">
+          {stage === "bulk"
+            ? "Tailings: Hydrophilic SiO₂ Gangue Sinks"
+            : stage === "depress"
+              ? "Tailings / Pulp: Depressed ZnS + FeS₂ + SiO₂ Sink"
+              : "Tailings: Depressed FeS₂ + SiO₂ Remain"}
+        </text>
+      </svg>
+    </div>
+  );
+}
+
+/* 22. Interactive Conical Wire-Drawing Die Angle Optimization */
+export function WireDrawingFldDiagram() {
+  const [halfAngle, setHalfAngle] = useState(10);
+  // Illustrative friction (~1/sin alpha) vs redundant shear (~tan alpha)
+  const fricCost = 58 / Math.max(2, halfAngle);
+  const redCost = 0.72 * halfAngle;
+  const totalRelative = 18 + fricCost + redCost;
+
+  return (
+    <div className="space-y-3">
+      <div className="flex flex-wrap items-center justify-between gap-2 text-xs">
+        <Badge variant="outline" className="font-mono">Die half-angle α = {halfAngle}°</Badge>
+        <Badge variant={halfAngle >= 7 && halfAngle <= 12 ? "info" : "warning"} className="font-mono">
+          {halfAngle < 7 ? "Excess Die Friction" : halfAngle > 13 ? "High Redundant Shear / Burst Risk" : "Optimal Die Window (α*)"}
+        </Badge>
+      </div>
+
+      <label className="flex items-center justify-between gap-2 text-xs text-muted-foreground">
+        <span>Conical Die Half-Angle α ({halfAngle}°):</span>
+        <input type="range" min="2" max="24" step="1" value={halfAngle} onChange={(e) => setHalfAngle(Number(e.target.value))} className="w-44 accent-primary" />
+      </label>
+
+      <svg viewBox="0 0 520 180" className="w-full rounded-xl border border-border bg-muted/20">
+        <line x1="55" y1="20" x2="55" y2="152" className="stroke-border" strokeWidth="1.5" />
+        <line x1="55" y1="152" x2="480" y2="152" className="stroke-border" strokeWidth="1.5" />
+        {/* Friction falls with alpha */}
+        <path d="M 75,35 Q 150,115 460,136" fill="none" className="stroke-emerald-500" strokeWidth="1.8" strokeDasharray="4 3" />
+        {/* Redundant rises with alpha */}
+        <line x1="75" y1="145" x2="460" y2="48" className="stroke-rose-500" strokeWidth="1.8" strokeDasharray="4 3" />
+        {/* Total U-curve */}
+        <path d="M 75,28 Q 200,118 460,36" fill="none" className="stroke-primary" strokeWidth="2.6" />
+        {/* Current alpha marker */}
+        <line
+          x1={55 + (halfAngle / 25) * 410}
+          y1="20"
+          x2={55 + (halfAngle / 25) * 410}
+          y2="152"
+          className="stroke-amber-500"
+          strokeWidth="2"
+        />
+        <text x="275" y="169" textAnchor="middle" fontSize="10" className="fill-muted-foreground font-mono">
+          Die Half-Angle α → | Total σ_d (blue) minimizes where falling Friction = rising Redundant Work (rel {totalRelative.toFixed(0)})
+        </text>
+      </svg>
+    </div>
+  );
+}

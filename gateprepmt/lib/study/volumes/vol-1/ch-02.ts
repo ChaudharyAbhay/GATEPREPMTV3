@@ -45,6 +45,13 @@ export const CHAPTER: StudyChapter = {
           ["**Thermal expansion $\\alpha$**", "Asymmetry (skewness) of the well", "Steep repulsive wall pushes average spacing outward as vibrational energy rises; symmetric well $\\Rightarrow \\alpha = 0$"],
         ],
       },
+      diagram: {
+        id: "bonding-energy-well",
+        title: "Interactive Interatomic Potential Energy Well E(r)",
+        source: "Callister §2.5 / Askeland Ch. 2",
+        caption:
+          "Compare deep, narrow potential troughs (high $T_m$, high Young's modulus $E$, low thermal expansion $\\alpha$) against shallow skewed troughs.",
+      },
       note: {
         title: "Key Exam Insight: Curvature vs. Depth",
         text: "Young's modulus $E$ scales directly with the **curvature** $(d^2E/dr^2)_{r_0}$ (which equals slope $(dF/dr)_{r_0}$ divided by $r_0$): $E \\propto \\frac{1}{r_0}\\left(\\frac{dF}{dr}\\right)_{r_0}$. Therefore, **small atoms with deep, narrow wells** (like diamond C–C or tungsten W–W) have both extreme $T_m$ and extreme elastic modulus $E$, whereas a shallow asymmetric trough (like Pb) gives low $E$, low $T_m$, and large $\\alpha$.",

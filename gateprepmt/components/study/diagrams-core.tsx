@@ -626,3 +626,185 @@ export function RegularSolutionDiagram() {
     </div>
   );
 }
+
+/* 17. Interactive Interatomic Potential Well E(r) */
+export function BondingEnergyWellDiagram() {
+  const [bondDepth, setBondDepth] = useState<"deep" | "shallow">("deep");
+  const isDeep = bondDepth === "deep";
+
+  const pts = useMemo(() => {
+    const arr: string[] = [];
+    const scale = isDeep ? 1.0 : 0.45;
+    for (let i = 0; i <= 40; i++) {
+      const r = 0.72 + i * 0.045;
+      // Normalized Mie well: E_0 = 1 at r = 1
+      const e = scale * (-2 / Math.pow(r, 3) + 1 / Math.pow(r, 6));
+      const x = 55 + ((r - 0.72) / 1.8) * 425;
+      const y = 78 - Math.max(-1.15, Math.min(0.65, e)) * 95;
+      arr.push(`${x.toFixed(1)},${y.toFixed(1)}`);
+    }
+    return arr.join(" ");
+  }, [isDeep]);
+
+  return (
+    <div className="space-y-3">
+      <div className="flex flex-wrap items-center justify-between gap-2">
+        <div className="flex gap-2">
+          <Button
+            type="button"
+            size="sm"
+            variant={isDeep ? "default" : "outline"}
+            onClick={() => setBondDepth("deep")}
+          >
+            Deep Well (High Tm, High E — e.g. W, Al2O3)
+          </Button>
+          <Button
+            type="button"
+            size="sm"
+            variant={!isDeep ? "default" : "outline"}
+            onClick={() => setBondDepth("shallow")}
+          >
+            Shallow Asymmetric (Low Tm, High α — e.g. Pb, Al)
+          </Button>
+        </div>
+        <Badge variant="outline" className="font-mono">
+          {isDeep ? "High d²E/dr² → Stiff" : "Wide skew → High thermal exp. α"}
+        </Badge>
+      </div>
+
+      <svg viewBox="0 0 520 215" className="w-full rounded-xl border border-border bg-muted/20">
+        <line x1="55" y1="78" x2="485" y2="78" className="stroke-border" strokeDasharray="4 4" />
+        <line x1="55" y1="15" x2="55" y2="200" className="stroke-border" strokeWidth="1.5" />
+        <polyline points={pts} fill="none" className="stroke-primary" strokeWidth="2.6" />
+        {/* r0 marker */}
+        <line x1="121" y1="78" x2="121" y2={isDeep ? 173 : 121} className="stroke-amber-500" strokeDasharray="3 3" strokeWidth="1.5" />
+        <circle cx="121" cy={isDeep ? 173 : 121} r="4.5" className="fill-amber-500" />
+        <text x="121" y="70" textAnchor="middle" fontSize="10.5" className="fill-amber-500 font-bold">r₀ (F=0)</text>
+        <text x="275" y="198" textAnchor="middle" fontSize="10" className="fill-muted-foreground font-mono">
+          Interatomic Spacing r → | Depth E₀ sets Tm; Bottom Curvature sets Modulus E
+        </text>
+      </svg>
+    </div>
+  );
+}
+
+/* 18. Unitary P-T Phase Diagram & Clapeyron Slope */
+export function CarnotClausiusPtDiagram() {
+  const [meltSign, setMeltSign] = useState<"positive" | "negative">("positive");
+
+  return (
+    <div className="space-y-3">
+      <div className="flex flex-wrap items-center justify-between gap-2">
+        <div className="flex gap-2">
+          <Button
+            type="button"
+            size="sm"
+            variant={meltSign === "positive" ? "default" : "outline"}
+            onClick={() => setMeltSign("positive")}
+          >
+            Normal Metals (ΔV &gt; 0, dP/dT &gt; 0)
+          </Button>
+          <Button
+            type="button"
+            size="sm"
+            variant={meltSign === "negative" ? "default" : "outline"}
+            onClick={() => setMeltSign("negative")}
+          >
+            Bi / Si / H2O (ΔV &lt; 0, dP/dT &lt; 0)
+          </Button>
+        </div>
+        <Badge variant="outline" className="font-mono">
+          {meltSign === "positive" ? "Pressure raises Tm" : "Pressure lowers Tm"}
+        </Badge>
+      </div>
+
+      <svg viewBox="0 0 520 205" className="w-full rounded-xl border border-border bg-muted/20">
+        <line x1="60" y1="20" x2="60" y2="175" className="stroke-border" strokeWidth="1.5" />
+        <line x1="60" y1="175" x2="480" y2="175" className="stroke-border" strokeWidth="1.5" />
+        {/* Sublimation curve */}
+        <path d="M 80,170 Q 155,155 215,120" fill="none" className="stroke-primary" strokeWidth="2.4" />
+        {/* Vaporization curve to Critical Point */}
+        <path d="M 215,120 Q 320,98 405,46" fill="none" className="stroke-emerald-500" strokeWidth="2.4" />
+        {/* Melting curve */}
+        <line
+          x1="215"
+          y1="120"
+          x2={meltSign === "positive" ? 255 : 175}
+          y2="25"
+          className="stroke-amber-500"
+          strokeWidth="2.5"
+        />
+        <circle cx="215" cy="120" r="4.5" className="fill-primary" />
+        <circle cx="405" cy="46" r="4.5" className="fill-emerald-500" />
+        <text x="130" y="80" fontSize="12" className="fill-foreground font-semibold">SOLID</text>
+        <text x="290" y="72" fontSize="12" className="fill-foreground font-semibold">LIQUID</text>
+        <text x="345" y="148" fontSize="12" className="fill-foreground font-semibold">VAPOR</text>
+        <text x="223" y="133" fontSize="10" className="fill-primary font-mono">Triple Pt (F=0)</text>
+        <text x="413" y="45" fontSize="10" className="fill-emerald-500 font-mono">Critical Pt</text>
+        <text x="270" y="194" textAnchor="middle" fontSize="10" className="fill-muted-foreground font-mono">
+          Temperature T → | Clapeyron: dP/dT = ΔH / (T·ΔV)
+        </text>
+      </svg>
+    </div>
+  );
+}
+
+/* 19. Schmid's Law Single-Crystal Slip Geometry */
+export function SchmidSlipTwinDiagram() {
+  const [phiDeg, setPhiDeg] = useState(45);
+  const lambdaDeg = 90 - phiDeg; // Coplanar max Schmid geometry
+  const schmid = Math.cos((phiDeg * Math.PI) / 180) * Math.cos((lambdaDeg * Math.PI) / 180);
+
+  return (
+    <div className="space-y-3">
+      <div className="flex flex-wrap items-center justify-between gap-2 text-xs">
+        <div className="flex flex-wrap items-center gap-2">
+          <Badge variant="outline" className="font-mono">φ = {phiDeg}°</Badge>
+          <Badge variant="outline" className="font-mono">λ = {lambdaDeg}°</Badge>
+          <Badge variant={schmid >= 0.4 ? "info" : "secondary"} className="font-mono">
+            Schmid Factor = {schmid.toFixed(3)}
+          </Badge>
+        </div>
+        <span className="font-mono text-muted-foreground">
+          σ_y / τ_crss = {schmid > 0.01 ? (1 / schmid).toFixed(2) : "∞"}×
+        </span>
+      </div>
+
+      <label className="flex items-center justify-between gap-2 text-xs text-muted-foreground">
+        <span>Slip Plane Normal Angle φ ({phiDeg}°):</span>
+        <input
+          type="range"
+          min="5"
+          max="85"
+          step="1"
+          value={phiDeg}
+          onChange={(e) => setPhiDeg(Number(e.target.value))}
+          className="w-44 accent-primary"
+        />
+      </label>
+
+      <svg viewBox="0 0 520 180" className="w-full rounded-xl border border-border bg-muted/20">
+        {/* Crystal cylinder outline */}
+        <rect x="210" y="30" width="90" height="120" rx="4" className="fill-primary/10 stroke-foreground" strokeWidth="1.5" />
+        {/* Tensile load arrows */}
+        <line x1="255" y1="8" x2="255" y2="30" className="stroke-rose-500" strokeWidth="2.2" />
+        <line x1="255" y1="150" x2="255" y2="172" className="stroke-rose-500" strokeWidth="2.2" />
+        <text x="266" y="20" fontSize="10.5" className="fill-rose-500 font-bold">σ (Tensile Axis)</text>
+        {/* Slip plane inside crystal */}
+        <ellipse
+          cx="255"
+          cy="90"
+          rx="45"
+          ry={Math.max(4, Math.abs(Math.sin((phiDeg * Math.PI) / 180)) * 24)}
+          transform={`rotate(${90 - phiDeg} 255 90)`}
+          className="fill-amber-500/25 stroke-amber-500"
+          strokeWidth="2"
+        />
+        <text x="330" y="88" fontSize="10.5" className="fill-foreground font-mono">τ_R = σ cos φ cos λ</text>
+        <text x="330" y="106" fontSize="10" className="fill-muted-foreground font-mono">
+          {phiDeg === 45 ? "Peak Schmid = 0.500 (Easy slip!)" : "Rotate toward 45° for lowest σ_y"}
+        </text>
+      </svg>
+    </div>
+  );
+}

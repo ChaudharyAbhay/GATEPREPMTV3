@@ -7,6 +7,8 @@ import {
   BookMarked,
   BookOpen,
   CheckCircle2,
+  ChevronDown,
+  ChevronUp,
   Library,
   Search,
 } from "lucide-react";
@@ -30,6 +32,7 @@ import { useTextbookProgress } from "@/lib/study/progress-store";
 export function StudyLibraryClient() {
   const progress = useTextbookProgress();
   const [query, setQuery] = useState("");
+  const [expandedVols, setExpandedVols] = useState<Record<string, boolean>>({});
 
   const completedSet = useMemo(
     () => new Set(progress.completedChapterIds),
@@ -232,9 +235,23 @@ export function StudyLibraryClient() {
                 </p>
               </CardHeader>
 
-              <CardContent className="pt-0">
-                <div className="max-h-60 space-y-0.5 overflow-y-auto pr-1">
-                  {vol.chapterTitles.map((ch) => {
+              <CardContent className="pt-0 space-y-2.5">
+                {doneCount > 0 && (
+                  <div className="h-1 w-full overflow-hidden rounded-full bg-secondary">
+                    <div
+                      className="h-full rounded-full bg-primary/80 transition-all duration-300"
+                      style={{
+                        width: `${Math.round((doneCount / vol.chapterTitles.length) * 100)}%`,
+                      }}
+                    />
+                  </div>
+                )}
+
+                <div className="space-y-0.5">
+                  {(expandedVols[vol.slug]
+                    ? vol.chapterTitles
+                    : vol.chapterTitles.slice(0, 4)
+                  ).map((ch) => {
                     const isDone = completedSet.has(ch.id);
                     const isSaved = progress.bookmarkedChapterIds.includes(ch.id);
                     return (
@@ -262,6 +279,31 @@ export function StudyLibraryClient() {
                     );
                   })}
                 </div>
+
+                {vol.chapterTitles.length > 4 && (
+                  <button
+                    type="button"
+                    onClick={() =>
+                      setExpandedVols((prev) => ({
+                        ...prev,
+                        [vol.slug]: !prev[vol.slug],
+                      }))
+                    }
+                    className="inline-flex items-center gap-1 px-2 text-[11px] font-medium text-primary hover:underline cursor-pointer"
+                  >
+                    {expandedVols[vol.slug] ? (
+                      <>
+                        <ChevronUp className="h-3 w-3" />
+                        Show fewer chapters
+                      </>
+                    ) : (
+                      <>
+                        <ChevronDown className="h-3 w-3" />
+                        Show all {vol.chapterTitles.length} chapters
+                      </>
+                    )}
+                  </button>
+                )}
               </CardContent>
 
               <CardFooter>

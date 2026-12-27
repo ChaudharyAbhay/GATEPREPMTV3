@@ -3,11 +3,14 @@
 import React from "react";
 import type { TextbookDiagramId } from "@/lib/study/types";
 import {
+  BondingEnergyWellDiagram,
+  CarnotClausiusPtDiagram,
   CrystalVoidsDiagram,
   EllinghamDiagram,
   FeCLeverDiagram,
   PourbaixEvansDiagram,
   RegularSolutionDiagram,
+  SchmidSlipTwinDiagram,
   TttCctDiagram,
   XrdBraggDiagram,
 } from "@/components/study/diagrams-core";
@@ -17,10 +20,13 @@ import {
   ChvorinovSupercoolingDiagram,
   DislocationHallPetchDiagram,
   FractureParisCreepDiagram,
+  FrothFlotationDiagram,
   MohrYieldDiagram,
   PipeBoundaryTransportDiagram,
   RollingForgingDiagram,
+  ShrinkingCoreDiagram,
   SteelmakingRefiningDiagram,
+  WireDrawingFldDiagram,
 } from "@/components/study/diagrams-applied";
 
 export function TextbookDiagramRenderer({ id }: { id: TextbookDiagramId }) {
@@ -57,5 +63,17 @@ export function TextbookDiagramRenderer({ id }: { id: TextbookDiagramId }) {
       return <RollingForgingDiagram />;
     case "chvorinov-supercooling":
       return <ChvorinovSupercoolingDiagram />;
+    case "bonding-energy-well":
+      return <BondingEnergyWellDiagram />;
+    case "carnot-clausius-pt":
+      return <CarnotClausiusPtDiagram />;
+    case "schmid-slip-twin":
+      return <SchmidSlipTwinDiagram />;
+    case "shrinking-core":
+      return <ShrinkingCoreDiagram />;
+    case "froth-flotation":
+      return <FrothFlotationDiagram />;
+    case "wire-drawing-fld":
+      return <WireDrawingFldDiagram />;
   }
 }

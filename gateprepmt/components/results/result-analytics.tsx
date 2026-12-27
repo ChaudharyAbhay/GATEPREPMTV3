@@ -13,6 +13,7 @@ import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
 import { Badge } from "@/components/ui/badge";
 import { Button } from "@/components/ui/button";
 import { Progress } from "@/components/ui/progress";
+import { resolveSubjectTextbookRef } from "@/lib/study/topic-mapper";
 import { formatMarks } from "@/lib/utils";
 import type { ExamResultSummary, QuestionEvaluation } from "@/types/exam";
 
@@ -151,6 +152,10 @@ export function ResultAnalytics({ result }: ResultAnalyticsProps) {
     })[0];
   }, [subjects]);
 
+  const weakestTextbookRef = weakestSubject
+    ? resolveSubjectTextbookRef(weakestSubject.subject)
+    : null;
+
   return (
     <div className="space-y-4">
       <Card>
@@ -177,15 +182,25 @@ export function ResultAnalytics({ result }: ResultAnalyticsProps) {
                 </Button>
               )}
               {weakestSubject && (
-                <Button asChild size="sm" variant="default" className="h-8 text-xs">
-                  <Link
-                    href={`/questions?subject=${encodeURIComponent(weakestSubject.subject)}`}
-                  >
-                    <BookOpen className="h-3.5 w-3.5" />
-                    Drill {weakestSubject.subject}
-                    <ArrowRight className="h-3.5 w-3.5" />
-                  </Link>
-                </Button>
+                <>
+                  {weakestTextbookRef && (
+                    <Button asChild size="sm" variant="outline" className="h-8 text-xs">
+                      <Link href={weakestTextbookRef.href}>
+                        <BookOpen className="h-3.5 w-3.5 text-primary" />
+                        Revise Vol {weakestTextbookRef.volumeNumber}
+                      </Link>
+                    </Button>
+                  )}
+                  <Button asChild size="sm" variant="default" className="h-8 text-xs">
+                    <Link
+                      href={`/questions?subject=${encodeURIComponent(weakestSubject.subject)}`}
+                    >
+                      <BookOpen className="h-3.5 w-3.5" />
+                      Drill {weakestSubject.subject}
+                      <ArrowRight className="h-3.5 w-3.5" />
+                    </Link>
+                  </Button>
+                </>
               )}
             </div>
           </div>
@@ -199,6 +214,7 @@ export function ResultAnalytics({ result }: ResultAnalyticsProps) {
                   ? Math.max(0, Math.min(100, (sub.marksObtained / sub.maxMarks) * 100))
                   : 0;
               const graded = sub.correct + sub.incorrect;
+              const subStudyRef = resolveSubjectTextbookRef(sub.subject);
 
               return (
                 <div
@@ -225,12 +241,22 @@ export function ResultAnalytics({ result }: ResultAnalyticsProps) {
                         </Badge>
                       )}
                     </div>
-                    <Link
-                      href={`/questions?subject=${encodeURIComponent(sub.subject)}`}
-                      className="text-xs font-medium text-primary hover:underline shrink-0"
-                    >
-                      Practice
-                    </Link>
+                    <div className="flex items-center gap-2.5 shrink-0">
+                      {subStudyRef && (
+                        <Link
+                          href={subStudyRef.href}
+                          className="text-xs font-medium text-muted-foreground hover:text-primary hover:underline"
+                        >
+                          Study
+                        </Link>
+                      )}
+                      <Link
+                        href={`/questions?subject=${encodeURIComponent(sub.subject)}`}
+                        className="text-xs font-medium text-primary hover:underline"
+                      >
+                        Practice
+                      </Link>
+                    </div>
                   </div>
 
                   <Progress value={scorePct} className="h-1.5" />

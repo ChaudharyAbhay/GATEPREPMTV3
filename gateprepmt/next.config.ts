@@ -34,6 +34,7 @@ const nextConfig: NextConfig = {
   env: getLastGitPatchEnv(),
   experimental: {
     agentFeedback: true,
+    optimizePackageImports: ["lucide-react"],
   },
   cacheComponents: true,
   partialPrefetching: true,

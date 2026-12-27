@@ -20,7 +20,13 @@ export type TextbookDiagramId =
   | "dislocation-hall-petch"
   | "fracture-paris-creep"
   | "rolling-forging"
-  | "chvorinov-supercooling";
+  | "chvorinov-supercooling"
+  | "bonding-energy-well"
+  | "schmid-slip-twin"
+  | "carnot-clausius-pt"
+  | "shrinking-core"
+  | "froth-flotation"
+  | "wire-drawing-fld";
 
 export interface StudySection {
   id: string;

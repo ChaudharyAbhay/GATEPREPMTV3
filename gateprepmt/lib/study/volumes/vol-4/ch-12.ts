@@ -37,6 +37,13 @@ export const CHAPTER: StudyChapter = {
           ["**3. Chemical Interface Reaction**", "$\\frac{t}{\\tau} = 1 - (1 - X_B)^{1/3}$", "$\\tau = \\frac{\\rho_B R}{b k_s C_{Ab}} \\propto R^1$", "Independent of gas speed; **huge $E_a$**; linear in $R$"],
         ],
       },
+      diagram: {
+        id: "shrinking-core",
+        title: "Interactive Unreacted Shrinking-Core Reduction Explorer",
+        source: "Bird Ch. 19–22 / H.S. Ray Ch. 2",
+        caption:
+          "Compare radial conversion profiles and pellet-radius scaling across gas-film, porous product-shell, and surface-reaction rate control.",
+      },
       note: {
         title: "Exam Shortcut: Spotting the Controlling Mechanism from Particle Size Scaling",
         text: "If grinding ore particles to **half the diameter** cuts complete reduction/leaching time $\\tau$ by **$2\\times$** ($\\tau \\propto R$), chemical reaction controls; if time drops **$4\\times$** ($\\tau \\propto R^2$), porous ash-layer diffusion controls!",

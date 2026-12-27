@@ -120,7 +120,7 @@ export function CommandPalette({ open, onOpenChange }: CommandPaletteProps) {
                 className="flex cursor-pointer items-center gap-2 rounded-md px-2.5 py-2 text-sm text-foreground aria-selected:bg-accent aria-selected:text-accent-foreground"
               >
                 <Compass className="h-4 w-4 text-primary" />
-                Study Library (6 Textbook Volumes &amp; 16 Labs)
+                Study Library (6 Textbook Volumes · 76 Chapters)
               </Command.Item>
               <Command.Item
                 onSelect={() => navigate("/cohort")}

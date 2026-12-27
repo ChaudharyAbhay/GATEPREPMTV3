@@ -84,7 +84,6 @@ interface StudentDetailPayload {
   streak: Record<string, unknown>;
   attemptHistory: Array<Record<string, unknown>>;
   bookmarksCount: number;
-  flashcardsCount: number;
   updatedAt: string;
   questionProgress: Array<{ q: string; o: number }>;
 }
@@ -194,7 +193,6 @@ export function AdminConsoleClient({ questionMeta }: AdminConsoleClientProps) {
         best_gate_score: Number(r.best_gate_score ?? 0),
         current_streak: Number(r.current_streak ?? 0),
         best_streak: Number(r.best_streak ?? 0),
-        flashcards_count: Number(r.flashcards_count ?? 0),
         last_active_at:
           typeof r.last_active_at === "string" ? r.last_active_at : "",
         is_self: Boolean(r.is_self),
@@ -301,7 +299,6 @@ export function AdminConsoleClient({ questionMeta }: AdminConsoleClientProps) {
       "Best GATE Score",
       "Current Streak",
       "Best Streak",
-      "Flashcards Mastered",
       "Last Active",
     ];
     const lines = [
@@ -319,7 +316,6 @@ export function AdminConsoleClient({ questionMeta }: AdminConsoleClientProps) {
           r.best_gate_score,
           r.current_streak,
           r.best_streak,
-          r.flashcards_count,
           r.last_active_at,
         ]
           .map(escapeCsvCell)
@@ -627,7 +623,6 @@ export function AdminConsoleClient({ questionMeta }: AdminConsoleClientProps) {
                           {renderSortIcon("current_streak")}
                         </button>
                       </th>
-                      <th className="px-3 py-3">Cards</th>
                       <th className="px-3 py-3 text-right">Actions</th>
                     </tr>
                   </thead>
@@ -635,7 +630,7 @@ export function AdminConsoleClient({ questionMeta }: AdminConsoleClientProps) {
                     {tableLoading ? (
                       Array.from({ length: 5 }).map((_, i) => (
                         <tr key={i}>
-                          <td colSpan={8} className="px-3 py-3">
+                          <td colSpan={7} className="px-3 py-3">
                             <div className="h-6 w-full animate-pulse rounded bg-muted/40" />
                           </td>
                         </tr>
@@ -643,7 +638,7 @@ export function AdminConsoleClient({ questionMeta }: AdminConsoleClientProps) {
                     ) : rows.length === 0 ? (
                       <tr>
                         <td
-                          colSpan={8}
+                          colSpan={7}
                           className="px-4 py-8 text-center text-sm text-muted-foreground"
                         >
                           No matching student accounts.
@@ -697,9 +692,6 @@ export function AdminConsoleClient({ questionMeta }: AdminConsoleClientProps) {
                             <span className="text-muted-foreground">
                               / {row.best_streak}d
                             </span>
-                          </td>
-                          <td className="px-3 py-3 font-mono text-xs">
-                            {row.flashcards_count}
                           </td>
                           <td className="px-3 py-3 text-right">
                             <Button
@@ -874,7 +866,7 @@ export function AdminConsoleClient({ questionMeta }: AdminConsoleClientProps) {
             </DialogTitle>
             <DialogDescription>
               {studentDetail
-                ? `${studentDetail.email ?? "No email"} · GATE ${studentDetail.targetYear} · ${studentDetail.bookmarksCount} bookmarks · ${studentDetail.flashcardsCount} flashcards`
+                ? `${studentDetail.email ?? "No email"} · GATE ${studentDetail.targetYear} · ${studentDetail.bookmarksCount} bookmarks`
                 : "Loading detailed progress..."}
             </DialogDescription>
           </DialogHeader>

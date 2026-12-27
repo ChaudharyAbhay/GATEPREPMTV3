@@ -1,7 +1,10 @@
 "use client";
 
 import React, { useMemo, useState } from "react";
+import Link from "next/link";
 import {
+  ArrowRight,
+  BookOpen,
   ChevronLeft,
   ChevronRight,
   CheckCircle2,
@@ -20,6 +23,7 @@ import { MathRenderer } from "@/components/questions/math-renderer";
 import { QuestionImage } from "@/components/questions/question-image";
 import { McqRenderer } from "@/components/questions/mcq-renderer";
 import { MsqRenderer } from "@/components/questions/msq-renderer";
+import { resolveQuestionTextbookRef } from "@/lib/study/topic-mapper";
 import { cn, formatMarks } from "@/lib/utils";
 import type {
   NatAnswerRange,
@@ -94,6 +98,13 @@ export function AnswerReview({ evaluations }: AnswerReviewProps) {
 
   const safeIdx = Math.min(selectedIdx, Math.max(0, filtered.length - 1));
   const current = filtered[safeIdx];
+  const currentTextbookRef = current
+    ? resolveQuestionTextbookRef({
+        subject: current.question.subject,
+        topic: current.question.topic,
+        text: current.question.content.text,
+      })
+    : null;
 
   const statusBadge = (status: QuestionEvaluation["status"]) => {
     switch (status) {
@@ -328,19 +339,40 @@ export function AnswerReview({ evaluations }: AnswerReviewProps) {
               </div>
             </div>
 
-            <div className="rounded-lg border border-border p-4 text-sm">
+            <div className="rounded-lg border border-border p-4 text-sm space-y-3">
               <p className="text-xs font-semibold uppercase tracking-wide text-muted-foreground">
                 Explanation
               </p>
               {current.question.explanation ? (
                 <MathRenderer
                   text={current.question.explanation}
-                  className="mt-2 text-sm"
+                  className="text-sm"
                 />
               ) : (
-                <p className="mt-1.5 text-xs text-muted-foreground">
+                <p className="text-xs text-muted-foreground">
                   Verified explanation is currently unavailable for this question.
                 </p>
+              )}
+
+              {currentTextbookRef && (
+                <div className="pt-1">
+                  <Link
+                    href={currentTextbookRef.href}
+                    className={cn(
+                      "inline-flex flex-wrap items-center gap-1.5 rounded-md border px-2.5 py-1.5 text-xs font-medium transition-colors",
+                      current.status === "incorrect" || current.status === "unanswered"
+                        ? "border-amber-500/45 bg-amber-500/10 text-amber-700 hover:bg-amber-500/15 dark:text-amber-300"
+                        : "border-border bg-muted/35 text-foreground hover:border-primary/45 hover:text-primary"
+                    )}
+                  >
+                    <BookOpen className="h-3.5 w-3.5 shrink-0" />
+                    <span>
+                      Revise Concept: Vol {currentTextbookRef.volumeNumber} · Ch{" "}
+                      {currentTextbookRef.chapterNumber} ({currentTextbookRef.chapterTitle})
+                    </span>
+                    <ArrowRight className="h-3 w-3 shrink-0" />
+                  </Link>
+                </div>
               )}
             </div>
 

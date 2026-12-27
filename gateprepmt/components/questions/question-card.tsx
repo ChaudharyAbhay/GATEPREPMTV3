@@ -1,8 +1,11 @@
 "use client";
 
 import React, { useState } from "react";
+import Link from "next/link";
 import {
+  ArrowRight,
   Bookmark,
+  BookOpen,
   Calculator,
   Check,
   CheckCircle2,
@@ -37,6 +40,7 @@ import {
 } from "@/lib/progress-store";
 import { toggleBookmark } from "@/lib/bookmarks-store";
 import { getSubjectStyle } from "@/lib/subject-theme";
+import { resolveQuestionTextbookRef } from "@/lib/study/topic-mapper";
 import { cn } from "@/lib/utils";
 import type {
   NatAnswerRange,
@@ -112,6 +116,13 @@ export function QuestionCard({
     revealed && hasAnswerInput
       ? evaluateQuestionResponse(question, response, DEFAULT_SCHEME)
       : null;
+  const textbookRef = revealed
+    ? resolveQuestionTextbookRef({
+        subject: question.subject,
+        topic: question.topic,
+        text: question.content.text,
+      })
+    : null;
 
   const handleToggleReveal = () => {
     const nextRevealed = !revealed;
@@ -438,6 +449,27 @@ export function QuestionCard({
               <p className="text-xs text-muted-foreground">
                 Explanation unavailable — only verified explanations are displayed.
               </p>
+            )}
+
+            {textbookRef && (
+              <div className="pt-1">
+                <Link
+                  href={textbookRef.href}
+                  className={cn(
+                    "inline-flex flex-wrap items-center gap-1.5 rounded-md border px-2.5 py-1.5 text-xs font-medium transition-colors",
+                    evaluation?.status === "incorrect"
+                      ? "border-amber-500/45 bg-amber-500/10 text-amber-700 hover:bg-amber-500/15 dark:text-amber-300"
+                      : "border-border bg-background/70 text-foreground hover:border-primary/45 hover:text-primary"
+                  )}
+                >
+                  <BookOpen className="h-3.5 w-3.5 shrink-0" />
+                  <span>
+                    Revise in Textbook: Vol {textbookRef.volumeNumber} · Ch{" "}
+                    {textbookRef.chapterNumber} ({textbookRef.chapterTitle})
+                  </span>
+                  <ArrowRight className="h-3 w-3 shrink-0" />
+                </Link>
+              </div>
             )}
           </div>
         )}
