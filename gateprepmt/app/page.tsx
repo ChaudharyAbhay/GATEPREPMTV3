@@ -22,7 +22,7 @@ import {
   getPlatformStats,
 } from "@/lib/data";
 import { getMockCounts } from "@/lib/mocks";
-import { FORMULAS } from "@/lib/study-data";
+import { STUDY_TOTAL_CHAPTERS, STUDY_VOLUME_CATALOG } from "@/lib/study/catalog";
 import { HomeProgressOverview } from "@/components/home/home-progress-overview";
 import { DailyFormulaSpotlight } from "@/components/home/daily-formula-spotlight";
 import { StreakLeaderboard } from "@/components/home/streak-leaderboard";
@@ -141,9 +141,9 @@ export default function HomePage() {
               </p>
             </div>
             <div className="rounded-xl border border-border bg-muted/35 p-3.5">
-              <p className="text-xs text-muted-foreground">Formulas</p>
+              <p className="text-xs text-muted-foreground">Study Volumes</p>
               <p className="mt-1 font-mono text-xl font-semibold text-foreground">
-                {FORMULAS.length}+
+                {STUDY_VOLUME_CATALOG.length} · {STUDY_TOTAL_CHAPTERS}ch
               </p>
             </div>
           </div>
@@ -281,54 +281,33 @@ export default function HomePage() {
                 <Compass className="h-5 w-5" />
               </div>
               <Badge variant="secondary" className="font-mono text-[11px]">
-                5 Interactive Tools
+                6 Textbook Volumes · {STUDY_TOTAL_CHAPTERS} Chapters
               </Badge>
             </div>
-            <CardTitle className="text-lg sm:text-xl">Study Hub</CardTitle>
+            <CardTitle className="text-lg sm:text-xl">Study Library</CardTitle>
             <CardDescription className="text-xs leading-relaxed sm:text-sm">
-              Revise KaTeX formula sheets, interactive Fe–Fe₃C &amp; Ellingham diagrams, flashcards, PYQ trends, and NAT traps.
+              Textbook-grade derivations, worked GATE numericals, and interactive diagrams from Callister, Gaskell, Bird, Porter &amp; Dieter.
             </CardDescription>
           </CardHeader>
 
           <CardContent className="pt-0">
             <div className="flex flex-wrap gap-1.5 text-[11px]">
-              <Link
-                href="/study/formulas"
-                className="rounded-md border border-border bg-muted/40 px-2.5 py-1 text-muted-foreground transition-colors hover:border-primary hover:text-foreground"
-              >
-                Formulas
-              </Link>
-              <Link
-                href="/study/concepts"
-                className="rounded-md border border-border bg-muted/40 px-2.5 py-1 text-muted-foreground transition-colors hover:border-primary hover:text-foreground"
-              >
-                Diagrams
-              </Link>
-              <Link
-                href="/study/flashcards"
-                className="rounded-md border border-border bg-muted/40 px-2.5 py-1 text-muted-foreground transition-colors hover:border-primary hover:text-foreground"
-              >
-                Flashcards
-              </Link>
-              <Link
-                href="/study/trends"
-                className="rounded-md border border-border bg-muted/40 px-2.5 py-1 text-muted-foreground transition-colors hover:border-primary hover:text-foreground"
-              >
-                Trends
-              </Link>
-              <Link
-                href="/study/reference"
-                className="rounded-md border border-border bg-muted/40 px-2.5 py-1 text-muted-foreground transition-colors hover:border-primary hover:text-foreground"
-              >
-                Cheat Tables
-              </Link>
+              {STUDY_VOLUME_CATALOG.map((vol) => (
+                <Link
+                  key={vol.slug}
+                  href={`/study/${vol.slug}`}
+                  className="rounded-md border border-border bg-muted/40 px-2.5 py-1 text-muted-foreground transition-colors hover:border-primary hover:text-foreground"
+                >
+                  {vol.shortTitle}
+                </Link>
+              ))}
             </div>
           </CardContent>
 
           <CardFooter>
             <Button asChild size="sm" variant="outline" className="w-full sm:w-auto">
               <Link href="/study">
-                Open Study Hub
+                Open Study Library
                 <ArrowRight className="h-4 w-4" />
               </Link>
             </Button>

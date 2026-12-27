@@ -6,19 +6,15 @@ import {
   BreadcrumbPage,
   BreadcrumbSeparator,
 } from "@/components/ui/breadcrumb";
-import { StudyHubClient } from "@/components/study/study-hub-client";
-import { FLASHCARDS, FORMULAS, NAT_TRAPS } from "@/lib/study-data";
-import { computePyqStudyTrends } from "@/lib/study-trends";
+import { StudyLibraryClient } from "@/components/study/study-library-client";
 
 export const metadata = {
-  title: "Study Expeditions | GATE MT",
+  title: "Study Library — Textbook Notes & Interactive Labs | GATEPrepMT",
   description:
-    "Gamified GATE Metallurgical Engineering Study Hub: winding subject trails, interactive Fe-Fe3C & Ellingham labs, KaTeX derivations, NAT traps, flashcards, and PYQ trends.",
+    "Comprehensive GATE Metallurgical Engineering (MT) study hub synthesized from Callister, Raghavan, Gaskell, Blundell, Bird–Stewart–Lightfoot, Porter & Easterling, Dieter, and AISE Steelmaking.",
 };
 
-export default function StudyHubPage() {
-  const trends = computePyqStudyTrends();
-
+export default function StudyPage() {
   return (
     <main className="mx-auto w-full max-w-6xl flex-1 space-y-6 px-4 py-8 sm:px-6">
       <Breadcrumb>
@@ -30,17 +26,12 @@ export default function StudyHubPage() {
           </BreadcrumbItem>
           <BreadcrumbSeparator />
           <BreadcrumbItem>
-            <BreadcrumbPage>Study Hub</BreadcrumbPage>
+            <BreadcrumbPage>Study Library</BreadcrumbPage>
           </BreadcrumbItem>
         </BreadcrumbList>
       </Breadcrumb>
 
-      <StudyHubClient
-        formulaCount={FORMULAS.length}
-        flashcardCount={FLASHCARDS.length}
-        natTrapCount={NAT_TRAPS.length}
-        totalPyqsAnalyzed={trends.totalQuestions}
-      />
+      <StudyLibraryClient />
     </main>
   );
 }

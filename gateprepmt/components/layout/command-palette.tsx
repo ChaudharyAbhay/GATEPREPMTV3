@@ -120,7 +120,7 @@ export function CommandPalette({ open, onOpenChange }: CommandPaletteProps) {
                 className="flex cursor-pointer items-center gap-2 rounded-md px-2.5 py-2 text-sm text-foreground aria-selected:bg-accent aria-selected:text-accent-foreground"
               >
                 <Compass className="h-4 w-4 text-primary" />
-                Study Expeditions (Trails, Labs &amp; Formulas)
+                Study Library (6 Textbook Volumes &amp; 16 Labs)
               </Command.Item>
               <Command.Item
                 onSelect={() => navigate("/cohort")}
@@ -130,11 +130,11 @@ export function CommandPalette({ open, onOpenChange }: CommandPaletteProps) {
                 Cohort Progress Board
               </Command.Item>
               <Command.Item
-                onSelect={() => navigate("/study/formulas")}
+                onSelect={() => navigate("/study/thermodynamics")}
                 className="flex cursor-pointer items-center gap-2 rounded-md px-2.5 py-2 text-sm text-foreground aria-selected:bg-accent aria-selected:text-accent-foreground"
               >
                 <Sigma className="h-4 w-4 text-primary" />
-                GATE MT Formula Vault
+                Metallurgical Thermodynamics (Gaskell)
               </Command.Item>
               <Command.Item
                 onSelect={() => navigate("/profile")}

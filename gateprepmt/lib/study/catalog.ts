@@ -1,0 +1,168 @@
+import type { StudyVolumeMeta } from "@/lib/study/types";
+
+export const STUDY_VOLUME_CATALOG: StudyVolumeMeta[] = [
+  {
+    slug: "physical-metallurgy",
+    volumeNumber: 1,
+    title: "Physical Metallurgy & Materials Science",
+    shortTitle: "Physical Metallurgy",
+    subjectKey: "Physical Metallurgy",
+    primarySources: ["Callister", "Askeland (Essentials)", "V. Raghavan"],
+    overview:
+      "Starts from atomic bonding and crystal geometry, builds through defects, diffusion, mechanical behavior, strengthening, phase diagrams, heat treatment, corrosion, and physical properties.",
+    totalEstimatedMins: 320,
+    chapterTitles: [
+      { id: "pm-01", number: 1, title: "Introduction & Classification of Engineering Materials", bookRef: "Callister Ch. 1 · Raghavan Ch. 1" },
+      { id: "pm-02", number: 2, title: "Atomic Structure & Interatomic Bonding", bookRef: "Callister Ch. 2 · Askeland Ch. 2" },
+      { id: "pm-03", number: 3, title: "Structure of Crystalline Solids, Miller Indices & XRD", bookRef: "Callister Ch. 3 · Raghavan Ch. 3 & 5" },
+      { id: "pm-04", number: 4, title: "Imperfections in Solids", bookRef: "Callister Ch. 4 · Raghavan Ch. 6" },
+      { id: "pm-05", number: 5, title: "Atomic Diffusion in Solids", bookRef: "Callister Ch. 5 · Askeland Ch. 5" },
+      { id: "pm-06", number: 6, title: "Mechanical Properties of Metals & Elasticity", bookRef: "Callister Ch. 6 · Raghavan Ch. 10" },
+      { id: "pm-07", number: 7, title: "Dislocations, Strengthening & Annealing", bookRef: "Callister Ch. 7 · Askeland Ch. 8" },
+      { id: "pm-08", number: 8, title: "Failure: Fracture, Fatigue & Creep Fundamentals", bookRef: "Callister Ch. 8 · Askeland Ch. 7" },
+      { id: "pm-09", number: 9, title: "Equilibrium Phase Diagrams & the Fe–C System", bookRef: "Callister Ch. 9 · Raghavan Ch. 7" },
+      { id: "pm-10", number: 10, title: "Phase Transformations, TTT/CCT & Heat Treatment", bookRef: "Callister Ch. 10 · Askeland Ch. 12–13" },
+      { id: "pm-11", number: 11, title: "Ferrous, Cast Iron & Non-Ferrous Engineering Alloys", bookRef: "Callister Ch. 11 · Askeland Ch. 14" },
+      { id: "pm-12", number: 12, title: "Ceramics & Composites Essentials", bookRef: "Callister Ch. 12 & 16 · Askeland Ch. 15 & 17" },
+      { id: "pm-13", number: 13, title: "Corrosion, Oxidation & Environmental Degradation", bookRef: "Callister Ch. 17 · Raghavan Ch. 13" },
+      { id: "pm-14", number: 14, title: "Electrical, Thermal & Magnetic Properties of Solids", bookRef: "Callister Ch. 18–20 · Raghavan Ch. 14–16" },
+    ],
+  },
+  {
+    slug: "phase-transformations",
+    volumeNumber: 2,
+    title: "Phase Transformations in Metals & Alloys",
+    shortTitle: "Phase Transformations",
+    subjectKey: "Physical Metallurgy",
+    primarySources: ["Porter & Easterling (3rd Ed.)"],
+    overview:
+      "Follows Porter & Easterling chapter-by-chapter: from free-energy tangents and Darken diffusion to crystal interfaces, solidification, precipitation, spinodal decay, and martensite.",
+    totalEstimatedMins: 165,
+    chapterTitles: [
+      { id: "pt-01", number: 1, title: "Thermodynamics and Phase Diagrams", bookRef: "Porter & Easterling Ch. 1" },
+      { id: "pt-02", number: 2, title: "Diffusion Mechanisms & Kirkendall Analysis", bookRef: "Porter & Easterling Ch. 2" },
+      { id: "pt-03", number: 3, title: "Crystal Interfaces and Microstructure", bookRef: "Porter & Easterling Ch. 3" },
+      { id: "pt-04", number: 4, title: "Solidification: Nucleation, Constitutional Supercooling & Castings", bookRef: "Porter & Easterling Ch. 4" },
+      { id: "pt-05", number: 5, title: "Diffusional Transformations in Solids (Precipitation, Pearlite, Bainite)", bookRef: "Porter & Easterling Ch. 5" },
+      { id: "pt-06", number: 6, title: "Diffusionless Transformations & Tempering of Martensite", bookRef: "Porter & Easterling Ch. 6" },
+    ],
+  },
+  {
+    slug: "thermodynamics",
+    volumeNumber: 3,
+    title: "Metallurgical Thermodynamics & Thermal Physics",
+    shortTitle: "Thermodynamics",
+    subjectKey: "Thermodynamics & Rate Processes",
+    primarySources: ["David R. Gaskell (6th Ed.)", "Blundell & Blundell"],
+    overview:
+      "Exact 15-chapter progression of Gaskell paired with Blundell's intuitive thermal-physics foundations: First/Second/Third Laws, Maxwell relations, gases, solutions, Ellingham, and Pourbaix.",
+    totalEstimatedMins: 340,
+    chapterTitles: [
+      { id: "th-01", number: 1, title: "Introduction, Systems, Temperature & Kinetic Foundations", bookRef: "Gaskell Ch. 1 · Blundell Ch. 1–6" },
+      { id: "th-02", number: 2, title: "The First Law of Thermodynamics & Thermochemistry", bookRef: "Gaskell Ch. 2 · Blundell Ch. 11–12" },
+      { id: "th-03", number: 3, title: "The Second Law, Heat Engines & Entropy", bookRef: "Gaskell Ch. 3 · Blundell Ch. 13–14" },
+      { id: "th-04", number: 4, title: "The Statistical Interpretation of Entropy", bookRef: "Gaskell Ch. 4 · Blundell Ch. 3–4" },
+      { id: "th-05", number: 5, title: "Fundamental Equations, Potentials & Maxwell Relations", bookRef: "Gaskell Ch. 5 · Blundell Ch. 16" },
+      { id: "th-06", number: 6, title: "Heat Capacity, Kirchhoff's Law & the Third Law", bookRef: "Gaskell Ch. 6 · Blundell Ch. 18" },
+      { id: "th-07", number: 7, title: "Phase Equilibrium in a One-Component System", bookRef: "Gaskell Ch. 7 · Blundell Ch. 28" },
+      { id: "th-08", number: 8, title: "Behavior of Ideal & Real Gases (Fugacity)", bookRef: "Gaskell Ch. 8 · Blundell Ch. 26" },
+      { id: "th-09", number: 9, title: "Behavior of Solutions: Raoult, Henry & Regular Models", bookRef: "Gaskell Ch. 9" },
+      { id: "th-10", number: 10, title: "Gibbs Free Energy–Composition & Binary Phase Diagrams", bookRef: "Gaskell Ch. 10" },
+      { id: "th-11", number: 11, title: "Reactions Involving Gases", bookRef: "Gaskell Ch. 11" },
+      { id: "th-12", number: 12, title: "Reactions with Condensed Phases & Ellingham Diagrams", bookRef: "Gaskell Ch. 12" },
+      { id: "th-13", number: 13, title: "Reaction Equilibria in Condensed Solutions & Slags", bookRef: "Gaskell Ch. 13" },
+      { id: "th-14", number: 14, title: "Electrochemistry, Nernst Cells & Pourbaix Diagrams", bookRef: "Gaskell Ch. 14" },
+      { id: "th-15", number: 15, title: "Thermodynamics of Interfaces & Phase Transformations", bookRef: "Gaskell Ch. 15" },
+    ],
+  },
+  {
+    slug: "transport-phenomena",
+    volumeNumber: 4,
+    title: "Transport Phenomena (Momentum, Heat & Mass)",
+    shortTitle: "Transport Phenomena",
+    subjectKey: "Thermodynamics & Rate Processes",
+    primarySources: ["Bird, Stewart, Lightfoot & Klingenberg", "Blundell & Blundell"],
+    overview:
+      "Follows Bird–Stewart–Lightfoot from Chapter 0 through Part I (Momentum), Part II (Heat), and Part III (Mass), unifying shell balances, dimensionless groups, and metallurgical furnaces.",
+    totalEstimatedMins: 285,
+    chapterTitles: [
+      { id: "tp-00", number: 0, partLabel: "Foundations", title: "What are Transport Phenomena? Molecular Fluxes & Conservation", bookRef: "Bird Ch. 0 · Blundell Ch. 8–9" },
+      { id: "tp-01", number: 1, partLabel: "Part I · Momentum Transport", title: "Viscosity & Mechanisms of Momentum Transport", bookRef: "Bird Ch. 1" },
+      { id: "tp-02", number: 2, partLabel: "Part I · Momentum Transport", title: "Shell Momentum Balances & Laminar Velocity Distributions", bookRef: "Bird Ch. 2" },
+      { id: "tp-03", number: 3, partLabel: "Part I · Momentum Transport", title: "Equations of Change (Navier–Stokes) & Turbulent Flow", bookRef: "Bird Ch. 3–4" },
+      { id: "tp-04", number: 4, partLabel: "Part I · Momentum Transport", title: "Dimensional Analysis, Friction Factors & Macroscopic Balances", bookRef: "Bird Ch. 5–8" },
+      { id: "tp-05", number: 5, partLabel: "Part II · Energy Transport", title: "Thermal Conductivity & Fourier's Law", bookRef: "Bird Ch. 9" },
+      { id: "tp-06", number: 6, partLabel: "Part II · Energy Transport", title: "Shell Energy Balances & Steady-State Conduction", bookRef: "Bird Ch. 10" },
+      { id: "tp-07", number: 7, partLabel: "Part II · Energy Transport", title: "Transient Heat Conduction (Biot & Fourier) & Heat Groups", bookRef: "Bird Ch. 11, 13 · Blundell Ch. 10" },
+      { id: "tp-08", number: 8, partLabel: "Part II · Energy Transport", title: "Convective Heat Transfer (Nu, Pr, Re, Gr)", bookRef: "Bird Ch. 14–15" },
+      { id: "tp-09", number: 9, partLabel: "Part II · Energy Transport", title: "Energy Transport by Thermal Radiation", bookRef: "Bird Ch. 16 · Blundell Ch. 23" },
+      { id: "tp-10", number: 10, partLabel: "Part III · Mass Transport", title: "Diffusivity & Mechanisms of Mass Transport", bookRef: "Bird Ch. 17" },
+      { id: "tp-11", number: 11, partLabel: "Part III · Mass Transport", title: "Shell Mass Balances: Stagnant Film & Equimolar Diffusion", bookRef: "Bird Ch. 18" },
+      { id: "tp-12", number: 12, partLabel: "Part III · Mass Transport", title: "Convective Mass Transfer (Sh, Sc) & Shrinking-Core Kinetics", bookRef: "Bird Ch. 19–22" },
+    ],
+  },
+  {
+    slug: "extractive-metallurgy",
+    volumeNumber: 5,
+    title: "Extractive Metallurgy, Ironmaking & Steelmaking",
+    shortTitle: "Extractive Metallurgy",
+    subjectKey: "Extractive Metallurgy",
+    primarySources: ["H.S. Ray, Sridhar & Abraham", "The Making, Shaping & Treating of Steel"],
+    overview:
+      "Part A mirrors H.S. Ray from mineral beneficiation and general extraction/refining through oxide, sulphide, and halide routes; Part B follows the Steelmaking volume through BF, BOF, EAF, and ladle refining.",
+    totalEstimatedMins: 270,
+    chapterTitles: [
+      { id: "ex-01", number: 1, partLabel: "Part A · Principles & Non-Ferrous", title: "Early Developments & Scope of Metal Extraction", bookRef: "H.S. Ray Ch. 1" },
+      { id: "ex-02", number: 2, partLabel: "Part A · Principles & Non-Ferrous", title: "Thermodynamic, Kinetic & Electrochemical Principles", bookRef: "H.S. Ray Ch. 2" },
+      { id: "ex-03", number: 3, partLabel: "Part A · Principles & Non-Ferrous", title: "Minerals, Ores & Beneficiation (Comminution, Flotation, Separation)", bookRef: "H.S. Ray Ch. 3" },
+      { id: "ex-04", number: 4, partLabel: "Part A · Principles & Non-Ferrous", title: "General Methods: Pyrometallurgy, Hydrometallurgy & Electrometallurgy", bookRef: "H.S. Ray Ch. 4" },
+      { id: "ex-05", number: 5, partLabel: "Part A · Principles & Non-Ferrous", title: "General Methods of Refining (Liquation, Zone & Electrorefining)", bookRef: "H.S. Ray Ch. 5" },
+      { id: "ex-06", number: 6, partLabel: "Part A · Principles & Non-Ferrous", title: "Extraction from Oxides: Aluminium, Magnesium & Ferroalloys", bookRef: "H.S. Ray Ch. 6" },
+      { id: "ex-07", number: 7, partLabel: "Part A · Principles & Non-Ferrous", title: "Extraction from Sulphides: Copper, Lead, Zinc & Nickel", bookRef: "H.S. Ray Ch. 7" },
+      { id: "ex-08", number: 8, partLabel: "Part A · Principles & Non-Ferrous", title: "Extraction from Halides: Titanium (Kroll), Zirconium & Reactive Metals", bookRef: "H.S. Ray Ch. 8–9" },
+      { id: "ex-09", number: 9, partLabel: "Part B · Iron & Steelmaking", title: "Ironmaking Blast Furnace: Zones, Burden & Rist Diagram", bookRef: "Steelmaking Vol Ch. 1–2" },
+      { id: "ex-10", number: 10, partLabel: "Part B · Iron & Steelmaking", title: "Refractories, Fuels & Hot Metal Pre-Treatment", bookRef: "Steelmaking Vol Ch. 3–7" },
+      { id: "ex-11", number: 11, partLabel: "Part B · Iron & Steelmaking", title: "Oxygen Steelmaking (BOF/LD) & Electric Arc Furnaces (EAF)", bookRef: "Steelmaking Vol Ch. 8–10, 13" },
+      { id: "ex-12", number: 12, partLabel: "Part B · Iron & Steelmaking", title: "Ladle Refining, Vacuum Degassing & Stainless Steel (AOD/VOD)", bookRef: "Steelmaking Vol Ch. 11–12" },
+    ],
+  },
+  {
+    slug: "mechanical-metallurgy",
+    volumeNumber: 6,
+    title: "Mechanical Metallurgy, Testing & Metal Forming",
+    shortTitle: "Mechanical & Forming",
+    subjectKey: "Mechanical Metallurgy",
+    primarySources: ["George E. Dieter (Mechanical Metallurgy)", "Askeland / Callister"],
+    overview:
+      "Follows Dieter Parts One through Four from elasticity, Mohr's circle, and plasticity through single-crystal slip, dislocations, fracture, testing, and metalworking, plus a Casting & Welding chapter.",
+    totalEstimatedMins: 350,
+    chapterTitles: [
+      { id: "me-01", number: 1, partLabel: "Part I · Mechanical Fundamentals", title: "Introduction: Stress, Strain & Flow Curves", bookRef: "Dieter Ch. 1" },
+      { id: "me-02", number: 2, partLabel: "Part I · Mechanical Fundamentals", title: "Elastic Stress–Strain Relations & 2D/3D Mohr's Circle", bookRef: "Dieter Ch. 2" },
+      { id: "me-03", number: 3, partLabel: "Part I · Mechanical Fundamentals", title: "Elements of Plasticity: True Strain, Tresca & von Mises", bookRef: "Dieter Ch. 3" },
+      { id: "me-04", number: 4, partLabel: "Part II · Metallurgical Fundamentals", title: "Plastic Deformation of Single Crystals (Slip & Twinning)", bookRef: "Dieter Ch. 4" },
+      { id: "me-05", number: 5, partLabel: "Part II · Metallurgical Fundamentals", title: "Plastic Deformation of Polycrystalline Aggregates & Hardening", bookRef: "Dieter Ch. 5" },
+      { id: "me-06", number: 6, partLabel: "Part II · Metallurgical Fundamentals", title: "Dislocation Theory: Burgers Vector, Energy & Frank–Read Sources", bookRef: "Dieter Ch. 6" },
+      { id: "me-07", number: 7, partLabel: "Part II · Metallurgical Fundamentals", title: "Fracture Mechanics (Griffith, LEFM) & Internal Friction", bookRef: "Dieter Ch. 7–8" },
+      { id: "me-08", number: 8, partLabel: "Part III · Materials Testing", title: "Tension, Torsion & Hardness Testing (Necking & Indentation)", bookRef: "Dieter Ch. 9–11" },
+      { id: "me-09", number: 9, partLabel: "Part III · Materials Testing", title: "Fatigue of Metals (S–N, Goodman & Paris Law)", bookRef: "Dieter Ch. 12" },
+      { id: "me-10", number: 10, partLabel: "Part III · Materials Testing", title: "Creep, Stress Rupture, Impact DBTT & Residual Stresses", bookRef: "Dieter Ch. 13–15" },
+      { id: "me-11", number: 11, partLabel: "Part IV · Plastic Forming", title: "General Fundamentals of Metalworking", bookRef: "Dieter Ch. 17" },
+      { id: "me-12", number: 12, partLabel: "Part IV · Plastic Forming", title: "Forging Analysis & Friction Hills", bookRef: "Dieter Ch. 18" },
+      { id: "me-13", number: 13, partLabel: "Part IV · Plastic Forming", title: "Rolling of Metals: Draft, Neutral Point & Roll Force", bookRef: "Dieter Ch. 19" },
+      { id: "me-14", number: 14, partLabel: "Part IV · Plastic Forming", title: "Extrusion and Rod, Wire & Tube Drawing", bookRef: "Dieter Ch. 20–21" },
+      { id: "me-15", number: 15, partLabel: "Part IV · Plastic Forming", title: "Sheet-Metal Forming: Bending, Shearing & Deep Drawing", bookRef: "Dieter Ch. 22" },
+      { id: "me-16", number: 16, partLabel: "Manufacturing Supplement", title: "Casting, Foundry Gating & Welding Metallurgy", bookRef: "Askeland Ch. 9 · Porter Ch. 4 · Callister Ch. 11" },
+    ],
+  },
+];
+
+export const STUDY_CHAPTER_IDS: string[] = STUDY_VOLUME_CATALOG.flatMap((v) =>
+  v.chapterTitles.map((c) => c.id)
+);
+
+export const STUDY_TOTAL_CHAPTERS = STUDY_CHAPTER_IDS.length;
+
+export function getVolumeMetaBySlug(slug: string): StudyVolumeMeta | undefined {
+  return STUDY_VOLUME_CATALOG.find((v) => v.slug === slug);
+}
