@@ -2,6 +2,7 @@
 
 import { useSyncExternalStore } from "react";
 import { getActiveProgressUser } from "@/lib/progress-store";
+import { scheduleStudySync } from "@/lib/study-sync";
 
 const STORAGE_PREFIX = "gate_mt_video_progress_v1";
 const VIDEO_PROGRESS_EVENT = "gate-mt-video-progress-change";
@@ -86,6 +87,7 @@ function writeSnapshot(next: VideoProgressState): void {
     cachedRaw = raw;
     cachedSnapshot = normalized;
     window.dispatchEvent(new Event(VIDEO_PROGRESS_EVENT));
+    scheduleStudySync();
   } catch {
     // Ignore storage quota errors
   }

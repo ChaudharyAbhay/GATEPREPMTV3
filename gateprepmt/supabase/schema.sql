@@ -11,6 +11,7 @@ create table if not exists public.profiles (
   bookmarks text[] not null default '{}',
   attempt_history jsonb not null default '[]'::jsonb,
   streak jsonb not null default '{}'::jsonb,
+  study_sync jsonb not null default '{}'::jsonb,
   flashcards text[] not null default '{}',
   updated_at timestamptz not null default now()
 );
@@ -21,6 +22,7 @@ alter table public.profiles
   add column if not exists bookmarks text[] not null default '{}',
   add column if not exists attempt_history jsonb not null default '[]'::jsonb,
   add column if not exists streak jsonb not null default '{}'::jsonb,
+  add column if not exists study_sync jsonb not null default '{}'::jsonb,
   add column if not exists flashcards text[] not null default '{}';
 
 do $$
@@ -589,8 +591,73 @@ $$;
 revoke execute on function public.admin_get_student_detail(uuid) from public, anon;
 grant execute on function public.admin_get_student_detail(uuid) to authenticated;
 
--- 8. Explicit Table Privileges (RLS still isolates every row per user)
+-- 8. Compact Submitted Exam Answer Sheets (Latest 20/user; active drafts stay local)
+create table if not exists public.exam_attempts (
+  user_id uuid not null references auth.users (id) on delete cascade,
+  attempt_id text not null,
+  paper_id text not null,
+  year smallint not null,
+  answers jsonb not null default '{}'::jsonb,
+  submitted_at bigint not null,
+  primary key (user_id, attempt_id)
+);
+
+create index if not exists idx_exam_attempts_user_time
+  on public.exam_attempts (user_id, submitted_at desc);
+
+alter table public.exam_attempts enable row level security;
+
+drop policy if exists "Users can view own exam attempts" on public.exam_attempts;
+create policy "Users can view own exam attempts"
+  on public.exam_attempts for select
+  using ((select auth.uid()) = user_id);
+
+drop policy if exists "Users can insert own exam attempts" on public.exam_attempts;
+create policy "Users can insert own exam attempts"
+  on public.exam_attempts for insert
+  with check ((select auth.uid()) = user_id);
+
+drop policy if exists "Users can update own exam attempts" on public.exam_attempts;
+create policy "Users can update own exam attempts"
+  on public.exam_attempts for update
+  using ((select auth.uid()) = user_id)
+  with check ((select auth.uid()) = user_id);
+
+drop policy if exists "Users can delete own exam attempts" on public.exam_attempts;
+create policy "Users can delete own exam attempts"
+  on public.exam_attempts for delete
+  using ((select auth.uid()) = user_id);
+
+create or replace function public.trim_old_exam_attempts()
+returns trigger
+language plpgsql
+security definer
+set search_path = ''
+as $$
+begin
+  delete from public.exam_attempts
+  where user_id = new.user_id
+    and attempt_id not in (
+      select attempt_id
+      from public.exam_attempts
+      where user_id = new.user_id
+      order by submitted_at desc
+      limit 20
+    );
+  return null;
+end;
+$$;
+
+revoke execute on function public.trim_old_exam_attempts() from public, anon, authenticated;
+
+drop trigger if exists trg_trim_old_exam_attempts on public.exam_attempts;
+create trigger trg_trim_old_exam_attempts
+  after insert on public.exam_attempts
+  for each row execute procedure public.trim_old_exam_attempts();
+
+-- 9. Explicit Table Privileges (RLS still isolates every row per user)
 grant usage on schema public to anon, authenticated;
 grant select on public.profiles to anon;
 grant select, insert, update on public.profiles to authenticated;
 grant select, insert, update, delete on public.question_progress to authenticated;
+grant select, insert, update, delete on public.exam_attempts to authenticated;

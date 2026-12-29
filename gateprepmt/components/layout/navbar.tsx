@@ -34,6 +34,7 @@ import { Separator } from "@/components/ui/separator";
 import { CommandPalette } from "@/components/layout/command-palette";
 import { useAuth } from "@/components/auth/auth-provider";
 import { useStreak } from "@/lib/streak-store";
+import { scheduleStudySync } from "@/lib/study-sync";
 import { cn } from "@/lib/utils";
 
 const NAV_LINKS = [
@@ -170,6 +171,7 @@ export function Navbar() {
       document.documentElement.classList.remove("theme-obsidian");
     }
     window.dispatchEvent(new Event(THEME_EVENT));
+    scheduleStudySync();
   };
 
   const setThemePalette = (nextPalette: ThemePalette) => {
@@ -180,6 +182,7 @@ export function Navbar() {
       document.documentElement.classList.add("dark");
     }
     window.dispatchEvent(new Event(THEME_EVENT));
+    scheduleStudySync();
   };
 
   const displayName =

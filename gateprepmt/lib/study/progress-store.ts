@@ -2,6 +2,7 @@
 
 import { useSyncExternalStore } from "react";
 import { getActiveProgressUser } from "@/lib/progress-store";
+import { scheduleStudySync } from "@/lib/study-sync";
 
 const STORAGE_PREFIX = "gate_mt_textbook_progress_v2";
 const STUDY_PROGRESS_EVENT = "gate-mt-textbook-progress-change";
@@ -108,6 +109,7 @@ function writeSnapshot(next: TextbookProgressState): void {
     cachedSnapshot = next;
     window.localStorage.setItem(key, raw);
     window.dispatchEvent(new Event(STUDY_PROGRESS_EVENT));
+    scheduleStudySync();
   } catch {
     // Ignore storage quota errors
   }

@@ -25,6 +25,10 @@ import {
   flushStreakToSupabase,
   mergeCloudStreak,
 } from "@/lib/streak-store";
+import {
+  flushStudySyncToSupabase,
+  mergeCloudStudySync,
+} from "@/lib/study-sync";
 
 const PROFILE_CACHE_PREFIX = "gate_mt_profile_cache_v1";
 const PROFILE_CACHE_TTL_MS = 15 * 60 * 1000;
@@ -133,28 +137,39 @@ export function AuthProvider({ children }: { children: React.ReactNode }) {
       let rowData: Record<string, unknown> | null = null;
       const { data: fullData, error: fullErr } = await supabase
         .from("profiles")
-        .select("id, full_name, target_year, role, bookmarks, attempt_history, streak")
+        .select(
+          "id, full_name, target_year, role, bookmarks, attempt_history, streak, study_sync"
+        )
         .eq("id", u.id)
         .maybeSingle();
 
       if (!fullErr) {
         rowData = fullData as Record<string, unknown> | null;
       } else {
-        // Fallback cleanly if newer optional columns (e.g. role) aren't migrated yet
+        // Fallback cleanly if newer optional columns (e.g. role, study_sync) aren't migrated yet
         const { data: coreData, error: coreErr } = await supabase
           .from("profiles")
-          .select("id, full_name, target_year, bookmarks, attempt_history, streak")
+          .select("id, full_name, target_year, role, bookmarks, attempt_history, streak")
           .eq("id", u.id)
           .maybeSingle();
         if (!coreErr) {
           rowData = coreData as Record<string, unknown> | null;
         } else {
-          const { data: basicData } = await supabase
+          const { data: legacyData, error: legacyErr } = await supabase
             .from("profiles")
-            .select("id, full_name, target_year")
+            .select("id, full_name, target_year, bookmarks, attempt_history, streak")
             .eq("id", u.id)
             .maybeSingle();
-          rowData = basicData as Record<string, unknown> | null;
+          if (!legacyErr) {
+            rowData = legacyData as Record<string, unknown> | null;
+          } else {
+            const { data: basicData } = await supabase
+              .from("profiles")
+              .select("id, full_name, target_year")
+              .eq("id", u.id)
+              .maybeSingle();
+            rowData = basicData as Record<string, unknown> | null;
+          }
         }
       }
 
@@ -181,6 +196,11 @@ export function AuthProvider({ children }: { children: React.ReactNode }) {
         }
         if (rowData.streak !== undefined) {
           await mergeCloudStreak(u.id, rowData.streak);
+        }
+        if ("study_sync" in rowData) {
+          await mergeCloudStudySync(u.id, rowData.study_sync);
+        } else {
+          await mergeCloudStudySync(u.id, {});
         }
       } else {
         const fallbackName =
@@ -245,6 +265,7 @@ export function AuthProvider({ children }: { children: React.ReactNode }) {
       flushPendingProgress(),
       flushBookmarksToSupabase(),
       flushStreakToSupabase(),
+      flushStudySyncToSupabase(),
     ]);
     const supabase = createSupabaseBrowserClient();
     if (supabase) {

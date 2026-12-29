@@ -9,6 +9,7 @@ import { ResultAnalytics } from "@/components/results/result-analytics";
 import { AnswerReview } from "@/components/results/answer-review";
 import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
 import { Button } from "@/components/ui/button";
+import { fetchCloudExamAttempt } from "@/lib/exam-cloud-sync";
 import {
   loadAttemptById,
   loadEvaluatedResult,
@@ -42,11 +43,17 @@ export function ResultsClient({ attemptId: propAttemptId }: ResultsClientProps) 
         return;
       }
 
-      const savedAttempt = loadAttemptById(attemptId);
+      let savedAttempt = loadAttemptById(attemptId);
+      let loadedFromCloud = false;
+      if (!savedAttempt || !savedAttempt.submitted) {
+        savedAttempt = await fetchCloudExamAttempt(attemptId);
+        loadedFromCloud = Boolean(savedAttempt);
+      }
+
       if (!savedAttempt || !savedAttempt.submitted) {
         if (active) {
           setError(
-            "No submitted examination attempt was found for this ID in your browser storage."
+            "No submitted examination attempt was found for this ID."
           );
           setLoading(false);
         }
@@ -63,8 +70,12 @@ export function ResultsClient({ attemptId: propAttemptId }: ResultsClientProps) 
           throw new Error("Evaluation failed");
         }
         const computed = (await res.json()) as ExamResultSummary;
-        saveEvaluatedResult(computed);
-        syncExamResultToProgress(computed);
+        saveEvaluatedResult(computed, {
+          skipCloudAndStreak: loadedFromCloud,
+        });
+        if (!loadedFromCloud) {
+          syncExamResultToProgress(computed);
+        }
         if (active) {
           setResult(computed);
           setLoading(false);

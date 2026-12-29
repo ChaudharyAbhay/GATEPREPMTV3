@@ -59,8 +59,10 @@ import { getSubjectStyle } from "@/lib/subject-theme";
 import { cn, formatMarks } from "@/lib/utils";
 import { useSubmittedResults } from "@/lib/exam-storage";
 import { useCloudAttemptHistory } from "@/lib/cloud-attempts-store";
-import { useBookmarks } from "@/lib/bookmarks-store";
+import { flushBookmarksToSupabase, useBookmarks } from "@/lib/bookmarks-store";
 import { StreakWidget } from "@/components/streak/streak-widget";
+import { flushStreakToSupabase } from "@/lib/streak-store";
+import { flushStudySyncToSupabase } from "@/lib/study-sync";
 import { predictGatePerformance } from "@/lib/gate-predictor";
 import { useAuth } from "@/components/auth/auth-provider";
 import { createSupabaseBrowserClient } from "@/lib/supabase/client";
@@ -321,12 +323,15 @@ export function ProfileClient({ questions }: ProfileClientProps) {
     setSyncing(true);
     setStatusMsg(null);
     await Promise.all([
+      flushBookmarksToSupabase(user.id),
+      flushStreakToSupabase(user.id),
+      flushStudySyncToSupabase(user.id),
       syncProgressWithSupabase(user.id, { force: true }),
       refreshProfile(),
     ]);
     setSyncing(false);
     setStatusMsg({
-      text: "Progress, bookmarks, and score history synced.",
+      text: "Progress, bookmarks, study notes, and score history synced.",
       isError: false,
     });
     toast.success("Cloud data synced");

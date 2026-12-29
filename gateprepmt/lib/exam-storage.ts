@@ -3,6 +3,10 @@ import {
   recordCloudAttemptFromResult,
   removeCloudAttempt,
 } from "@/lib/cloud-attempts-store";
+import {
+  deleteCloudExamAttempt,
+  pushSubmittedExamAnswers,
+} from "@/lib/exam-cloud-sync";
 import { recordStreakTestCompleted } from "@/lib/streak-store";
 import type {
   ExamAttemptState,
@@ -151,6 +155,7 @@ export function saveActiveAttempt(attempt: ExamAttemptState): void {
       : ACTIVE_ATTEMPT_KEY(attempt.year);
     if (attempt.submitted) {
       window.localStorage.removeItem(activeKey);
+      void pushSubmittedExamAnswers(attempt);
     } else {
       window.localStorage.setItem(activeKey, JSON.stringify(attempt));
     }
@@ -181,13 +186,18 @@ export function loadAttemptById(attemptId: string): ExamAttemptState | null {
   }
 }
 
-export function saveEvaluatedResult(result: ExamResultSummary): void {
+export function saveEvaluatedResult(
+  result: ExamResultSummary,
+  options?: { skipCloudAndStreak?: boolean }
+): void {
   if (!isBrowser()) return;
   try {
     window.localStorage.setItem(RESULT_KEY(result.attemptId), JSON.stringify(result));
-    recordCloudAttemptFromResult(result);
-    if (!result.paper.isSampleFixture) {
-      recordStreakTestCompleted(result.attemptId);
+    if (!options?.skipCloudAndStreak) {
+      recordCloudAttemptFromResult(result);
+      if (!result.paper.isSampleFixture) {
+        recordStreakTestCompleted(result.attemptId);
+      }
     }
     notifyExamStorageChanged();
   } catch {
@@ -212,6 +222,7 @@ export function deleteSubmittedResult(attemptId: string): void {
     window.localStorage.removeItem(RESULT_KEY(attemptId));
     window.localStorage.removeItem(ATTEMPT_KEY(attemptId));
     removeCloudAttempt(attemptId);
+    void deleteCloudExamAttempt(attemptId);
     notifyExamStorageChanged();
   } catch {
     // Ignore
