@@ -13,7 +13,6 @@ import {
   Calendar,
   CheckCircle2,
   ClipboardList,
-  Download,
   Flame,
   History,
   LogIn,
@@ -335,42 +334,6 @@ export function ProfileClient({ questions }: ProfileClientProps) {
       isError: false,
     });
     toast.success("Cloud data synced");
-  };
-
-  const handleExportBackup = () => {
-    try {
-      const payload = {
-        exportedAt: new Date().toISOString(),
-        profile: {
-          name: displayName,
-          email: user.email,
-          targetYear: currentTargetYear,
-        },
-        overallProgress: {
-          attempted: stats.attemptedCount,
-          correct: stats.correctCount,
-          incorrect: stats.incorrectCount,
-          totalQuestions: stats.totalQuestions,
-        },
-        bookmarks: Array.from(bookmarks),
-        attempts: mergedAttempts,
-        questionProgress: progress,
-      };
-      const blob = new Blob([JSON.stringify(payload, null, 2)], {
-        type: "application/json",
-      });
-      const url = URL.createObjectURL(blob);
-      const a = document.createElement("a");
-      a.href = url;
-      a.download = `GATEPrepMT-StudyBackup-${new Date().toISOString().slice(0, 10)}.json`;
-      document.body.appendChild(a);
-      a.click();
-      a.remove();
-      window.setTimeout(() => URL.revokeObjectURL(url), 10000);
-      toast.success("Study backup exported");
-    } catch {
-      toast.error("Failed to export study backup");
-    }
   };
 
   const handleSignOut = async () => {
@@ -790,51 +753,29 @@ export function ProfileClient({ questions }: ProfileClientProps) {
               </div>
             ) : (
               <div className="space-y-2.5">
-                {mergedAttempts.slice(0, 6).map((res) =>
-                  res.hasLocalDetail ? (
-                    <Link
-                      key={res.attemptId}
-                      href={`/results/${res.attemptId}`}
-                      className="flex items-center justify-between gap-3 rounded-lg border border-border bg-muted/15 px-3.5 py-2.5 text-xs transition-colors hover:border-primary/60 hover:bg-card"
-                    >
-                      <div className="min-w-0 space-y-0.5">
-                        <p className="truncate font-medium text-foreground">
-                          {res.paperId.startsWith("MOCK-")
-                            ? res.title
-                            : `GATE MT ${res.year}`}
-                        </p>
-                        <p className="font-mono text-[11px] text-muted-foreground">
-                          Marks: {formatMarks(res.marksObtained)}/{res.maxMarks} · Est. GS{" "}
-                          <span className="text-foreground">{res.gateScore}</span>
-                        </p>
-                      </div>
-                      <span className="inline-flex shrink-0 items-center gap-1 font-medium text-primary">
-                        Scorecard
-                        <ArrowRight className="h-3 w-3" />
-                      </span>
-                    </Link>
-                  ) : (
-                    <div
-                      key={res.attemptId}
-                      className="flex items-center justify-between gap-3 rounded-lg border border-border bg-muted/20 px-3.5 py-2.5 text-xs"
-                    >
-                      <div className="min-w-0 space-y-0.5">
-                        <p className="truncate font-medium text-foreground">
-                          {res.paperId.startsWith("MOCK-")
-                            ? res.title
-                            : `GATE MT ${res.year}`}
-                        </p>
-                        <p className="font-mono text-[11px] text-muted-foreground">
-                          Marks: {formatMarks(res.marksObtained)}/{res.maxMarks} · Est. GS{" "}
-                          <span className="text-foreground">{res.gateScore}</span>
-                        </p>
-                      </div>
-                      <Badge variant="outline" className="shrink-0 text-[10px]">
-                        Synced
-                      </Badge>
+                {mergedAttempts.slice(0, 6).map((res) => (
+                  <Link
+                    key={res.attemptId}
+                    href={`/results/${res.attemptId}`}
+                    className="flex items-center justify-between gap-3 rounded-lg border border-border bg-muted/15 px-3.5 py-2.5 text-xs transition-colors hover:border-primary/60 hover:bg-card"
+                  >
+                    <div className="min-w-0 space-y-0.5">
+                      <p className="truncate font-medium text-foreground">
+                        {res.paperId.startsWith("MOCK-")
+                          ? res.title
+                          : `GATE MT ${res.year}`}
+                      </p>
+                      <p className="font-mono text-[11px] text-muted-foreground">
+                        Marks: {formatMarks(res.marksObtained)}/{res.maxMarks} · Est. GS{" "}
+                        <span className="text-foreground">{res.gateScore}</span>
+                      </p>
                     </div>
-                  )
-                )}
+                    <span className="inline-flex shrink-0 items-center gap-1 font-medium text-primary">
+                      Scorecard
+                      <ArrowRight className="h-3 w-3" />
+                    </span>
+                  </Link>
+                ))}
               </div>
             )}
           </CardContent>
@@ -846,21 +787,17 @@ export function ProfileClient({ questions }: ProfileClientProps) {
               <div>
                 <CardTitle className="flex items-center gap-2 text-base">
                   <Bookmark className="h-4 w-4 text-primary" />
-                  Bookmarked Questions &amp; Study Tools
+                  Bookmarked Questions &amp; Revision
                 </CardTitle>
                 <CardDescription className="text-xs">
-                  Quick access to saved PYQs, Mistake Notebook, and local backup.
+                  Quick access to your saved PYQs and Mistake Notebook.
                 </CardDescription>
               </div>
-              <Button
-                type="button"
-                variant="outline"
-                size="sm"
-                className="h-7 text-xs"
-                onClick={handleExportBackup}
-              >
-                <Download className="h-3.5 w-3.5" />
-                Export JSON
+              <Button asChild variant="outline" size="sm" className="h-7 text-xs">
+                <Link href="/questions">
+                  <BookOpen className="h-3.5 w-3.5" />
+                  Question Bank
+                </Link>
               </Button>
             </div>
           </CardHeader>
