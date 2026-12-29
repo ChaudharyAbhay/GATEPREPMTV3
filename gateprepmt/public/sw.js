@@ -1,4 +1,4 @@
-const CACHE_VERSION = "v3";
+const CACHE_VERSION = "v4";
 const STATIC_CACHE = `gateprepmt-static-${CACHE_VERSION}`;
 const PAGE_CACHE = `gateprepmt-pages-${CACHE_VERSION}`;
 
@@ -8,6 +8,7 @@ const PRECACHE_URLS = [
   "/questions",
   "/mock-tests",
   "/study",
+  "/study/videos",
   "/results/offline-shell",
   "/eval-keys/mocks-pool.json",
   "/pwa-192.png",

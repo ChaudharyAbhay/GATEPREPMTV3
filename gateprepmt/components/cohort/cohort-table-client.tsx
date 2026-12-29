@@ -225,7 +225,7 @@ export function CohortTableClient() {
               />
             </div>
             <p className="text-xs text-muted-foreground">
-              Private emails are hidden for peer privacy. Study Expeditions remain local-only.
+              Private emails are hidden for peer privacy.
             </p>
           </div>
 

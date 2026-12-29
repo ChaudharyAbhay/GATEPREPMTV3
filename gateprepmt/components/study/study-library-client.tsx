@@ -3,14 +3,20 @@
 import React, { useMemo, useState } from "react";
 import Link from "next/link";
 import {
+  ArrowDown,
   ArrowRight,
   BookMarked,
   BookOpen,
   CheckCircle2,
   ChevronDown,
   ChevronUp,
+  Clock,
   Library,
+  Play,
+  PlayCircle,
   Search,
+  Sparkles,
+  TvMinimalPlay,
 } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import {
@@ -28,9 +34,24 @@ import {
   STUDY_VOLUME_CATALOG,
 } from "@/lib/study/catalog";
 import { useTextbookProgress } from "@/lib/study/progress-store";
+import {
+  VIDEO_COURSE_CATALOG,
+  VIDEO_TOTAL_LECTURES,
+} from "@/lib/study/videos/catalog";
+import { useVideoProgress } from "@/lib/study/video-progress-store";
+
+const VIDEO_PREVIEW_TRACKS = [
+  { label: "Physical Metallurgy", tag: "IIT KGP · IIT Delhi", count: "230 lec" },
+  { label: "Phase Transformations", tag: "IIT Kanpur · IIT Guwahati", count: "74 lec" },
+  { label: "Thermodynamics & Kinetics", tag: "IIT Madras · IIT Hyderabad", count: "70 lec" },
+  { label: "Transport Phenomena", tag: "IIT Madras · Fluid/Heat/Mass", count: "32 lec" },
+  { label: "Extractive & Steelmaking", tag: "IIT KGP · IIT Kanpur", count: "106 lec" },
+  { label: "Mechanical & Manufacturing", tag: "IIT Kanpur · IIT Roorkee · IITM", count: "212 lec" },
+];
 
 export function StudyLibraryClient() {
   const progress = useTextbookProgress();
+  const videoProgress = useVideoProgress();
   const [query, setQuery] = useState("");
   const [expandedVols, setExpandedVols] = useState<Record<string, boolean>>({});
 
@@ -114,8 +135,113 @@ export function StudyLibraryClient() {
     return results.slice(0, 12);
   }, [query]);
 
+  const watchedVideoCount = videoProgress.watchedLectureKeys.length;
+  const videoPct =
+    VIDEO_TOTAL_LECTURES > 0
+      ? Math.round((watchedVideoCount / VIDEO_TOTAL_LECTURES) * 100)
+      : 0;
+
   return (
-    <div className="space-y-7">
+    <div className="space-y-8">
+      {/* Full-Viewport Showcase Hero Button for NPTEL Video Lectures */}
+      <section>
+        <Link
+          href="/study/videos"
+          className="group relative flex min-h-[calc(100svh-12rem)] max-h-[680px] flex-col justify-between overflow-hidden rounded-3xl border border-primary/30 bg-card/85 p-6 shadow-lg backdrop-blur-md transition-all duration-300 hover:border-primary/60 hover:shadow-xl sm:p-10 lg:p-12"
+        >
+          {/* Subtle Ambient Design Layers */}
+          <div className="bg-engineering-grid pointer-events-none absolute inset-0 opacity-35" />
+          <div className="pointer-events-none absolute -right-24 -top-24 h-80 w-80 rounded-full bg-primary/15 blur-3xl transition-transform duration-500 group-hover:scale-110" />
+          <div className="pointer-events-none absolute -bottom-24 -left-24 h-72 w-72 rounded-full bg-primary/10 blur-3xl" />
+
+          {/* Main Grid */}
+          <div className="relative z-10 my-auto grid items-center gap-8 lg:grid-cols-[minmax(0,1.25fr)_minmax(280px,1fr)] lg:gap-12">
+            {/* Left Showcase Copy & CTA */}
+            <div className="space-y-5">
+              <div className="inline-flex items-center gap-2 rounded-full border border-primary/30 bg-primary/10 px-3.5 py-1.5 text-xs font-semibold text-primary">
+                <TvMinimalPlay className="h-4 w-4" />
+                <span>NPTEL Video Lectures · Official IIT Courses</span>
+              </div>
+
+              <div className="space-y-3">
+                <h1 className="text-3xl font-extrabold tracking-tight text-foreground sm:text-4xl lg:text-5xl">
+                  <span className="text-primary">NPTEL Metallurgy</span>{" "}
+                  Video Lectures
+                </h1>
+                <p className="max-w-xl text-sm leading-relaxed text-muted-foreground sm:text-base">
+                  {VIDEO_COURSE_CATALOG.length} curated IIT courses ({VIDEO_TOTAL_LECTURES} lectures) organized topic-wise across every GATE MT subject.
+                </p>
+              </div>
+
+              {/* Compact Progress / Stats Strip */}
+              <div className="flex flex-wrap items-center gap-2.5 text-xs">
+                <span className="inline-flex items-center gap-1.5 rounded-lg border border-border bg-muted/40 px-3 py-1.5 font-medium text-foreground">
+                  <Sparkles className="h-3.5 w-3.5 text-primary" />
+                  {VIDEO_COURSE_CATALOG.length} Courses · {VIDEO_TOTAL_LECTURES} Lectures
+                </span>
+                <span className="inline-flex items-center gap-1.5 rounded-lg border border-border bg-muted/40 px-3 py-1.5 font-mono text-muted-foreground">
+                  <Clock className="h-3.5 w-3.5 text-primary" />
+                  {watchedVideoCount}/{VIDEO_TOTAL_LECTURES} watched ({videoPct}%)
+                </span>
+              </div>
+
+              <div className="flex flex-wrap items-center gap-3 pt-2">
+                <span className="inline-flex items-center gap-2.5 rounded-xl bg-primary px-6 py-3.5 text-sm font-semibold text-primary-foreground shadow-md transition-all duration-200 group-hover:brightness-110 sm:text-base">
+                  <Play className="h-4 w-4 fill-current" />
+                  <span>Open Video Lectures</span>
+                  <ArrowRight className="h-4 w-4 transition-transform duration-200 group-hover:translate-x-1" />
+                </span>
+              </div>
+            </div>
+
+            {/* Right Visual NPTEL Track Stack */}
+            <div className="relative flex flex-col gap-2.5 rounded-2xl border border-border/80 bg-background/55 p-4 backdrop-blur-sm sm:p-5">
+              <div className="mb-1 flex items-center justify-between text-xs">
+                <span className="flex items-center gap-2 font-semibold text-foreground">
+                  <PlayCircle className="h-4 w-4 text-primary" />
+                  Included Lecture Series
+                </span>
+                <span className="font-mono text-[11px] text-primary">
+                  6 GATE MT Tracks
+                </span>
+              </div>
+
+              {VIDEO_PREVIEW_TRACKS.map((track, idx) => (
+                <div
+                  key={track.label}
+                  className="flex items-center justify-between gap-3 rounded-xl border border-border/70 bg-card/70 px-3.5 py-2.5 text-xs transition-colors group-hover:border-primary/25"
+                >
+                  <div className="flex min-w-0 items-center gap-2.5">
+                    <span className="flex h-6 w-6 shrink-0 items-center justify-center rounded-md bg-primary/15 font-mono text-[11px] font-semibold text-primary">
+                      0{idx + 1}
+                    </span>
+                    <div className="min-w-0">
+                      <div className="truncate font-semibold text-foreground">
+                        {track.label}
+                      </div>
+                      <div className="truncate text-[11px] text-muted-foreground">
+                        {track.tag}
+                      </div>
+                    </div>
+                  </div>
+                  <span className="shrink-0 font-mono text-[11px] text-muted-foreground">
+                    {track.count}
+                  </span>
+                </div>
+              ))}
+            </div>
+          </div>
+
+          {/* Subtle Scroll Indicator */}
+          <div className="relative z-10 mt-6 flex items-center justify-end border-t border-border/60 pt-4 text-xs text-muted-foreground">
+            <span className="inline-flex items-center gap-1.5 font-medium text-foreground/80">
+              <span>Scroll down for Textbook Study Library</span>
+              <ArrowDown className="h-3.5 w-3.5 text-primary" />
+            </span>
+          </div>
+        </Link>
+      </section>
+
       {/* Minimalist Book Shelf Header */}
       <section className="rounded-2xl border border-border bg-card/85 p-6 shadow-xs backdrop-blur-md sm:p-7">
         <div className="flex flex-col justify-between gap-5 lg:flex-row lg:items-center">
@@ -125,9 +251,9 @@ export function StudyLibraryClient() {
               <span>6 Standard-Textbook Volumes · {STUDY_TOTAL_CHAPTERS} Chapters</span>
             </div>
 
-            <h1 className="text-2xl font-bold tracking-tight text-foreground sm:text-3xl">
+            <h2 className="text-2xl font-bold tracking-tight text-foreground sm:text-3xl">
               GATE MT Study Library
-            </h1>
+            </h2>
             <p className="text-sm leading-relaxed text-muted-foreground">
               Structured in the exact chapter order of Callister, Raghavan, Porter &amp; Easterling, Gaskell, Blundell, Bird–Stewart–Lightfoot, H.S. Ray, Steelmaking, and Dieter — built from elementary intuition upward.
             </p>
